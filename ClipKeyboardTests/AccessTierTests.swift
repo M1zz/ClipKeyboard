@@ -64,8 +64,10 @@ final class AccessTierTests: XCTestCase {
         XCTAssertEqual(AccessTier.plusToProProductID, "com.Ysoup.TokenMemo.pro.upgrade")
         XCTAssertEqual(AccessTier.masterProductID, "com.Ysoup.TokenMemo.tier.master")
         XCTAssertEqual(AccessTier.proToMasterProductID, "com.Ysoup.TokenMemo.up.pro.master")
+        XCTAssertEqual(AccessTier.plusYearlyProductID, "com.Ysoup.TokenMemo.plus.yearly")
+        XCTAssertEqual(AccessTier.proGraduateProductID, "com.Ysoup.TokenMemo.pro.graduate")
         XCTAssertEqual(AccessTier.legacyProProductIDs,
                        [StoreManager.proProductID, StoreManager.yearlyProductID,
-                        DiscountOfferManager.discountedProProductID])
+                        DiscountOfferManager.discountedProProductID, AccessTier.proGraduateProductID])
     }
 }

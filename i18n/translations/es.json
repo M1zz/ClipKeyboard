@@ -12600,5 +12600,89 @@
   "🪪 명함": {
     "v": "🪪 Tarjeta de presentación",
     "src": "9becff2df0"
+  },
+  "평생": {
+    "v": "De por vida",
+    "src": "1f6e597285"
+  },
+  "결제 방식": {
+    "v": "Forma de pago",
+    "src": "6eee7df6ee"
+  },
+  "첫 해 %@ · 그 뒤 1년마다 갱신 · 언제든 해지": {
+    "v": "%@ el primer año · luego se renueva cada año · cancela cuando quieras",
+    "src": "4d848088d7"
+  },
+  "한 번 결제하면 끝 · 연 구독 %d년치": {
+    "v": "Pagas una vez y listo · como %d años del plan anual",
+    "src": "f7cf64656d"
+  },
+  "첫 해는 %1$@, 그 뒤 1년마다 %2$@씩 자동으로 갱신돼요. 갱신 24시간 전까지 설정 > Apple 계정 > 구독에서 해지할 수 있어요.": {
+    "v": "%1$@ el primer año; después se renueva automáticamente a %2$@ al año. Cancela al menos 24 horas antes de la renovación en Configuración > Cuenta de Apple > Suscripciones.",
+    "src": "a9a72213e1"
+  },
+  "%@ 연 구독 시작하기": {
+    "v": "Empezar %@ anual",
+    "src": "31c2bddec1"
+  },
+  "구독을 졸업하고 평생으로": {
+    "v": "Deja la suscripción y pásate a de por vida",
+    "src": "a53a54b8f5"
+  },
+  "평생 Pro 를 사도 지금 구독은 저절로 꺼지지 않아요. 산 뒤에 구독을 끄는 곳으로 바로 안내해 드려요. 남은 구독 기간은 그대로 써요.": {
+    "v": "Comprar Pro de por vida no cancela tu suscripción por sí solo. Justo después de comprar te llevamos a donde puedes cancelarla. Conservas el tiempo que le queda.",
+    "src": "fb968db358"
+  },
+  "연 구독을 %d개월째 쓰고 계세요. 이제 매년 내는 대신 한 번만 내고 Pro 를 평생 쓰세요.": {
+    "v": "Llevas %d meses con el plan anual. Paga una sola vez en lugar de cada año y quédate con Pro de por vida.",
+    "src": "10ca56c876"
+  },
+  "매년 내는 대신 한 번만 내고 Pro 를 평생 쓰세요.": {
+    "v": "Paga una sola vez en lugar de cada año y quédate con Pro de por vida.",
+    "src": "ddfb882991"
+  },
+  "평생 Pro · 졸업 값": {
+    "v": "Pro de por vida · precio de salida",
+    "src": "4434dfcc2e"
+  },
+  "평생 Pro 정가 %@": {
+    "v": "Precio normal de Pro de por vida %@",
+    "src": "80d19679f0"
+  },
+  "평생 Pro 로 바꾸기 · %@": {
+    "v": "Cambiar a Pro de por vida · %@",
+    "src": "cd9037d2ff"
+  },
+  "평생 Pro 로 바꾸기": {
+    "v": "Cambiar a Pro de por vida",
+    "src": "2aad59bc52"
+  },
+  "평생 Pro 가 열렸어요": {
+    "v": "Pro de por vida está activo",
+    "src": "4294825ea8"
+  },
+  "이제 연 구독을 끄면 돼요. 끄지 않으면 다음 갱신 날에 또 결제돼요. 남은 기간은 그대로 쓸 수 있어요.": {
+    "v": "Ahora cancela el plan anual. Si lo dejas activo, se volverá a cobrar en la próxima renovación. Puedes seguir usando el tiempo que queda.",
+    "src": "141e3df53b"
+  },
+  "구독 끄러 가기": {
+    "v": "Ir a cancelar la suscripción",
+    "src": "3cccbc6476"
+  },
+  "설정 > Apple 계정 > 구독에서 끌 수 있어요.": {
+    "v": "Puedes cancelarla en Configuración > Cuenta de Apple > Suscripciones.",
+    "src": "cf452fa2c8"
+  },
+  "평생으로 바꾸기": {
+    "v": "Cambiar a de por vida",
+    "src": "d72ca8395a"
+  },
+  "매년 내는 대신 한 번만 내고 계속 쓰기": {
+    "v": "Paga una vez en lugar de cada año",
+    "src": "8c719fd124"
+  },
+  "연 구독으로 가볍게, 평생으로 한 번에": {
+    "v": "Empieza ligero con el plan anual o paga una vez de por vida",
+    "src": "87f1867857"
   }
 }

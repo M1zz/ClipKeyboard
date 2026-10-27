@@ -67,6 +67,9 @@ enum ClipKeyboardSpec: LeeoAppSpec {
         LeeoPurchaseConfig(
             productIDs: [StoreManager.proProductID,
                          StoreManager.yearlyProductID,
+                         // 5.1.15: 플러스 연 구독 · 구독 졸업(`AccessTier`). App Store Connect 에 없으면 그 상품만 안 뜬다.
+                         AccessTier.plusYearlyProductID,
+                         AccessTier.proGraduateProductID,
                          DiscountOfferManager.discountedProProductID,
                          ProUpgrade.productID,
                          SlotPack.productID,

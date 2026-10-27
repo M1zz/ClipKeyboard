@@ -37,6 +37,25 @@ struct SettingView: View {
 
     /// Pro 상태 - 결제 entitlement 만 보는 StoreManager.isPro 가 아니라 hasPermanentPro 를 본다.
     /// → 그랜드파더/TestFlight 유저도 "Pro 활성화됨"으로 올바르게 표시(업그레이드 안내 X)
+    /// 연 구독 → 평생. 졸업 화면으로 넘어간다.
+    private var graduateRow: some View {
+        FoldLink(destination: GraduateOfferView(embedded: true)) {
+            HStack(spacing: 12) {
+                Image(systemName: AppSymbol.infinity)
+                    .font(.title2)
+                    .foregroundColor(theme.accent)
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(NSLocalizedString("평생으로 바꾸기", comment: "Settings: switch from yearly subscription to lifetime"))
+                        .font(.headline).foregroundColor(theme.text)
+                    Text(NSLocalizedString("매년 내는 대신 한 번만 내고 계속 쓰기", comment: "Settings: switch to lifetime subtitle"))
+                        .font(.body).foregroundColor(theme.textMuted)
+                }
+                Spacer()
+            }
+        }
+    }
+
     @ViewBuilder
     private var proSection: some View {
         if ProFeatureManager.hasPermanentPro {
@@ -56,6 +75,8 @@ struct SettingView: View {
                     .accessibilityElement(children: .combine)
                     .accessibilityLabel(NSLocalizedString("Pro 활성화됨", comment: "Pro activated"))
                 }
+                // 연 구독으로 Pro 를 쓰는 사람에게는 평생으로 옮길 길을 늘 둔다(`SubscriptionGraduation`).
+                if SubscriptionGraduation.canGraduate { graduateRow }
             }
         } else if FreeUse.isActive && ProFeatureManager.purchasedTier < .plus {   // Plus 를 샀으면 아래 Plus 줄
             // 무료로 쓰는 기간 - 칸 수 대신 **몇 번 남았는지**를 말한다. 이 동안은 칸이 무제한이라
@@ -112,6 +133,7 @@ struct SettingView: View {
                         Spacer()
                     }
                 }
+                if SubscriptionGraduation.canGraduate { graduateRow }
                 restorePurchasesButton
             }
         } else if ProFeatureManager.isInTrial {

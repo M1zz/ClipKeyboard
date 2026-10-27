@@ -92,6 +92,8 @@ final class ClipKeyboardSpecTests: XCTestCase {
         let paywall = ClipKeyboardSpec.paywall
         XCTAssertEqual(paywall?.productIDs, [StoreManager.proProductID,
                                              StoreManager.yearlyProductID,
+                                             AccessTier.plusYearlyProductID,
+                                             AccessTier.proGraduateProductID,
                                              DiscountOfferManager.discountedProProductID,
                                              ProUpgrade.productID,
                                              SlotPack.productID,
@@ -104,10 +106,12 @@ final class ClipKeyboardSpecTests: XCTestCase {
                                                  StoreManager.yearlyProductID,
                                                  DiscountOfferManager.discountedProProductID,
                                                  ProUpgrade.productID,
+                                                 AccessTier.proGraduateProductID,
                                                  AccessTier.masterProductID,
                                                  AccessTier.proToMasterProductID])
-        // ⚠️ 플러스(`slots5`)는 Pro 가 아니다. 들어가면 플러스 값에 백업 · 잠금 · 동기화가 열린다.
-        for small in [SlotPack.productID, SlotPack.consumableProductID, TwoDevicePack.productID] {
+        // ⚠️ 플러스(`slots5` · `plus.yearly`)는 Pro 가 아니다. 들어가면 플러스 값에 백업 · 잠금 · 동기화가 열린다.
+        for small in [SlotPack.productID, SlotPack.consumableProductID, TwoDevicePack.productID,
+                      AccessTier.plusYearlyProductID] {
             XCTAssertFalse(paywall?.entitlementIDs.contains(small) ?? true,
                            "\(small) 가 Pro 권한이 되면 안 된다")
         }

@@ -14,6 +14,215 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 5.1.15
+
+### 앱스토어 (한국어)
+
+```
+Plus와 Pro를 연 구독으로도 시작할 수 있어요.
+평생 이용권도 그대로 있고, 이미 산 분은 지금처럼 쓰시면 돼요.
+연 구독을 쓰다가 언제든 평생으로 바꿀 수 있어요.
+단축어를 많이 쓴 뒤 보이는 결제 화면에서도 Plus를 고를 수 있어요.
+```
+
+### App Store (English)
+
+```
+You can now start Plus and Pro with a yearly plan.
+Lifetime is still here, and if you already bought it, nothing changes.
+On a yearly plan, you can switch to lifetime at any time.
+The screen you see after heavy use now offers Plus too.
+```
+
+### 앱스토어 (중국어 간체)
+
+```
+现在可以按年订阅开通 Plus 和 Pro。
+终身买断依然保留，已购买的用户照常使用。
+按年订阅期间，随时可以改为终身。
+大量使用后出现的付款页面也可以选择 Plus。
+```
+
+### 앱스토어 (중국어 번체)
+
+```
+現在可以按年訂閱開通 Plus 和 Pro。
+終身買斷依然保留，已購買的使用者照常使用。
+按年訂閱期間，隨時可以改為終身。
+大量使用後出現的付款頁面也可以選擇 Plus。
+```
+
+### 앱스토어 (러시아어)
+
+```
+Plus и Pro теперь можно оформить по подписке на год.
+Покупка навсегда никуда не делась, и если она у вас уже есть, ничего не меняется.
+С подпиской на год можно в любой момент перейти на навсегда.
+На экране оплаты после активного использования теперь можно выбрать и Plus.
+```
+
+### App Store (Japanese, ja)
+
+```
+PlusとProを年間プランでも始められます。
+買い切りもそのまま。すでに購入した方は今まで通り使えます。
+年間プランの途中でも、いつでも買い切りに切り替えられます。
+たくさん使った後に出る購入画面でもPlusを選べます。
+```
+
+### App Store (Spanish, es-MX)
+
+```
+Ahora puedes empezar Plus y Pro con un plan anual.
+La compra de por vida sigue disponible y, si ya la tienes, nada cambia.
+Con el plan anual puedes pasarte a de por vida cuando quieras.
+La pantalla de pago que aparece tras mucho uso ahora también ofrece Plus.
+```
+
+### App Store (German, de-DE)
+
+```
+Plus und Pro kannst du jetzt auch im Jahresabo starten.
+Lifetime gibt es weiterhin, und wenn du es schon hast, ändert sich nichts.
+Mit dem Jahresabo kannst du jederzeit zu Lifetime wechseln.
+Der Kaufbildschirm nach intensiver Nutzung bietet jetzt auch Plus an.
+```
+
+### App Store (Thai, th)
+
+```
+ตอนนี้เริ่ม Plus และ Pro แบบรายปีได้แล้ว
+แบบตลอดชีพยังอยู่ ใครซื้อไว้แล้วใช้ได้ตามเดิม
+ระหว่างใช้แบบรายปี เปลี่ยนเป็นตลอดชีพได้ทุกเมื่อ
+หน้าชำระเงินที่ขึ้นหลังใช้งานเยอะก็เลือก Plus ได้แล้ว
+```
+
+### App Store (Vietnamese, vi)
+
+```
+Giờ bạn có thể bắt đầu Plus và Pro với gói theo năm.
+Gói trọn đời vẫn còn, ai đã mua thì dùng như cũ.
+Đang dùng gói theo năm, bạn có thể chuyển sang trọn đời bất cứ lúc nào.
+Màn hình thanh toán hiện ra sau khi dùng nhiều giờ cũng có Plus.
+```
+
+### App Store (French, fr-FR)
+
+```
+Vous pouvez maintenant commencer Plus et Pro avec une offre annuelle.
+L’achat à vie reste disponible, et si vous l’avez déjà, rien ne change.
+Avec l’offre annuelle, vous pouvez passer à vie à tout moment.
+L’écran de paiement qui apparaît après un usage intensif propose aussi Plus.
+```
+
+### App Store (Italian, it)
+
+```
+Ora puoi iniziare Plus e Pro con un piano annuale.
+L’acquisto a vita resta, e se lo hai già non cambia nulla.
+Con il piano annuale puoi passare a vita quando vuoi.
+La schermata di acquisto che appare dopo un uso intenso ora propone anche Plus.
+```
+
+### App Store (Portuguese, pt-BR)
+
+```
+Agora você pode começar Plus e Pro com um plano anual.
+O vitalício continua disponível e, se você já comprou, nada muda.
+No plano anual, dá para mudar para o vitalício quando quiser.
+A tela de compra que aparece depois de muito uso agora também oferece o Plus.
+```
+
+### App Store (Czech, cs)
+
+```
+Plus a Pro teď můžeš začít i s ročním předplatným.
+Doživotní nákup zůstává, a pokud ho už máš, nic se nemění.
+Z ročního předplatného můžeš kdykoli přejít na doživotně.
+Platební obrazovka po intenzivním používání teď nabízí i Plus.
+```
+
+### App Store (Danish, da)
+
+```
+Du kan nu starte Plus og Pro med et årsabonnement.
+Livstid findes stadig, og har du allerede købt det, ændrer intet sig.
+Med årsabonnementet kan du når som helst skifte til livstid.
+Betalingsskærmen efter meget brug tilbyder nu også Plus.
+```
+
+### App Store (Greek, el)
+
+```
+Τώρα μπορείς να ξεκινήσεις το Plus και το Pro με ετήσια συνδρομή.
+Η αγορά εφ' όρου ζωής παραμένει, και αν την έχεις ήδη, δεν αλλάζει τίποτα.
+Με την ετήσια συνδρομή μπορείς να περάσεις σε εφ' όρου ζωής οποτεδήποτε.
+Η οθόνη αγοράς μετά από έντονη χρήση προσφέρει πλέον και το Plus.
+```
+
+### App Store (Finnish, fi)
+
+```
+Plusin ja Pron voi nyt aloittaa myös vuositilauksella.
+Elinikäinen osto on yhä tarjolla, ja jos sinulla on se jo, mikään ei muutu.
+Vuositilaukselta voit siirtyä elinikäiseen milloin tahansa.
+Runsaan käytön jälkeen näkyvä ostonäkymä tarjoaa nyt myös Plusia.
+```
+
+### App Store (Indonesian, id)
+
+```
+Sekarang kamu bisa memulai Plus dan Pro dengan paket tahunan.
+Paket seumur hidup tetap ada, dan kalau sudah membelinya, tidak ada yang berubah.
+Saat memakai paket tahunan, kamu bisa beralih ke seumur hidup kapan saja.
+Layar pembelian yang muncul setelah sering dipakai kini juga menawarkan Plus.
+```
+
+### App Store (Norsk bokmål, nb)
+
+```
+Nå kan du starte Plus og Pro med et årsabonnement.
+Livstid finnes fortsatt, og har du allerede kjøpt det, endres ingenting.
+Med årsabonnementet kan du når som helst bytte til livstid.
+Kjøpsskjermen etter mye bruk tilbyr nå også Plus.
+```
+
+### App Store (Dutch, nl)
+
+```
+Je kunt Plus en Pro nu ook met een jaarabonnement starten.
+Levenslang blijft beschikbaar, en heb je het al, dan verandert er niets.
+Met een jaarabonnement kun je altijd overstappen op levenslang.
+Het betaalscherm na veel gebruik biedt nu ook Plus aan.
+```
+
+### App Store (Polish, pl)
+
+```
+Plus i Pro możesz teraz zacząć także w planie rocznym.
+Zakup dożywotni nadal jest dostępny, a jeśli już go masz, nic się nie zmienia.
+W planie rocznym w każdej chwili możesz przejść na dożywotnio.
+Ekran zakupu po intensywnym używaniu teraz oferuje też Plus.
+```
+
+### App Store (Swedish, sv)
+
+```
+Nu kan du börja med Plus och Pro på ett årsabonnemang.
+Livstid finns kvar, och har du redan köpt det ändras ingenting.
+Med årsabonnemanget kan du när som helst byta till livstid.
+Köpskärmen efter mycket användning erbjuder nu även Plus.
+```
+
+### App Store (Turkish, tr)
+
+```
+Artık Plus ve Pro’yu yıllık planla da başlatabilirsin.
+Ömür boyu satın alma duruyor; zaten aldıysan hiçbir şey değişmez.
+Yıllık plandayken istediğin zaman ömür boyuna geçebilirsin.
+Yoğun kullanımdan sonra çıkan satın alma ekranında artık Plus da var.
+```
+
 ## 5.1.14
 
 ### 앱스토어 (한국어)

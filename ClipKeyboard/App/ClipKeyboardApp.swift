@@ -73,6 +73,8 @@ struct ClipKeyboardApp: App {
     @State private var showDiscountOffer = false
     /// 지금 띄운 제안이 어느 자리에서 온 것인가(문구·애널리틱스가 이 값을 따라간다).
     @State private var discountOccasion: DiscountOfferManager.Occasion = .limitEdge
+    /// 구독 졸업 제안(`SubscriptionGraduation`). 반값 제안과 같은 실행 자리를 쓴다.
+    @State private var showGraduateOffer = false
     /// 언어를 바꿀 때마다 하나씩 올린다. 이 값이 곧 화면 트리의 `id` 라, 바뀌면 통째로 새로 그려진다.
     @State private var languageRefreshToken = 0
 
@@ -714,11 +716,24 @@ struct ClipKeyboardApp: App {
     /// 때가 됐는지만 본다 - 아닌 사람에게 스토어를 두드리지 않기 위해서다.
     private func discountOfferDue() -> Bool {
         DiscountOfferManager.isDueIgnoringProduct(isMidFirstShortcut: isMidFirstShortcut)
+            || (!isMidFirstShortcut && SubscriptionGraduation.dueOccasionFromSnapshot() != nil)
     }
 
     /// 실행 시트 자리를 이미 쥔 뒤에 부른다. 상품이 안 오면 이번 실행은 조용히 지나간다.
     private func presentDiscountOffer() {
         Task { @MainActor in
+            // 구독 졸업이 먼저다. 구독하는 사람은 이미 돈을 내는 사람이라 반값 제안의 대상이 아니다.
+            if storeManager.graduateProduct == nil {
+                await storeManager.loadProducts()
+            }
+            await SubscriptionGraduation.refreshSnapshot()
+            if storeManager.graduateProduct != nil,
+               let occasion = SubscriptionGraduation.dueOccasionFromSnapshot() {
+                guard noOtherModalIsUp else { return }
+                SubscriptionGraduation.markShown(occasion, renewsAt: SubscriptionGraduation.snapshot?.renewsAt)
+                showGraduateOffer = true
+                return
+            }
             // ⚠️ 상품을 **여기서** 부른다. 이 앱은 런치에 상품을 미리 읽지 않아서
             //    (페이월 화면이 필요할 때 읽는다) 미리 확인하면 언제나 "없음"이 된다.
             if storeManager.discountedProProduct == nil {
@@ -821,6 +836,7 @@ struct ClipKeyboardApp: App {
     private var noOtherModalIsUp: Bool {
         !showDemoSampleOffer && !showRestoreHint && !showReviewRequest
             && !showWhatsNew && !showFeedbackNudge && !showDataRecovery && !showDiscountOffer
+            && !showGraduateOffer
             && didYouKnowItem == nil
     }
 
@@ -1449,6 +1465,10 @@ struct ClipKeyboardApp: App {
                 // 반값 제안 - 조건은 discountOfferDue · presentDiscountOffer 가 다 본다.
                 .sheet(isPresented: $showDiscountOffer) {
                     DiscountOfferView(occasion: discountOccasion)
+                        .presentationDetents([.large])
+                }
+                .sheet(isPresented: $showGraduateOffer) {
+                    GraduateOfferView()
                         .presentationDetents([.large])
                 }
                 .alert(

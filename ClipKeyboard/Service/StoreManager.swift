@@ -97,6 +97,21 @@ class StoreManager: ObservableObject {
         store.products.first { $0.id == AccessTier.plusProductID }
     }
 
+    /// 플러스 연 구독(5.1.15). App Store Connect 에 없으면 nil 이고, 그러면 페이월은 평생만 판다.
+    var plusYearlyProduct: Product? {
+        store.products.first { $0.id == AccessTier.plusYearlyProductID }
+    }
+
+    /// 구독 졸업 상품(평생 프로). 구독한 적이 있는 사람에게만 보인다(`SubscriptionGraduation`).
+    var graduateProduct: Product? {
+        store.products.first { $0.id == AccessTier.proGraduateProductID }
+    }
+
+    /// 읽어 온 상품 중 이 ID 의 것.
+    func product(id: String) -> Product? {
+        store.products.first { $0.id == id }
+    }
+
     /// 두 대째 상품 - 동기화만 여는 별도의 문. **Pro 가 아니다.**
     var twoDeviceProduct: Product? {
         store.products.first { $0.id == TwoDevicePack.productID }
@@ -187,6 +202,12 @@ class StoreManager: ObservableObject {
                     ProFeatureManager.mirrorSyncEntitlement()
                 }
             }
+            .store(in: &cancellables)
+
+        // 구독 졸업 판정이 읽는 연 구독 요약을 권한이 바뀔 때마다 새로 쓴다(`SubscriptionGraduation`).
+        store.$purchasedProductIDs
+            .removeDuplicates()
+            .sink { _ in Task { await SubscriptionGraduation.refreshSnapshot() } }
             .store(in: &cancellables)
 
         // 초기(캐시) 상태 즉시 미러링.
@@ -298,6 +319,18 @@ class StoreManager: ObservableObject {
         if store.products.isEmpty { await store.loadProducts() }
         guard let product = plusProduct else {
             print("❌ [StoreManager] Plus 상품을 찾을 수 없음: \(AccessTier.plusProductID)")
+            errorMessage = NSLocalizedString("상품을 찾을 수 없습니다", comment: "Product not found")
+            return false
+        }
+        return await purchase(product, triggeredBy: triggeredBy)
+    }
+
+    /// 페이월 카드가 고른 상품을 산다(`PaywallCatalog.productID`).
+    /// ⚠️ 카드에 적은 상품만 결제한다. 없으면 다른 상품으로 대신하지 않고 실패로 끝낸다.
+    func purchase(productID: String, triggeredBy: String? = nil) async -> Bool {
+        if store.products.isEmpty { await store.loadProducts() }
+        guard let product = product(id: productID) else {
+            print("❌ [StoreManager] 상품을 찾을 수 없음: \(productID)")
             errorMessage = NSLocalizedString("상품을 찾을 수 없습니다", comment: "Product not found")
             return false
         }

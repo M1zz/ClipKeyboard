@@ -80,7 +80,9 @@ enum PaywallPlanRules {
     /// - Parameters:
     ///   - purchased: 산 트림(`ProFeatureManager.purchasedTier`). 체험 · 무료 기간은 넣지 않는다.
     ///   - hasPermanentPro: 산 Pro · v3.x 그랜드파더 · TestFlight.
-    ///   - upgradeEligible: 칸(예전 `slots5` 포함)을 산 적이 있다(`ProUpgrade.isEligible`).
+    ///   - upgradeEligible: 평생 Plus(예전 `slots5`) 나 칸을 산 적이 있다(`PaywallAccess.current`).
+    ///     ⚠️ Plus **연 구독**만 하는 사람은 아니다. 그 사람에게 평생 업그레이드 값이 보이면
+    ///        구독 한 번 + 업그레이드로 평생 Pro 를 정가보다 싸게 사는 뒷문이 된다(5.1.15).
     static func state(of plan: PaywallPlan,
                       purchased: AccessTier,
                       hasPermanentPro: Bool,
@@ -94,7 +96,7 @@ enum PaywallPlanRules {
             if hasPro { return .owned }
             // ⚠️ 업그레이드 값은 Plus(또는 칸)에 **이미 낸 사람**에게만. 아무것도 안 산 사람에게 보이면
             //    정가보다 싼 값으로 Pro 를 사는 뒷문이 된다.
-            return (purchased >= .plus || upgradeEligible) ? .upgrade : .buy
+            return upgradeEligible ? .upgrade : .buy
         }
     }
 
@@ -126,10 +128,12 @@ struct PaywallAccess: Equatable {
                                      hasPermanentPro: hasPermanentPro, upgradeEligible: upgradeEligible)
     }
 
+    @MainActor
     static var current: PaywallAccess {
-        PaywallAccess(purchased: ProFeatureManager.purchasedTier,
-                      hasPermanentPro: ProFeatureManager.hasPermanentPro,
-                      upgradeEligible: ProUpgrade.isEligible)
+        let ownsPlusLifetime = StoreManager.shared.purchasedProductIDs.contains(AccessTier.plusProductID)
+        return PaywallAccess(purchased: ProFeatureManager.purchasedTier,
+                             hasPermanentPro: ProFeatureManager.hasPermanentPro,
+                             upgradeEligible: ProUpgrade.isEligible || ownsPlusLifetime)
     }
 
     subscript(plan: PaywallPlan) -> PaywallPlanState {
@@ -153,6 +157,8 @@ struct PaywallPlanCard: View {
     let state: PaywallPlanState
     /// 이 사람이 낼 값(업그레이드면 업그레이드 값). 상품을 아직 못 읽었으면 nil.
     let price: String?
+    /// 값 아래 한 줄(`PaywallPriceCaption`). 방식 · 첫 해 할인에 따라 다르다.
+    let caption: String
     let isSelected: Bool
     let isRecommended: Bool
     let onSelect: () -> Void
@@ -237,11 +243,10 @@ struct PaywallPlanCard: View {
                         .font(.headline)
                         .foregroundStyle(.primary)
                 }
-                Text(state == .upgrade
-                     ? NSLocalizedString("Plus 에서 Pro 로 오르는 값 · 한 번 결제", comment: "Paywall price caption: upgrade from Plus")
-                     : NSLocalizedString("한 번 결제 · 평생 사용", comment: "Paywall price caption: one-time"))
-                    .font(.caption)
+                Text(caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
         }
     }

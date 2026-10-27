@@ -201,6 +201,26 @@
       "productID": "com.Ysoup.TokenMemo.tip.large",
       "referenceName": "Tip large (consumable)",
       "type": "Consumable"
+    },
+    {
+      "displayPrice": "19.99",
+      "familyShareable": false,
+      "internalID": "9D5E0885",
+      "localizations": [
+        {
+          "description": "Lifetime Pro for people leaving the yearly plan.",
+          "displayName": "Lifetime Pro (graduate)",
+          "locale": "en_US"
+        },
+        {
+          "description": "\uc5f0 \uad6c\ub3c5\uc744 \uc4f0\ub358 \ubd84\uc744 \uc704\ud55c \ud3c9\uc0dd Pro.",
+          "displayName": "\ud3c9\uc0dd Pro (\uc878\uc5c5)",
+          "locale": "ko"
+        }
+      ],
+      "productID": "com.Ysoup.TokenMemo.pro.graduate",
+      "referenceName": "Pro Graduate",
+      "type": "NonConsumable"
     }
   ],
   "settings": {
@@ -208,7 +228,81 @@
     "_developerTeamID": "",
     "_lastSynchronizedDate": 0
   },
-  "subscriptionGroups": [],
+  "subscriptionGroups": [
+    {
+      "id": "3D4671B5",
+      "localizations": [],
+      "name": "ClipKeyboard",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "8.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "1BA24A4D",
+          "introductoryOffer": {
+            "internalID": "44199CC5",
+            "numberOfPeriods": 1,
+            "paymentMode": "payUpFront",
+            "subscriptionPeriod": "P1Y",
+            "displayPrice": "4.49"
+          },
+          "localizations": [
+            {
+              "description": "Pro Yearly",
+              "displayName": "Pro Yearly",
+              "locale": "en_US"
+            },
+            {
+              "description": "Pro \uc5f0 \uad6c\ub3c5",
+              "displayName": "Pro \uc5f0 \uad6c\ub3c5",
+              "locale": "ko"
+            }
+          ],
+          "productID": "com.Ysoup.TokenMemo.pro.yearly",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Pro Yearly",
+          "subscriptionGroupID": "3D4671B5",
+          "type": "RecurringSubscription",
+          "winbackOffers": []
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "4.99",
+          "familyShareable": false,
+          "groupNumber": 2,
+          "internalID": "80A1BE52",
+          "introductoryOffer": {
+            "internalID": "A58DED49",
+            "numberOfPeriods": 1,
+            "paymentMode": "payUpFront",
+            "subscriptionPeriod": "P1Y",
+            "displayPrice": "2.49"
+          },
+          "localizations": [
+            {
+              "description": "Plus Yearly",
+              "displayName": "Plus Yearly",
+              "locale": "en_US"
+            },
+            {
+              "description": "Plus \uc5f0 \uad6c\ub3c5",
+              "displayName": "Plus \uc5f0 \uad6c\ub3c5",
+              "locale": "ko"
+            }
+          ],
+          "productID": "com.Ysoup.TokenMemo.plus.yearly",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Plus Yearly",
+          "subscriptionGroupID": "3D4671B5",
+          "type": "RecurringSubscription",
+          "winbackOffers": []
+        }
+      ]
+    }
+  ],
   "version": {
     "major": 3,
     "minor": 0

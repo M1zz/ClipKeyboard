@@ -89,6 +89,10 @@ enum DefaultsKey {
     /// 반값 제안을 이미 띄운 **기회들**(App Group, `DiscountOfferManager.Occasion.rawValue` 배열).
     /// 기회는 둘뿐이고(설치 직후·한도 한 칸 앞), 각각 한 번씩만 뜬다.
     static let discountOfferShownOccasions = "discount.offer.shownOccasions"
+    /// 구독 졸업: 마지막으로 읽어 둔 연 구독 요약(표준 UserDefaults, `SubscriptionGraduation.Subscription` JSON).
+    static let graduationSnapshot = "subscription.graduation.snapshot.v1"
+    /// 구독 졸업: 저절로 권한 때들(표준 UserDefaults, `SubscriptionGraduation.shownKey` 배열).
+    static let graduationShown = "subscription.graduation.shown.v1"
 
     // MARK: - 네 가지 판 (5.1.5)
 

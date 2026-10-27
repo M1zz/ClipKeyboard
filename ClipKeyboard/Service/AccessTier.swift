@@ -50,6 +50,13 @@ enum AccessTier: Int, Comparable, CaseIterable {
 
     /// 플러스 = 예전 칸 추가 `slots5` (비소모성). 이름과 값만 App Store Connect 에서 바꿨다.
     static let plusProductID = "com.Ysoup.TokenMemo.slots5"
+    /// 플러스 연 구독 (자동 갱신, 5.1.15). 평생 플러스와 같은 트림을 1년씩 판다.
+    /// ⚠️ 프로 연 구독(`pro.yearly`)과 **같은 구독 그룹**에 둔다. 그래야 플러스에서 프로로 바꿀 때
+    ///    App Store 가 남은 기간을 알아서 정산한다. App Store Connect 에 없으면 연 구독 칸이 통째로 숨는다.
+    static let plusYearlyProductID = "com.Ysoup.TokenMemo.plus.yearly"
+    /// 구독 졸업 - 연 구독을 쓰던 사람이 평생 프로로 옮기는 값 (비소모성, 5.1.15).
+    /// ⚠️ 구독한 적이 있는 사람에게만 보인다(`SubscriptionGraduation`). 아무에게나 보이면 정가보다 싼 뒷문이다.
+    static let proGraduateProductID = "com.Ysoup.TokenMemo.pro.graduate"
     /// 플러스(또는 칸 팩)를 산 사람이 프로로 오르는 값 = 예전 `pro.upgrade`.
     static let plusToProProductID = "com.Ysoup.TokenMemo.pro.upgrade"
     /// 마스터 (비소모성). **아직 App Store Connect 에 없다** - 마스터 기능이 생길 때 만든다.
@@ -58,18 +65,22 @@ enum AccessTier: Int, Comparable, CaseIterable {
     /// 프로를 가진 사람이 마스터로 오르는 값. **아직 없다**(위와 같다).
     static let proToMasterProductID = "com.Ysoup.TokenMemo.up.pro.master"
 
-    /// 프로를 여는 예전 상품들. 정가 · 연 구독 · 반값.
+    /// 프로를 여는 상품들. 정가 · 연 구독 · 반값(판매 중지, 산 사람은 그대로) · 구독 졸업.
     static let legacyProProductIDs: Set<String> = [
         "com.Ysoup.TokenMemo.pro",
         "com.Ysoup.TokenMemo.pro.yearly",
-        "com.Ysoup.TokenMemo.pro.halfoff"
+        "com.Ysoup.TokenMemo.pro.halfoff",
+        proGraduateProductID
     ]
+
+    /// 연 구독 상품들. 구독 졸업을 권할 사람을 찾을 때 본다.
+    static let yearlyProductIDs: Set<String> = [plusYearlyProductID, "com.Ysoup.TokenMemo.pro.yearly"]
 
     /// 이 트림을 여는 상품들. **위 트림의 상품은 아래 트림도 연다**(`purchased` 가 가장 높은 것을 고른다).
     static func productIDs(opening tier: AccessTier) -> Set<String> {
         switch tier {
         case .free:   return []
-        case .plus:   return [plusProductID]
+        case .plus:   return [plusProductID, plusYearlyProductID]
         case .pro:    return legacyProProductIDs.union([plusToProProductID])
         case .master: return [masterProductID, proToMasterProductID]
         }
