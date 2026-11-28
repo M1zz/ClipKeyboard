@@ -92,6 +92,16 @@ struct MemoPreviewFormatterSwiftTests {
         #expect(preview.contains("4242"))
     }
 
+    @Test("보안 단축어의 암호문·일반 글은 미리보기에 나오지 않는다")
+    func secureValueNeverPreviewed() {
+        // 검색 결과 둘째 줄에 암호문이 그대로 보이던 것(QA 5.1.9).
+        let encrypted = Memo(title: "비밀번호", value: "smenc1:C6V2gGO0T9abc", isSecure: true)
+        #expect(MemoPreviewFormatter.preview(for: encrypted, resolvedType: nil) == "")
+        #expect(MemoPreviewFormatter.preview(for: encrypted, resolvedType: .creditCard) == "")
+        let plain = Memo(title: "비밀번호", value: "SECRET-1234", isSecure: true)
+        #expect(MemoPreviewFormatter.preview(for: plain, resolvedType: nil) == "")
+    }
+
     // MARK: - URL / 텍스트 truncate
 
     @Test("URL은 스킴을 떼고 호스트+경로를 보여준다")

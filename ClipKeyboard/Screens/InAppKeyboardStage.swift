@@ -109,6 +109,7 @@ struct InAppKeyboardStage: View {
     @ObservedObject private var freshClipboard = FreshClipboardOffer.shared
     @Environment(\.appTheme) private var theme
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     /// 문구 목록이 바뀔 때마다 올린다 - `KeyboardView`는 등장할 때 한 번만 목록을 읽으므로
     /// (익스텐션에서는 키보드가 뜰 때마다 새 프로세스라 그걸로 충분했다),
@@ -117,20 +118,14 @@ struct InAppKeyboardStage: View {
 
     /// 키보드 설치 안내(`KeyboardSetupOnboardingView`)를 띄우는 중인가.
     @State private var showsKeyboardSetup = false
-    /// 새 단축어 만들기 시트.
-    @State private var showsAddMemo = false
+    /// 새 단축어 만들기 시트. 값이 곧 **들어갈 카테고리**다.
+    ///
+    /// ⚠️ 예전에는 `showsAddMemo` 와 카테고리 `@State` 를 따로 두고 한 번에 바꿨다.
+    ///    시트가 카테고리를 낡은 값("텍스트")으로 읽어 업무 페이지에서 + 를 눌러도
+    ///    기본에 들어갔다(QA 5.1.9). 시트를 여는 값과 넘길 값을 하나로 묶는다.
+    @State private var newSnippet: NewSnippetTarget?
     /// 잠금 번호 만들기 화면.
     @State private var showsSecurePINSetup = false
-    /// 이 무대를 볼 때마다 다시 확인한다 - 설정에서 켜고 돌아오면 띠가 사라져야 한다.
-    /// 키보드가 켜져 있는가.
-    ///
-    /// ⚠️ **처음부터 맞는 값으로 시작한다.** 예전에는 `true` 로 두고 `onAppear` 에서
-    ///    고쳤는데, 무대가 올라오는 도중에 값이 뒤집히면서 안내 띠가 그제야 생겼다.
-    ///    띠가 자리를 차지하는 만큼 머리말과 말풍선이 밀려, 올라오는 무대 안에서
-    ///    요소들이 서로 겹친 채 도착했다(실측). 실려 오는 것은 이미 다 그려져 있어야 한다.
-    /// + 로 만드는 단축어가 들어갈 자리. 누르는 순간의 키보드 페이지를 따른다.
-    @State private var categoryForNewSnippet = "텍스트"
-
     /// 아래 키보드가 지금 보는 페이지가 사용자 카테고리면 그 이름, 아니면 "텍스트"(= 기본).
     ///
     /// ⚠️ 예전에는 늘 "텍스트" 였다. 키보드에서 업무 페이지를 보며 + 를 눌러도 기본에
@@ -141,6 +136,13 @@ struct InAppKeyboardStage: View {
         return CategoryStore.shared.allCategories.contains(key) ? key : "텍스트"
     }
 
+    /// 키보드가 켜져 있는가.
+    /// 이 무대를 볼 때마다 다시 확인한다 - 설정에서 켜고 돌아오면 띠가 사라져야 한다.
+    ///
+    /// ⚠️ **처음부터 맞는 값으로 시작한다.** 예전에는 `true` 로 두고 `onAppear` 에서
+    ///    고쳤는데, 무대가 올라오는 도중에 값이 뒤집히면서 안내 띠가 그제야 생겼다.
+    ///    띠가 자리를 차지하는 만큼 머리말과 말풍선이 밀려, 올라오는 무대 안에서
+    ///    요소들이 서로 겹친 채 도착했다(실측). 실려 오는 것은 이미 다 그려져 있어야 한다.
     @State private var keyboardReady = KeyboardInstallState.isUsable
 
     /// 켜기 띠를 튜토리얼 동안만 쉬게 하는 값들(`KeyboardSetupBannerGate`).
@@ -299,12 +301,12 @@ struct InAppKeyboardStage: View {
             reloadFeed()
         }
         // 만들고 나면 무대의 키보드에 바로 그 키가 있어야 한다 - 닫힐 때 다시 읽는다.
-        .sheet(isPresented: $showsAddMemo, onDismiss: reloadFeed) {
+        .sheet(item: $newSnippet, onDismiss: reloadFeed) { target in
             NavigationStack {
-                MemoAdd(insertedCategory: categoryForNewSnippet)
+                MemoAdd(insertedCategory: target.category)
                     .toolbar {
                         ToolbarItem(placement: .topBarLeading) {
-                            Button(NSLocalizedString("취소", comment: "Cancel")) { showsAddMemo = false }
+                            Button(NSLocalizedString("취소", comment: "Cancel")) { newSnippet = nil }
                         }
                     }
             }
@@ -371,12 +373,21 @@ struct InAppKeyboardStage: View {
         .transition(.move(edge: .top).combined(with: .opacity))
     }
 
+    /// 띠 한 줄의 짜임. 가장 큰 글자(접근성 크기)에서는 아이콘 · 글 · 단추를 위아래로 쌓는다.
+    /// 가로로 두면 아이콘과 단추가 자리를 지키느라 가운데 글이 두세 글자 폭으로 눌려
+    /// 한 줄에 한 낱말씩 세로로 늘어섰다(QA 5.1.9, AX5).
+    private var bannerLayout: AnyLayout {
+        dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 10))
+            : AnyLayout(HStackLayout(spacing: 10))
+    }
+
     private var keyboardSetupBanner: some View {
         Button {
             HapticManager.shared.light()
             showsKeyboardSetup = true
         } label: {
-            HStack(spacing: 10) {
+            bannerLayout {
                 Image(systemName: "keyboard.badge.ellipsis")
                     .font(.title3)
                     .foregroundColor(.accentColor)
@@ -387,8 +398,9 @@ struct InAppKeyboardStage: View {
                     Text(NSLocalizedString("키보드를 켜면 어디서든 이 화면이 올라와요", comment: "Keyboard not set up banner body"))
                         .font(.caption)
                         .foregroundColor(theme.textMuted)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
-                Spacer(minLength: 0)
+                if !dynamicTypeSize.isAccessibilitySize { Spacer(minLength: 0) }
                 Text(NSLocalizedString("켜기", comment: "Turn on the keyboard"))
                     .font(.subheadline.weight(.semibold))
                     .foregroundColor(Color.accentForeground)
@@ -398,6 +410,7 @@ struct InAppKeyboardStage: View {
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 10)
+            .frame(maxWidth: .infinity, alignment: .leading)
             .contentShape(Rectangle())
         }
         .buttonStyle(.squish)
@@ -423,7 +436,7 @@ struct InAppKeyboardStage: View {
             HapticManager.shared.light()
             showsSecurePINSetup = true
         } label: {
-            HStack(spacing: 10) {
+            bannerLayout {
                 Image(systemName: AppSymbol.lockShield)
                     .font(.title3)
                     .foregroundColor(theme.warn)
@@ -437,7 +450,7 @@ struct InAppKeyboardStage: View {
                         .foregroundColor(theme.textMuted)
                         .fixedSize(horizontal: false, vertical: true)
                 }
-                Spacer(minLength: 0)
+                if !dynamicTypeSize.isAccessibilitySize { Spacer(minLength: 0) }
                 Text(NSLocalizedString("만들기", comment: "Create the secure PIN"))
                     .font(.subheadline.weight(.semibold))
                     .foregroundColor(Color.accentForeground)
@@ -447,6 +460,7 @@ struct InAppKeyboardStage: View {
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 10)
+            .frame(maxWidth: .infinity, alignment: .leading)
             .contentShape(Rectangle())
         }
         .buttonStyle(.squish)
@@ -480,8 +494,7 @@ struct InAppKeyboardStage: View {
             SnippetsStyleSwitchButton(styleRaw: $styleRaw, highlighted: showsSwitchHint)
             Button {
                 HapticManager.shared.light()
-                categoryForNewSnippet = currentKeyboardCategory
-                showsAddMemo = true
+                newSnippet = NewSnippetTarget(category: currentKeyboardCategory)
             } label: {
                 // 목록 툴바의 + 와 같은 시그니처 서클.
                 GlassCircleLabel(systemImage: AppSymbol.plus)
@@ -1166,3 +1179,9 @@ extension InAppKeyboardStage {
     }
 }
 #endif
+
+/// 무대의 + 가 여는 새 단축어 시트 - 누르는 순간의 키보드 페이지(카테고리)를 들고 간다.
+private struct NewSnippetTarget: Identifiable {
+    let category: String
+    var id: String { category }
+}

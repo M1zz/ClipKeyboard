@@ -117,12 +117,23 @@ struct SnippetsOnboardingStepTests {
                       welcome: Bool = false,
                       chapters: Bool = false,
                       makeOwn: Bool = false,
-                      stateAllows: Bool = true) -> SnippetsOnboardingStep {
+                      stateAllows: Bool = true,
+                      requested: Bool = false) -> SnippetsOnboardingStep {
         .current(startedFresh: fresh,
                  welcomeDone: welcome,
                  chaptersDone: chapters,
                  makeOwnDone: makeOwn,
-                 stateAllows: stateAllows)
+                 stateAllows: stateAllows,
+                 requested: requested)
+    }
+
+    /// 설정에서 다시 하기를 누른 사람은 상태 모델이 막아도 처음부터 걷는다.
+    /// 예전에는 "이미 쓰는 사람" 판정에 막혀 다시 하기가 아무것도 하지 않았다(QA 5.1.9).
+    @Test("다시 하기를 누르면 쓰던 사람도 환영부터 다시 걷는다")
+    func requestedRestartOpensTheWalk() {
+        #expect(step(stateAllows: false, requested: true) == .welcome)
+        #expect(step(welcome: true, stateAllows: false, requested: true) == .tryScenarios)
+        #expect(step(fresh: false, stateAllows: false, requested: true) == .done)
     }
 
     /// 표식이 안 끝난 채 남아 있어도, **이 사람에게 낼 자리가 아니면** 걷지 않는다.

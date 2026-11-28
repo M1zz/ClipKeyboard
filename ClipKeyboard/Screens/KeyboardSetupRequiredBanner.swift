@@ -17,6 +17,7 @@ import LeeoKit
 
 struct KeyboardSetupRequiredBanner: View {
     @Environment(\.appTheme) private var theme
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var isUsable = KeyboardInstallState.isUsable
     @State private var showsSetup = false
 
@@ -26,7 +27,9 @@ struct KeyboardSetupRequiredBanner: View {
                 HapticManager.shared.light()
                 showsSetup = true
             } label: {
-                HStack(spacing: 12) {
+                // 가장 큰 글자에서는 위아래로 쌓는다. 가로로 두면 아이콘과 켜기 단추가 자리를
+                // 지키느라 가운데 글이 한 줄에 한 낱말씩 세로로 늘어서 띠가 첫 화면을 다 덮었다(QA 5.1.9).
+                layout {
                     Image(systemName: AppSymbol.keyboardBadgeEllipsis)
                         .font(.title2)
                         .foregroundColor(theme.accent)
@@ -40,7 +43,7 @@ struct KeyboardSetupRequiredBanner: View {
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)
                     }
-                    Spacer(minLength: 8)
+                    if !dynamicTypeSize.isAccessibilitySize { Spacer(minLength: 8) }
                     Text(NSLocalizedString("켜기", comment: "Turn on the keyboard"))
                         .font(.body.weight(.semibold))
                         .foregroundColor(theme.accentFg)
@@ -70,6 +73,12 @@ struct KeyboardSetupRequiredBanner: View {
             KeyboardSetupOnboardingView(exitAction: { showsSetup = false })
                 .appFoldConfined { FoldKeyboardSetupCompanion() }
         }
+    }
+
+    private var layout: AnyLayout {
+        dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 12))
+            : AnyLayout(HStackLayout(spacing: 12))
     }
 
     private func refresh() {

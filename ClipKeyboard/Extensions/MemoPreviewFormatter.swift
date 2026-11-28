@@ -20,6 +20,9 @@ enum MemoPreviewFormatter {
     ///   - memo: The memo to format.
     ///   - resolvedType: The effective type (may come from category, autoDetectedType, or live classification).
     static func preview(for memo: Memo, resolvedType: ClipboardItemType?) -> String {
+        if memo.isSecure {
+            return securePreview(memo, resolvedType: resolvedType)
+        }
         if memo.isStack {
             return stackPreview(memo)
         }
@@ -39,10 +42,6 @@ enum MemoPreviewFormatter {
                 return imagePreview(count: memo.imageFileNames.count)
             }
             return ""
-        }
-
-        if memo.isSecure, let type = resolvedType, isMaskableType(type) {
-            return maskedPreview(value: trimmed, type: type)
         }
 
         switch resolvedType {
@@ -78,6 +77,17 @@ enum MemoPreviewFormatter {
 
 
     // MARK: - Type-specific renderers
+
+    /// 보안 단축어는 내용을 미리보기에 내지 않는다. 저장된 값은 암호문("smenc1:...")이라
+    /// 그대로 그리면 검색 결과 같은 곳에 암호문이 보인다(QA 5.1.9).
+    /// 평문으로 남은 카드·계좌 같은 값만 끝자리를 가려 보인다.
+    private static func securePreview(_ memo: Memo, resolvedType: ClipboardItemType?) -> String {
+        let trimmed = singleLine(memo.value)
+        guard !trimmed.isEmpty,
+              !SecureMemoCrypto.isEncrypted(trimmed),
+              let type = resolvedType, isMaskableType(type) else { return "" }
+        return maskedPreview(value: trimmed, type: type)
+    }
 
     private static func templatePreview(_ memo: Memo) -> String {
         // ⚠️ 여기서 중괄호를 떼지 않는다. 예전에는 떼서 돌려줬는데, 그러면 이 문자열을

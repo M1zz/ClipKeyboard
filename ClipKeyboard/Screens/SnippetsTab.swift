@@ -142,12 +142,17 @@ enum SnippetsOnboardingStep: Equatable {
     ///       썼다. 그 사람에게 "무엇을 넣어 뒀는지" 부터 다시 알리면 앱이 자기를 잊은 것이다.
     ///     · **튜토리얼을 지나쳐 놓고 이미 쓰고 있는 사람.** 배울 것이 남았다고 말할 자리가
     ///       아니다. 쓰고 있다는 것이 다 배웠다는 뜻이다.
+    ///
+    /// ⚠️ 다만 **사람이 설정에서 다시 하기를 눌렀으면(`requested`)** 상태 모델을 넘어선다.
+    ///    그 판정은 먼저 말을 걸지 말라는 것이지, 청한 것을 막으라는 것이 아니다.
+    ///    예전에는 막혀서 다시 하기를 눌러도 아무것도 흐르지 않았다(QA 5.1.9).
     static func current(startedFresh: Bool,
                         welcomeDone: Bool,
                         chaptersDone: Bool,
                         makeOwnDone: Bool,
-                        stateAllows: Bool = true) -> SnippetsOnboardingStep {
-        guard startedFresh, stateAllows else { return .done }
+                        stateAllows: Bool = true,
+                        requested: Bool = false) -> SnippetsOnboardingStep {
+        guard startedFresh, stateAllows || requested else { return .done }
         if !welcomeDone { return .welcome }
         if !chaptersDone { return .tryScenarios }
         if !makeOwnDone { return .makeOwn }
@@ -256,6 +261,8 @@ struct SnippetsTab: View {
     @AppStorage(DefaultsKey.tutorialChaptersDone) private var chaptersFinished: Bool = false
     /// 직접 하나 만들어 보는 걸음을 지났는가(만들었든 미뤘든).
     @AppStorage(DefaultsKey.tutorialMakeOwnDone) private var makeOwnDone: Bool = false
+    /// 설정에서 다시 하기를 눌렀는가 - 상태 모델이 막아도 연다. 다 걸으면 끈다.
+    @AppStorage(DefaultsKey.tutorialRequested) private var tutorialRequested: Bool = false
     /// 샘플을 치울지 물어봤는가 - 답이 무엇이든 한 번만 묻는다.
     @AppStorage(DefaultsKey.tutorialSampleCleanupAsked) private var sampleCleanupAsked: Bool = false
     /// 목록 ↔ 키보드를 오가는 법을 한 번 짚어 줬는가.
@@ -327,7 +334,8 @@ struct SnippetsTab: View {
                      || (tutorialSnippetDone && tutorialTemplateDone
                          && tutorialStackDone && tutorialLayoutDone),
                  makeOwnDone: makeOwnDone,
-                 stateAllows: userState.isVisible(.tutorialStage))
+                 stateAllows: userState.isVisible(.tutorialStage),
+                 requested: tutorialRequested)
     }
 
     /// 장과 장 사이 쉼(초). 이 동안 카운트다운 원이 돈다.
@@ -522,7 +530,8 @@ struct SnippetsTab: View {
             offerShareIfEarned()
         }
         // 걸음이 바뀌어 무대로 들어왔는데 가리키는 것이 없으면 여기서 이어 붙인다.
-        .onChange(of: onboardingStep) { _, _ in
+        .onChange(of: onboardingStep) { _, step in
+            if step == .done { tutorialRequested = false }
             resumeTutorialIfStalled()
             markTutorialFinishedIfNeeded()
             askToCleanUpSamplesIfNeeded()

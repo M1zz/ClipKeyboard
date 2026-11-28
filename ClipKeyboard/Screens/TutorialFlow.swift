@@ -540,6 +540,8 @@ enum TutorialReset {
     static func restartAll() {
         let d = UserDefaults.standard
         d.set(true, forKey: DefaultsKey.startedFreshV444)
+        // 사람이 직접 청한 것이다. 상태 모델이 "이미 쓰는 사람" 으로 판정해도 연다.
+        d.set(true, forKey: DefaultsKey.tutorialRequested)
         d.set(false, forKey: DefaultsKey.tutorialWelcomeDone)
         d.set(false, forKey: DefaultsKey.tutorialSnippetDone)
         d.set(false, forKey: DefaultsKey.tutorialTemplateDone)

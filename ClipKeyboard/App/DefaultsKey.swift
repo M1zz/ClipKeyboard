@@ -182,6 +182,9 @@ enum DefaultsKey {
     static let tutorialChaptersDone = "tutorialChaptersDone.v1"
     /// 직접 단축어를 하나 만들어 보는 마지막 걸음을 지났는가(만들었든 미뤘든).
     static let tutorialMakeOwnDone = "tutorialMakeOwnDone.v1"
+    /// 사람이 설정에서 **튜토리얼 다시 하기**를 눌렀는가. 켜져 있으면 상태 모델이
+    /// "이미 쓰는 사람" 이라고 판정해도 튜토리얼을 연다. 다 걸으면 끈다.
+    static let tutorialRequested = "tutorialRequested.v1"
     /// 튜토리얼이 쓰던 샘플을 **치울지 물어봤는가.** 답이 무엇이든 한 번만 묻는다.
     static let tutorialSampleCleanupAsked = "tutorialSampleCleanupAsked.v1"
     /// 튜토리얼을 **끝낸 시각**(초, 1970 기준). 0이면 아직 걷는 중이거나 걷지 않는 사람.

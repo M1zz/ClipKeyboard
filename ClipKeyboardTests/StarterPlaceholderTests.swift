@@ -42,6 +42,15 @@ final class StarterPlaceholderTests: XCTestCase {
         }
     }
 
+    func test_심는_값을_넣은_첫_템플릿에_호칭이_겹치지_않는다() {
+        // 값("고객님")과 본문("{이름}님")이 둘 다 "님"을 붙여 "고객님님"이 나왔다(QA 5.1.9).
+        let body = ClipKeyboardApp.starterTemplateBody(isKorean: true)
+        for value in ClipKeyboardApp.starterPlaceholderValues(isKorean: true)["{이름}"] ?? [] {
+            let filled = body.replacingOccurrences(of: "{이름}", with: value)
+            XCTAssertFalse(filled.contains("님님"), "'\(filled)' 에 호칭이 두 번 붙었다")
+        }
+    }
+
     // MARK: - 시스템이 채우는 자리
 
     func test_내장_토큰에는_값을_심지_않는다() {

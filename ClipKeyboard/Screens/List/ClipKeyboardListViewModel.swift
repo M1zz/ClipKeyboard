@@ -1119,18 +1119,29 @@ final class ClipKeyboardListViewModel: ObservableObject {
     }
 
     private func authenticateForSecureChange(onSuccess: @escaping () -> Void) {
+        authenticateOwner(reason: NSLocalizedString("보안을 해제하려면 인증이 필요합니다", comment: "Biometric auth reason for unlocking a secure memo"),
+                          onSuccess: onSuccess)
+    }
+
+    /// 보안 단축어를 여는 인증. Face ID · Touch ID 를 먼저 묻고, 못 쓰거나 실패하면
+    /// iOS 가 기기 암호 입력으로 넘겨 준다(`.deviceOwnerAuthentication`).
+    /// 생체 인증만 쓰면 얼굴이 안 맞을 때 단축어를 열 길이 없었다(QA 5.1.9).
+    private func authenticateOwner(reason: String, onSuccess: @escaping () -> Void) {
         let context = LAContext()
         var error: NSError?
-        guard context.canEvaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, error: &error) else {
+        guard context.canEvaluatePolicy(.deviceOwnerAuthentication, error: &error) else {
+            print("❌ [authenticateOwner] 인증 불가: \(error?.localizedDescription ?? "Unknown error")")
             showAuthAlert = true
             return
         }
-        context.evaluatePolicy(
-            .deviceOwnerAuthenticationWithBiometrics,
-            localizedReason: NSLocalizedString("보안을 해제하려면 인증이 필요합니다", comment: "Biometric auth reason for unlocking a secure memo")
-        ) { success, _ in
+        context.evaluatePolicy(.deviceOwnerAuthentication, localizedReason: reason) { [weak self] success, authError in
             DispatchQueue.main.async {
-                if success { onSuccess() } else { self.showAuthAlert = true }
+                if success {
+                    onSuccess()
+                } else {
+                    print("❌ [authenticateOwner] 인증 실패: \(authError?.localizedDescription ?? "Unknown error")")
+                    self?.showAuthAlert = true
+                }
             }
         }
     }
@@ -1589,28 +1600,8 @@ final class ClipKeyboardListViewModel: ObservableObject {
     // MARK: - Private Helpers
 
     private func authenticateWithBiometrics(memo: Memo) {
-        let context = LAContext()
-        var error: NSError?
-
-        guard context.canEvaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, error: &error) else {
-            print("❌ [authenticateWithBiometrics] 생체 인증 불가: \(error?.localizedDescription ?? "Unknown error")")
-            showAuthAlert = true
-            return
-        }
-
-        context.evaluatePolicy(
-            .deviceOwnerAuthenticationWithBiometrics,
-            localizedReason: NSLocalizedString("보안 단축어에 접근하려면 인증이 필요합니다", comment: "Biometric auth reason")
-        ) { [weak self] success, authError in
-            DispatchQueue.main.async {
-                if success {
-                    print("✅ [authenticateWithBiometrics] Face ID 인증 성공")
-                    self?.processMemoAfterAuth(memo)
-                } else {
-                    print("❌ [authenticateWithBiometrics] Face ID 인증 실패: \(authError?.localizedDescription ?? "Unknown error")")
-                    self?.showAuthAlert = true
-                }
-            }
+        authenticateOwner(reason: NSLocalizedString("보안 단축어에 접근하려면 인증이 필요합니다", comment: "Biometric auth reason")) { [weak self] in
+            self?.processMemoAfterAuth(memo)
         }
     }
 

@@ -1166,6 +1166,16 @@ struct ClipKeyboardApp: App {
             : ["{name}": ["there", "team"]]
     }
 
+    /// 일반 샘플 템플릿의 본문.
+    ///
+    /// ⚠️ 빈칸 뒤에 "님"을 붙이지 않는다. 심어 둔 값("고객님")이 이미 부르는 말 전체라
+    ///    "{이름}님" 이면 튜토리얼 첫 템플릿이 "고객님님"으로 나왔다(QA 5.1.9).
+    static func starterTemplateBody(isKorean: Bool) -> String {
+        isKorean
+            ? "{이름}, 문의 주셔서 감사합니다.\n{날짜}까지 답변드릴게요."
+            : "Hi {name}, thanks for reaching out.\nI'll reply by {date}."
+    }
+
     /// 노마드 샘플 템플릿에 심는 값.
     ///
     /// ⚠️ **계좌정보({iban}·{swift}·{수신인})에는 심지 않는다.** 예시 IBAN 을 넣어 두면
@@ -1230,9 +1240,7 @@ struct ClipKeyboardApp: App {
         //    (아래 값들은 그대로 써도 말이 되는 것으로 골랐다. 예시용 가짜가 아니다)
         let template = Memo(
             title: isKorean ? "회신 템플릿" : "Reply Template",
-            value: isKorean
-                ? "{이름}님, 문의 주셔서 감사합니다.\n{날짜}까지 답변드릴게요."
-                : "Hi {name}, thanks for reaching out.\nI'll reply by {date}.",
+            value: Self.starterTemplateBody(isKorean: isKorean),
             category: work,
             templateVariables: isKorean ? ["{이름}"] : ["{name}"],
             placeholderValues: Self.starterPlaceholderValues(isKorean: isKorean),
