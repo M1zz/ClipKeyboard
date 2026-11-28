@@ -1,0 +1,112 @@
+{
+  "color-space-for-untagged-svg-colors": "display-p3",
+  "fill-specializations": [
+    {
+      "value": {
+        "linear-gradient": [
+          "display-p3:1.00000,1.00000,1.00000,1.00000",
+          "display-p3:0.94118,0.94118,0.95294,1.00000"
+        ],
+        "orientation": {
+          "start": {
+            "x": 0.12,
+            "y": 0.0
+          },
+          "stop": {
+            "x": 0.88,
+            "y": 1.0
+          }
+        }
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "display-p3:0.16471,0.16471,0.18039,1.00000",
+          "display-p3:0.03137,0.03137,0.03922,1.00000"
+        ],
+        "orientation": {
+          "start": {
+            "x": 0.12,
+            "y": 0.0
+          },
+          "stop": {
+            "x": 0.88,
+            "y": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "layers": [
+        {
+          "glass": true,
+          "image-name-specializations": [
+            {
+              "value": "clip-white.svg"
+            }
+          ],
+          "name": "Clip"
+        },
+        {
+          "glass": true,
+          "image-name-specializations": [
+            {
+              "value": "key-top.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "key-top-dark.svg"
+            }
+          ],
+          "name": "Key top"
+        }
+      ],
+      "lighting": "individual",
+      "name": "Key top",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.35
+      }
+    },
+    {
+      "layers": [
+        {
+          "glass": true,
+          "image-name-specializations": [
+            {
+              "value": "key-base.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "key-base-dark.svg"
+            }
+          ],
+          "name": "Key base"
+        }
+      ],
+      "lighting": "individual",
+      "name": "Key base",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.35
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

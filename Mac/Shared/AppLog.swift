@@ -1,0 +1,1 @@
+../../ClipKeyboard/App/AppLog.swift

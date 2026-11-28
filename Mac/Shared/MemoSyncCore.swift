@@ -1,0 +1,1 @@
+../../ClipKeyboard/Service/MemoSyncCore.swift
