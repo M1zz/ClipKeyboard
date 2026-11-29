@@ -242,15 +242,6 @@ struct MenuBarPopoverView: View {
                 NSApp.activate(ignoringOtherApps: true)
                 dismiss()
             }
-            quickButton(
-                title: NSLocalizedString("Clipboard History", comment: "Menu: clipboard history"),
-                symbol: "clock.arrow.circlepath",
-                shortcut: "H"
-            ) {
-                NotificationCenter.default.post(name: .showClipboardHistory, object: nil)
-                NSApp.activate(ignoringOtherApps: true)
-                dismiss()
-            }
             // 메모 목록 창: 드래그로 단축어 순서를 바꿀 수 있는 유일한 화면.
             quickButton(
                 title: NSLocalizedString("Memo List", comment: "Menu: memo list"),

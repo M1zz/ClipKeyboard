@@ -28,7 +28,6 @@ struct ListTopBanners: View {
     let graceBannerShowing: Bool
     /// 페이월을 띄워 달라. 값은 무엇 때문에 띄우는가(`nil` 이면 일반 업그레이드).
     let onPaywall: (ProFeatureManager.LimitType?) -> Void
-    let onOpenInbox: () -> Void
     let onBulkImport: () -> Void
 
     // 가치 순간 Pro 넛지 - 1회·닫기 가능 (페이월 노출률 향상)
@@ -41,8 +40,6 @@ struct ListTopBanners: View {
     ///    그러면 `dueMoment` 는 곧바로 nil 이 된다. 화면이 그 값을 그대로 보고 있으면
     ///    배너가 나타나자마자 사라진다. 기록은 기록대로 남기고, 지금 보여 줄 것은 여기에 둔다.
     @State private var activeMoment: PurchaseMoment?
-    /// Inbox 배너를 닫은 시점의 항목 수. 이보다 더 쌓이면(=새 캡처) 배너가 다시 나타난다.
-    @State private var inboxBannerDismissCount: Int = 0
 
     /// 지금 꺼낼 만한 **결제 순간**이 있는가 (`PurchaseMomentManager`).
     ///
@@ -142,14 +139,6 @@ struct ListTopBanners: View {
                     .padding(.horizontal, 16)
                     .padding(.top, 8)
                     .padding(.bottom, 4)
-                }
-
-                // 빠른 메모(Inbox) 배너 - 분류 대기 항목이 있으면 상단에 즉시 노출.
-                // (컨테이너가 내부에서 QuickNoteStore를 관찰하고, 비었으면 아무것도 안 그린다.
-                //  타입은 topBanners의 AnyView로 소거되어 mainColumn 타입 복잡도에 영향 없음.)
-                QuickNoteInboxBannerContainer(dismissCount: $inboxBannerDismissCount) {
-                    HapticManager.shared.light()
-                    onOpenInbox()
                 }
 
                 // 무료로 쓰는 기간의 이정표(50% · 80%). 자기 상태를 스스로 보고, 없으면 아무것도 안 그린다.

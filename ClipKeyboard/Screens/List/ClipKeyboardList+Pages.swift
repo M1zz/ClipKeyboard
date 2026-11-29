@@ -3,7 +3,7 @@
 //  ClipKeyboard
 //
 //  단축어 목록 화면(`ClipKeyboardList`)의 한 갈래.
-//  페이지: 카테고리 한 장 · 최근 · 전체와 걸러 본 스크롤 · 빈 자리와 임시 저장 칸 · 빈 화면.
+//  페이지: 카테고리 한 장 · 최근 · 전체와 걸러 본 스크롤 · 만들기 자리 · 빈 화면.
 //
 //  상태(`@State` · `@AppStorage`)와 화면의 뼈대(`body` · 시트를 거는 단계들)는 `ClipKeyboardList.swift` 에 있다.
 //  저장 속성은 확장에 둘 수 없어서 그쪽에 모여 있고, 여기는 그 상태로 그리는 것과 하는 일만 둔다.
@@ -266,8 +266,8 @@ extension ClipKeyboardList {
                         }
                         let anchor = slotAnchorID(in: allMemos)
                         ForEach(allMemos) { memo in
-                            // 만들기 자리 · 임시 저장은 **새 카드가 앉을 바로 그 칸**에 선다(`slotAnchorID`).
-                            if memo.id == anchor { slotCells(showsDrafts: true) }
+                            // 만들기 자리는 **새 카드가 앉을 바로 그 칸**에 선다(`slotAnchorID`).
+                            if memo.id == anchor { slotCell }
                             // ⚠️ 카드가 목록에 **끼워질 때 아무 연출도 하지 않는다.**
                             //    기본값은 페이드인데, 투명도가 걸린 뷰는 화면 밖에서 한 장으로
                             //    합쳐 그려지고 그 안의 유리(`glassEffect`)는 뒤를 못 봐서
@@ -276,7 +276,7 @@ extension ClipKeyboardList {
                             memoGridCell(memo: memo)
                                 .transition(.identity)
                         }
-                        if anchor == nil { slotCells(showsDrafts: true) }
+                        if anchor == nil { slotCell }
                         // 그리드 끝 "추가" 카드는 두지 않는다 - 우상단 툴바 + 버튼이 있으므로
                         // 추가 카드는 빈 상태 화면(emptyStateWithAddCard 등)에서만 노출.
                     }
@@ -315,12 +315,12 @@ extension ClipKeyboardList {
                     freshClipboardCell(on: tab)
                     let anchor = slotAnchorID(in: memos)
                     ForEach(memos) { memo in
-                        if memo.id == anchor { slotCells(showsDrafts: false) }
+                        if memo.id == anchor { slotCell }
                         // 끼워질 때 연출 없음 - 이유는 위 `allTabScrollView` 의 주석 참고.
                         memoGridCell(memo: memo)
                             .transition(.identity)
                     }
-                    if anchor == nil { slotCells(showsDrafts: false) }
+                    if anchor == nil { slotCell }
                     // 그리드 끝 "추가" 카드 없음 - 우상단 툴바 + 버튼으로 충분.
                     // 추가 카드는 빈 상태(favoritesEmptyStateView·emptyStateWithAddCard)에서만.
                 }
@@ -408,59 +408,10 @@ extension ClipKeyboardList {
         memos.first { !$0.isFavorite }?.id
     }
 
-    /// 새 카드가 앉을 칸에 서는 것들: 만들기 자리, 그리고 만들다 떠난 임시 저장.
-    /// 임시 저장은 첫 화면(기본 · 전체)에만 세운다. 카테고리 페이지마다 같은 카드가 서면 남의 것처럼 보인다.
+    /// 새 카드가 앉을 칸에 서는 만들기 자리. 만들다 떠난 임시 저장은 임시함 탭 한 곳에만 선다.
     @ViewBuilder
-    func slotCells(showsDrafts: Bool) -> some View {
+    var slotCell: some View {
         if pendingSlot { pendingSlotCell }
-        if showsDrafts {
-            ForEach(draftStore.drafts.filter { $0.id != resumingDraft?.id }.sorted { $0.savedAt > $1.savedAt }) { draft in
-                draftCell(draft)
-            }
-        }
-    }
-
-    /// 만들다 떠난 단축어. 진짜 카드와 같은 크기에 점선 테두리라 **아직 아닌 것**으로 읽힌다. 누르면 이어 쓴다.
-    func draftCell(_ draft: SavedDraft) -> some View {
-        Button { resumeDraft(draft) } label: {
-            VStack(alignment: .leading, spacing: 6) {
-                Text(NSLocalizedString("임시 저장", comment: "Drafts screen title"))
-                    .font(.caption.weight(.semibold))
-                    .foregroundColor(theme.accent)
-                Text(draft.displayTitle)
-                    .font(.body.weight(.semibold))
-                    .foregroundColor(theme.text)
-                    .lineLimit(1)
-                // 잠근 단축어는 본문을 내보이지 않는다
-                if !draft.isSecure, !draft.keyword.isEmpty, !draft.previewLine.isEmpty {
-                    Text(draft.previewLine)
-                        .font(.caption)
-                        .foregroundColor(theme.textMuted)
-                        .lineLimit(2)
-                }
-            }
-            .padding(14)
-            .frame(maxWidth: .infinity, minHeight: cardMinHeight, alignment: .topLeading)
-            .background(
-                RoundedRectangle(cornerRadius: theme.radiusXl, style: .continuous)
-                    .fill(theme.accent.opacity(0.05))
-            )
-            .overlay(
-                RoundedRectangle(cornerRadius: theme.radiusXl, style: .continuous)
-                    .strokeBorder(theme.accent.opacity(0.45), style: StrokeStyle(lineWidth: 1.5, dash: [6, 4]))
-            )
-        }
-        .buttonStyle(.plain)
-        .contextMenu {
-            Button(role: .destructive) {
-                withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) { DraftStore.shared.remove(draft.id) }
-            } label: {
-                Label(NSLocalizedString("삭제", comment: "Delete button"), systemImage: AppSymbol.trash)
-            }
-        }
-        .transition(.scale(scale: 0.86).combined(with: .opacity))
-        .accessibilityLabel(String(format: NSLocalizedString("임시 저장: %@", comment: "VoiceOver label of a draft card in the list: an unfinished snippet. %@ is its title"), draft.displayTitle))
-        .accessibilityHint(NSLocalizedString("이어서 쓰려면 두 번 누르세요", comment: "VoiceOver hint of a draft card: double tap to continue writing"))
     }
 
     /// 키보드 '임시 저장' 에서 고른 드래프트를 이어 쓴다. 이미 저장했거나 지웠으면 아무것도 하지 않는다.
@@ -473,7 +424,7 @@ extension ClipKeyboardList {
         resumeDraft(draft)
     }
 
-    /// 임시 카드를 눌렀다. 그 자리는 빈 자리로 바뀌고, 저장하면 그 자리에서 카드가 된다.
+    /// 임시 저장을 이어 쓴다. 새 카드가 앉을 칸이 빈 자리로 서고, 저장하면 그 자리에서 카드가 된다.
     func resumeDraft(_ draft: SavedDraft) {
         HapticManager.shared.light()
         memoIDsBeforeAdd = Set(viewModel.memos.map(\.id))

@@ -411,84 +411,9 @@ struct ContentInputSection: View {
                 .labelStyle(.titleAndIcon)
                 .buttonBorderShape(.capsule)
                 .controlSize(.small)
+
+                sourceMenu
             }
-
-            // 값을 채우는 두 길. **글자를 가져오는 것**과 **그림을 붙이는 것**은 다른 일이다.
-            //
-            // ⚠️ 예전엔 칩 셋(붙여넣기·글자 읽기·이미지)이 한 줄을 나눠 가져 글자가 잘렸고,
-            //    잘리고 남은 "글자 읽기 / 이미지"는 둘 다 사진 이야기로 읽혀 무엇이 다른지
-            //    흐렸다. 한 줄에 하나씩 놓고, 이름 옆에 **무엇이 값이 되는지**를 적는다.
-            //
-            // ⚠️ 붙여넣기는 위 라벨 오른쪽의 `PasteButton` 이 맡는다. 예전에는 이 자리에
-            //    칩으로 있다가, 화면 위쪽 제안 배너가 대신하면서 빠졌다. 그 배너를
-            //    없앤 지금(클립보드를 훔쳐보고 갈래를 맞히던 일이다) 다시 눈에 보이는
-            //    자리가 필요하다. 본문을 길게 눌러 붙이는 길도 그대로 있다.
-            VStack(spacing: 8) {
-                // 사진 속 글자 → 값. 계좌번호·카드번호처럼 **보고 옮겨 적던 것**이
-                // 이 앱에 들어오는 가장 흔한 경로라 위에 둔다.
-                Menu {
-                    Section {
-                        Button {
-                            showTextPhotoLibrary = true
-                        } label: {
-                            Label(NSLocalizedString("사진 보관함에서", comment: "Read text from photo library"),
-                                  systemImage: AppSymbol.photo)
-                        }
-                        if UIImagePickerController.isSourceTypeAvailable(.camera) {
-                            Button {
-                                showTextCamera = true
-                            } label: {
-                                Label(NSLocalizedString("카메라로 찍어서", comment: "Read text using the camera"),
-                                      systemImage: AppSymbol.cameraViewfinder)
-                            }
-                        }
-                    } header: {
-                        // 사진을 고르기 **전에** 무슨 일이 일어나는지 알려 준다.
-                        // 찍고 나서야 알면, 필요한 글자가 안 나오게 찍은 뒤다.
-                        Text(NSLocalizedString("필요한 글자만 손가락으로 문질러 담아요",
-                                               comment: "Read-text menu header: smear to pick"))
-                    }
-                } label: {
-                    sourceRow(
-                        symbol: AppSymbol.textViewfinder,
-                        title: NSLocalizedString("스캔해서 글자 넣기", comment: "Scan text into the value row title"),
-                        caption: NSLocalizedString("사진 속 글자만 읽어 와요. 사진은 저장되지 않아요",
-                                                   comment: "Scan text into the value row caption")
-                    )
-                }
-                .disabled(isRecognizingText)
-
-                // 그림 자체가 값이 되는 길. 위와 달리 사진이 **남는다.**
-                Button {
-                    showImagePicker = true
-                } label: {
-                    sourceRow(
-                        symbol: AppSymbol.photoBadgePlus,
-                        title: NSLocalizedString("이미지 붙이기", comment: "Attach image row title"),
-                        caption: NSLocalizedString("사진을 그대로 담아요. 누르면 사진이 복사돼요",
-                                                   comment: "Attach image row caption")
-                    )
-                }
-                .buttonStyle(.squish)
-
-                // 동영상 자체가 값이 되는 길. 키보드에서 누르면 클립보드에 복사된다.
-                // 사용자 요청(2026-11, 중국어): "啥时候能快捷发视频"
-                Button {
-                    showVideoPicker = true
-                } label: {
-                    sourceRow(
-                        symbol: AppSymbol.videoBadgePlus,
-                        title: NSLocalizedString("동영상 붙이기", comment: "Attach video row title"),
-                        caption: NSLocalizedString("3분까지 담아요. 누르면 동영상이 복사돼요",
-                                                   comment: "Attach video row caption")
-                    )
-                }
-                .buttonStyle(.squish)
-                .disabled(isPreparingVideo)
-            }
-            // 두 줄을 **한 덩어리로** 짚는다. 줄마다 따로 빛나면 둘 중 하나를 꼭
-            // 골라야 하는 것처럼 보이는데, 여기는 안 골라도 되는 자리다.
-            .memoAddCoachRipple(coachStep == .inputMethod, radius: theme.radiusMd)
 
             // 인식은 몇 초 걸릴 수 있다 - 아무 반응이 없으면 눌린 줄 모르고 다시 누른다.
             if isRecognizingText {
@@ -810,43 +735,72 @@ struct ContentInputSection: View {
         )
     }
 
-    /// 값을 채우는 길 한 줄. 이름만으로는 둘이 헷갈린다 - **무엇이 값이 되는지**를 함께 적는다.
+    /// 글자를 치는 대신 값을 채우는 길 셋(스캔 · 이미지 · 동영상)을 모은 메뉴. 라벨 줄의 붙여넣기 옆에 선다.
     ///
-    /// ⚠️ 글자를 자르지 않는다. 큰 글씨(Dynamic Type)에서도 설명이 접혀 내려갈 뿐
-    ///    말줄임으로 사라지지 않아야, 두 길의 차이가 끝까지 읽힌다.
-    private func sourceRow(symbol: String, title: String, caption: String) -> some View {
-        HStack(spacing: 12) {
-            Image(systemName: symbol)
-                .font(.system(size: 16, weight: .medium))
-                .foregroundColor(theme.accent)
-                .frame(width: 34, height: 34)
-                .background(Circle().fill(theme.accentSoft))
-
-            VStack(alignment: .leading, spacing: 2) {
-                Text(title)
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundColor(theme.text)
-                Text(caption)
-                    .font(.caption)
-                    .foregroundColor(theme.textMuted)
+    /// ⚠️ 예전엔 설명이 붙은 두 줄짜리 행 셋이 본문 칸 위에 늘 서 있었다. 대부분 글 한 줄을
+    ///    적으러 오는 화면이라, 안 쓰는 길이 본문 칸을 아래로 밀었다. 이름만 남겨 메뉴 하나로 접는다.
+    ///
+    /// ⚠️ 붙여넣기는 옆의 `PasteButton` 이 맡는다. 본문을 길게 눌러 붙이는 길도 그대로 있다.
+    private var sourceMenu: some View {
+        Menu {
+            // 사진 속 글자 → 값. 계좌번호·카드번호처럼 **보고 옮겨 적던 것**이
+            // 이 앱에 들어오는 가장 흔한 경로라 위에 둔다. 사진은 남지 않는다.
+            Menu {
+                Section {
+                    Button {
+                        showTextPhotoLibrary = true
+                    } label: {
+                        Label(NSLocalizedString("사진 보관함에서", comment: "Read text from photo library"),
+                              systemImage: AppSymbol.photo)
+                    }
+                    if UIImagePickerController.isSourceTypeAvailable(.camera) {
+                        Button {
+                            showTextCamera = true
+                        } label: {
+                            Label(NSLocalizedString("카메라로 찍어서", comment: "Read text using the camera"),
+                                  systemImage: AppSymbol.cameraViewfinder)
+                        }
+                    }
+                } header: {
+                    // 사진을 고르기 **전에** 무슨 일이 일어나는지 알려 준다.
+                    // 찍고 나서야 알면, 필요한 글자가 안 나오게 찍은 뒤다.
+                    Text(NSLocalizedString("필요한 글자만 손가락으로 문질러 담아요",
+                                           comment: "Read-text menu header: smear to pick"))
+                }
+            } label: {
+                Label(NSLocalizedString("스캔해서 글자 넣기", comment: "Scan text into the value row title"),
+                      systemImage: AppSymbol.textViewfinder)
             }
-            .multilineTextAlignment(.leading)
-            .fixedSize(horizontal: false, vertical: true)
-            .frame(maxWidth: .infinity, alignment: .leading)
+            .disabled(isRecognizingText)
 
-            Image(systemName: AppSymbol.chevronForward)
-                .font(.caption.weight(.semibold))
-                .foregroundColor(theme.textFaint)
+            // 그림 자체가 값이 되는 길. 위와 달리 사진이 **남는다.**
+            Button {
+                showImagePicker = true
+            } label: {
+                Label(NSLocalizedString("이미지 붙이기", comment: "Attach image row title"),
+                      systemImage: AppSymbol.photoBadgePlus)
+            }
+
+            // 동영상 자체가 값이 되는 길. 키보드에서 누르면 클립보드에 복사된다.
+            // 사용자 요청(2026-11, 중국어): "啥时候能快捷发视频"
+            Button {
+                showVideoPicker = true
+            } label: {
+                Label(NSLocalizedString("동영상 붙이기", comment: "Attach video row title"),
+                      systemImage: AppSymbol.videoBadgePlus)
+            }
+            .disabled(isPreparingVideo)
+        } label: {
+            Image(systemName: AppSymbol.plus)
+                .font(.subheadline.weight(.semibold))
+                .foregroundColor(theme.accent)
+                .frame(width: 30, height: 30)
+                .background(Circle().fill(theme.accentSoft))
+                .contentShape(Circle())
         }
-        .padding(.horizontal, 12)
-        .padding(.vertical, 10)
-        .background(theme.surfaceAlt)
-        .clipShape(RoundedRectangle(cornerRadius: theme.radiusMd, style: .continuous))
-        .contentShape(Rectangle())
-        .accessibilityElement(children: .ignore)
-        .accessibilityAddTraits(.isButton)
-        .accessibilityLabel(title)
-        .accessibilityHint(caption)
+        .accessibilityLabel(NSLocalizedString("사진에서 가져오기", comment: "Bulk import: OCR section header"))
+        // 안 골라도 되는 자리다. 직접 칠 사람은 안내 띠를 눌러 지나간다.
+        .memoAddCoachRipple(coachStep == .inputMethod, radius: 15)
     }
 
     /// 고른 사진에서 글자를 읽어 **문질러 담는 화면**으로 넘긴다.

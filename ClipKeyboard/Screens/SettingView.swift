@@ -171,14 +171,9 @@ struct SettingView: View {
                 .font(.title2)
                 .foregroundColor(left == 0 ? .orange : theme.accent)
                 .accessibilityHidden(true)
-            VStack(alignment: .leading, spacing: 2) {
-                Text(String(format: NSLocalizedString("단축어 %1$d칸 남았어요", comment: "Settings: remaining free shortcut slots"), left))
-                    .font(.headline)
-                    .foregroundColor(theme.text)
-                Text(String(format: NSLocalizedString("%1$d개 중 %2$d개를 쓰고 있어요", comment: "Settings: used of total shortcut slots"), limit, used))
-                    .font(.body)
-                    .foregroundColor(theme.textMuted)
-            }
+            Text(String(format: NSLocalizedString("단축어 %1$d칸 남았어요", comment: "Settings: remaining free shortcut slots"), left))
+                .font(.headline)
+                .foregroundColor(theme.text)
             Spacer(minLength: 0)
             // 남은 칸을 막대로도 - 숫자보다 먼저 눈에 들어온다.
             ZStack(alignment: .leading) {
@@ -191,6 +186,8 @@ struct SettingView: View {
         }
         .padding(.vertical, 2)
         .accessibilityElement(children: .combine)
+        // 막대가 눈으로 말하는 것(몇 개 중 몇 개)을 VoiceOver 에는 말로 전한다.
+        .accessibilityValue(String(format: NSLocalizedString("%1$d개 중 %2$d개를 쓰고 있어요", comment: "Settings: used of total shortcut slots"), limit, used))
     }
 
     /// 지금 가진 단축어 개수 - 설정을 열 때와 데이터가 바뀔 때만 센다.

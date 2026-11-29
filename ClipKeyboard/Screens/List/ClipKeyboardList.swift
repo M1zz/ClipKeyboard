@@ -25,8 +25,6 @@ struct ClipKeyboardList: View {
     @StateObject var viewModel = ClipKeyboardListViewModel()
     /// 지금 이 사람이 어디쯤인가(`docs/product/USER_STATE_MODEL.md`). 빈 화면이 이걸 보고 갈린다.
     @ObservedObject var userState = UserStateStore.shared
-    /// 임시 저장이 있을 때만 + 메뉴에 '임시 저장' 을 세운다.
-    @ObservedObject var draftStore = DraftStore.shared
     /// 백지로 시작한 사람(새 설치). 목록이 가장 단순해진다: 큰 제목 '기본', + 하나, 카드 격자.
     /// 안내 띠 · 카드 · 팁 · 고스트 제안 · 화면 전환 버튼이 없다. 분류 · 최근 · 템플릿 · 스택 · 보안은
     /// 그 기능을 켜면(설정 ▸ 기능 더하기 · 넛지) 그 자리만 생긴다. 기존 사용자는 그대로다.
@@ -46,7 +44,6 @@ struct ClipKeyboardList: View {
 
     // MARK: - View-only State
 
-    @State var showDraftList = false
     // 붙여넣기 허용 안내 팁 - 앱을 열 때마다 "붙여넣기 허용" 팝업이 뜨는 사용자를 설정으로 안내.
     // 클립보드 화면 배너와 dismiss 키(pasteTipDismissed)를 공유해, 어느 쪽에서 닫든 함께 사라진다.
     // 설치 직후엔 iOS 설정에 '다른 앱에서 붙여넣기' 항목이 아직 없어 안내가 헛돌므로,
@@ -420,7 +417,7 @@ struct ClipKeyboardList: View {
     }
 
     /// 상단 배너 모음. 배너의 상태와 판단은 `ListTopBanners` 가 쥔다. 여기서는 배너가 화면 밖으로
-    /// 내보내는 일(페이월 · 보관함 · 한 번에 정리하기)만 받는다.
+    /// 내보내는 일(페이월 · 한 번에 정리하기)만 받는다.
     var topBanners: some View {
         ListTopBanners(
             viewModel: viewModel,
@@ -430,7 +427,6 @@ struct ClipKeyboardList: View {
                 paywallTrigger = trigger
                 showPaywallFromKeyboard = true
             },
-            onOpenInbox: { showInboxFromIntent = true },
             onBulkImport: { showBulkImport = true }
         )
     }
@@ -1092,14 +1088,6 @@ struct ClipKeyboardList: View {
                     }
                 }
         }
-    }
-
-    /// + 메뉴의 "임시 저장" 항목 라벨(개수 배지).
-    var draftMenuTitle: String {
-        let count = DraftStore.shared.count
-        return count > 0
-            ? String(format: NSLocalizedString("임시 저장 (%d)", comment: "Menu: drafts with count"), count)
-            : NSLocalizedString("임시 저장 보기", comment: "Menu: view drafts")
     }
 
 

@@ -222,16 +222,6 @@ extension ClipKeyboardList {
                 // 담을 때마다 목록이 갱신되도록 - 마트는 여러 개를 이어서 담을 수 있다.
                 ShortcutMartView { _ in viewModel.loadMemos() }
             }
-            .sheet(isPresented: $showDraftList) {
-                NavigationStack {
-                    DraftListView()
-                        .toolbar {
-                            ToolbarItem(placement: .topBarTrailing) {
-                                Button(NSLocalizedString("완료", comment: "Done")) { showDraftList = false }
-                            }
-                        }
-                }
-            }
             .sheet(isPresented: $showQuickNoteAdd) {
                 QuickNoteEditSheet(note: QuickNote()) { newNote in
                     guard !newNote.text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return }
@@ -309,7 +299,7 @@ extension ClipKeyboardList {
             }
     }
 
-    /// 만들기 시트의 내용. 임시 카드에서 왔으면 그 글로 이어 쓴다.
+    /// 만들기 시트의 내용. 키보드의 임시 저장에서 왔으면 그 글로 이어 쓴다.
     @ViewBuilder
     var addMemoSheetContent: some View {
         if let draft = resumingDraft {
@@ -361,16 +351,6 @@ extension ClipKeyboardList {
                 openAddMemoWithSlot()
             } label: {
                 Label(NSLocalizedString("새 단축어 만들기", comment: "Menu: new memo"), systemImage: AppSymbol.squareAndPencil)
-            }
-            // 임시 저장 - 만들다 저장하지 않고 나간 미완성 메모를 이어서 작성.
-            // ⚠️ 이어 쓸 것이 없으면 세우지 않는다. 빈 목록을 여는 줄은 쓸모없이 메뉴만 길게 한다(2026-10 사용자)
-            if !draftStore.drafts.isEmpty {
-                Button {
-                    HapticManager.shared.light()
-                    showDraftList = true
-                } label: {
-                    Label(draftMenuTitle, systemImage: "clock.arrow.circlepath")
-                }
             }
             Divider()
             // 빈 화면 앞에서 "뭘 만들지"부터 떠올리지 않아도 되게 - 차려 둔 것에서 골라 온다.

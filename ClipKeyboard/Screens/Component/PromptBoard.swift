@@ -31,7 +31,6 @@ extension PromptCandidate {
     // 지금 카드 - 방금 한 일에 대한 답.
     // ⚠️ 층에 걸지 않는다. 아직 자기 단축어가 없는 사람에게는 이 카드가 첫 단축어를 만드는 길이다.
     static let freshClipboard = PromptCandidate(id: "freshClipboard", slot: .momentCard, kind: .moment)
-    static let quickNoteInbox = PromptCandidate(id: "quickNoteInbox", slot: .momentCard, kind: .moment)
 
     // 제안 카드
     static let personaEssentials = PromptCandidate(id: "personaEssentials", slot: .suggestionCard, kind: .unblock)
@@ -50,7 +49,7 @@ extension PromptCandidate {
     /// 같은 종류 안의 차례. **이 배열 순서가 곧 차례다.**
     static let listOrder: [PromptCandidate] = [
         .accessEnding, .keyboardSetup,
-        .freshClipboard, .quickNoteInbox,
+        .freshClipboard,
         .personaEssentials,
         .pasteTip, .bulkImport, .categoryActivation, .personaCategoryTip, .categorySuggestionTip,
         .freeUseMilestone, .proValue,
