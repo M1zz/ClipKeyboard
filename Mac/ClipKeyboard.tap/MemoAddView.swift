@@ -137,19 +137,6 @@ struct MemoAddView: View {
                                 }
                             }
                             .padding(.top, 8)
-                        } else {
-                            VStack(spacing: MacSpacing.md) {
-                                Image(systemName: AppSymbol.photoOnRectangleAngled)
-                                    .font(.system(size: MacIcon.hero))
-                                    .foregroundStyle(.tertiary)
-                                    .accessibilityHidden(true)
-                                Text(NSLocalizedString("이미지를 추가해보세요", comment: "Empty image hint"))
-                                    .font(MacFont.secondary)
-                                    .foregroundStyle(.secondary)
-                            }
-                            .frame(maxWidth: .infinity)
-                            .padding(.vertical, MacSpacing.xl)
-                            .macSurface()
                         }
                     }
                 }

@@ -39,18 +39,6 @@ struct CategorySettings: View {
             // 기본 탭 - 앱이 항상 제공하는 탭(전체/즐겨찾기)의 표시 여부.
             // (구 카테고리 관리 시트에 있던 즐겨찾기 토글을 이 단일 화면으로 통합)
             Section {
-                HStack {
-                    Label {
-                        Text(NSLocalizedString("전체", comment: "Category: all"))
-                    } icon: {
-                        Image(systemName: AppSymbol.squareGrid2x2Fill)
-                            .foregroundColor(.accentColor)
-                    }
-                    Spacer()
-                    Text(NSLocalizedString("항상 표시", comment: "Category always visible"))
-                        .font(.body)
-                        .foregroundColor(.secondary)
-                }
                 Toggle(isOn: favoritesVisibleBinding) {
                     Label {
                         Text(NSLocalizedString("즐겨찾기", comment: "Category: favorites"))
@@ -431,8 +419,6 @@ private struct CategoryBulkMoveSheet: View {
                             }
                         }
                     }
-                } header: {
-                    Text(NSLocalizedString("옮길 곳", comment: "Bulk move destination section header"))
                 } footer: {
                     Text(NSLocalizedString("옮기고 나면 이 카테고리 탭은 숨겨져요. 단축어는 그대로 있어요.",
                                            comment: "Bulk move sheet footer"))

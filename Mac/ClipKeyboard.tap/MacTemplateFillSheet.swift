@@ -75,9 +75,11 @@ struct MacTemplateFillSheet: View {
                                 Text(name)
                                     .font(MacFont.secondary)
                                     .foregroundStyle(.secondary)
-                                TextField(name, text: binding(for: token))
+                                // 칸 이름은 위 라벨이 말한다. 칸 안에 흐린 글로 또 적지 않는다.
+                                TextField("", text: binding(for: token))
                                     .textFieldStyle(.roundedBorder)
                                     .font(MacFont.body)
+                                    .accessibilityLabel(name)
                                 // 카드번호 · 여권번호처럼 딱 맞춰 적어야 하는 칸은 모양을 잡고 상태를 한 줄로 말한다.
                                 if let format = ValueFormat(placeholder: token),
                                    let status = format.check(inputs[token] ?? "") {

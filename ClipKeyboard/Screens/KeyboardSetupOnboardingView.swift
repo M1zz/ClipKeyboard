@@ -554,14 +554,9 @@ private struct FullAccessIllustration: View {
 
             // Toggle row
             HStack {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(NSLocalizedString("전체 접근 허용", comment: "Allow Full Access"))
-                        .font(.subheadline.weight(.semibold))
-                        .foregroundColor(theme.text)
-                    Text(NSLocalizedString("단축어 접근에 필요합니다", comment: "Required for memo access"))
-                        .font(.body)
-                        .foregroundColor(theme.textMuted)
-                }
+                Text(NSLocalizedString("전체 접근 허용", comment: "Allow Full Access"))
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundColor(theme.text)
                 Spacer()
                 // Animated toggle
                 ZStack(alignment: toggled ? .trailing : .leading) {
@@ -594,34 +589,18 @@ private struct DoneIllustration: View {
     @State private var appeared = false
 
     var body: some View {
-        VStack(spacing: 16) {
-            ZStack {
-                Circle()
-                    .fill(theme.accentSoft)
-                    .frame(width: 100, height: 100)
-                    .scaleEffect(appeared ? 1 : 0.5)
-                    .opacity(appeared ? 1 : 0)
+        ZStack {
+            Circle()
+                .fill(theme.accentSoft)
+                .frame(width: 100, height: 100)
+                .scaleEffect(appeared ? 1 : 0.5)
+                .opacity(appeared ? 1 : 0)
 
-                Image(systemName: AppSymbol.checkmark)
-                    .font(.system(size: 44, weight: .bold))
-                    .foregroundColor(Color.checkGreen)
-                    .scaleEffect(appeared ? 1 : 0.3)
-                    .opacity(appeared ? 1 : 0)
-            }
-
-            HStack(spacing: 8) {
-                Image(systemName: AppSymbol.globe)
-                    .font(.title3)
-                    .foregroundColor(theme.textMuted)
-                    .accessibilityHidden(true)
-                Text(NSLocalizedString("🌐 길게 눌러 전환", comment: "Long press globe to switch"))
-                    .font(.body)
-                    .foregroundColor(theme.textMuted)
-            }
-            .padding(.horizontal, 16)
-            .padding(.vertical, 10)
-            .background(theme.surfaceAlt)
-            .clipShape(Capsule())
+            Image(systemName: AppSymbol.checkmark)
+                .font(.system(size: 44, weight: .bold))
+                .foregroundColor(Color.checkGreen)
+                .scaleEffect(appeared ? 1 : 0.3)
+                .opacity(appeared ? 1 : 0)
         }
         .onAppear {
             withAnimation(.spring(response: 0.5, dampingFraction: 0.65).delay(0.2)) {

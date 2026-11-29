@@ -26,14 +26,9 @@ struct MacComboValuePicker: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: MacSpacing.md) {
-            VStack(alignment: .leading, spacing: MacSpacing.xs) {
-                Text(memo.title)
-                    .font(MacFont.sectionTitle)
-                    .lineLimit(1)
-                Text(NSLocalizedString("값을 눌러 복사하세요", comment: "Combo preview: tap a value to copy"))
-                    .font(MacFont.secondary)
-                    .foregroundStyle(.secondary)
-            }
+            Text(memo.title)
+                .font(MacFont.sectionTitle)
+                .lineLimit(1)
 
             ScrollView {
                 VStack(spacing: MacSpacing.sm) {

@@ -134,12 +134,13 @@ struct ClipboardHistoryView: View {
             Text(searchText.isEmpty ? NSLocalizedString("클립보드 히스토리 없음", comment: "No clipboard history") : NSLocalizedString("검색 결과 없음", comment: "No search results"))
                 .font(MacFont.sectionTitle)
 
-            Text(searchText.isEmpty ?
-                 NSLocalizedString("복사한 내용이 자동으로 여기에 저장됩니다\n(최대 100개, 7일간 유지)", comment: "Clipboard history empty description") :
-                 String(format: NSLocalizedString("'%@'와 일치하는 항목이 없습니다", comment: "No results for search query"), searchText))
-                .font(MacFont.secondary)
-                .foregroundStyle(.secondary)
-                .multilineTextAlignment(.center)
+            // 검색어는 바로 위 검색칸에 있다. 결과가 없을 때는 제목 한 줄이면 된다.
+            if searchText.isEmpty {
+                Text(NSLocalizedString("복사한 내용이 자동으로 여기에 저장됩니다\n(최대 100개, 7일간 유지)", comment: "Clipboard history empty description"))
+                    .font(MacFont.secondary)
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+            }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
@@ -276,13 +277,6 @@ struct ClipboardItemRow: View {
                             .padding(.horizontal, MacSpacing.sm)
                             .padding(.vertical, 1)
                             .background(Color.orange.opacity(0.15), in: Capsule())
-                    }
-
-                    if item.contentType == .image {
-                        Text(NSLocalizedString("이미지", comment: "Image tag"))
-                            .padding(.horizontal, MacSpacing.sm)
-                            .padding(.vertical, 1)
-                            .background(MacColor.surface, in: Capsule())
                     }
                 }
                 .font(MacFont.secondary)

@@ -593,9 +593,6 @@ struct DisplaySettingsView: View {
                         Text(NSLocalizedString("크게", comment: "Large")).font(.caption).foregroundColor(.secondary)
                     }
                 }
-            } footer: {
-                Text(NSLocalizedString("리스트에서 단축어 카드의 높이를 정해요. 한 화면에 더 많이 보려면 작게, 제목을 크게 보려면 크게로.", comment: "Memo height explanation"))
-                    .font(.body)
             }
 
             // 메모 구분 표시 (마스터 토글)
@@ -839,16 +836,10 @@ struct CopyPasteView: View {
     var body: some View {
         List {
             Section {
-                VStack(alignment: .leading, spacing: 12) {
-                    Text(NSLocalizedString("📋 붙여넣기 허용 설정", comment: "Paste permission settings title"))
-                        .font(.headline)
-                        .padding(.bottom, 4)
-
-                    Text(NSLocalizedString("앱 실행 시 '붙여넣기 허용' 팝업이 뜬 경우, 아래 경로로 설정을 변경할 수 있습니다.", comment: "Paste permission settings description"))
-                        .font(.body)
-                        .foregroundColor(theme.textMuted)
-                }
-                .padding(.vertical, 8)
+                Text(NSLocalizedString("앱 실행 시 '붙여넣기 허용' 팝업이 뜬 경우, 아래 경로로 설정을 변경할 수 있습니다.", comment: "Paste permission settings description"))
+                    .font(.body)
+                    .foregroundColor(theme.textMuted)
+                    .padding(.vertical, 8)
             }
 
             Section(header: Text(NSLocalizedString("설정 경로", comment: "Settings path section header"))) {
@@ -1064,8 +1055,6 @@ struct KeyColorSettingsView: View {
             Section {
                 swatchRow
                     .listRowInsets(EdgeInsets(top: 14, leading: 16, bottom: 14, trailing: 16))
-            } header: {
-                Text(NSLocalizedString("키 컬러", comment: "Settings: key color"))
             } footer: {
                 Text(prefs.accent.localizedNote)
                     .font(.body)

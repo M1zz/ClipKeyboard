@@ -52,9 +52,6 @@ struct PhotoValuePicker: View {
                         }
                     } header: {
                         Text(NSLocalizedString("찾은 값", comment: "Photo value picker: parsed values section"))
-                    } footer: {
-                        Text(NSLocalizedString("사진에서 알아본 값이에요. 아래 읽은 글자에서 직접 고를 수도 있어요.",
-                                               comment: "Photo value picker: parsed values footer"))
                     }
                 }
 

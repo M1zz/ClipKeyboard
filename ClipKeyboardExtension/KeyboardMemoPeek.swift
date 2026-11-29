@@ -61,11 +61,6 @@ struct KeyboardMemoPeek: View {
                 .foregroundColor(theme.text)
                 .lineLimit(1)
             Spacer(minLength: 0)
-            if memo.isSecure {
-                Image(systemName: AppSymbol.lockFill)
-                    .font(.footnote)
-                    .foregroundColor(theme.textMuted)
-            }
             Button(action: onClose) {
                 Image(systemName: AppSymbol.xmarkCircleFill)
                     .font(.title3)

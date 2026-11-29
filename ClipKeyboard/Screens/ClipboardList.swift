@@ -198,12 +198,6 @@ struct ClipboardList: View {
                             } label: {
                                 Label(NSLocalizedString("전체 삭제", comment: "Clear all clipboard history"), systemImage: AppSymbol.trash)
                             }
-
-                            Button {
-                                selectedFilter = nil
-                            } label: {
-                                Label(NSLocalizedString("필터 초기화", comment: "Reset filter"), systemImage: AppSymbol.line3HorizontalDecreaseCircle)
-                            }
                         } label: {
                             // 목록 탭과 같은 시그니처 서클(`GlassCircle`).
                             GlassCircleLabel(systemImage: AppSymbol.ellipsis, role: .secondary)
@@ -299,8 +293,6 @@ struct ClipboardList: View {
                 .padding(10)
 
             if selectedFilter == nil {
-                Text(NSLocalizedString("클립보드 히스토리 없음", comment: "No clipboard history"))
-                    .font(.system(.title2)).bold()
                 // 아직 자동으로 안 모으는 기간에는 그렇다고 말한다
                 // "자동으로 저장됩니다"라고 해 두면 안 모이는 며칠 동안 고장 난 것처럼 보인다.
                 if PastePermissionGuidance.mayAutoReadClipboard {
@@ -313,8 +305,6 @@ struct ClipboardList: View {
             } else {
                 Text(String(format: NSLocalizedString("%@ 타입 없음", comment: "No items of type"), selectedFilter!.localizedName))
                     .font(.system(.title2)).bold()
-                Text(NSLocalizedString("이 타입으로 분류된 항목이 없습니다", comment: "No items of this type"))
-                    .opacity(0.7)
             }
         }
         .multilineTextAlignment(.center)

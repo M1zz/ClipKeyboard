@@ -157,8 +157,6 @@ struct DidYouKnowListView: View {
                     }
                     .buttonStyle(.squish)
                 }
-            } header: {
-                Text(NSLocalizedString("그거 아세요?", comment: "Did you know header"))
             }
 
             Section {

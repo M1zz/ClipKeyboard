@@ -46,12 +46,6 @@ struct MacAppIntroView: View {
                 .fontWeight(.semibold)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
-
-            Text(NSLocalizedString("Same snippets, same memos: available on macOS.", comment: "Mac hero subtitle"))
-                .font(.body)
-                .foregroundColor(theme.textMuted)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
         }
         .padding(.top, 8)
     }

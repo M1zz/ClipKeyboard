@@ -67,9 +67,6 @@ struct GuideBookView: View {
                     }
                     .padding(.vertical, 4)
                 }
-            } footer: {
-                Text(NSLocalizedString("처음에 본 그림과 해 보기를 언제든 다시 볼 수 있어요.", comment: "Guidebook footer"))
-                    .font(.body)
             }
         }
         .id(refresh)

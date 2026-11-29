@@ -68,13 +68,8 @@ struct CloudBackupView: View {
                         .foregroundColor(backupService.isAuthenticated ? .green : .red)
                         .font(.title2)
 
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text(NSLocalizedString("iCloud 상태", comment: "iCloud status label"))
-                            .font(.headline)
-                        Text(backupService.isAuthenticated ? NSLocalizedString("연결됨", comment: "Connected status") : NSLocalizedString("연결 안 됨", comment: "Disconnected status"))
-                            .font(.body)
-                            .foregroundColor(.secondary)
-                    }
+                    Text(backupService.isAuthenticated ? NSLocalizedString("연결됨", comment: "Connected status") : NSLocalizedString("연결 안 됨", comment: "Disconnected status"))
+                        .font(.headline)
 
                     Spacer()
                 }
@@ -126,13 +121,8 @@ struct CloudBackupView: View {
                         .padding(.vertical, 4)
                     } else {
                         HStack {
-                            VStack(alignment: .leading, spacing: 4) {
-                                Text(NSLocalizedString("백업 없음", comment: "No backup label"))
-                                    .font(.headline)
-                                Text(NSLocalizedString("데이터를 백업하지 않았습니다", comment: "No backup description"))
-                                    .font(.body)
-                                    .foregroundColor(.secondary)
-                            }
+                            Text(NSLocalizedString("백업 없음", comment: "No backup label"))
+                                .font(.headline)
 
                             Spacer()
 
@@ -282,14 +272,9 @@ struct CloudBackupView: View {
                         Image(systemName: AppSymbol.arrowUpDocFill)
                             .foregroundColor(.purple)
                             .font(.title3)
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(NSLocalizedString("파일로 내보내기", comment: "Export to file button label"))
-                                .font(.headline)
-                                .foregroundColor(.primary)
-                            Text(NSLocalizedString("모든 데이터를 파일 한 개로 저장합니다 (iCloud 불필요)", comment: "Export to file description"))
-                                .font(.body)
-                                .foregroundColor(.secondary)
-                        }
+                        Text(NSLocalizedString("파일로 내보내기", comment: "Export to file button label"))
+                            .font(.headline)
+                            .foregroundColor(.primary)
                         Spacer()
                     }
                     .padding(.vertical, 8)
@@ -302,14 +287,9 @@ struct CloudBackupView: View {
                         Image(systemName: AppSymbol.arrowDownDocFill)
                             .foregroundColor(.purple)
                             .font(.title3)
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(NSLocalizedString("파일에서 가져오기", comment: "Import from file button label"))
-                                .font(.headline)
-                                .foregroundColor(.primary)
-                            Text(NSLocalizedString("내보낸 파일에서 데이터를 되살립니다 (기존 데이터는 보존)", comment: "Import from file description"))
-                                .font(.body)
-                                .foregroundColor(.secondary)
-                        }
+                        Text(NSLocalizedString("파일에서 가져오기", comment: "Import from file button label"))
+                            .font(.headline)
+                            .foregroundColor(.primary)
                         Spacer()
                     }
                     .padding(.vertical, 8)

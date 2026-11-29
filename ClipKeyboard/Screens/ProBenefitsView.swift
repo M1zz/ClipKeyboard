@@ -117,15 +117,15 @@ struct ProBenefitsView: View {
                     Text(NSLocalizedString("Pro 활성화됨", comment: "Pro activated"))
                         .font(.headline)
                         .foregroundColor(theme.text)
-                    Text(totalExtra > 0
-                         ? String(format: NSLocalizedString("무료 한도를 넘어 %d개를 더 쓰고 있어요",
-                                                            comment: "Pro benefits summary: how many items go beyond the free limits"),
-                                  totalExtra)
-                         : NSLocalizedString("Pro 기능이 모두 열려 있어요",
-                                             comment: "Pro benefits summary: nothing beyond the free limits yet"))
-                        .font(.subheadline)
-                        .foregroundColor(theme.textMuted)
-                        .fixedSize(horizontal: false, vertical: true)
+                    // 넘어선 것이 없으면 덧붙일 말이 없다. 위 한 줄이 이미 다 말한다.
+                    if totalExtra > 0 {
+                        Text(String(format: NSLocalizedString("무료 한도를 넘어 %d개를 더 쓰고 있어요",
+                                                              comment: "Pro benefits summary: how many items go beyond the free limits"),
+                                    totalExtra))
+                            .font(.subheadline)
+                            .foregroundColor(theme.textMuted)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                 }
             }
             .padding(.vertical, 6)

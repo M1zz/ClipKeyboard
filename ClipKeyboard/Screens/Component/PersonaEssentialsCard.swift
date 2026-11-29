@@ -134,8 +134,6 @@ struct PersonaEssentialsCard: View {
 
     @Environment(\.appTheme) private var theme
 
-    private var coveredCount: Int { essentials.filter { coverage[$0.id] != nil }.count }
-
     private var icon: String {
         switch kind {
         case .everyone: return AppSymbol.sparkles
@@ -171,17 +169,10 @@ struct PersonaEssentialsCard: View {
                 .font(.title3)
                 .foregroundColor(theme.accent)
                 .accessibilityHidden(true)
-            VStack(alignment: .leading, spacing: 2) {
-                Text(PersonaEdition.headline(for: kind))
-                    .font(.headline)
-                    .foregroundColor(theme.text)
-                    .fixedSize(horizontal: false, vertical: true)
-                Text(String(format: NSLocalizedString("%1$d / %2$d 채움", comment: "Essentials card progress: N of M essential snippets saved"),
-                            coveredCount, essentials.count))
-                    .font(.body)
-                    .foregroundColor(theme.textMuted)
-            }
-            .accessibilityElement(children: .combine)
+            Text(PersonaEdition.headline(for: kind))
+                .font(.headline)
+                .foregroundColor(theme.text)
+                .fixedSize(horizontal: false, vertical: true)
             Spacer(minLength: 8)
             Button(action: onDismiss) {
                 Image(systemName: AppSymbol.xmark)

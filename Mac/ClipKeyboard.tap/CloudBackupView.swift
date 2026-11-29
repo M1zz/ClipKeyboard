@@ -113,14 +113,6 @@ struct CloudBackupView: View {
                 }
                 .tint(.red)
                 .disabled(!cloudService.isAuthenticated || cloudService.lastBackupDate == nil)
-
-                Text(NSLocalizedString("⚠️ 복구 시 현재 데이터가 백업 데이터로 교체됩니다", comment: "Restore warning"))
-                    .font(MacFont.secondary)
-                    .foregroundStyle(.secondary)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .frame(maxWidth: .infinity)
-                    .padding(.top, MacSpacing.xs)
             }
 
             Divider()

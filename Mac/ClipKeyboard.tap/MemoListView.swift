@@ -250,7 +250,7 @@ struct MemoListView: View {
         .macSurface(MacRadius.xs)
     }
 
-    /// 메모 리스트 (비었으면 빈 상태, 아니면 List + 순서변경 안내)
+    /// 메모 리스트 (비었으면 빈 상태, 아니면 List)
     @ViewBuilder
     private var listSection: some View {
         if filteredMemos.isEmpty {
@@ -279,18 +279,6 @@ struct MemoListView: View {
                 .onMove(perform: reorderHandler)
             }
             .listStyle(.plain)
-
-            // 순서 변경 안내: 검색 중이 아닐 때만.
-            if canReorder && filteredMemos.count > 1 {
-                HStack(spacing: MacSpacing.xs) {
-                    Image(systemName: AppSymbol.arrowUpAndDownAndArrowLeftAndRight)
-                    Text(NSLocalizedString("드래그하여 순서를 바꿀 수 있어요", comment: "Mac reorder hint"))
-                }
-                .font(MacFont.secondary)
-                .foregroundStyle(.secondary)
-                .frame(maxWidth: .infinity)
-                .padding(.vertical, MacSpacing.sm)
-            }
         }
     }
 

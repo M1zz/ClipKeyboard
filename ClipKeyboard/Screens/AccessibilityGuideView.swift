@@ -16,7 +16,6 @@ struct AccessibilityGuideView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 24) {
-                    heroSection
                     ForEach(features) { feature in
                         FeatureCard(feature: feature)
                     }
@@ -38,22 +37,6 @@ struct AccessibilityGuideView: View {
             .solidNavBar(theme.bg)
             #endif
         }
-    }
-
-    // MARK: - Hero
-
-    private var heroSection: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            Text(NSLocalizedString("ClipKeyboard는 모든 사용자를 위해 설계됐습니다", comment: "Accessibility guide hero title"))
-                .font(.title3)
-                .fontWeight(.bold)
-                .foregroundColor(theme.text)
-            Text(NSLocalizedString("시각·운동·청각 보조 기능을 함께 지원합니다. 아래 기능들은 iPhone 설정 → 손쉬운 사용에서 켤 수 있습니다.", comment: "Accessibility guide hero description"))
-                .font(.body)
-                .foregroundColor(theme.textMuted)
-                .fixedSize(horizontal: false, vertical: true)
-        }
-        .accessibilityElement(children: .combine)
     }
 
     // MARK: - Features Data

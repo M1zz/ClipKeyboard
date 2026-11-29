@@ -86,18 +86,12 @@ struct ActionButtonGuideView: View {
     // MARK: - 머리말
 
     private var header: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            Text(NSLocalizedString("복사하고, 버튼만 누르세요", comment: "Action Button guide headline"))
-                .font(.title2.weight(.bold))
-                .foregroundColor(theme.text)
-                .accessibilityAddTraits(.isHeader)
-            Text(String(format: NSLocalizedString("방금 복사한 글이 키보드 '최근'에 바로 담겨요. 저장할지 묻지 않고, 담긴 글은 %d일 뒤 저절로 지워져요.",
-                                                  comment: "Action Button guide subtitle. %d is the number of days temporary clipboard items are kept"),
-                        SmartClipboardHistory.retentionDays))
-                .font(.body)
-                .foregroundColor(theme.textMuted)
-                .fixedSize(horizontal: false, vertical: true)
-        }
+        Text(String(format: NSLocalizedString("방금 복사한 글이 키보드 '최근'에 바로 담겨요. 저장할지 묻지 않고, 담긴 글은 %d일 뒤 저절로 지워져요.",
+                                              comment: "Action Button guide subtitle. %d is the number of days temporary clipboard items are kept"),
+                    SmartClipboardHistory.retentionDays))
+            .font(.body)
+            .foregroundColor(theme.textMuted)
+            .fixedSize(horizontal: false, vertical: true)
     }
 
     /// 복사 → 버튼 → 키보드. 무엇이 일어나는지를 글보다 먼저 그림으로.

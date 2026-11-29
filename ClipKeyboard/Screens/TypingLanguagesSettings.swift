@@ -152,17 +152,11 @@ struct OnlyThisKeyboardGuideView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 28) {
-                VStack(alignment: .leading, spacing: 8) {
-                    Text(NSLocalizedString("클립키보드 하나로 써요", comment: "Only-this-keyboard guide headline"))
-                        .font(.title2.weight(.bold))
-                        .foregroundColor(theme.text)
-                        .accessibilityAddTraits(.isHeader)
-                    Text(NSLocalizedString("글은 자판으로 치고, 자주 쓰는 글은 단축어로 꺼내요. 다른 키보드로 오갈 일이 없어져요.",
-                                           comment: "Only-this-keyboard guide subtitle"))
-                        .font(.body)
-                        .foregroundColor(theme.textMuted)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
+                Text(NSLocalizedString("글은 자판으로 치고, 자주 쓰는 글은 단축어로 꺼내요. 다른 키보드로 오갈 일이 없어져요.",
+                                       comment: "Only-this-keyboard guide subtitle"))
+                    .font(.body)
+                    .foregroundColor(theme.textMuted)
+                    .fixedSize(horizontal: false, vertical: true)
                 stepGroup(
                     title: NSLocalizedString("다른 키보드 빼기", comment: "Only-this-keyboard guide: remove other keyboards section"),
                     note: NSLocalizedString("클립키보드 하나만 남기면 지구본은 빠지지만, 맨 아래 띠는 남아요. 이모지를 쓰려면 이모티콘 키보드는 남겨 두세요.",

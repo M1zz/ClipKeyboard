@@ -201,12 +201,7 @@ struct KeyboardLayoutSettings: View {
             Section {
                 // 열 개수 - segmented
                 VStack(alignment: .leading, spacing: 8) {
-                    HStack {
-                        Text(NSLocalizedString("열 개수", comment: "Column count label"))
-                        Spacer()
-                        Text(String(format: NSLocalizedString("%d열", comment: "Column count value"), columnCount))
-                            .foregroundColor(.secondary)
-                    }
+                    Text(NSLocalizedString("열 개수", comment: "Column count label"))
                     Picker("", selection: $columnCount) {
                         ForEach(1...5, id: \.self) { n in
                             Text("\(n)").tag(n)
@@ -229,11 +224,6 @@ struct KeyboardLayoutSettings: View {
                     Slider(value: $buttonHeight, in: 32...120, step: 1).tint(theme.accent)
                         .accessibilityLabel(NSLocalizedString("단축어 높이", comment: "Memo cell height"))
                         .accessibilityValue(String(Int(buttonHeight)) + "pt")
-                    HStack {
-                        Text(NSLocalizedString("작게", comment: "Small")).font(.caption).foregroundColor(.secondary)
-                        Spacer()
-                        Text(NSLocalizedString("크게", comment: "Large")).font(.caption).foregroundColor(.secondary)
-                    }
                 }
 
                 // 조작 키 크기
@@ -253,11 +243,6 @@ struct KeyboardLayoutSettings: View {
                         .tint(theme.accent)
                         .accessibilityLabel(NSLocalizedString("조작 키 크기", comment: "Control key size label"))
                         .accessibilityValue(String(Int(controlKeySize)) + "pt")
-                    HStack {
-                        Text(NSLocalizedString("작게", comment: "Small")).font(.caption).foregroundColor(.secondary)
-                        Spacer()
-                        Text(NSLocalizedString("크게", comment: "Large")).font(.caption).foregroundColor(.secondary)
-                    }
                 }
 
                 // 글자 크기
@@ -270,11 +255,6 @@ struct KeyboardLayoutSettings: View {
                     Slider(value: $buttonFontSize, in: 10...36, step: 1).tint(theme.accent)
                         .accessibilityLabel(NSLocalizedString("글자 크기", comment: "Font size label"))
                         .accessibilityValue(String(Int(buttonFontSize)) + "pt")
-                    HStack {
-                        Text(NSLocalizedString("작게", comment: "Small")).font(.caption).foregroundColor(.secondary)
-                        Spacer()
-                        Text(NSLocalizedString("크게", comment: "Large")).font(.caption).foregroundColor(.secondary)
-                    }
                 }
             } header: {
                 Text(NSLocalizedString("키 크기와 개수", comment: "Section: key size and count"))
@@ -290,13 +270,7 @@ struct KeyboardLayoutSettings: View {
 
             // ── 4. 표시 옵션 ───────────────────────────────────────────
             Section {
-                Toggle(isOn: $showSearch) {
-                    VStack(alignment: .leading, spacing: 1) {
-                        Text(NSLocalizedString("검색창", comment: "Show search bar toggle"))
-                        Text(NSLocalizedString("단축어를 이름으로 빠르게 찾습니다", comment: "Search bar description"))
-                            .font(.caption).foregroundColor(.secondary)
-                    }
-                }
+                Toggle(NSLocalizedString("검색창", comment: "Show search bar toggle"), isOn: $showSearch)
                 // 갈래 탭 줄의 맨 앞 칸이라 표시 옵션의 맨 위에 둔다.
                 Toggle(isOn: $showRecentClipsTab) {
                     VStack(alignment: .leading, spacing: 1) {
@@ -378,13 +352,7 @@ struct KeyboardLayoutSettings: View {
 
             // ── 5. 색상 ────────────────────────────────────────────────
             Section {
-                Toggle(isOn: $useCustomColors) {
-                    VStack(alignment: .leading, spacing: 1) {
-                        Text(NSLocalizedString("커스텀 색상 사용", comment: "Use custom colors toggle"))
-                        Text(NSLocalizedString("기본 Paper 테마 대신 직접 색상을 지정합니다", comment: "Custom colors description"))
-                            .font(.caption).foregroundColor(.secondary)
-                    }
-                }
+                Toggle(NSLocalizedString("커스텀 색상 사용", comment: "Use custom colors toggle"), isOn: $useCustomColors)
                 if useCustomColors {
                     ColorPicker(NSLocalizedString("배경색", comment: "Background color picker"),
                                 selection: $customBgColor, supportsOpacity: false)
@@ -616,11 +584,6 @@ struct SecurePINSetupView: View {
                     if mismatch {
                         Text(NSLocalizedString("PIN이 일치하지 않습니다. 다시 시도하세요.", comment: "PIN mismatch error"))
                             .font(.caption).foregroundColor(.red)
-                    } else {
-                        Text(step == .enter
-                             ? NSLocalizedString("보안 단축어 잠금에 사용할 PIN을 입력하세요.", comment: "PIN setup: enter hint")
-                             : NSLocalizedString("동일한 PIN을 한 번 더 입력하세요.", comment: "PIN setup: confirm hint"))
-                            .font(.caption).foregroundColor(.secondary)
                     }
                 }
                 .padding(.top, 32)

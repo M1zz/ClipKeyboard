@@ -620,11 +620,6 @@ struct CategorySuggestionTip: Tip {
                     displayName, count))
     }
 
-    var message: Text? {
-        Text(String(format: NSLocalizedString("'%@' 카테고리를 만들어 한 곳에 모아드릴까요?", comment: "Category suggestion tip message: category name"),
-                    displayName))
-    }
-
 
     var actions: [Tips.Action] {
         [Tips.Action(id: "create") {

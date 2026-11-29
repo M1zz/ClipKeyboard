@@ -267,8 +267,6 @@ struct CategoryPickerSheet: View {
                 Button(NSLocalizedString("취소", comment: "Cancel"), role: .cancel) {
                     newCategoryName = ""
                 }
-            } message: {
-                Text(NSLocalizedString("단축어를 분류할 카테고리 이름을 입력하세요.", comment: "Add category alert message"))
             }
         }
         .presentationDetents([.medium, .large])

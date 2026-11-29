@@ -128,8 +128,6 @@ struct PaywallView: View {
                     .font(.title3.weight(.bold))
                     .foregroundStyle(.green)
                     .padding(.top, 12)
-                Text(NSLocalizedString("모든 Pro 기능이 열려 있어요", comment: "Paywall subtitle for users who already have Pro"))
-                    .foregroundStyle(.secondary)
                 // 이 앱을 넘어 모든 앱을 평생으로. 이 앱의 Pro 평생을 가진 사람은 올리기 값으로 본다.
                 if StoreManager.sellsForeverPass {
                     LeeoForeverPassLine(pass: store.foreverPass,

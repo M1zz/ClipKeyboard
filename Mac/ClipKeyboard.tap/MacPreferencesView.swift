@@ -290,8 +290,6 @@ struct MacPreferencesView: View {
     /// 지정한 순서는 MacMemoOrder 를 통해 App Group 에 저장돼 아이폰·키보드까지 동기화된다.
     private var reorderTab: some View {
         VStack(alignment: .leading, spacing: MacSpacing.sm) {
-            Text(NSLocalizedString("Snippet order", comment: "Prefs: snippet order header"))
-                .font(MacFont.sectionTitle)
             Text(NSLocalizedString("여기서 정한 순서는 아이폰·키보드까지 동기화됩니다.", comment: "Prefs: order sync hint"))
                 .font(MacFont.secondary)
                 .foregroundStyle(.secondary)
@@ -394,7 +392,6 @@ struct MacPreferencesView: View {
                 shortcutRow(NSLocalizedString("New memo", comment: "Shortcut: new memo"), keys: "⌃⇧N")
                 shortcutRow(NSLocalizedString("Clipboard history", comment: "Shortcut: clipboard history"), keys: "⌃⇧H")
                 shortcutRow(NSLocalizedString("iCloud Backup", comment: "Shortcut: iCloud backup"), keys: "⌃⇧B")
-                shortcutRow(NSLocalizedString("Preferences", comment: "Shortcut: preferences"), keys: "⌘,")
             } header: {
                 Text(NSLocalizedString("Global Shortcuts", comment: "Prefs section: global shortcuts"))
                     .font(MacFont.sectionTitle)

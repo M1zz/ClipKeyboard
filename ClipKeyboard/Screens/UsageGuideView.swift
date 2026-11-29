@@ -728,13 +728,6 @@ struct PersonaDetailView: View {
                     .background(theme.surface)
                     .clipShape(RoundedRectangle(cornerRadius: theme.radiusMd, style: .continuous))
 
-                Text(String(format: NSLocalizedString("%d가지 활용법", comment: "Persona: N use cases"),
-                            guide.scenarios.count))
-                    .font(.caption.weight(.semibold))
-                    .kerning(0.8)
-                    .foregroundColor(theme.textMuted)
-                    .padding(.top, 4)
-
                 ForEach(guide.scenarios) { scenario in
                     PersonaScenarioCard(scenario: scenario)
                 }

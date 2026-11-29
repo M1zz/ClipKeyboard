@@ -41,11 +41,15 @@ struct MemoReorderScreen<Model: MemoReorderModel>: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                Text(hintText)
-                    .font(.footnote)
-                    .foregroundColor(.secondary)
-                    .frame(maxWidth: .infinity, alignment: .center)
-                    .padding(.top, 12)
+                // 카테고리 범위 재정렬일 때만 어느 카테고리인지 한 줄로 알린다.
+                // 끄는 법은 제목과 흔들리는 카드가 이미 말한다.
+                if let scope = viewModel.reorderScopeName {
+                    Text(String(format: NSLocalizedString("'%@'의 카드를 끌어 순서를 바꾸세요", comment: "Reorder mode hint scoped to current category"), scope))
+                        .font(.footnote)
+                        .foregroundColor(.secondary)
+                        .frame(maxWidth: .infinity, alignment: .center)
+                        .padding(.top, 12)
+                }
 
                 // 현재 탭에 재정렬할 메모가 없으면 빈 그리드 대신 이유를 설명한다.
                 // (카테고리 범위 재정렬이라 다른 탭의 메모는 여기 나오지 않는 게 정상)
@@ -102,14 +106,6 @@ struct MemoReorderScreen<Model: MemoReorderModel>: View {
     }
 
     // MARK: - 조각들
-
-    /// 재정렬 안내 문구 - 카테고리 범위 재정렬이면 어느 카테고리인지 함께 보여준다.
-    private var hintText: String {
-        if let scope = viewModel.reorderScopeName {
-            return String(format: NSLocalizedString("'%@'의 카드를 끌어 순서를 바꾸세요", comment: "Reorder mode hint scoped to current category"), scope)
-        }
-        return NSLocalizedString("카드를 끌어 순서를 바꾸세요", comment: "Reorder mode hint")
-    }
 
     private var emptyState: some View {
         VStack(spacing: 8) {

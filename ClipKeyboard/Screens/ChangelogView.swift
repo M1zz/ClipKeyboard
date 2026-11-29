@@ -755,12 +755,6 @@ struct ChangelogView: View {
                     .accessibilityElement(children: .combine)
                 }
             }
-
-            Section {
-                Text(NSLocalizedString("더 자세한 내용은 App Store의 '새로운 기능'에서 볼 수 있어요.", comment: "Changelog footer note"))
-                    .font(.footnote)
-                    .foregroundColor(theme.textMuted)
-            }
         }
         .navigationTitle(NSLocalizedString("변경사항", comment: "Changelog screen title"))
     }

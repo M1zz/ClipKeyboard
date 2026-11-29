@@ -510,11 +510,6 @@ struct ContentInputSection: View {
                             Text(NSLocalizedString("이미지를 선택하세요", comment: "Select an image"))
                                 .font(.headline)
                                 .foregroundColor(theme.textMuted)
-
-                            Text(NSLocalizedString("탭하여 사진 선택", comment: "Tap to select photo"))
-                                .font(.body)
-                                .foregroundColor(.accentColor.opacity(0.8))
-                                .multilineTextAlignment(.center)
                         }
                         .frame(maxWidth: .infinity)
                         .frame(height: 250)
@@ -675,7 +670,6 @@ struct ContentInputSection: View {
                 layout: source.layout,
                 onPick: { picked in
                     value = picked
-                    showToastMessage(NSLocalizedString("사진에서 값을 넣었습니다", comment: "Filled value from photo toast"))
                     onValueFromPhoto?(picked)
                 },
                 onSwitchToLineList: {
@@ -697,7 +691,6 @@ struct ContentInputSection: View {
                     lines: lines,
                     onPick: { picked in
                         value = picked
-                        showToastMessage(NSLocalizedString("사진에서 값을 넣었습니다", comment: "Filled value from photo toast"))
                         onValueFromPhoto?(picked)
                     },
                     onAppend: { line in

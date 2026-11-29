@@ -275,9 +275,6 @@ struct BulkImportView: View {
             }
         } header: {
             Text(NSLocalizedString("Paste your notes", comment: "Bulk import: paste header"))
-        } footer: {
-            Text(NSLocalizedString("App will split the text and let you review each memo before saving.",
-                                   comment: "Bulk import: paste footer"))
         }
     }
 

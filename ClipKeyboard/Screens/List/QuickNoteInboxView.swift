@@ -123,13 +123,6 @@ struct QuickNoteInboxView: View {
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 32)
-            Button {
-                showAddSheet = true
-            } label: {
-                Label(NSLocalizedString("Add Quick Note", comment: "Add quick note button"), systemImage: AppSymbol.plusCircleFill)
-            }
-            .buttonStyle(.borderedProminent)
-            .padding(.top, 4)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
     }

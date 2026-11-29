@@ -215,16 +215,15 @@ struct FavoriteMemoWidgetView: View {
 
                     Spacer()
 
-                    HStack {
-                        Spacer()
-                        Label(
-                            entry.justCopied
-                                ? NSLocalizedString("복사됨", comment: "Widget: copied confirmation")
-                                : NSLocalizedString("탭하여 복사", comment: "Tap to copy widget"),
-                            systemImage: entry.justCopied ? "checkmark.circle.fill" : "doc.on.doc"
-                        )
-                        .font(.caption2)
-                        .foregroundStyle(entry.justCopied ? Color.checkGreen : Color.accentColor)
+                    // 평소에는 비워 둔다. 복사한 직후에만 됐다고 말한다.
+                    if entry.justCopied {
+                        HStack {
+                            Spacer()
+                            Label(NSLocalizedString("복사됨", comment: "Widget: copied confirmation"),
+                                  systemImage: "checkmark.circle.fill")
+                                .font(.caption2)
+                                .foregroundStyle(Color.checkGreen)
+                        }
                     }
                 }
             } else {

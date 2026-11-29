@@ -24,21 +24,12 @@ struct OnboardingView: View {
                         .padding(.top, MacSpacing.xl)
 
                     // Welcome Text: fixedSize로 길이에 관계없이 세로 확장
-                    VStack(spacing: MacSpacing.sm) {
-                        Text(NSLocalizedString("ClipKeyboard에 오신 것을 환영합니다", comment: "Welcome title"))
-                            .font(MacFont.screenTitle)
-                            .accessibilityAddTraits(.isHeader)
-                            .multilineTextAlignment(.center)
-                            .fixedSize(horizontal: false, vertical: true)
-
-                        Text(NSLocalizedString("macOS에서 가장 빠르고 편리한\n단축어 및 클립보드 관리 앱", comment: "Welcome subtitle"))
-                            .font(MacFont.secondary)
-                            .foregroundStyle(.secondary)
-                            .multilineTextAlignment(.center)
-                            .lineSpacing(4)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                    .padding(.horizontal, MacSpacing.xl)
+                    Text(NSLocalizedString("ClipKeyboard에 오신 것을 환영합니다", comment: "Welcome title"))
+                        .font(MacFont.screenTitle)
+                        .accessibilityAddTraits(.isHeader)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.horizontal, MacSpacing.xl)
 
                     // Features
                     VStack(spacing: MacSpacing.lg) {

@@ -53,13 +53,6 @@ struct WhatsNewView: View {
                         Text(NSLocalizedString("복사한 글을 키보드에서 바로 꺼내 써요", comment: "What's new title 5.1.8"))
                             .font(.title.bold())
                             .multilineTextAlignment(.center)
-
-                        Text(NSLocalizedString("잠깐 쓸 글은 키보드 맨 앞 '최근' 탭에 모아 두세요.",
-                                               comment: "What's new subtitle 5.1.8. 'Recent' is the name of the keyboard tab"))
-                            .font(.subheadline)
-                            .foregroundColor(.secondary)
-                            .multilineTextAlignment(.center)
-                            .padding(.horizontal, 24)
                     }
 
                     VStack(spacing: 18) {
