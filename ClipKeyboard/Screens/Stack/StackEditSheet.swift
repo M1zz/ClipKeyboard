@@ -65,27 +65,14 @@ struct StackPreviewSheet: View {
             }
             .padding(.horizontal, 20)
             .padding(.top, 24)
-            .padding(.bottom, 4)
-
-            // 값 선택 안내 - 값을 눌러 하나를 복사한다.
-            HStack(spacing: 6) {
-                Image(systemName: AppSymbol.docOnDoc)
-                    .font(.footnote)
-                    .foregroundColor(theme.textMuted)
-                    .accessibilityHidden(true)
-                Text(NSLocalizedString("값을 눌러 복사하세요", comment: "Combo preview: tap a value to copy"))
-                    .font(.footnote)
-                    .foregroundColor(theme.textMuted)
-            }
-            .padding(.horizontal, 20)
             .padding(.bottom, 16)
-            .accessibilityElement(children: .combine)
 
             // 순차 입력될 단계 값 목록
             ScrollView {
                 VStack(alignment: .leading, spacing: 10) {
                     ForEach(Array(steps.enumerated()), id: \.offset) { idx, step in
-                        stepRow(index: idx, step: step, name: memo.displayKey(at: idx))
+                        stepRow(index: idx, step: step, name: memo.displayKey(at: idx),
+                                isNamed: isNamed(memo, at: idx))
                     }
                 }
                 .padding(.horizontal, 20)
@@ -115,7 +102,9 @@ struct StackPreviewSheet: View {
     /// - Parameter name: 이 칸의 이름. 지은 적 없으면 자리로 불린다(1단계).
     ///   **번호만 세우면 무엇을 고르는지 값을 읽어야 알 수 있다.** 값이 길거나 서로
     ///   비슷하면 그게 잘 안 된다. 스택에 이름을 준 이유가 바로 이 자리다.
-    private func stepRow(index idx: Int, step: String, name: String) -> some View {
+    /// - Parameter isNamed: 사용자가 이름을 지은 칸인가. 안 지은 칸의 자리 이름(1단계)은 옆의 번호와
+    ///   같은 말이라 그리지 않는다. VoiceOver 는 그대로 자리 이름으로 읽는다.
+    private func stepRow(index idx: Int, step: String, name: String, isNamed: Bool) -> some View {
         // 행 전체가 탭 대상 - 값 하나를 골라 복사한다.
         Button {
             copyStep(step, at: idx)
@@ -127,10 +116,12 @@ struct StackPreviewSheet: View {
                     .frame(width: 22, height: 22)
                     .background(Circle().fill(theme.accent))
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(name)
-                        .font(.caption)
-                        .foregroundColor(theme.textMuted)
-                        .lineLimit(1)
+                    if isNamed {
+                        Text(name)
+                            .font(.caption)
+                            .foregroundColor(theme.textMuted)
+                            .lineLimit(1)
+                    }
                     Text(step.isEmpty ? "-" : step)
                         .font(.body)
                         .foregroundColor(theme.text)
@@ -153,6 +144,11 @@ struct StackPreviewSheet: View {
             format: NSLocalizedString("%1$@: %2$@", comment: "Stack preview step: slot name and value"),
             name, step.isEmpty ? "-" : step))
         .accessibilityHint(NSLocalizedString("탭하면 이 값을 복사합니다", comment: "Combo step copy hint"))
+    }
+
+    private func isNamed(_ memo: Memo, at index: Int) -> Bool {
+        memo.stackItems.indices.contains(index)
+            && !memo.stackItems[index].key.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
     }
 
     private func copyStep(_ step: String, at idx: Int) {

@@ -34,15 +34,10 @@ struct KeyboardSetupRequiredBanner: View {
                         .font(.title2)
                         .foregroundColor(theme.accent)
                         .accessibilityHidden(true)
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(NSLocalizedString("아직 다른 앱에서는 못 써요", comment: "Keyboard not set up banner title"))
-                            .font(.headline)
-                            .foregroundColor(theme.text)
-                        Text(NSLocalizedString("키보드를 켜야 어느 앱에서든 단축어를 넣을 수 있어요", comment: "Keyboard not set up banner body (list)"))
-                            .font(.body)
-                            .foregroundColor(theme.textMuted)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
+                    Text(NSLocalizedString("아직 다른 앱에서는 못 써요", comment: "Keyboard not set up banner title"))
+                        .font(.headline)
+                        .foregroundColor(theme.text)
+                        .fixedSize(horizontal: false, vertical: true)
                     if !dynamicTypeSize.isAccessibilitySize { Spacer(minLength: 8) }
                     Text(NSLocalizedString("켜기", comment: "Turn on the keyboard"))
                         .font(.body.weight(.semibold))

@@ -158,17 +158,10 @@ struct CloudBackupView: View {
                             }
                         }
                     )) {
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(NSLocalizedString("자동 백업", comment: "Auto backup label"))
-                                .font(.headline)
-                            Text(NSLocalizedString("데이터 변경 시 자동으로 백업합니다", comment: "Auto backup description"))
-                                .font(.body)
-                                .foregroundColor(.secondary)
-                        }
+                        Text(NSLocalizedString("자동 백업", comment: "Auto backup label"))
+                            .font(.headline)
                     }
                     .padding(.vertical, 4)
-                } header: {
-                    Text(NSLocalizedString("자동 백업 설정", comment: "Auto backup settings section header"))
                 } footer: {
                     Text(NSLocalizedString("• 자동 백업이 활성화되면 단축어, 클립보드, 스택 변경 시 자동으로 백업됩니다\n• 5분마다 정기적으로 백업이 실행됩니다", comment: "Auto backup info"))
                         .font(.body)
@@ -186,14 +179,9 @@ struct CloudBackupView: View {
                                 .foregroundColor(.accentColor)
                                 .font(.title3)
 
-                            VStack(alignment: .leading, spacing: 4) {
-                                Text(NSLocalizedString("백업하기", comment: "Backup button label"))
-                                    .font(.headline)
-                                    .foregroundColor(.primary)
-                                Text(NSLocalizedString("현재 데이터를 iCloud에 백업합니다", comment: "Backup button description"))
-                                    .font(.body)
-                                    .foregroundColor(.secondary)
-                            }
+                            Text(NSLocalizedString("백업하기", comment: "Backup button label"))
+                                .font(.headline)
+                                .foregroundColor(.primary)
 
                             Spacer()
 
@@ -214,14 +202,9 @@ struct CloudBackupView: View {
                                 .foregroundColor(.green)
                                 .font(.title3)
 
-                            VStack(alignment: .leading, spacing: 4) {
-                                Text(NSLocalizedString("복구하기", comment: "Restore button label"))
-                                    .font(.headline)
-                                    .foregroundColor(.primary)
-                                Text(NSLocalizedString("iCloud에서 데이터를 복구합니다", comment: "Restore button description"))
-                                    .font(.body)
-                                    .foregroundColor(.secondary)
-                            }
+                            Text(NSLocalizedString("복구하기", comment: "Restore button label"))
+                                .font(.headline)
+                                .foregroundColor(.primary)
 
                             Spacer()
 
@@ -266,12 +249,8 @@ struct CloudBackupView: View {
                                 Image(systemName: AppSymbol.trashFill)
                                     .font(.title3)
 
-                                VStack(alignment: .leading, spacing: 4) {
-                                    Text(NSLocalizedString("백업 삭제", comment: "Delete backup button label"))
-                                        .font(.headline)
-                                    Text(NSLocalizedString("iCloud의 백업 데이터를 삭제합니다", comment: "Delete backup button description"))
-                                        .font(.body)
-                                }
+                                Text(NSLocalizedString("백업 삭제", comment: "Delete backup button label"))
+                                    .font(.headline)
 
                                 Spacer()
                             }
@@ -285,7 +264,6 @@ struct CloudBackupView: View {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(NSLocalizedString("• 백업은 단축어와 클립보드 히스토리를 모두 포함합니다", comment: "Backup info 1"))
                         Text(NSLocalizedString("• 복구 시 현재 데이터는 백업 데이터로 교체됩니다", comment: "Backup info 2"))
-                        Text(NSLocalizedString("• 백업 데이터는 iCloud에 안전하게 저장됩니다", comment: "Backup info 3"))
                     }
                     .font(.body)
                     .foregroundColor(.secondary)
@@ -368,7 +346,7 @@ struct CloudBackupView: View {
         ) { result in
             handleImportResult(result)
         }
-        .navigationTitle(NSLocalizedString("iCloud 백업", comment: "iCloud backup navigation title"))
+        .navigationTitle(NSLocalizedString("백업 및 복원", comment: "Backup and restore"))
         #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif

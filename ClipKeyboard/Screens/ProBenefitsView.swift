@@ -49,7 +49,6 @@ struct ProBenefitsView: View {
         var secure = 0
         var clipboard = 0
         var lastBackup: Date?
-        var savedSeconds: Double = 0
 
         static func load() -> Usage {
             let all = (try? MemoStore.shared.load(type: .memo)) ?? []
@@ -61,7 +60,6 @@ struct ProBenefitsView: View {
             u.secure = all.filter(\.isSecure).count
             u.clipboard = ((try? ClipboardHistoryStore.shared.load()) ?? []).count
             u.lastBackup = UserDefaults.standard.object(forKey: DefaultsKey.lastBackupDate) as? Date
-            u.savedSeconds = KeyboardUsageTracker.totalTimeSavedSeconds()
             return u
         }
     }
@@ -190,9 +188,6 @@ struct ProBenefitsView: View {
                      value: memoSyncEnabled
                         ? NSLocalizedString("켜짐", comment: "On")
                         : NSLocalizedString("꺼짐", comment: "Off"))
-            valueRow(NSLocalizedString("아낀 시간", comment: "Usage stats section: time saved"),
-                     symbol: AppSymbol.clock,
-                     value: durationText(usage.savedSeconds))
         } header: {
             Text(NSLocalizedString("Pro로 열린 기능", comment: "Pro benefits section: features unlocked by Pro"))
         }
@@ -252,15 +247,5 @@ struct ProBenefitsView: View {
         f.locale = AppLanguage.locale
         f.unitsStyle = .full
         return f.localizedString(for: date, relativeTo: Date())
-    }
-
-    /// 사용 기록 화면과 같은 말로 센다(`%d시간 %d분` · `%d분`).
-    private func durationText(_ seconds: Double) -> String {
-        let minutes = max(0, Int(seconds / 60))
-        if minutes >= 60 {
-            return String(format: NSLocalizedString("%d시간 %d분", comment: "Duration: hours and minutes"),
-                          minutes / 60, minutes % 60)
-        }
-        return String(format: NSLocalizedString("%d분", comment: "Duration: minutes only"), minutes)
     }
 }

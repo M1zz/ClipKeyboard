@@ -344,19 +344,10 @@ enum SettingsDirectory {
                   systemImage: AppSymbol.bookClosed,
                   keywords: NSLocalizedString("도움말, 사용법, 튜토리얼", comment: "Settings search keywords for the user guide. Comma-separated words a user of this language would type to find it; translate into natural search words, not literally"),
                   destination: { AnyView(TutorialView()) }),
-            .init(id: "help.feedback", category: c,
-                  title: NSLocalizedString("피드백 보내기", comment: "Send feedback settings entry"),
-                  systemImage: AppSymbol.envelopeBadge,
-                  keywords: NSLocalizedString("문의, 의견, 버그, 연락, 메일", comment: "Settings search keywords for sending feedback to the developer. Comma-separated words a user of this language would type to find it; translate into natural search words, not literally"),
-                  destination: { AnyView(FeedbackView()) }),
             .init(id: "help.changelog", category: c,
                   title: NSLocalizedString("변경사항", comment: "Changelog settings entry"),
                   systemImage: AppSymbol.listBulletRectangle,
                   destination: { AnyView(ChangelogView()) }),
-            .init(id: "help.roadmap", category: c,
-                  title: LeeoRoadmapText.entry,
-                  systemImage: AppSymbol.calendar,
-                  destination: { AnyView(RoadmapScreen()) }),
             .init(id: "help.didYouKnow", category: c,
                   title: NSLocalizedString("그거 아세요?", comment: "Did you know header"),
                   systemImage: AppSymbol.infoCircle,
@@ -365,6 +356,17 @@ enum SettingsDirectory {
                   title: NSLocalizedString("손쉬운 사용", comment: "Accessibility guide settings entry"),
                   systemImage: AppSymbol.infoCircle,
                   destination: { AnyView(AccessibilityGuideView()) }),
+            // 아래 둘은 갈래 안이 아니라 설정 첫 화면의 의견 보내기 섹션에 있다.
+            // 갈래 줄 요약(앞의 셋)에 나오면 같은 화면에서 두 번 보이므로 뒤에 둔다. 검색에는 그대로 걸린다.
+            .init(id: "help.feedback", category: c,
+                  title: NSLocalizedString("피드백 보내기", comment: "Send feedback settings entry"),
+                  systemImage: AppSymbol.envelopeBadge,
+                  keywords: NSLocalizedString("문의, 의견, 버그, 연락, 메일", comment: "Settings search keywords for sending feedback to the developer. Comma-separated words a user of this language would type to find it; translate into natural search words, not literally"),
+                  destination: { AnyView(FeedbackView()) }),
+            .init(id: "help.roadmap", category: c,
+                  title: LeeoRoadmapText.entry,
+                  systemImage: AppSymbol.calendar,
+                  destination: { AnyView(RoadmapScreen()) }),
         ]
     }
 

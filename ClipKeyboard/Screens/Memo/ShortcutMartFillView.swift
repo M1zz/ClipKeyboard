@@ -106,9 +106,8 @@ struct ShortcutMartFillView: View {
         let remembered = MemoStore.shared.loadPlaceholderValues(for: blank)
 
         return Section {
-            TextField(NSLocalizedString("비워 두면 빈칸으로 남아요", comment: "Shortcut mart fill: field placeholder"),
-                      text: Binding(get: { inputs[blank] ?? "" },
-                                    set: { inputs[blank] = $0 }))
+            TextField("", text: Binding(get: { inputs[blank] ?? "" },
+                                         set: { inputs[blank] = $0 }))
                 .focused($focused, equals: blank)
 
             if !remembered.isEmpty {

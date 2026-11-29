@@ -20,7 +20,6 @@ struct AccessibilityGuideView: View {
                     ForEach(features) { feature in
                         FeatureCard(feature: feature)
                     }
-                    testingSection
                     Spacer(minLength: 40)
                 }
                 .padding(20)
@@ -119,65 +118,6 @@ struct AccessibilityGuideView: View {
                 comment: "Reduce Motion feature description"
             ),
             tip: NSLocalizedString("설정 → 손쉬운 사용 → 동작 → 동작 줄이기", comment: "Reduce Motion settings path")
-        )
-    ]}
-
-    // MARK: - Testing Section
-
-    private var testingSection: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            Label(
-                NSLocalizedString("테스트 방법", comment: "Accessibility testing section header"),
-                systemImage: AppSymbol.checkmarkShieldFill
-            )
-            .font(.headline)
-            .foregroundColor(theme.text)
-
-            VStack(alignment: .leading, spacing: 10) {
-                ForEach(testSteps, id: \.self) { step in
-                    HStack(alignment: .top, spacing: 10) {
-                        Image(systemName: AppSymbol.chevronForwardCircleFill)
-                            .font(.body)
-                            .foregroundColor(theme.accent)
-                            .padding(.top, 2)
-                            .accessibilityHidden(true)
-                        Text(step)
-                            .font(.body)
-                            .foregroundColor(theme.textMuted)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                }
-            }
-        }
-        .padding(16)
-        .background(theme.surfaceAlt)
-        .cornerRadius(theme.radiusMd)
-    }
-
-    private var testSteps: [String] {[
-        NSLocalizedString(
-            "VoiceOver: 단축어 행에서 한 번 탭 → 읽기 확인. 이중 탭 → '복사됨' 알림 확인.",
-            comment: "Test step: VoiceOver"
-        ),
-        NSLocalizedString(
-            "음성 명령: '탭 단축어 검색' 또는 '확인 탭' 말하기 → 반응 확인.",
-            comment: "Test step: Voice Control"
-        ),
-        NSLocalizedString(
-            "더 큰 텍스트: 설정에서 텍스트 크기 최대로 → 앱 단축어 목록에서 텍스트 크기 확인.",
-            comment: "Test step: Larger Text"
-        ),
-        NSLocalizedString(
-            "다크 모드: 제어 센터에서 다크 모드 전환 → 배경·텍스트 색상 변경 확인.",
-            comment: "Test step: Dark Mode"
-        ),
-        NSLocalizedString(
-            "색상 필터: 설정 → 손쉬운 사용 → 색상 필터(적록색맹) 후 배지 구분 확인.",
-            comment: "Test step: Color filters"
-        ),
-        NSLocalizedString(
-            "동작 줄이기: 설정 ON 후 즐겨찾기 추가 → 하트가 이동 없이 페이드 확인.",
-            comment: "Test step: Reduce Motion"
         )
     ]}
 }

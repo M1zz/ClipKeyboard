@@ -25,14 +25,6 @@ struct SecurePINSettings: View {
         Form {
             Section {
                 VStack(alignment: .leading, spacing: 8) {
-                    HStack(spacing: 8) {
-                        Image(systemName: AppSymbol.lockShieldFill)
-                            .font(.title2)
-                            .foregroundColor(.orange)
-                            .accessibilityHidden(true)
-                        Text(NSLocalizedString("보안 단축어 PIN", comment: "Secure memo PIN section header"))
-                            .font(.headline)
-                    }
                     Text(NSLocalizedString("보안 단축어를 키보드에서 입력할 때 사용하는 4자리 PIN입니다. 메인 앱에서 설정하면 키보드 익스텐션에서 인증에 사용됩니다.", comment: "Secure PIN section footer"))
                         .font(.body)
                         .foregroundColor(.secondary)
@@ -50,19 +42,10 @@ struct SecurePINSettings: View {
 
             Section {
                 if pinIsSet {
-                    HStack {
-                        Image(systemName: AppSymbol.checkmarkCircleFill)
-                            .foregroundColor(Color.checkGreen)
-                            .accessibilityHidden(true)
-                        Text(NSLocalizedString("보안 PIN이 설정되어 있습니다", comment: "Secure PIN is set"))
-                        Spacer()
-                        Button(NSLocalizedString("변경", comment: "Change PIN button")) {
-                            showPINSetup = true
-                        }
-                        .font(.body)
-                        .accessibilityLabel(NSLocalizedString("PIN 변경", comment: "Change PIN accessibility label"))
-                        .accessibilityHint(NSLocalizedString("새 PIN을 설정합니다", comment: "Change PIN hint"))
+                    Button(NSLocalizedString("PIN 변경", comment: "Change PIN accessibility label")) {
+                        showPINSetup = true
                     }
+                    .accessibilityHint(NSLocalizedString("새 PIN을 설정합니다", comment: "Change PIN hint"))
                     Button(role: .destructive) {
                         showDeletePINConfirm = true
                     } label: {

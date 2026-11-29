@@ -36,25 +36,6 @@ struct CategorySettings: View {
 
     var body: some View {
         Form {
-            // Header
-            Section {
-                VStack(alignment: .leading, spacing: 8) {
-                    HStack(spacing: 8) {
-                        Image(systemName: AppSymbol.tagFill)
-                            .font(.title2)
-                            .foregroundColor(.accentColor)
-                            .accessibilityHidden(true)
-                        Text(NSLocalizedString("Manage categories", comment: "Category settings header"))
-                            .font(.headline)
-                    }
-                    Text(NSLocalizedString("Add your own categories or remove ones you don't use. Defaults vary by region.",
-                                           comment: "Category settings description"))
-                        .font(.body)
-                        .foregroundColor(.secondary)
-                }
-                .padding(.vertical, 8)
-            }
-
             // 기본 탭 - 앱이 항상 제공하는 탭(전체/즐겨찾기)의 표시 여부.
             // (구 카테고리 관리 시트에 있던 즐겨찾기 토글을 이 단일 화면으로 통합)
             Section {

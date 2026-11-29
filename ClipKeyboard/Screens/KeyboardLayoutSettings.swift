@@ -286,16 +286,7 @@ struct KeyboardLayoutSettings: View {
                                        comment: "Grid section footer: which height is which"))
             }
 
-            // ── 3. 언어 설정 ───────────────────────────────────────────
-            // 예전에는 여기서 한국어만 켜고 끌 수 있었다. 이제 자판은 23개 언어라 한 화면을 따로 둔다.
-            Section {
-                FoldLink(destination: TypingLanguagesSettings()) {
-                    Label(NSLocalizedString("입력 언어", comment: "Settings: typing languages screen title"),
-                          systemImage: AppSymbol.globe)
-                }
-            } header: {
-                Text(NSLocalizedString("언어", comment: "Section: language"))
-            }
+            // 입력 언어는 한 칸 위(설정 ▸ 키보드)에 이 화면과 나란히 있다. 여기 다시 두지 않는다.
 
             // ── 4. 표시 옵션 ───────────────────────────────────────────
             Section {

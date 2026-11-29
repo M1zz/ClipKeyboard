@@ -90,17 +90,11 @@ struct MacPaywallView: View {
     }
 
     private var header: some View {
-        VStack(spacing: MacSpacing.sm) {
-            Text(NSLocalizedString("클립키보드 Plus · Pro", comment: "Paywall: title"))
-                .font(.largeTitle.weight(.bold))
-                .multilineTextAlignment(.center)
-                .accessibilityAddTraits(.isHeader)
-            Text(NSLocalizedString("연 구독으로 가볍게, 평생으로 한 번에", comment: "Paywall: subtitle"))
-                .font(MacFont.body)
-                .foregroundStyle(.secondary)
-                .multilineTextAlignment(.center)
-        }
-        .fixedSize(horizontal: false, vertical: true)
+        Text(NSLocalizedString("연 구독으로 가볍게, 평생으로 한 번에", comment: "Paywall: subtitle"))
+            .font(MacFont.body)
+            .foregroundStyle(.secondary)
+            .multilineTextAlignment(.center)
+            .fixedSize(horizontal: false, vertical: true)
     }
 
     /// 맨 위 한 줄과 그 아래 설명.

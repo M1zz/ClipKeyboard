@@ -204,7 +204,7 @@ enum PastePermissionGuidance {
 /// 앱을 열 때마다 iOS "붙여넣기 허용" 팝업이 뜨는 사용자를 위한 안내.
 /// 클립보드를 읽어 최근 복사 카드를 만드는 지점(메인 리스트)이 곧 팝업이 뜨는 지점이라
 /// 여기에서 바로 설정으로 안내한다. 설정 → 앱 → '다른 앱에서 붙여넣기' → 허용.
-/// "허용하러 가기" → 앱 설정 열기, "다시 안 보기" → 영구 닫힘(pasteTipDismissed 공유).
+/// "허용하러 가기" → 앱 설정 열기, X → 영구 닫힘(pasteTipDismissed 공유). 닫는 단추는 X 하나다.
 /// 노출 시점은 PastePermissionGuidance.isReady가 판단한다(설치 직후 제외).
 struct PastePermissionTipBanner: View {
     let onOpenSettings: () -> Void
@@ -240,26 +240,17 @@ struct PastePermissionTipBanner: View {
                 .accessibilityLabel(NSLocalizedString("닫기", comment: "Close / dismiss"))
             }
 
-            HStack(spacing: 18) {
-                Button(action: onOpenSettings) {
-                    HStack(spacing: 4) {
-                        Text(NSLocalizedString("허용하러 가기", comment: "Go to Settings to allow paste"))
-                            .font(.body)
-                            .fontWeight(.semibold)
-                        Image(systemName: AppSymbol.arrowUpForwardApp)
-                            .font(.caption)
-                    }
-                    .foregroundColor(theme.accent)
-                }
-                .buttonStyle(.squish)
-
-                Button(action: onDismiss) {
-                    Text(NSLocalizedString("더 이상 보지 않기", comment: "Don't show paste tip again"))
+            Button(action: onOpenSettings) {
+                HStack(spacing: 4) {
+                    Text(NSLocalizedString("허용하러 가기", comment: "Go to Settings to allow paste"))
                         .font(.body)
-                        .foregroundColor(theme.textMuted)
+                        .fontWeight(.semibold)
+                    Image(systemName: AppSymbol.arrowUpForwardApp)
+                        .font(.caption)
                 }
-                .buttonStyle(.squish)
+                .foregroundColor(theme.accent)
             }
+            .buttonStyle(.squish)
         }
         .padding(14)
         .background(theme.accentSoft)
@@ -425,15 +416,7 @@ struct MemoActionSheet: View {
                     let hasCategory = CategoryStore.shared.isFeatureEnabled && categories.contains(memo.category)
                     Divider().padding(.leading, 56)
                     Menu {
-                        // 즐겨찾기 - '전체' 탭은 지정 대상이 아니지만 즐겨찾기는 카테고리처럼 지정 가능.
-                        Button {
-                            onToggleFavorite()
-                            close()
-                        } label: {
-                            Label(NSLocalizedString("즐겨찾기", comment: "Favorites"),
-                                  systemImage: memo.isFavorite ? "checkmark" : "heart")
-                        }
-                        Divider()
+                        // 즐겨찾기는 바로 위 줄(즐겨찾기 추가 · 해제)이 한다. 여기 다시 두지 않는다.
                         ForEach(categories, id: \.self) { cat in
                             Button {
                                 onMoveToCategory(cat)

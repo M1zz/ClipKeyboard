@@ -23,24 +23,6 @@ struct MemoAddView: View {
         VStack(spacing: 0) {
             // 헤더
             VStack(spacing: MacSpacing.md) {
-                HStack {
-                    Text(NSLocalizedString("새 단축어", comment: "Add memo title"))
-                        .font(MacFont.screenTitle)
-                        .accessibilityAddTraits(.isHeader)
-
-                    Spacer()
-
-                    Button {
-                        closeWindow()
-                    } label: {
-                        Image(systemName: AppSymbol.xmarkCircleFill)
-                            .font(.title3)
-                            .foregroundStyle(.secondary)
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel(NSLocalizedString("닫기", comment: "Close button"))
-                }
-
                 // 제목 입력
                 TextField(NSLocalizedString("제목", comment: "Title placeholder"), text: $title)
                     .textFieldStyle(.roundedBorder)

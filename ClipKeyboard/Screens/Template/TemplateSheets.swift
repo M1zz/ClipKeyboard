@@ -595,11 +595,22 @@ struct TemplateFillSheet: View {
                                 placeholder: ph,
                                 templateId: memo.id,
                                 templateTitle: memo.title,
+                                // 빈칸이 하나면 화면 제목이 그 이름이다("금액 입력"). 칸 머리에 또 적지 않는다.
+                                showsName: placeholders.count > 1,
                                 value: Binding(
                                     get: { inputs[ph] ?? "" },
                                     set: { inputs[ph] = $0 }
                                 )
                             )
+                        }
+                        // 별이 무슨 일을 하는지는 화면에 한 번만 말한다. 글자 칸마다 달면 칸 수만큼 되풀이된다.
+                        if placeholders.contains(where: { !TemplateVariableProcessor.isNumericToken($0) }) {
+                            Text(NSLocalizedString("적은 값은 이번에만 써요. 별을 누르면 다음에도 쓰게 저장돼요",
+                                                   comment: "Fill sheet: one-off value hint"))
+                                .font(.caption)
+                                .foregroundColor(theme.textFaint)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .frame(maxWidth: .infinity, alignment: .leading)
                         }
                         feedbackLink
                     }
@@ -671,6 +682,8 @@ private struct TemplateFillRow: View {
     let placeholder: String
     let templateId: UUID
     let templateTitle: String
+    /// 칸 머리에 빈칸 이름을 적는가. 빈칸이 하나뿐이면 화면 제목이 이미 말한다.
+    let showsName: Bool
     @Binding var value: String
 
     @Environment(\.appTheme) private var theme
@@ -681,9 +694,11 @@ private struct TemplateFillRow: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             // 토큰 이름 헤더 - 여러 변수일 때 어느 칸인지 구분.
-            Text(placeholder.strippingTemplateBraces)
-                .font(.body.weight(.semibold))
-                .foregroundColor(theme.textMuted)
+            if showsName {
+                Text(placeholder.strippingTemplateBraces)
+                    .font(.body.weight(.semibold))
+                    .foregroundColor(theme.textMuted)
+            }
 
             if isNumeric {
                 numericSection
@@ -799,11 +814,6 @@ private struct TemplateFillRow: View {
                 .textFieldStyle(.roundedBorder)
             keepButton
         }
-        Text(NSLocalizedString("적은 값은 이번에만 써요. 별을 누르면 다음에도 쓰게 저장돼요",
-                               comment: "Fill sheet: one-off value hint"))
-            .font(.caption)
-            .foregroundColor(theme.textFaint)
-            .fixedSize(horizontal: false, vertical: true)
         savedChips
     }
 

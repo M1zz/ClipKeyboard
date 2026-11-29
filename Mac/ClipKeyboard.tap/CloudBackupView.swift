@@ -37,20 +37,6 @@ struct CloudBackupView: View {
     private var backupContentView: some View {
         ScrollView(.vertical, showsIndicators: false) {
             VStack(spacing: MacSpacing.xl) {
-            // 헤더
-            VStack(spacing: MacSpacing.sm) {
-                Text(NSLocalizedString("iCloud 백업 및 복구", comment: "iCloud backup and restore title"))
-                    .font(MacFont.screenTitle)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
-
-                Text(NSLocalizedString("데이터를 iCloud에 안전하게 백업하세요", comment: "Backup description"))
-                    .font(MacFont.secondary)
-                    .foregroundStyle(.secondary)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-
             // iCloud 상태 · 마지막 백업: 한 장의 카드로 묶는다.
             VStack(spacing: MacSpacing.md) {
                 HStack(spacing: MacSpacing.sm) {

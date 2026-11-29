@@ -25,8 +25,6 @@ struct FeatureSettingsSection: View {
             ForEach(FeaturePreset.allCases) { preset in presetRow(preset) }
             if on.contains(.template) && (!starterAdded || starterJustAdded) { replyStarterRow }
             ForEach(AppFeature.allCases) { feature in featureRow(feature) }
-        } header: {
-            Text(NSLocalizedString("기능 더하기", comment: "Settings: add features section header"))
         } footer: {
             Text(NSLocalizedString("필요한 것만 켜세요. 켜면 그 자리에 바로 생겨요.", comment: "Settings: add features section footer"))
                 .font(.body)

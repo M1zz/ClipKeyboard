@@ -250,7 +250,7 @@ struct KeyboardSetupOnboardingView: View {
 struct SetupStep {
     let title: String
     let description: String
-    let path: [String]       // 경로 표시용 (예: ["설정", "일반", "키보드"])
+    let path: [String]       // 경로 표시용 (예: ["설정", "일반", "키보드"]). 펼친 듀오의 옆 판이 한 줄로 보인다.
     let kind: Kind
 
     enum Kind {
@@ -331,10 +331,6 @@ private struct StepPageView: View {
                         .lineSpacing(4)
                         .fixedSize(horizontal: false, vertical: true)
 
-                    if !step.path.isEmpty && step.kind != .done {
-                        pathCard
-                    }
-
                     if step.kind == .fullAccess {
                         setupStatusBadge
                     }
@@ -361,15 +357,7 @@ private struct StepPageView: View {
         case .addKeyboard:
             if step.path.count > 1 {
                 // Step 1: Settings path illustration
-                SettingsPathIllustration(
-                    path: [
-                        NSLocalizedString("설정", comment: "iOS Settings"),
-                        NSLocalizedString("일반", comment: "General"),
-                        NSLocalizedString("키보드", comment: "Keyboard"),
-                        NSLocalizedString("새로운 키보드 추가…", comment: "Add New Keyboard")
-                    ],
-                    theme: theme
-                )
+                SettingsPathIllustration(path: step.path, theme: theme)
             } else {
                 // Step 2: keyboard list with ClipKeyboard highlighted
                 KeyboardListIllustration(theme: theme)
@@ -381,49 +369,6 @@ private struct StepPageView: View {
         case .done:
             DoneIllustration(theme: theme)
         }
-    }
-
-    // MARK: Path Card
-
-    private var pathCard: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            ForEach(Array(step.path.enumerated()), id: \.offset) { i, item in
-                HStack(spacing: 10) {
-                    if step.kind == .fullAccess && i == step.path.count - 1 {
-                        // Toggle ON
-                        RoundedRectangle(cornerRadius: theme.radiusSm)
-                            .fill(theme.success)
-                            .frame(width: 40, height: 24)
-                            .overlay(
-                                Circle()
-                                    .fill(.white)
-                                    .frame(width: 20, height: 20)
-                                    .offset(x: 8)
-                            )
-                            .accessibilityHidden(true)
-                    } else {
-                        Image(systemName: i == step.path.count - 1 ? "checkmark.circle.fill" : "arrow.forward")
-                            .font(.caption.weight(.semibold))
-                            .foregroundColor(i == step.path.count - 1 ? Color.checkGreen : theme.accent)
-                            .accessibilityHidden(true)
-                    }
-
-                    Text(item)
-                        .font(i == step.path.count - 1 ? .subheadline.weight(.semibold) : .subheadline)
-                        .foregroundColor(i == step.path.count - 1 ? theme.text : theme.textMuted)
-                }
-                .padding(.vertical, 8)
-
-                if i < step.path.count - 1 {
-                    Divider()
-                        .padding(.leading, 34)
-                }
-            }
-        }
-        .padding(.horizontal, 16)
-        .padding(.vertical, 4)
-        .background(theme.surface)
-        .clipShape(RoundedRectangle(cornerRadius: theme.radiusMd))
     }
 
     // MARK: Setup Status

@@ -971,22 +971,6 @@ struct MemoAdd: View {
     private var templateSection: some View {
         if !viewModel.detectedPlaceholders.isEmpty {
             VStack(alignment: .leading, spacing: 12) {
-                VStack(alignment: .leading, spacing: 6) {
-                    HStack(spacing: 8) {
-                        Image(systemName: AppSymbol.infoCircleFill)
-                            .font(.body)
-                            .foregroundColor(theme.textMuted)
-                        Text(NSLocalizedString("{ }로 감싼 부분은 쓸 때마다 새로 채우는 칸이에요", comment: "Template token explanation title"))
-                            .font(.body)
-                            .fontWeight(.semibold)
-                            .foregroundColor(theme.textMuted)
-                    }
-                    Text(NSLocalizedString("예) “입금액 {금액}원” → 단축어를 쓸 때 금액만 새로 넣어 재사용해요. 그냥 ‘금액’이라고 쓰면 글자 그대로 고정됩니다.", comment: "Template token vs plain text example"))
-                        .font(.caption)
-                        .foregroundColor(theme.textFaint)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-
                 // 이미 쓰는 빈칸 - 다른 단축어에서 쓰던 것을 그대로 가져다 쓴다.
                 // ⚠️ 권하는 것보다 **먼저** 놓는다. 값이 따라오는 쪽이 먼저 눈에 들어와야
                 //    같은 빈칸을 이름만 다르게 새로 만드는 일이 줄어든다.
@@ -1011,26 +995,6 @@ struct MemoAdd: View {
                             quickInsertToken(NSLocalizedString("{이름}", comment: "Name token variable"), isNumeric: false)
                             quickInsertToken(NSLocalizedString("{메모}", comment: "Memo token variable"), isNumeric: false)
                             quickInsertToken(NSLocalizedString("{주소}", comment: "Address token variable"), isNumeric: false)
-                        }
-                    }
-
-                    // 타입 범례
-                    HStack(spacing: 12) {
-                        HStack(spacing: 4) {
-                            Image(systemName: AppSymbol.number)
-                                .font(.system(.caption2))
-                                .foregroundColor(.secondary)
-                            Text(NSLocalizedString("숫자 입력 (키보드에서 숫자패드 표시)", comment: "Numeric token legend"))
-                                .font(.system(.caption2))
-                                .foregroundColor(.secondary)
-                        }
-                        HStack(spacing: 4) {
-                            Image(systemName: AppSymbol.listBullet)
-                                .font(.system(.caption2))
-                                .foregroundColor(.secondary)
-                            Text(NSLocalizedString("선택지 (저장된 값 중 선택)", comment: "Selection token legend"))
-                                .font(.system(.caption2))
-                                .foregroundColor(.secondary)
                         }
                     }
                 }

@@ -391,17 +391,11 @@ struct InAppKeyboardStage: View {
                 Image(systemName: "keyboard.badge.ellipsis")
                     .font(.title3)
                     .foregroundColor(.accentColor)
-                VStack(alignment: .leading, spacing: 1) {
-                    Text(NSLocalizedString("아직 다른 앱에서는 못 써요", comment: "Keyboard not set up banner title"))
-                        .font(.subheadline.weight(.semibold))
-                        .foregroundColor(theme.text)
-                        // 무대는 키보드에 높이를 내주느라 좁다 - 줄여 자르지 말고 줄을 넘긴다(AX5 에서 "…" 로 끊겼다)
-                        .fixedSize(horizontal: false, vertical: true)
-                    Text(NSLocalizedString("키보드를 켜면 어디서든 이 화면이 올라와요", comment: "Keyboard not set up banner body"))
-                        .font(.caption)
-                        .foregroundColor(theme.textMuted)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
+                Text(NSLocalizedString("아직 다른 앱에서는 못 써요", comment: "Keyboard not set up banner title"))
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundColor(theme.text)
+                    // 무대는 키보드에 높이를 내주느라 좁다 - 줄여 자르지 말고 줄을 넘긴다(AX5 에서 "…" 로 끊겼다)
+                    .fixedSize(horizontal: false, vertical: true)
                 if !dynamicTypeSize.isAccessibilitySize { Spacer(minLength: 0) }
                 Text(NSLocalizedString("켜기", comment: "Turn on the keyboard"))
                     .font(.subheadline.weight(.semibold))

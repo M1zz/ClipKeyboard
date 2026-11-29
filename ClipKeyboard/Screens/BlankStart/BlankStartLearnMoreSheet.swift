@@ -3,7 +3,7 @@
 //  ClipKeyboard
 //
 //  "이 앱으로 할 수 있는 일 더 알아보기". 지금 다 외우지 않아도 된다고 말하고,
-//  기능마다 배웠는지(장부)를 붙여 보여 준다. 안 배운 것은 "쓸 때 알려 줘요".
+//  기능마다 배웠는지(장부)를 붙여 보여 준다. 안 배운 것은 맨 아래 한 줄이 한 번만 말한다.
 //
 
 import SwiftUI
@@ -25,7 +25,7 @@ struct BlankStartLearnMoreSheet: View {
                                 Text(lesson.subtitle).font(.body).foregroundStyle(.secondary)
                             }
                             Spacer(minLength: 8)
-                            stateTag(LessonLedger.hasLearned(lesson))
+                            if LessonLedger.hasLearned(lesson) { learnedTag }
                         }
                         .padding(.vertical, 4)
                         .accessibilityElement(children: .combine)
@@ -47,12 +47,10 @@ struct BlankStartLearnMoreSheet: View {
         }
     }
 
-    private func stateTag(_ learned: Bool) -> some View {
-        Text(learned
-             ? NSLocalizedString("배웠어요", comment: "Learn more sheet: lesson already learned")
-             : NSLocalizedString("쓸 때 알려 줘요", comment: "Learn more sheet: lesson will be taught when needed"))
+    private var learnedTag: some View {
+        Text(NSLocalizedString("배웠어요", comment: "Learn more sheet: lesson already learned"))
             .font(.body.weight(.semibold))
-            .foregroundStyle(learned ? Color.green : Color.secondary)
+            .foregroundStyle(Color.green)
     }
 }
 

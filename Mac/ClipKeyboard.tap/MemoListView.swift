@@ -172,18 +172,10 @@ struct MemoListView: View {
 
     // MARK: - Sections (타입체커 부하 분산: body를 작은 서브뷰로 분리)
 
-    /// 컴팩트 헤더 (타이틀·개수·카테고리 Picker + 검색 바)
+    /// 컴팩트 헤더 (카테고리 Picker + 검색 바)
     private var headerSection: some View {
         VStack(spacing: MacSpacing.sm) {
             HStack(spacing: MacSpacing.sm) {
-                Text(NSLocalizedString("단축어", comment: "Snippets section header"))
-                    .font(MacFont.sectionTitle)
-                    .accessibilityAddTraits(.isHeader)
-
-                Text("\(filteredMemos.count)")
-                    .font(MacFont.secondary)
-                    .foregroundStyle(.secondary)
-
                 Spacer()
 
                 duplicateCleanupButton

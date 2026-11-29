@@ -103,9 +103,6 @@ struct WelcomeTip: Tip {
     var title: Text {
         Text(NSLocalizedString("탭하면 바로 복사돼요", comment: "Welcome tip title"))
     }
-    var message: Text? {
-        Text(NSLocalizedString("단축어를 탭해보세요. 클립보드에 바로 복사돼요.", comment: "Welcome tip message"))
-    }
 }
 
 // MARK: - AddMemoTip

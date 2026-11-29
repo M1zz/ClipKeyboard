@@ -125,17 +125,16 @@ struct KeyboardLessonView: View {
     private var steps: some View {
         VStack(spacing: 10) {
             Spacer(minLength: 0)
-            step(1, NSLocalizedString("키보드", comment: "Keyboard lesson step 1 title"),
-                 NSLocalizedString("설정에서 '키보드'를 누르세요", comment: "Keyboard lesson step 1 detail"))
-            step(2, NSLocalizedString("클립키보드 켜기", comment: "Keyboard lesson step 2 title"),
-                 NSLocalizedString("스위치를 켜세요", comment: "Keyboard lesson step 2 detail"))
+            // 걸음마다 한 줄. 이유가 따로 필요한 전체 접근에만 설명이 붙는다.
+            step(1, NSLocalizedString("설정에서 '키보드'를 누르세요", comment: "Keyboard lesson step 1 detail"))
+            step(2, NSLocalizedString("클립키보드 켜기", comment: "Keyboard lesson step 2 title"))
             step(3, NSLocalizedString("전체 접근 허용 켜기", comment: "Keyboard lesson step 3 title"),
                  NSLocalizedString("담아 둔 글을 키보드가 읽으려면 필요해요", comment: "Keyboard lesson step 3 detail"))
             Spacer(minLength: 0)
         }
     }
 
-    private func step(_ n: Int, _ title: String, _ detail: String) -> some View {
+    private func step(_ n: Int, _ title: String, _ detail: String? = nil) -> some View {
         HStack(spacing: 12) {
             Text("\(n)")
                 .font(.body.weight(.heavy))
@@ -144,7 +143,9 @@ struct KeyboardLessonView: View {
                 .background(Color.primary, in: Circle())
             VStack(alignment: .leading, spacing: 2) {
                 Text(title).font(.body.weight(.semibold))
-                Text(detail).font(.body).foregroundStyle(.secondary)
+                if let detail {
+                    Text(detail).font(.body).foregroundStyle(.secondary)
+                }
             }
             Spacer(minLength: 0)
         }

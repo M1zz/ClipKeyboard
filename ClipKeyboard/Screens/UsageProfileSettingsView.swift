@@ -225,9 +225,6 @@ struct UsageProfileSettingsView: View {
             }
         } header: {
             Text(NSLocalizedString("직접 정하기", comment: "Usage profile: manual override section header"))
-        } footer: {
-            Text(NSLocalizedString("앱의 판단이 틀렸을 때만 고르세요.",
-                                   comment: "Usage profile: manual override footer"))
         }
     }
 

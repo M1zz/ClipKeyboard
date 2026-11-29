@@ -184,21 +184,12 @@ struct FreeUseProgressBar: View {
     @Environment(\.appTheme) private var theme
 
     var body: some View {
-        VStack(spacing: 6) {
-            ProgressView(value: Double(min(uses, threshold)), total: Double(max(threshold, 1)))
-                .tint(theme.accent)
-                .scaleEffect(x: 1, y: 2, anchor: .center)
-            HStack {
-                Text("\(min(uses, threshold))")
-                Spacer()
-                Text("\(threshold)")
-            }
-            .font(.body)
-            .foregroundColor(theme.textMuted)
-            .accessibilityHidden(true)
-        }
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel(String(format: NSLocalizedString("%1$d번 중 %2$d번 썼어요", comment: "Free use progress, VoiceOver"), threshold, min(uses, threshold)))
+        // 숫자는 막대 아래에 다시 적지 않는다. 카드 제목과 안내 글이 이미 말한다.
+        ProgressView(value: Double(min(uses, threshold)), total: Double(max(threshold, 1)))
+            .tint(theme.accent)
+            .scaleEffect(x: 1, y: 2, anchor: .center)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(String(format: NSLocalizedString("%1$d번 중 %2$d번 썼어요", comment: "Free use progress, VoiceOver"), threshold, min(uses, threshold)))
     }
 }
 
@@ -281,7 +272,10 @@ struct FreeUseGuideView: View {
                         .font(.title3.weight(.bold))
                         .foregroundColor(theme.text)
                     point(String(format: NSLocalizedString("단축어를 %d번 넣을 때까지는 모든 기능이 무료예요.", comment: "Free use guide: all free until threshold"), FreeUse.threshold))
-                    point(NSLocalizedString("그 뒤에도 만든 단축어는 전부 계속 쓸 수 있어요.", comment: "Free use guide: made snippets keep working"))
+                    // 기간이 끝난 사람에게는 위 카드(`FreeUseKeepsList`)가 같은 말을 이미 한다.
+                    if !showsKeeps {
+                        point(NSLocalizedString("그 뒤에도 만든 단축어는 전부 계속 쓸 수 있어요.", comment: "Free use guide: made snippets keep working"))
+                    }
                     point(String(format: NSLocalizedString("새로 만들기는 무료로 단축어 %1$d개, 템플릿 %2$d개, 스택 %3$d개, 이미지 단축어 %4$d개까지예요.", comment: "Free use guide: free creation quotas after threshold"),
                                  ProFeatureManager.freeMemoLimit, ProFeatureManager.freeTemplateLimit,
                                  ProFeatureManager.freeStackLimit, ProFeatureManager.freeImageMemoLimit))
@@ -309,6 +303,11 @@ struct FreeUseGuideView: View {
         .sheet(isPresented: $showsPlans) {
             FreeUsePaywallView()
         }
+    }
+
+    /// 위 카드가 "그대로인 것" 목록을 보이는 때: 무료 기간이 끝났고 Pro 가 아닌 사람.
+    private var showsKeeps: Bool {
+        !ProFeatureManager.hasPermanentPro && !FreeUse.isActive
     }
 
     @ViewBuilder

@@ -616,16 +616,11 @@ struct UsageGuideView: View {
 
     private var heroHeader: some View {
         VStack(alignment: .leading, spacing: 12) {
-            VStack(alignment: .leading, spacing: 6) {
-                Text(NSLocalizedString("이런 분들이 매일 아낍니다", comment: "Persona guide hero title"))
-                    .font(.system(.title2, design: .serif, weight: .semibold))
-                    .foregroundColor(theme.text)
-                Text(NSLocalizedString("당신과 닮은 누군가는, 이 순간들에서 매일 몇 분을 되찾고 있어요. 마음에 드는 예시는 탭 한 번으로 내 단축어가 됩니다.", comment: "Persona guide hero subtitle"))
-                    .font(.body)
-                    .foregroundColor(theme.textMuted)
-            }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .accessibilityElement(children: .combine)
+            // 큰 제목은 두지 않는다. 화면 제목("이렇게들 써요")과 같은 말이었다.
+            Text(NSLocalizedString("당신과 닮은 누군가는, 이 순간들에서 매일 몇 분을 되찾고 있어요. 마음에 드는 예시는 탭 한 번으로 내 단축어가 됩니다.", comment: "Persona guide hero subtitle"))
+                .font(.body)
+                .foregroundColor(theme.textMuted)
+                .frame(maxWidth: .infinity, alignment: .leading)
 
             // ⚠️ 여기 있던 묶음 추가 버튼(스타터팩)을 뺐다.
             //

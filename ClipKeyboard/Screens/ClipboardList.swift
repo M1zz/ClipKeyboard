@@ -39,8 +39,6 @@ struct ClipboardList: View {
     // 3번째 실행부터 노출한다(PastePermissionGuidance - 메인 배너와 동일 게이트).
     @State private var showPasteTip: Bool = !UserDefaults.standard.bool(forKey: DefaultsKey.pasteTipDismissed)
         && PastePermissionGuidance.isReady
-    // 붙여넣기 허용 안내 알림 (첫 진입 1회)
-    @State private var showPastePermissionAlert: Bool = false
 
     // AI 번역 시트 대상 항목
     @State private var itemToTranslate: SmartClipboardHistory?
@@ -220,18 +218,6 @@ struct ClipboardList: View {
                 checkAndAddCurrentClipboard()
                 loadHistory()
                 refineLowConfidenceItemsWithAI()
-                maybeShowPastePermissionPrompt()
-            }
-            .alert(
-                NSLocalizedString("붙여넣기를 허용해 주세요", comment: "Paste permission alert title"),
-                isPresented: $showPastePermissionAlert
-            ) {
-                Button(NSLocalizedString("설정 열기", comment: "Open Settings button")) {
-                    openAppSettings()
-                }
-                Button(NSLocalizedString("나중에", comment: "Later button"), role: .cancel) {}
-            } message: {
-                Text(NSLocalizedString("설정 → ClipKeyboard → '다른 앱에서 붙여넣기'를 '허용'으로 바꾸면 복사한 내용이 팝업 없이 바로 정리돼요.", comment: "Paste permission alert message"))
             }
 
             // Toast 메시지
@@ -336,20 +322,6 @@ struct ClipboardList: View {
     }
 
     // MARK: - Paste Permission
-
-    /// 클립보드 화면 진입 시 1회만 붙여넣기 허용을 안내한다.
-    /// iOS가 붙여넣기 권한 상태를 API로 노출하지 않아 상태 감지 대신 최초 1회 안내한다.
-    /// 설치 직후엔 iOS 설정에 토글이 아직 없으므로 3번째 실행부터 안내한다
-    /// (게이트를 통과하기 전엔 shown 플래그를 남기지 않아, 시점이 되면 정상 노출).
-    private func maybeShowPastePermissionPrompt() {
-        guard PastePermissionGuidance.isReady else { return }
-        guard !UserDefaults.standard.bool(forKey: DefaultsKey.pastePermissionPromptShownV1) else { return }
-        UserDefaults.standard.set(true, forKey: DefaultsKey.pastePermissionPromptShownV1)
-        // 화면 진입 애니메이션과 겹치지 않도록 한 박자 뒤에 표시.
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
-            showPastePermissionAlert = true
-        }
-    }
 
     /// iOS 설정의 이 앱 페이지(‘다른 앱에서 붙여넣기’ 토글 포함)를 연다.
     private func openAppSettings() {
@@ -847,7 +819,7 @@ struct SaveToMemoSheet: View {
                 Section(NSLocalizedString("단축어 정보", comment: "Memo info section header")) {
                     TextField(NSLocalizedString("제목", comment: "Title field placeholder"), text: $title)
 
-                    // 카테고리는 아래 "자동 분류 정보"의 감지 타입으로 자동 결정됨 (수동 선택 제거).
+                    // 카테고리는 감지한 타입으로 자동 결정됨 (수동 선택 제거).
 
                     Toggle(NSLocalizedString("보안 단축어", comment: "Secure memo toggle"), isOn: $isSecure)
                 }
@@ -856,19 +828,6 @@ struct SaveToMemoSheet: View {
                     Text(item.content.templateAwareAttributed(theme: theme, font: .body))
                         .font(.body)
                         .foregroundColor(theme.textMuted)
-                }
-
-                Section(NSLocalizedString("자동 분류 정보", comment: "Auto classification info section header")) {
-                    HStack {
-                        Image(systemName: item.detectedType.icon)
-                        Text(item.detectedType.localizedName)
-                        Spacer()
-                        if item.confidence > 0.8 {
-                            Text(String(format: NSLocalizedString("%d%% 확신", comment: "Confidence percentage"), Int(item.confidence * 100)))
-                                .font(.body)
-                                .foregroundColor(.green)
-                        }
-                    }
                 }
             }
             .navigationTitle(NSLocalizedString("단축어로 저장", comment: "Save to memo sheet title"))
@@ -1014,26 +973,17 @@ private struct PasteTipBanner: View {
                 .accessibilityLabel(NSLocalizedString("닫기", comment: "Close paste tip"))
             }
 
-            HStack(spacing: 18) {
-                Button(action: onOpenSettings) {
-                    HStack(spacing: 4) {
-                        Text(NSLocalizedString("허용하러 가기", comment: "Go to Settings to allow paste"))
-                            .font(.body)
-                            .fontWeight(.semibold)
-                        Image(systemName: AppSymbol.arrowUpForwardApp)
-                            .font(.caption)
-                    }
-                    .foregroundColor(theme.accent)
-                }
-                .buttonStyle(.squish)
-
-                Button(action: onDismiss) {
-                    Text(NSLocalizedString("더 이상 보지 않기", comment: "Don't show paste tip again"))
+            Button(action: onOpenSettings) {
+                HStack(spacing: 4) {
+                    Text(NSLocalizedString("허용하러 가기", comment: "Go to Settings to allow paste"))
                         .font(.body)
-                        .foregroundColor(theme.textMuted)
+                        .fontWeight(.semibold)
+                    Image(systemName: AppSymbol.arrowUpForwardApp)
+                        .font(.caption)
                 }
-                .buttonStyle(.squish)
+                .foregroundColor(theme.accent)
             }
+            .buttonStyle(.squish)
         }
         .padding(14)
         .background(theme.accentSoft)

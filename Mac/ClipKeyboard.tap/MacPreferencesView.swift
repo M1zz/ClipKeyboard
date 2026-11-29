@@ -431,17 +431,9 @@ struct MacPreferencesView: View {
             Text("ClipKeyboard")
                 .font(MacFont.screenTitle)
 
-            let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "-"
-            Text(String(format: NSLocalizedString("Version %@", comment: "Version label format"), version))
-                .font(MacFont.secondary)
-                .foregroundStyle(.secondary)
-
             VStack(spacing: MacSpacing.sm) {
                 Link(NSLocalizedString("View User Guide", comment: "About: user guide"),
                      destination: URL(string: "https://m1zz.github.io/ClipKeyboard/tutorial.html")!)
-
-                Link(NSLocalizedString("Send Feedback", comment: "About: feedback"),
-                     destination: URL(string: "mailto:leeo@kakao.com")!)
 
                 Link(NSLocalizedString("Instagram DM (@lee25_ios)", comment: "About: instagram DM"),
                      destination: URL(string: "https://instagram.com/lee25_ios")!)

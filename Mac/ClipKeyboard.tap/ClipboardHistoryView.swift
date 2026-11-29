@@ -27,15 +27,9 @@ struct ClipboardHistoryView: View {
                 // 헤더
                 VStack(spacing: MacSpacing.md) {
                     HStack(spacing: MacSpacing.md) {
-                        VStack(alignment: .leading, spacing: MacSpacing.xs) {
-                            Text(NSLocalizedString("클립보드 히스토리", comment: "Clipboard history title"))
-                                .font(MacFont.screenTitle)
-                                .accessibilityAddTraits(.isHeader)
-
-                            Text(String(format: NSLocalizedString("%d개의 항목", comment: "Item count"), clipboardHistory.count))
-                                .font(MacFont.secondary)
-                                .foregroundStyle(.secondary)
-                        }
+                        Text(String(format: NSLocalizedString("%d개의 항목", comment: "Item count"), clipboardHistory.count))
+                            .font(MacFont.secondary)
+                            .foregroundStyle(.secondary)
 
                         Spacer()
 

@@ -432,6 +432,10 @@ struct KeyboardView: View {
     /// 지금 '최근' 탭을 보고 있는가. 탭을 껐으면 마지막에 보던 자리가 '최근' 이어도 아니다.
     /// ⚠️ 화면을 가르는 곳은 전부 이 값을 본다. `showsRecentClips` 는 기억해 둔 자리일 뿐이다.
     private var isOnRecentClips: Bool { showsRecentClipsTab && showsRecentClips }
+    /// 최근 목록이 지금 화면에 서 있는가: '최근' 탭이거나, 가로로 편 듀오의 왼쪽 판(`foldAwareContent`).
+    private var isRecentsListOnScreen: Bool {
+        isOnRecentClips || (foldState.split != nil && !hostKind.runsInsideApp)
+    }
 
     /// '임시 저장'(만들다 만 단축어) 탭을 보고 있었는가. '최근' 과 같은 이유로 갈래 번호와 따로 둔다.
     @AppStorage(DefaultsKey.keyboardShowsDrafts, store: AppGroup.defaults)
@@ -1281,7 +1285,8 @@ struct KeyboardView: View {
             }
 
             // 방금 복사한 글 붙여넣기 칩. 빠른 줄보다 위다 - 지금 막 가져온 것이라 가장 쓸 법하다.
-            if let offer = copiedOffer, !isReorderMode, !isSearching {
+            // 최근 목록이 서 있으면 세우지 않는다. 같은 글이 그 목록 첫 줄에 이미 있다.
+            if let offer = copiedOffer, !isReorderMode, !isSearching, !isRecentsListOnScreen {
                 copiedOfferRow(offer)
             }
 

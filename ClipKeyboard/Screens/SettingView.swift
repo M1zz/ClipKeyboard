@@ -77,14 +77,10 @@ struct SettingView: View {
                         ProgressView(value: Double(min(FreeUse.uses, FreeUse.threshold)), total: Double(FreeUse.threshold))
                             .tint(theme.accent)
                             .accessibilityHidden(true)
-                        HStack {
-                            Text(NSLocalizedString("무료", comment: "Settings: free plan label at the start of the progress bar"))
-                            Spacer()
-                            Text(NSLocalizedString("다음은 Plus", comment: "Settings: next plan label at the end of the free use progress bar"))
-                                .foregroundColor(theme.accent)
-                        }
-                        .font(.body.weight(.semibold))
-                        .foregroundColor(theme.textMuted)
+                        Text(NSLocalizedString("다음은 Plus", comment: "Settings: next plan label at the end of the free use progress bar"))
+                            .font(.body.weight(.semibold))
+                            .foregroundColor(theme.accent)
+                            .frame(maxWidth: .infinity, alignment: .trailing)
                     }
                     Spacer()
                 }
@@ -597,8 +593,6 @@ struct DisplaySettingsView: View {
                         Text(NSLocalizedString("크게", comment: "Large")).font(.caption).foregroundColor(.secondary)
                     }
                 }
-            } header: {
-                Text(NSLocalizedString("단축어 높이", comment: "Memo cell height"))
             } footer: {
                 Text(NSLocalizedString("리스트에서 단축어 카드의 높이를 정해요. 한 화면에 더 많이 보려면 작게, 제목을 크게 보려면 크게로.", comment: "Memo height explanation"))
                     .font(.body)
@@ -609,8 +603,6 @@ struct DisplaySettingsView: View {
                 Toggle(isOn: $visible) {
                     Label(NSLocalizedString("단축어 구분 표시", comment: "Show visual cues toggle"), systemImage: AppSymbol.squareGrid2x2)
                 }
-            } header: {
-                Text(NSLocalizedString("단축어 구분 표시", comment: "Visual cues section"))
             } footer: {
                 VStack(alignment: .leading, spacing: 8) {
                     Text(NSLocalizedString("기본은 심볼·테두리 없이 제목만 깔끔하게 보여요. 이 설정을 켜면 단축어 타입(템플릿·스택·보안) 아이콘과 심볼, 카드·키보드 칸의 구분 테두리까지 함께 표시돼요.", comment: "Visual cues explanation v3"))
@@ -632,8 +624,6 @@ struct DisplaySettingsView: View {
                 } label: {
                     Label(NSLocalizedString("칸 안에 내용 보이기", comment: "Setting: how the snippet's content is previewed inside its card or key"), systemImage: AppSymbol.sparkles)
                 }
-            } header: {
-                Text(NSLocalizedString("칸 안에 내용 보이기", comment: "Setting: how the snippet's content is previewed inside its card or key"))
             } footer: {
                 Text(NSLocalizedString("목록 카드와 키보드 칸에 함께 적용돼요. '항상 보이기'는 제목 아래에 내용 한 줄을 늘 보여 주고, '보였다 사라지기'는 잠깐 나타났다 사라져요. 보안 단축어의 내용은 표시되지 않아요.", comment: "Content preview setting explanation. Keep the two option names consistent with the picker options"))
                     .font(.body)

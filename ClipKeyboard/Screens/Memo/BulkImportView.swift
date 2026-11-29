@@ -305,8 +305,6 @@ struct BulkImportView: View {
                     }
                 }
             }
-        } header: {
-            Text(NSLocalizedString("사진에서 가져오기", comment: "Bulk import: OCR section header"))
         } footer: {
             Text(NSLocalizedString("메모 스크린샷이나 카드 사진의 텍스트를 인식해 위 입력창에 추가합니다. 카드 사진은 카드번호와 유효기간을 자동으로 찾아냅니다.",
                                    comment: "Bulk import: OCR section footer"))
