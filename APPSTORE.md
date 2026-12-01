@@ -58,7 +58,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-복붙키보드,복붙,클립보드,매크로,텍스트대치,단축어,키보드앱,키보드어플,클립,텍스트추출,글자인식,문구저장,반복문구,매크로키보드,반복입력,복사기록,빠른답장,고객응대,스니펫
+복붙키보드,복붙,클립보드,매크로,텍스트대치,단축어,키보드앱,키보드어플,텍스트추출,글자인식,문구저장,반복문구,매크로키보드,반복입력,복사기록,고객응대,스니펫,계좌번호,템플릿,서명
 ```
 
 ### 프로모션 텍스트
@@ -133,7 +133,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-replies,canned,boilerplate,customer service,pasteboard,copy,copy paste,typing,replacement,autofill
+replies,canned,boilerplate,customer service,pasteboard,copy,typing,replacement,autofill,template
 ```
 
 ### 프로모션 텍스트
@@ -427,7 +427,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-片語,短語,常用句,快捷短語,剪貼簿紀錄,文字捷徑,自訂,簽名檔,效率,自動填入,帳號,地址,信箱,巨集,複製紀錄,備忘,輸入法,快捷鍵,文字擴展,範本,客服,快捷輸入,常用短語
+片語,短語,常用句,快捷短語,剪貼簿紀錄,文字捷徑,自訂,簽名檔,效率,自動填入,帳號,地址,信箱,巨集,複製紀錄,備忘,輸入法,快捷鍵,文字擴展,範本,客服,快捷輸入,常用短語,模板,郵件,文字
 ```
 
 ### 프로모션 텍스트
@@ -655,7 +655,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-vorlage,autofill,kurzbefehl,schnellantwort,signatur,adresse,IBAN,makro,kopieren,einfügen,text
+vorlage,autofill,kurzbefehl,schnellantwort,signatur,adresse,IBAN,makro,kopieren,einfügen,text,email
 ```
 
 ### 프로모션 텍스트
@@ -882,7 +882,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-réponse,modèle,raccourci,signature,adresse,IBAN,macro,texte,remplir,phrases,historique,message
+réponse,modèle,raccourci,signature,adresse,IBAN,macro,texte,remplir,phrases,historique,message,email
 ```
 
 ### 프로모션 텍스트
@@ -957,7 +957,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-risposte,rapide,frasi,modello,scorciatoia,firma,indirizzo,IBAN,note,macro,compilare,cronologia
+risposte,rapide,frasi,modello,scorciatoia,firma,indirizzo,IBAN,note,macro,compilare,cronologia,email
 ```
 
 ### 프로모션 텍스트
@@ -1107,7 +1107,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-kopírovat,vložit,šablona,fráze,podpis,adresa,IBAN,číslo,účtu,klávesnice,historie,makro,zkratka
+kopírovat,vložit,šablona,fráze,podpis,adresa,IBAN,číslo,účtu,klávesnice,historie,makro,zkratka,email
 ```
 
 ### 프로모션 텍스트
@@ -1257,7 +1257,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-πληκτρολόγιο,πρότυπο,γρήγορες,απαντήσεις,υπογραφή,διεύθυνση,IBAN,λογαριασμός,κείμενο,ιστορικό
+πληκτρολόγιο,πρότυπο,γρήγορες,απαντήσεις,υπογραφή,διεύθυνση,IBAN,λογαριασμός,κείμενο,ιστορικό,email
 ```
 
 ### 프로모션 텍스트
@@ -1632,7 +1632,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-szablon,szybkie,odpowiedzi,podpis,adres,IBAN,numer,konta,makro,historia,klawiatura,frazy,skrót
+szablon,szybkie,odpowiedzi,podpis,adres,IBAN,numer,konta,makro,historia,klawiatura,frazy,skrót,email
 ```
 
 ### 프로모션 텍스트
