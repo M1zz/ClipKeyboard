@@ -65,7 +65,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-이메일서명,반복입력,문구저장,고객응대,자기소개,인사말,계좌번호,빠른붙여넣기,복붙,클립보드,텍스트대치,템플릿,메모,복사,텍스트확장,자동완성,클립보드기록,주소
+이메일서명,반복입력,문구저장,고객응대,자기소개,인사말,계좌번호,빠른붙여넣기,복붙,클립보드,텍스트대치,템플릿,메모,텍스트확장,자동완성,클립보드기록,주소,스니펫,단축키,메뉴막대,서명
 ```
 
 ### 프로모션 텍스트
@@ -146,7 +146,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-history,clipboard,replies,text,signature,snippet,template,boilerplate,canned,expander,phrases
+history,replies,text,signature,template,boilerplate,canned,expander,phrases,hotkey,menubar,copy
 ```
 
 ### 프로모션 텍스트
@@ -227,7 +227,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-history,clipboard,replies,text,signature,snippet,template,boilerplate,canned,expander,phrases,mac
+history,replies,text,signature,template,boilerplate,canned,expander,phrases,mac,hotkey,menubar,copy
 ```
 
 ### 프로모션 텍스트
@@ -308,7 +308,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-剪切板,粘贴板,历史记录,文字替换,短语库,签名,效率,常用句,文本扩展,自动填写,办公,输入,话术,客服,回复,邮件,备忘录,自我介绍,地址,账号,打字,热键,工具,文本,片段,收藏,同步,备份
+剪切板,粘贴板,历史记录,文字替换,短语库,签名,效率,常用句,文本扩展,自动填写,办公,客服,邮件,备忘录,自我介绍,地址,账号,打字,热键,工具,文本,片段,收藏,同步,备份,菜单栏,模板,复制
 ```
 
 ### 프로모션 텍스트
@@ -389,7 +389,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-剪貼簿,罐頭訊息,快速回覆,文字捷徑,複製貼上,短語庫,簽名檔,常用句,片語,效率,快速鍵,文字替代,自動填寫,辦公,紀錄,客服,話術,郵件,備忘錄,自我介紹,地址,帳號,打字,工具,同步,備份
+文字捷徑,短語庫,簽名檔,常用句,片語,效率,快速鍵,文字替代,自動填寫,辦公,紀錄,客服,話術,郵件,備忘錄,自我介紹,地址,帳號,打字,工具,同步,備份,選單列,範本,熱鍵,剪貼板,複製,貼上
 ```
 
 ### 프로모션 텍스트
@@ -470,7 +470,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-クリップボード,履歴,コピペ,辞書,スニペット,テンプレート,署名,メール,単語登録,効率化,テキスト,入力,ユーティリティ,常駐,メモ,コピー,ペースト,ホットキー,文章,自動入力,返信
+辞書,スニペット,テンプレート,署名,メール,単語登録,効率化,テキスト,ユーティリティ,常駐,メモ,コピー,ペースト,ホットキー,文章,自動入力,返信,メニューバー,ショートカット,画像,住所,挨拶
 ```
 
 ### 프로모션 텍스트
@@ -551,7 +551,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-zwischenablage,verlauf,snippets,vorlagen,copy,paste,kopieren,signatur,produktivität,hotkey,clipboard
+verlauf,snippets,vorlagen,copy,paste,kopieren,signatur,produktivität,hotkey,clipboard,email,adresse
 ```
 
 ### 프로모션 텍스트
@@ -632,7 +632,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-historial,fragmentos,plantillas,copiar,pegar,firma,correo,respuestas,productividad
+historial,fragmentos,plantillas,firma,correo,respuestas,productividad,atajos,clipboard,textos,menú
 ```
 
 ### 프로모션 텍스트
@@ -713,7 +713,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-presse-papiers,historique,extraits,modèles,copier,coller,signature,réponse,productivité,clipboard
+historique,extraits,modèles,signature,réponse,productivité,clipboard,raccourci,email,adresse,texte
 ```
 
 ### 프로모션 텍스트
@@ -794,7 +794,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-appunti,cronologia,frammenti,modelli,scorciatoie,firma,email,risposte,produttività,clipboard
+cronologia,frammenti,modelli,scorciatoie,firma,email,risposte,produttività,clipboard,menu,indirizzo
 ```
 
 ### 프로모션 텍스트
@@ -875,7 +875,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-área,transferência,histórico,trechos,modelos,assinatura,respostas,produtividade,clipboard
+área,transferência,histórico,trechos,modelos,assinatura,respostas,produtividade,clipboard,atalho
 ```
 
 ### 프로모션 텍스트
@@ -956,7 +956,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-шаблоны,сниппеты,копировать,вставить,история,подпись,автотекст,горячие,клавиши,макрос
+сниппеты,копировать,вставить,история,подпись,автотекст,горячие,клавиши,макрос,email,адрес,меню,текст
 ```
 
 ### 프로모션 텍스트
@@ -1037,7 +1037,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-historie,úryvky,šablony,kopírovat,vložit,podpis,zkratky,klávesové,produktivita,fráze,makro
+historie,úryvky,šablony,kopírovat,vložit,podpis,zkratky,klávesové,produktivita,fráze,makro,email
 ```
 
 ### 프로모션 텍스트
@@ -1118,7 +1118,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-kopiér,skabeloner,snippets,tekst,signatur,standardtekst,historik,genvej,produktivitet
+skabeloner,snippets,tekst,signatur,standardtekst,historik,genvej,produktivitet,email,adresse,makro
 ```
 
 ### 프로모션 텍스트
@@ -1199,7 +1199,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-ιστορικό,αποσπάσματα,πρότυπα,αντιγραφή,υπογραφή,συντομεύσεις,παραγωγικότητα,φράσεις
+ιστορικό,αποσπάσματα,πρότυπα,υπογραφή,συντομεύσεις,παραγωγικότητα,email,διεύθυνση,κείμενο,μενού
 ```
 
 ### 프로모션 텍스트
@@ -1280,7 +1280,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-kopioi,pohjat,snippets,teksti,allekirjoitus,historia,pikanäppäin,tuottavuus,vakioteksti
+pohjat,snippets,allekirjoitus,historia,pikanäppäin,tuottavuus,sähköposti,osoite,makro,valikkopalkki
 ```
 
 ### 프로모션 텍스트
@@ -1361,7 +1361,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-clipboard,papan,klip,riwayat,copy,paste,templat,snippet,tanda,tangan,email,balasan,produktif
+clipboard,riwayat,copy,paste,templat,snippet,tanda,tangan,email,balasan,produktif,pintasan,alamat
 ```
 
 ### 프로모션 텍스트
@@ -1442,7 +1442,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-kopier,maler,snippets,tekst,signatur,historikk,hurtigtast,produktivitet,standardtekst
+maler,snippets,tekst,signatur,historikk,hurtigtast,produktivitet,standardtekst,e-post,adresse,makro
 ```
 
 ### 프로모션 텍스트
@@ -1523,7 +1523,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-kopiëren,sjablonen,snippets,tekst,handtekening,standaardtekst,geschiedenis,sneltoets,macro
+sjablonen,snippets,tekst,handtekening,standaardtekst,geschiedenis,sneltoets,macro,e-mail,adres,menu
 ```
 
 ### 프로모션 텍스트
@@ -1604,7 +1604,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-historia,fragmenty,szablony,kopiuj,wklej,podpis,skróty,klawiszowe,produktywność,formułki
+historia,fragmenty,szablony,podpis,skróty,klawiszowe,produktywność,formułki,email,adres,makro,obrazy
 ```
 
 ### 프로모션 텍스트
@@ -1685,7 +1685,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-kopiera,klistra,mallar,snippets,text,signatur,historik,produktivitet,menyrad,snabbkommando
+mallar,snippets,text,signatur,historik,produktivitet,menyrad,snabbkommando,e-post,adress,makro,mail
 ```
 
 ### 프로모션 텍스트
@@ -1766,7 +1766,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-คลิปบอร์ด,คัดลอก,ก๊อปวาง,ประวัติ,เทมเพลต,สำเร็จรูป,ลายเซ็น,อีเมล,ตอบกลับ,เลขบัญชี,ที่อยู่,snippet
+ก๊อปวาง,ประวัติ,เทมเพลต,สำเร็จรูป,ลายเซ็น,อีเมล,ตอบกลับ,เลขบัญชี,ที่อยู่,snippet,copy,paste,ทางลัด
 ```
 
 ### 프로모션 텍스트
@@ -1847,7 +1847,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-pano,geçmiş,kopyala,şablon,imza,kısayol,klavye,notlar,genişletme,verimlilik,makro,yanıt,iban,adres
+geçmiş,şablon,imza,kısayol,klavye,notlar,genişletme,verimlilik,makro,yanıt,iban,adres,metin,menü
 ```
 
 ### 프로모션 텍스트
@@ -1928,7 +1928,7 @@ EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ### 키워드
 
 ```
-clipboard,bộ,nhớ,tạm,sao,chép,lịch,sử,mẫu,câu,trả,lời,chữ,ký,email,snippet,năng,suất,gõ,lưu,mac
+clipboard,bộ,nhớ,tạm,lịch,sử,mẫu,câu,trả,lời,chữ,ký,email,snippet,năng,suất,lưu,mac,văn,bản,địa,chỉ
 ```
 
 ### 프로모션 텍스트
