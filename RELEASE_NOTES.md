@@ -14,6 +14,183 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+겹치던 정보를 걷어내 화면이 더 깔끔해졌어요
+검색 결과에 보안 단축어 내용이 보이지 않아요
+Face ID가 안 맞으면 기기 암호로 열 수 있어요
+의견을 남기는 창이 새로워졌어요
+
+### App Store (en-US)
+
+Cleaner screens with no repeated information
+Secure snippets stay hidden in search results
+Use your passcode when Face ID does not match
+A fresh new window for sharing feedback
+
+### App Store (en-GB)
+
+Cleaner screens with no repeated information
+Secure snippets stay hidden in search results
+Use your passcode when Face ID does not match
+A fresh new window for sharing feedback
+
+### App Store (zh-Hans)
+
+界面更简洁，不再重复显示信息
+搜索结果中不再显示加密短语的内容
+面容 ID 未通过时可改用设备密码
+全新的意见反馈窗口
+
+### App Store (zh-Hant)
+
+畫面更簡潔，不再重複顯示資訊
+搜尋結果中不再顯示加密短語的內容
+Face ID 未通過時可改用裝置密碼
+全新的意見回饋視窗
+
+### App Store (Russian)
+
+Экраны стали чище, без повторов
+Защищённые фрагменты скрыты в поиске
+Если Face ID не сработал, введите код-пароль
+Новое окно для ваших отзывов
+
+### App Store (Japanese)
+
+重複していた情報を整理し画面がすっきりしました
+検索結果にセキュリティ定型文の中身が出なくなりました
+Face IDが合わないときはパスコードで開けます
+ご意見を送る画面が新しくなりました
+
+### App Store (es-MX)
+
+Pantallas más limpias, sin información repetida
+Los fragmentos seguros ya no se ven al buscar
+Usa tu código si Face ID no te reconoce
+Nueva ventana para enviar tus comentarios
+
+### App Store (de-DE)
+
+Aufgeräumtere Ansichten ohne Doppeltes
+Geschützte Snippets bleiben in der Suche verborgen
+Klappt Face ID nicht, hilft der Gerätecode
+Neues Fenster für dein Feedback
+
+### App Store (Thai)
+
+หน้าจอสะอาดตาขึ้น ไม่มีข้อมูลซ้ำ
+ข้อความปลอดภัยไม่แสดงในผลการค้นหาแล้ว
+ถ้า Face ID ไม่ผ่าน ใช้รหัสเครื่องแทนได้
+หน้าต่างส่งความคิดเห็นแบบใหม่
+
+### App Store (Vietnamese)
+
+Màn hình gọn hơn, không còn thông tin lặp lại
+Đoạn văn bảo mật không còn hiện khi tìm kiếm
+Dùng mật mã máy khi Face ID không khớp
+Cửa sổ gửi góp ý hoàn toàn mới
+
+### App Store (fr-FR)
+
+Des écrans plus clairs, sans doublons
+Les snippets sécurisés restent masqués en recherche
+Utilisez votre code si Face ID échoue
+Nouvelle fenêtre pour partager votre avis
+
+### App Store (Italian)
+
+Schermate più pulite, senza informazioni ripetute
+Gli snippet protetti non compaiono nella ricerca
+Usa il codice se Face ID non ti riconosce
+Nuova finestra per inviare il tuo parere
+
+### App Store (pt-BR)
+
+Telas mais limpas, sem informações repetidas
+Trechos seguros não aparecem mais na busca
+Use o código do aparelho se o Face ID falhar
+Nova janela para enviar sua opinião
+
+### App Store (Czech)
+
+Přehlednější obrazovky bez opakování
+Zabezpečené úryvky se ve hledání nezobrazují
+Když Face ID selže, použijte kód
+Nové okno pro zpětnou vazbu
+
+### App Store (Danish)
+
+Mere overskuelige skærme uden gentagelser
+Sikre tekststykker vises ikke i søgning
+Brug din kode, hvis Face ID ikke virker
+Nyt vindue til din feedback
+
+### App Store (Greek)
+
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+Τα ασφαλή αποσπάσματα δεν φαίνονται στην αναζήτηση
+Αν αποτύχει το Face ID, βάλτε τον κωδικό
+Νέο παράθυρο για τα σχόλιά σας
+
+### App Store (Finnish)
+
+Selkeämmät näkymät ilman toistoa
+Suojatut tekstit eivät näy haussa
+Jos Face ID ei toimi, käytä pääsykoodia
+Uusi ikkuna palautteen antamiseen
+
+### App Store (Indonesian)
+
+Layar lebih rapi tanpa info berulang
+Cuplikan aman tak lagi tampil di pencarian
+Pakai kode sandi jika Face ID gagal
+Jendela baru untuk mengirim masukan
+
+### App Store (Norwegian)
+
+Ryddigere skjermer uten gjentakelser
+Sikre tekstbiter vises ikke i søk
+Bruk koden hvis Face ID ikke virker
+Nytt vindu for tilbakemeldinger
+
+### App Store (Dutch)
+
+Overzichtelijkere schermen zonder herhaling
+Beveiligde snippets blijven verborgen bij zoeken
+Gebruik je toegangscode als Face ID faalt
+Nieuw venster om je feedback te delen
+
+### App Store (Polish)
+
+Czytelniejsze ekrany bez powtórzeń
+Bezpieczne wstawki nie pojawiają się w wynikach
+Gdy Face ID zawiedzie, użyj kodu
+Nowe okno do przesyłania opinii
+
+### App Store (Swedish)
+
+Renare skärmar utan upprepningar
+Säkra textbitar syns inte i sökningen
+Använd lösenkoden om Face ID inte fungerar
+Nytt fönster för din feedback
+
+### App Store (Turkish)
+
+Tekrar eden bilgiler olmadan daha sade ekranlar
+Güvenli metinler artık aramada görünmüyor
+Face ID olmazsa cihaz parolasıyla açın
+Görüş bildirmek için yeni pencere
+
+### App Store (Arabic)
+
+شاشات أوضح بلا معلومات مكررة
+لم تعد المقتطفات الآمنة تظهر في البحث
+استخدم رمز الجهاز إذا لم يتعرف Face ID عليك
+نافذة جديدة لمشاركة رأيك
+
 ## 5.1.29
 
 ### 앱스토어 (한국어)
