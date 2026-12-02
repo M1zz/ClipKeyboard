@@ -57,7 +57,7 @@ iPhone과 iPad에서 쓸 수 있습니다. 한국어, 영어, 일본어, 중국�
 ## English
 
 <details>
-<summary><b>Clip Keyboard: Paste Snippets</b> — Clipboard Manager, Quick Reply</summary>
+<summary><b>Clip Keyboard: Paste Snippets</b> · Clipboard Manager, Quick Reply</summary>
 
 Stop typing the same thing over and over. Save it once, then it is one tap.
 
