@@ -1828,6 +1828,7 @@ struct MainTabView: View {
     private var showsCandidatesTab: Bool {
         !blank && ShortcutCandidates.showsTab(drafts: draftStore.drafts, quickNotes: quickNoteStore.quickNotes,
                                               clips: candidates.clips,
+                                              typed: candidates.typed(saved: ShortcutCandidates.savedValues(memoStore.memos)).count,
                                               saved: ShortcutCandidates.savedValues(memoStore.memos))
     }
 
@@ -1835,7 +1836,8 @@ struct MainTabView: View {
     private var candidatesBadge: Int {
         ShortcutCandidates.badge(drafts: draftStore.drafts.count,
                                  quickNotes: quickNoteStore.quickNotes.count,
-                                 frequent: candidates.frequent(saved: ShortcutCandidates.savedValues(memoStore.memos)).count)
+                                 frequent: candidates.frequent(saved: ShortcutCandidates.savedValues(memoStore.memos)).count,
+                                 typed: candidates.typed(saved: ShortcutCandidates.savedValues(memoStore.memos)).count)
     }
 
     private var snippetsStyle: SnippetsTabStyle {

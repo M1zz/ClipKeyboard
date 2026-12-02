@@ -807,6 +807,10 @@
     "v": "30 pohjaa, jotka sopivat myös englantia vieraana kielenä puhuville.",
     "src": "5fa8b9ad17"
   },
+  "3분까지 담아요. 누르면 동영상이 복사돼요": {
+    "v": "Enintään 3 minuuttia. Napautus kopioi videon",
+    "src": "f88bc9a6e5"
+  },
   "3초": {
     "v": "3 sekuntia",
     "src": "56da54ebe9"
@@ -2730,6 +2734,10 @@
     "v": "Jos kopioit saman tekstin kahdesti viikon aikana, muistutamme vielä kerran tallentamaan sen fraasiksi",
     "src": "2286f21bf6"
   },
+  "같은 말을 자판으로 세 번 넘게 치면 임시함에 올려 단축어로 만들자고 권해요. 이 아이폰 안에서만 세고, 클립키보드는 따로 쓰는 서버가 없어 어디로도 보내지 않아요. 한 번만 친 말은 글로 남기지 않고, 숫자·이메일·링크가 든 말과 비밀번호·번호 칸은 세지 않아요. 끄면 센 것도 지워요.": {
+    "v": "Kun kirjoitat saman lauseen yli kolme kertaa, se ilmestyy Lajiteltavat-välilehdelle, ja voit tallentaa sen fraasiksi. Laskenta tapahtuu vain tällä iPhonella. ClipKeyboardilla ei ole omaa palvelinta, eikä se lähetä kirjoittamaasi minnekään. Kerran kirjoitettua lausetta ei tallenneta tekstinä. Lauseita, joissa on numeroita, sähköposteja tai linkkejä, sekä salasana- ja numerokenttiä ei lasketa koskaan. Kun sammutat toiminnon, lasketut tiedot poistetaan.",
+    "src": "8a2f3cdadc"
+  },
   "같은 문구를 잇달아 쓰면 찾아오는 시간을 한 번만 세요. 한 번 꺼내 온 값은 이미 손에 있으니까요": {
     "v": "Jos käytät samaa fraasia peräkkäin, haku lasketaan vain kerran. Kerran haettu arvo on jo valmiina.",
     "src": "96d5fe7657"
@@ -3870,6 +3878,10 @@
     "v": "Muilla laitteillasi %1$d fraasia korvataan tämän laitteen versiolla ja %2$d poistetaan. Fraasit, joita ei ole tällä laitteella, poistetaan kaikilta laitteilta. Tätä ei voi perua.",
     "src": "996b80e45b"
   },
+  "다른 기기에서도 동영상 단축어": {
+    "v": "Videofraasit muillakin laitteillasi",
+    "src": "e777c1f942"
+  },
   "다른 기기와 이 기기의 단축어가 이미 같아요.": {
     "v": "Muilla laitteillasi on jo samat fraasit kuin tällä.",
     "src": "5be291f82a"
@@ -4702,6 +4714,46 @@
   "동물": {
     "v": "Eläimet",
     "src": "ebda61cca4"
+  },
+  "동영상": {
+    "v": "Video",
+    "src": "d9933f809a"
+  },
+  "동영상 단축어": {
+    "v": "Video-fraasi",
+    "src": "65a45ba898"
+  },
+  "동영상 복사됨 · 붙여넣기 하세요": {
+    "v": "Video kopioitu · Liitä se",
+    "src": "b5e770d286"
+  },
+  "동영상 붙이기": {
+    "v": "Liitä video",
+    "src": "c625a376c0"
+  },
+  "동영상은 3분까지 붙일 수 있어요": {
+    "v": "Videon enimmäispituus on 3 minuuttia",
+    "src": "46d478182f"
+  },
+  "동영상을 복사하지 못했어요": {
+    "v": "Videon kopiointi epäonnistui",
+    "src": "d962e68af4"
+  },
+  "동영상을 저장하지 못했어요. 다시 시도해 주세요": {
+    "v": "Videon tallennus epäonnistui. Yritä uudelleen",
+    "src": "dd72445b76"
+  },
+  "동영상을 준비하는 중…": {
+    "v": "Valmistellaan videota…",
+    "src": "b159a7f8d0"
+  },
+  "동영상이 너무 커요. 더 짧은 동영상을 골라 주세요": {
+    "v": "Video on liian suuri. Valitse lyhyempi video",
+    "src": "a991700699"
+  },
+  "동영상이 커서 키보드에서는 복사할 수 없어요. 앱에서 눌러 복사해 주세요": {
+    "v": "Video on liian suuri kopioitavaksi näppäimistöltä. Kopioi se napauttamalla sovelluksessa",
+    "src": "9504625a98"
   },
   "동일한 PIN을 한 번 더 입력하세요.": {
     "v": "Syötä sama PIN-koodi vielä kerran.",
@@ -6338,6 +6390,14 @@
   "붙여넣지 않아도 버튼이 바로 넣어요": {
     "v": "Painike kirjoittaa sen, ei liittämistä",
     "src": "711467619d"
+  },
+  "붙인 동영상": {
+    "v": "Liitetty video",
+    "src": "36e6aefb8a"
+  },
+  "붙인 동영상 · %@": {
+    "v": "Liitetty video · %@",
+    "src": "9a40d2099b"
   },
   "브라우저에서 열기": {
     "v": "Avaa selaimessa",
@@ -8676,6 +8736,10 @@
     "v": "Tämä laite ei tue Apple Intelligencea",
     "src": "2b7a68d640"
   },
+  "이 기기에 동영상 파일이 없어요. 동영상은 iCloud로 옮겨지지 않아요": {
+    "v": "Videota ei ole tällä laitteella. Videot eivät synkronoidu iCloudin kautta",
+    "src": "746b690d7e"
+  },
   "이 기기의 단축어를 읽지 못했어요. 잠시 뒤 다시 해 주세요.": {
     "v": "Tämän laitteen fraaseja ei voitu lukea. Yritä hetken päästä uudelleen.",
     "src": "333395cf79"
@@ -8687,6 +8751,10 @@
   "이 단축어에 템플릿이 연결돼 있어요. 빈칸을 채우면 단축어 내용과 합쳐서 복사돼요. 아래 '입력될 결과'에서 미리 볼 수 있어요.": {
     "v": "Tähän fraasiin on liitetty pohja. Täytä kentät, niin tulos kopioidaan fraasin kanssa. Näet yhdistetyn tuloksen alla kohdassa 'Esikatselu'.",
     "src": "c1011140f7"
+  },
+  "이 동영상은 읽을 수 없어요": {
+    "v": "Tätä videota ei voi lukea",
+    "src": "7739ba02ae"
   },
   "이 배경 지우기": {
     "v": "Poista tämä tausta",
@@ -9464,6 +9532,10 @@
     "v": "Usein käytetyt",
     "src": "00a684749d"
   },
+  "자주 보내는 동영상을 담아 두고 키보드에서 누르면 복사돼요. 대화창에 붙여넣어 보내요.": {
+    "v": "Tallenna usein lähettämäsi videot, kopioi ne näppäimistöltä napauttamalla ja liitä keskusteluun.",
+    "src": "f4a12f9e56"
+  },
   "자주 사용하는 텍스트를 저장하고 빠르게 붙여넣기": {
     "v": "Tallenna usein käyttämäsi teksti ja liitä se nopeasti",
     "src": "e7cd511f5b"
@@ -9516,6 +9588,14 @@
     "v": "Se muistaa näppäimet, jotka poistat ja kirjoitat usein uudelleen, joten osut oikeaan useammin.",
     "src": "7b77b79f3a"
   },
+  "자주 친 말": {
+    "v": "Usein kirjoitettu",
+    "src": "921cf4b90f"
+  },
+  "자주 친 말 단축어로 권하기": {
+    "v": "Ehdota usein kirjoitettuja fraaseja",
+    "src": "a7f664e4dd"
+  },
   "자판": {
     "v": "Näppäimet",
     "src": "7bb07c5f0b"
@@ -9527,6 +9607,13 @@
   "자판과 단축어 오가기": {
     "v": "Vaihda kirjoittamisen ja fraasien välillä",
     "src": "80cbaa2c43"
+  },
+  "자판으로 %d번 쳤어요": {
+    "v": {
+      "one": "Kirjoitettu näppäimistöllä %d kerran",
+      "other": "Kirjoitettu näppäimistöllä %d kertaa"
+    },
+    "src": "efefc3d8ff"
   },
   "자판으로 치는 중에도 카드번호 칸이면 카드 단축어를 위에 띄워요.": {
     "v": "Myös kirjoittaessa kortinnumerokenttä näyttää korttifraasisi ylhäällä.",
@@ -10204,6 +10291,10 @@
     "v": "Ei nyt",
     "src": "cfd4f1f935"
   },
+  "지금은 동영상이 만든 기기에만 있어요. iCloud로 다른 기기에도 옮겨요.": {
+    "v": "Toistaiseksi video pysyy laitteella, jolla sen lisäsit. Siirrämme sen muille laitteillesi iCloudin kautta.",
+    "src": "e3acf488b4"
+  },
   "지금은 모든 기능이 무료예요. %d번 남았어요": {
     "v": {
       "one": "Kaikki on nyt ilmaista. %d käyttökerta jäljellä",
@@ -10705,6 +10796,10 @@
   "친 글자를 이 단축어로 바꿉니다": {
     "v": "Korvaa kirjoittamasi tällä fraasilla",
     "src": "b770248eda"
+  },
+  "친 말은 이 아이폰 안에서만 세요. 클립키보드는 따로 쓰는 서버가 없고, 친 말은 어디로도 보내지 않아요.": {
+    "v": "Kirjoitetut fraasit lasketaan vain tässä iPhonessa. ClipKeyboardilla ei ole omaa palvelinta, eikä se lähetä kirjoittamaasi minnekään.",
+    "src": "0e2f2ae7bd"
   },
   "친구들에게 알리기": {
     "v": "Kerro kavereille",
@@ -12200,6 +12295,10 @@
     "v": "Opiskelija",
     "src": "cd9ef8f134"
   },
+  "학습, 추천, 임시함, 개인정보": {
+    "v": "oppiminen, ehdotus, lajiteltavat, yksityisyys",
+    "src": "236f1f03e2"
+  },
   "한": {
     "v": "Ko",
     "src": "b454aecd90"
@@ -12619,77 +12718,5 @@
   "🪪 명함": {
     "v": "🪪 Käyntikortti",
     "src": "9becff2df0"
-  },
-  "3분까지 담아요. 누르면 동영상이 복사돼요": {
-    "v": "Enintään 3 minuuttia. Napautus kopioi videon",
-    "src": "f88bc9a6e5"
-  },
-  "다른 기기에서도 동영상 단축어": {
-    "v": "Videofraasit muillakin laitteillasi",
-    "src": "e777c1f942"
-  },
-  "동영상": {
-    "v": "Video",
-    "src": "d9933f809a"
-  },
-  "동영상 단축어": {
-    "v": "Video-fraasi",
-    "src": "65a45ba898"
-  },
-  "동영상 복사됨 · 붙여넣기 하세요": {
-    "v": "Video kopioitu · Liitä se",
-    "src": "b5e770d286"
-  },
-  "동영상 붙이기": {
-    "v": "Liitä video",
-    "src": "c625a376c0"
-  },
-  "동영상은 3분까지 붙일 수 있어요": {
-    "v": "Videon enimmäispituus on 3 minuuttia",
-    "src": "46d478182f"
-  },
-  "동영상을 복사하지 못했어요": {
-    "v": "Videon kopiointi epäonnistui",
-    "src": "d962e68af4"
-  },
-  "동영상을 저장하지 못했어요. 다시 시도해 주세요": {
-    "v": "Videon tallennus epäonnistui. Yritä uudelleen",
-    "src": "dd72445b76"
-  },
-  "동영상을 준비하는 중…": {
-    "v": "Valmistellaan videota…",
-    "src": "b159a7f8d0"
-  },
-  "동영상이 너무 커요. 더 짧은 동영상을 골라 주세요": {
-    "v": "Video on liian suuri. Valitse lyhyempi video",
-    "src": "a991700699"
-  },
-  "동영상이 커서 키보드에서는 복사할 수 없어요. 앱에서 눌러 복사해 주세요": {
-    "v": "Video on liian suuri kopioitavaksi näppäimistöltä. Kopioi se napauttamalla sovelluksessa",
-    "src": "9504625a98"
-  },
-  "붙인 동영상": {
-    "v": "Liitetty video",
-    "src": "36e6aefb8a"
-  },
-  "붙인 동영상 · %@": {
-    "v": "Liitetty video · %@",
-    "src": "9a40d2099b"
-  },
-  "이 기기에 동영상 파일이 없어요. 동영상은 iCloud로 옮겨지지 않아요": {
-    "v": "Videota ei ole tällä laitteella. Videot eivät synkronoidu iCloudin kautta",
-    "src": "746b690d7e"
-  },
-  "이 동영상은 읽을 수 없어요": {
-    "v": "Tätä videota ei voi lukea",
-    "src": "7739ba02ae"
-  },
-  "자주 보내는 동영상을 담아 두고 키보드에서 누르면 복사돼요. 대화창에 붙여넣어 보내요.": {
-    "v": "Tallenna usein lähettämäsi videot, kopioi ne näppäimistöltä napauttamalla ja liitä keskusteluun.",
-    "src": "f4a12f9e56"
-  },
-  "지금은 동영상이 만든 기기에만 있어요. iCloud로 다른 기기에도 옮겨요.": {
-    "v": "Toistaiseksi video pysyy laitteella, jolla sen lisäsit. Siirrämme sen muille laitteillesi iCloudin kautta.",
-    "src": "e3acf488b4"
   }
 }

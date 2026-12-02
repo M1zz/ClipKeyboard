@@ -3869,6 +3869,12 @@
     "comment": "Changelog 5.1.4 repeat copy",
     "h": "2286f21bf6"
   },
+  "같은 말을 자판으로 세 번 넘게 치면 임시함에 올려 단축어로 만들자고 권해요. 이 아이폰 안에서만 세고, 클립키보드는 따로 쓰는 서버가 없어 어디로도 보내지 않아요. 한 번만 친 말은 글로 남기지 않고, 숫자·이메일·링크가 든 말과 비밀번호·번호 칸은 세지 않아요. 끄면 센 것도 지워요.": {
+    "ko": "같은 말을 자판으로 세 번 넘게 치면 임시함에 올려 단축어로 만들자고 권해요. 이 아이폰 안에서만 세고, 클립키보드는 따로 쓰는 서버가 없어 어디로도 보내지 않아요. 한 번만 친 말은 글로 남기지 않고, 숫자·이메일·링크가 든 말과 비밀번호·번호 칸은 세지 않아요. 끄면 센 것도 지워요.",
+    "en": "When you type the same phrase more than three times, it shows up in To Sort so you can save it as a snippet. Counting happens only on this iPhone. ClipKeyboard has no server of its own and never sends what you type anywhere. A phrase typed once is not kept as text, and phrases with numbers, emails or links, as well as password and number fields, are never counted. Turning this off erases what was counted.",
+    "comment": "Footer for the typed phrase suggestions toggle: on-device only, no server, what is never counted",
+    "h": "8a2f3cdadc"
+  },
   "같은 문구를 잇달아 쓰면 찾아오는 시간을 한 번만 세요. 한 번 꺼내 온 값은 이미 손에 있으니까요": {
     "ko": "같은 문구를 잇달아 쓰면 찾아오는 시간을 한 번만 세요. 한 번 꺼내 온 값은 이미 손에 있으니까요",
     "en": "Use the same snippet twice in a row and we count the lookup once. Once you've fetched a value, it's already in hand.",
@@ -13955,6 +13961,18 @@
     "comment": "Roadmap item detail: learns from keys the user often deletes and retypes",
     "h": "7b77b79f3a"
   },
+  "자주 친 말": {
+    "ko": "자주 친 말",
+    "en": "Typed Often",
+    "comment": "Candidates tab: section of phrases the user typed several times on the keyboard",
+    "h": "921cf4b90f"
+  },
+  "자주 친 말 단축어로 권하기": {
+    "ko": "자주 친 말 단축어로 권하기",
+    "en": "Suggest phrases you type often",
+    "comment": "Toggle: count phrases typed on the keyboard and suggest saving frequent ones as snippets",
+    "h": "a7f664e4dd"
+  },
   "자판": {
     "ko": "자판",
     "en": "Keyboard",
@@ -13972,6 +13990,12 @@
     "en": "Switch between typing and snippets",
     "comment": "Only-this-keyboard guide: switching between typing and snippets",
     "h": "80cbaa2c43"
+  },
+  "자판으로 %d번 쳤어요": {
+    "ko": "자판으로 %d번 쳤어요",
+    "en": "Typed %d times on the keyboard",
+    "comment": "Candidates tab: how many times this phrase was typed on the keyboard. %d is the count",
+    "h": "efefc3d8ff"
   },
   "자판으로 치는 중에도 카드번호 칸이면 카드 단축어를 위에 띄워요.": {
     "ko": "자판으로 치는 중에도 카드번호 칸이면 카드 단축어를 위에 띄워요.",
@@ -15700,6 +15724,12 @@
     "en": "Replaces what you typed with this snippet",
     "comment": "Typing keyboard: hint of a suggested shortcut chip above the keys",
     "h": "b770248eda"
+  },
+  "친 말은 이 아이폰 안에서만 세요. 클립키보드는 따로 쓰는 서버가 없고, 친 말은 어디로도 보내지 않아요.": {
+    "ko": "친 말은 이 아이폰 안에서만 세요. 클립키보드는 따로 쓰는 서버가 없고, 친 말은 어디로도 보내지 않아요.",
+    "en": "Typed phrases are counted only on this iPhone. ClipKeyboard has no server of its own and never sends what you type anywhere.",
+    "comment": "Candidates tab footer: typed phrases are counted only on this device, there is no server, nothing is sent",
+    "h": "0e2f2ae7bd"
   },
   "친구들에게 알리기": {
     "ko": "친구들에게 알리기",
@@ -17914,6 +17944,12 @@
     "en": "Student",
     "comment": "Persona: Student title",
     "h": "cd9ef8f134"
+  },
+  "학습, 추천, 임시함, 개인정보": {
+    "ko": "학습, 추천, 임시함, 개인정보",
+    "en": "learn, suggest, to sort, privacy",
+    "comment": "Settings search keywords for the typed phrase suggestions toggle, comma separated",
+    "h": "236f1f03e2"
   },
   "한": {
     "ko": "한",

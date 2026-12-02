@@ -477932,6 +477932,1116 @@
           }
         }
       }
+    },
+    "자주 친 말 단축어로 권하기" : {
+      "comment" : "Toggle: count phrases typed on the keyboard and suggest saving frequent ones as snippets",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اقتراح العبارات المكتوبة كثيرًا"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navrhovat často psané fráze"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foreslå ofte skrevne sætninger"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oft getippte Wendungen vorschlagen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Πρόταση φράσεων που πληκτρολογείτε συχνά"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suggest phrases you type often"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sugerir frases que escribo seguido"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ehdota usein kirjoitettuja fraaseja"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proposer les phrases fréquentes"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sarankan frasa yang sering diketik"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suggerisci le frasi scritte spesso"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "よく入力する言葉を提案"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foreslå ofte skrevet tekst"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vaak getypte tekst voorstellen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proponuj często wpisywane frazy"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sugerir frases digitadas com frequência"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предлагать часто набираемое как фразы"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Föreslå fraser du ofta skriver"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แนะนำวลีที่พิมพ์บ่อย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sık yazdıklarınızı önerin"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gợi ý cụm từ hay gõ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "建议把常打的话存为短语"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "建議把常打的話存為短語"
+          }
+        }
+      }
+    },
+    "학습, 추천, 임시함, 개인정보" : {
+      "comment" : "Settings search keywords for the typed phrase suggestions toggle, comma separated",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعلّم، اقتراح، للترتيب، خصوصية"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "učení, návrhy, K roztřídění, soukromí"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lære, forslag, til sortering, privatliv"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lernen, Vorschlag, Zu sortieren, Datenschutz"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "εκμάθηση, πρόταση, προς ταξινόμηση, απόρρητο"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "learn, suggest, to sort, privacy"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "aprender, sugerir, por ordenar, privacidad, sugerencias, frases"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "oppiminen, ehdotus, lajiteltavat, yksityisyys"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "apprentissage, suggestion, à trier, confidentialité"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "belajar, saran, perlu dipilah, privasi"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "apprendimento, suggerimenti, da riordinare, privacy"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "学習, 提案, 仕分け待ち, プライバシー"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "læring, forslag, til sortering, personvern"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "leren, suggestie, te sorteren, privacy"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nauka, propozycje, do uporządkowania, prywatność"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "aprender, sugerir, para organizar, privacidade"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "обучение, подсказки, к разбору, конфиденциальность"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lära, föreslå, att sortera, integritet"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เรียนรู้, แนะนำ, รอจัดการ, ความเป็นส่วนตัว"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "öğrenme, öneri, ayıklanacaklar, gizlilik"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "học, gợi ý, cần sắp xếp, quyền riêng tư"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "学习, 建议, 待整理, 隐私"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "學習, 建議, 待整理, 隱私"
+          }
+        }
+      }
+    },
+    "같은 말을 자판으로 세 번 넘게 치면 임시함에 올려 단축어로 만들자고 권해요. 이 아이폰 안에서만 세고, 클립키보드는 따로 쓰는 서버가 없어 어디로도 보내지 않아요. 한 번만 친 말은 글로 남기지 않고, 숫자·이메일·링크가 든 말과 비밀번호·번호 칸은 세지 않아요. 끄면 센 것도 지워요." : {
+      "comment" : "Footer for the typed phrase suggestions toggle: on-device only, no server, what is never counted",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عندما تكتب العبارة نفسها بلوحة المفاتيح أكثر من ثلاث مرات، تظهر في «للترتيب» لتحفظها كعبارة. يجري العدّ على هذا الـ iPhone فقط. لا يملك ClipKeyboard خادمًا خاصًا به، ولا يرسل ما تكتبه إلى أي مكان. العبارة التي كتبتها مرة واحدة لا تُحفظ كنص، ولا تُحتسب العبارات التي فيها أرقام أو بريد إلكتروني أو روابط، ولا حقول كلمات المرور والأرقام. عند الإيقاف يُمسح ما جرى عدّه."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když stejnou frázi napíšete na klávesnici víc než třikrát, objeví se v K roztřídění a můžete ji uložit jako frázi. Počítá se jen v tomto iPhonu. ClipKeyboard nemá vlastní server a nic, co napíšete, nikam neodesílá. Fráze napsaná jen jednou se neukládá jako text. Fráze s čísly, e-maily nebo odkazy a také pole pro hesla a čísla se nikdy nepočítají. Po vypnutí se spočítané údaje smažou."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skriver du den samme frase mere end tre gange på tastaturet, vises den i Til sortering, så du kan gemme den som en frase. Optællingen sker kun på denne iPhone. ClipKeyboard har ingen egen server og sender aldrig det, du skriver, nogen steder hen. En frase, du kun har skrevet én gang, gemmes ikke som tekst. Fraser med tal, e-mails eller links samt adgangskode- og nummerfelter tælles aldrig med. Slår du funktionen fra, slettes det, der er talt."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn du dieselbe Wendung öfter als dreimal tippst, schlägt die App vor, sie unter Zu sortieren als Textbaustein zu speichern. Gezählt wird nur auf diesem iPhone. ClipKeyboard hat keinen eigenen Server und sendet nichts von dem, was du tippst, irgendwohin. Eine nur einmal getippte Wendung wird nicht als Text gespeichert. Wendungen mit Zahlen, E-Mail-Adressen oder Links sowie Passwort- und Zahlenfelder werden nie gezählt. Wenn du das ausschaltest, wird das Gezählte gelöscht."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όταν πληκτρολογείτε την ίδια φράση περισσότερες από τρεις φορές, εμφανίζεται στο Προς ταξινόμηση για να την αποθηκεύσετε ως φράση. Η καταμέτρηση γίνεται μόνο σε αυτό το iPhone. Το ClipKeyboard δεν έχει δικό του διακομιστή και δεν στέλνει πουθενά όσα πληκτρολογείτε. Μια φράση που πληκτρολογήθηκε μία φορά δεν διατηρείται ως κείμενο, και φράσεις με αριθμούς, email ή συνδέσμους, καθώς και πεδία κωδικών και αριθμών, δεν μετριούνται ποτέ. Αν το απενεργοποιήσετε, διαγράφονται όσα έχουν μετρηθεί."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When you type the same phrase more than three times, it shows up in To Sort so you can save it as a snippet. Counting happens only on this iPhone. ClipKeyboard has no server of its own and never sends what you type anywhere. A phrase typed once is not kept as text, and phrases with numbers, emails or links, as well as password and number fields, are never counted. Turning this off erases what was counted."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuando escribes la misma frase más de tres veces con el teclado, te sugiere subirla a Por ordenar para guardarla como frase. El conteo se hace solo en este iPhone. ClipKeyboard no usa un servidor propio y no envía a ningún lado lo que escribes. Una frase escrita una sola vez no se guarda como texto, y las frases con números, correos o enlaces, así como los campos de contraseña y de números, no se cuentan. Si lo desactivas, se borra lo que se había contado."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kun kirjoitat saman lauseen yli kolme kertaa, se ilmestyy Lajiteltavat-välilehdelle, ja voit tallentaa sen fraasiksi. Laskenta tapahtuu vain tällä iPhonella. ClipKeyboardilla ei ole omaa palvelinta, eikä se lähetä kirjoittamaasi minnekään. Kerran kirjoitettua lausetta ei tallenneta tekstinä. Lauseita, joissa on numeroita, sähköposteja tai linkkejä, sekä salasana- ja numerokenttiä ei lasketa koskaan. Kun sammutat toiminnon, lasketut tiedot poistetaan."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quand vous saisissez plus de trois fois la même phrase, elle apparaît dans À trier pour que vous puissiez l'enregistrer comme Phrase. Le comptage se fait uniquement sur cet iPhone. ClipKeyboard n'a pas de serveur à lui et n'envoie jamais ce que vous saisissez. Une phrase saisie une seule fois n'est pas conservée en texte, et les phrases contenant des chiffres, des e-mails ou des liens, ainsi que les champs de mot de passe et de numéro, ne sont jamais comptés. Si vous désactivez cette option, le décompte est effacé."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bila Anda mengetik frasa yang sama lebih dari tiga kali, frasa itu muncul di Perlu Dipilah agar bisa disimpan sebagai Frasa. Penghitungan hanya berjalan di iPhone ini. ClipKeyboard tidak punya server sendiri dan tidak mengirim apa pun yang Anda ketik ke mana pun. Frasa yang diketik sekali tidak disimpan sebagai teks, dan frasa yang berisi angka, email, atau tautan, serta kolom kata sandi dan nomor, tidak pernah dihitung. Jika dimatikan, hitungan yang sudah ada akan dihapus."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando scrivi la stessa frase più di tre volte, compare in Da riordinare e puoi salvarla come Frase. Il conteggio avviene solo su questo iPhone. ClipKeyboard non ha un server proprio e non invia mai da nessuna parte ciò che scrivi. Una frase scritta una sola volta non viene conservata come testo. Le frasi con numeri, email o link, e i campi password e numerici, non vengono mai contate. Se disattivi questa opzione, il conteggio viene cancellato."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同じ言葉をキーボードで3回より多く入力すると、仕分け待ちに追加して定型文にしませんかとお知らせします。数えるのはこのiPhone内だけです。ClipKeyboardは専用のサーバを持たず、入力した内容をどこにも送信しません。1回だけ入力した言葉は文字として残さず、数字・メール・リンクを含む言葉や、パスワード・番号の欄は数えません。オフにすると、数えた内容も消去します。"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når du skriver den samme frasen mer enn tre ganger, dukker den opp i Til sortering, så du kan lagre den som en frase. Telling skjer bare på denne iPhone-en. ClipKeyboard har ingen egen server og sender aldri det du skriver noe sted. En frase som er skrevet bare én gang, lagres ikke som tekst. Fraser med tall, e-postadresser eller lenker, samt passordfelt og tallfelt, telles aldri. Hvis du slår av dette, slettes det som er talt."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typt u dezelfde tekst meer dan drie keer, dan stellen we voor om die in Te sorteren te zetten en als Fragment te bewaren. Het tellen gebeurt alleen op deze iPhone. ClipKeyboard heeft geen eigen server en stuurt niets van wat je typt ergens naartoe. Een tekst die je één keer typt, wordt niet als tekst bewaard. Teksten met cijfers, e-mailadressen of links, en wachtwoord- en cijfervelden worden nooit geteld. Zet je dit uit, dan wordt wat is geteld gewist."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy wpiszesz tę samą frazę więcej niż trzy razy, pojawi się w Do uporządkowania, żebyś mógł zapisać ją jako frazę. Zliczanie odbywa się tylko na tym iPhonie. ClipKeyboard nie ma własnego serwera i nigdzie nie wysyła tego, co piszesz. Fraza wpisana raz nie jest zapisywana jako tekst, a frazy z liczbami, adresami e-mail lub linkami oraz pola haseł i numerów nigdy nie są zliczane. Po wyłączeniu zliczone dane zostaną usunięte."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando você digita a mesma frase mais de três vezes, ela aparece em Para organizar para você salvar como Frase. A contagem acontece só neste iPhone. O ClipKeyboard não tem servidor próprio e não envia o que você digita para lugar nenhum. Uma frase digitada uma única vez não é guardada como texto, e frases com números, e-mails ou links, além de campos de senha e de número, nunca são contadas. Ao desativar, o que foi contado é apagado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Если вы набираете одну и ту же фразу больше трёх раз, она появится в К разбору, и её можно сохранить как фразу. Подсчёт идёт только на этом iPhone. У ClipKeyboard нет собственного сервера, и набранный текст никуда не отправляется. Фраза, набранная один раз, не сохраняется как текст. Фразы с цифрами, адресами почты или ссылками, а также поля паролей и номеров не учитываются. Если отключить, подсчитанное будет стёрто."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skriver du samma fras mer än tre gånger föreslår vi att du lägger den i Att sortera, så att du kan spara den som en fras. Räkningen sker bara på den här iPhone. ClipKeyboard har ingen egen server och skickar aldrig det du skriver någonstans. En fras som skrivits en gång sparas inte som text, och fraser med siffror, e-postadresser eller länkar, samt lösenordsfält och nummerfält, räknas aldrig. Om du stänger av det raderas det som räknats."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมื่อคุณพิมพ์ข้อความเดิมเกินสามครั้ง ข้อความนั้นจะไปอยู่ในรอจัดการ เพื่อให้บันทึกเป็นข้อความด่วนได้ การนับเกิดขึ้นบน iPhone เครื่องนี้เท่านั้น ClipKeyboard ไม่มีเซิร์ฟเวอร์ของตัวเองและไม่ส่งสิ่งที่คุณพิมพ์ไปที่ใดเลย ข้อความที่พิมพ์เพียงครั้งเดียวจะไม่ถูกเก็บเป็นข้อความ และข้อความที่มีตัวเลข อีเมล หรือลิงก์ รวมถึงช่องรหัสผ่านและช่องตัวเลข จะไม่ถูกนับ เมื่อปิดการตั้งค่านี้ ข้อมูลที่นับไว้จะถูกลบ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aynı ifadeyi klavyede üç kereden fazla yazarsanız, İfade olarak kaydetmeniz için Ayıklanacaklar'a eklenir. Sayım yalnızca bu iPhone'da yapılır. ClipKeyboard'un kendi sunucusu yoktur ve yazdıklarınızı hiçbir yere göndermez. Bir kez yazılan ifade metin olarak saklanmaz. Sayı, e-posta veya bağlantı içeren ifadeler ile parola ve numara alanları hiç sayılmaz. Kapatırsanız sayılanlar silinir."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khi bạn gõ cùng một cụm từ hơn ba lần, nó sẽ hiện trong Cần sắp xếp để bạn lưu thành cụm từ. Việc đếm chỉ diễn ra trên iPhone này. ClipKeyboard không có máy chủ riêng và không gửi những gì bạn gõ đi đâu cả. Cụm từ chỉ gõ một lần sẽ không được lưu thành văn bản, và cụm từ có số, email hoặc liên kết, cũng như ô mật khẩu và ô số, sẽ không bao giờ được đếm. Tắt đi thì những gì đã đếm cũng bị xóa."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同一句话用键盘打了三次以上，就会出现在待整理，方便存成短语。只在这台 iPhone 上计数。剪贴键盘没有自己的服务器，你打的字不会发送到任何地方。只打过一次的话不会以文字保存；含数字、邮箱、链接的话，以及密码和号码输入框都不计数。关闭后，已计数的内容也会删除。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同一句話用鍵盤打了三次以上，就會出現在待整理，方便存成短語。只在這台 iPhone 上計數。剪貼鍵盤沒有自己的服務器，你打的字不會發送到任何地方。只打過一次的話不會以文字儲存；含數字、信箱、連結的話，以及密碼和號碼輸入框都不計數。關閉後，已計數的內容也會刪除。"
+          }
+        }
+      }
+    },
+    "자주 친 말" : {
+      "comment" : "Candidates tab: section of phrases the user typed several times on the keyboard",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كُتب كثيرًا"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Často psané"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skrevet ofte"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oft getippt"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Συχνά πληκτρολογημένα"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typed Often"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escritas con frecuencia"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usein kirjoitettu"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisies fréquentes"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sering Diketik"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scritte spesso"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "よく入力する言葉"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ofte skrevet"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vaak getypt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Często wpisywane"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Digitadas com frequência"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Часто набираемое"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skrivet ofta"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์บ่อย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sık Yazılanlar"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hay gõ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "常打的话"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "常打的話"
+          }
+        }
+      }
+    },
+    "친 말은 이 아이폰 안에서만 세요. 클립키보드는 따로 쓰는 서버가 없고, 친 말은 어디로도 보내지 않아요." : {
+      "comment" : "Candidates tab footer: typed phrases are counted only on this device, there is no server, nothing is sent",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتم عدّ ما تكتبه داخل هذا الـ iPhone فقط. لا يملك ClipKeyboard خادمًا خاصًا به، ولا يرسل ما تكتبه إلى أي مكان."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Napsané fráze se počítají jen v tomto iPhonu. ClipKeyboard nemá vlastní server a nic z toho, co napíšete, nikam neodesílá."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skrevne sætninger tælles kun på denne iPhone. ClipKeyboard har ingen egen server og sender aldrig det, du skriver, nogen steder hen."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getippte Wendungen werden nur auf diesem iPhone gezählt. ClipKeyboard hat keinen eigenen Server und sendet nichts von dem, was du tippst, irgendwohin."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οι φράσεις που πληκτρολογείτε μετρώνται μόνο σε αυτό το iPhone. Το ClipKeyboard δεν έχει δικό του διακομιστή και δεν στέλνει πουθενά όσα πληκτρολογείτε."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typed phrases are counted only on this iPhone. ClipKeyboard has no server of its own and never sends what you type anywhere."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las frases escritas se cuentan solo en este iPhone. ClipKeyboard no tiene un servidor propio y no envía lo que escribes a ningún lado."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kirjoitetut fraasit lasketaan vain tässä iPhonessa. ClipKeyboardilla ei ole omaa palvelinta, eikä se lähetä kirjoittamaasi minnekään."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les phrases saisies sont comptées uniquement sur cet iPhone. ClipKeyboard n'a pas de serveur et n'envoie nulle part ce que vous saisissez."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frasa yang diketik hanya dihitung di iPhone ini. ClipKeyboard tidak punya server sendiri dan tidak mengirim apa pun yang Anda ketik ke mana pun."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le frasi scritte vengono contate solo su questo iPhone. ClipKeyboard non ha un server proprio e non invia da nessuna parte ciò che scrivi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力した言葉は、このiPhoneの中だけで数えます。ClipKeyboardには専用のサーバーがなく、入力した内容はどこにも送信しません。"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Det du skriver telles bare på denne iPhonen. ClipKeyboard har ingen egen server og sender aldri det du skriver noe sted."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getypte tekst wordt alleen op deze iPhone geteld. ClipKeyboard heeft geen eigen server en stuurt niets van wat je typt ergens naartoe."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wpisane frazy są liczone tylko na tym iPhonie. ClipKeyboard nie ma własnego serwera i nigdzie nie wysyła tego, co wpisujesz."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "As frases digitadas são contadas só neste iPhone. O ClipKeyboard não tem servidor próprio e não envia o que você digita para lugar nenhum."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Набранное считается только на этом iPhone. У ClipKeyboard нет своего сервера, набранное никуда не отправляется."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Det du skriver räknas bara på den här iPhone. ClipKeyboard har ingen egen server och skickar aldrig det du skriver någonstans."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วลีที่พิมพ์จะถูกนับบน iPhone เครื่องนี้เท่านั้น ClipKeyboard ไม่มีเซิร์ฟเวอร์ของตัวเองและไม่ส่งสิ่งที่คุณพิมพ์ไปที่ใดเลย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yazdıklarınız yalnızca bu iPhone'da sayılır. ClipKeyboard'un kendine ait bir sunucusu yoktur ve yazdıklarınızı hiçbir yere göndermez."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cụm từ bạn gõ chỉ được đếm trên iPhone này. ClipKeyboard không có máy chủ riêng và không gửi những gì bạn gõ đi đâu cả."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打过的话只在这台 iPhone 上计数。剪贴键盘没有自己的服务器，你打的字不会发送到任何地方。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打過的話只在這台 iPhone 上計數。剪貼鍵盤沒有自己的服務器，你打的字不會發送到任何地方。"
+          }
+        }
+      }
+    },
+    "자판으로 %d번 쳤어요" : {
+      "comment" : "Candidates tab: how many times this phrase was typed on the keyboard. %d is the count",
+      "localizations" : {
+        "ar" : {
+          "variations" : {
+            "plural" : {
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "كُتبت على لوحة المفاتيح %d مرة"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "كُتبت على لوحة المفاتيح %d مرة"
+                }
+              },
+              "two" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "كُتبت على لوحة المفاتيح %d مرتين"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "كُتبت على لوحة المفاتيح %d مرات"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "كُتبت على لوحة المفاتيح %d مرة"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "كُتبت على لوحة المفاتيح %d مرة"
+                }
+              }
+            }
+          }
+        },
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Napsáno na klávesnici %d krát"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Napsáno na klávesnici %d krát"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Napsáno na klávesnici %d krát"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Napsáno na klávesnici %d krát"
+                }
+              }
+            }
+          }
+        },
+        "da" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Skrevet %d gang på tastaturet"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Skrevet %d gange på tastaturet"
+                }
+              }
+            }
+          }
+        },
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d-mal auf der Tastatur getippt"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d-mal auf der Tastatur getippt"
+                }
+              }
+            }
+          }
+        },
+        "el" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Πληκτρολογήθηκε %d φορά στο πληκτρολόγιο"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Πληκτρολογήθηκε %d φορές στο πληκτρολόγιο"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typed %d times on the keyboard"
+          }
+        },
+        "es" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Escrita %d vez en el teclado"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Escrita %d veces en el teclado"
+                }
+              }
+            }
+          }
+        },
+        "fi" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Kirjoitettu näppäimistöllä %d kerran"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Kirjoitettu näppäimistöllä %d kertaa"
+                }
+              }
+            }
+          }
+        },
+        "fr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Saisi %d fois au clavier"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Saisi %d fois au clavier"
+                }
+              }
+            }
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diketik %d kali di keyboard"
+          }
+        },
+        "it" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Scritta %d volta con la tastiera"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Scritta %d volte con la tastiera"
+                }
+              }
+            }
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーボードで%d回入力しました"
+          }
+        },
+        "nb" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Skrevet %d gang på tastaturet"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Skrevet %d ganger på tastaturet"
+                }
+              }
+            }
+          }
+        },
+        "nl" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d keer getypt op het toetsenbord"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d keer getypt op het toetsenbord"
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Wpisano na klawiaturze %d raz"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Wpisano na klawiaturze %d razy"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Wpisano na klawiaturze %d razy"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Wpisano na klawiaturze %d razy"
+                }
+              }
+            }
+          }
+        },
+        "pt-BR" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Digitada %d vez no teclado"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Digitada %d vezes no teclado"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Набрано на клавиатуре %d раз"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Набрано на клавиатуре %d раза"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Набрано на клавиатуре %d раз"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Набрано на клавиатуре %d раза"
+                }
+              }
+            }
+          }
+        },
+        "sv" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Skrivet %d gång på tangentbordet"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Skrivet %d gånger på tangentbordet"
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์บนคีย์บอร์ด %d ครั้ง"
+          }
+        },
+        "tr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Klavyede %d kez yazıldı"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Klavyede %d kez yazıldı"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã gõ %d lần trên bàn phím"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在键盘上打过 %d 次"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在鍵盤上打過 %d 次"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

@@ -8,11 +8,12 @@
 //  빠른 메모는 설정 안 보관함에, 복사한 글은 목록의 '최근' 카테고리에. 셋 다 "나중에 정리하자"
 //  하고 둔 것인데, 정리하러 갈 한 자리가 없어서 정리되지 않았다(2026-11 사용자 요청).
 //
-//  칸은 넷이다. 위에서부터 손이 가장 덜 가는 순서다.
+//  칸은 다섯이다. 위에서부터 손이 가장 덜 가는 순서다.
 //  1. 자주 넣은 글: 키보드 '최근' 에서 두 번 넘게 넣은 것(`FrequentClips`). 사라지면 아쉬울 글이다.
-//  2. 만들다 만 단축어(`SavedDraft`): 누르면 이어 쓴다.
-//  3. 빠른 메모(`QuickNote`): 누르면 고치고 단축어로 옮긴다.
-//  4. 복사한 글: 나머지 '최근'. 30일 뒤 사라진다.
+//  2. 자주 친 말: 우리 자판으로 세 번 넘게 친 말(`TypedPhrases`). 이 기기 안에서만 센다는 것을 칸 아래에 밝힌다.
+//  3. 만들다 만 단축어(`SavedDraft`): 누르면 이어 쓴다.
+//  4. 빠른 메모(`QuickNote`): 누르면 고치고 단축어로 옮긴다.
+//  5. 복사한 글: 나머지 '최근'. 30일 뒤 사라진다.
 //
 //  ⚠️ 이미 단축어인 글은 어느 칸에도 세우지 않는다. 후보가 아니다.
 //  ⚠️ 탭은 후보가 하나라도 있을 때만 선다(`ShortcutCandidates.showsTab`). 첫날 사람은 지금처럼 두 칸만 본다.
@@ -30,6 +31,8 @@ final class ShortcutCandidates: ObservableObject {
     /// 키보드 '최근' 과 같은 것(보관 기간 안, 최근 순).
     @Published private(set) var clips: [SmartClipboardHistory] = []
     @Published private(set) var ledger = FrequentClips.Ledger()
+    /// 자판으로 친 말을 센 것(`TypedPhrases`). 이 기기 App Group 에만 있다.
+    @Published private(set) var typedLedger = TypedPhrases.Ledger()
 
     private var observers: [NSObjectProtocol] = []
 
@@ -48,6 +51,8 @@ final class ShortcutCandidates: ObservableObject {
         if next.map(\.id) != clips.map(\.id) || next.map(\.content) != clips.map(\.content) { clips = next }
         let nextLedger = FrequentClips.load(from: AppGroup.defaults)
         if nextLedger != ledger { ledger = nextLedger }
+        let nextTyped = TypedPhrases.load()
+        if nextTyped != typedLedger { typedLedger = nextTyped }
     }
 
     /// 이미 단축어인 글. 후보에서 뺀다.
@@ -58,6 +63,17 @@ final class ShortcutCandidates: ObservableObject {
     /// 자주 넣은 글(많이 넣은 순).
     func frequent(saved: Set<String>) -> [(clip: SmartClipboardHistory, count: Int)] {
         FrequentClips.ranked(among: clips, ledger: ledger, savedValues: saved)
+    }
+
+    /// 자판으로 자주 친 말(많이 친 순).
+    func typed(saved: Set<String>) -> [(text: String, count: Int)] {
+        TypedPhrases.ranked(ledger: typedLedger, savedValues: saved, now: Date())
+    }
+
+    /// 자주 친 말을 지운다. 그 말은 다시 세지 않는다.
+    func dismissTyped(_ text: String) {
+        TypedPhrases.save(TypedPhrases.settling(text, in: typedLedger))
+        reload()
     }
 
     /// 나머지 복사한 글. 자주 넣은 글 칸에 선 것과 이미 단축어인 것은 뺀다.
@@ -81,6 +97,7 @@ final class ShortcutCandidates: ObservableObject {
     /// 단축어로 저장했다. 키보드도 그 글로는 다시 묻지 않는다.
     func noteSaved(_ clip: SmartClipboardHistory) {
         FrequentClips.save(FrequentClips.settling(clip.content, in: ledger), to: AppGroup.defaults)
+        TypedPhrases.save(TypedPhrases.settling(clip.content, in: typedLedger))
         reload()
     }
 
@@ -88,15 +105,15 @@ final class ShortcutCandidates: ObservableObject {
 
     /// 탭을 세울까. 후보가 하나라도 있으면 선다(이미 단축어인 복사 글은 후보가 아니다).
     static func showsTab(drafts: [SavedDraft], quickNotes: [QuickNote],
-                         clips: [SmartClipboardHistory], saved: Set<String>) -> Bool {
-        !drafts.isEmpty || !quickNotes.isEmpty
+                         clips: [SmartClipboardHistory], typed: Int = 0, saved: Set<String>) -> Bool {
+        !drafts.isEmpty || !quickNotes.isEmpty || typed > 0
             || clips.contains { $0.contentType == .text && !saved.contains($0.content.trimmingCharacters(in: .whitespacesAndNewlines)) }
     }
 
-    /// 탭 배지. 손을 대야 할 것만 센다(자주 넣은 글 · 만들다 만 것 · 빠른 메모).
+    /// 탭 배지. 손을 대야 할 것만 센다(자주 넣은 글 · 자주 친 말 · 만들다 만 것 · 빠른 메모).
     /// 복사한 글은 저절로 쌓이는 것이라 세지 않는다. 세면 배지가 늘 떠서 아무 뜻이 없어진다.
-    static func badge(drafts: Int, quickNotes: Int, frequent: Int) -> Int {
-        drafts + quickNotes + frequent
+    static func badge(drafts: Int, quickNotes: Int, frequent: Int, typed: Int = 0) -> Int {
+        drafts + quickNotes + frequent + typed
     }
 }
 
@@ -117,9 +134,10 @@ struct ShortcutCandidatesView: View {
 
     var body: some View {
         let frequent = candidates.frequent(saved: saved)
+        let typed = candidates.typed(saved: saved)
         let others = candidates.otherClips(saved: saved, excluding: Set(frequent.map(\.clip.id)))
         Group {
-            if frequent.isEmpty && drafts.drafts.isEmpty && quickNotes.quickNotes.isEmpty && others.isEmpty {
+            if frequent.isEmpty && typed.isEmpty && drafts.drafts.isEmpty && quickNotes.quickNotes.isEmpty && others.isEmpty {
                 emptyState
             } else {
                 List {
@@ -130,6 +148,17 @@ struct ShortcutCandidatesView: View {
                             }
                         } header: {
                             header(NSLocalizedString("자주 넣은 글", comment: "Candidates tab: section of copied texts the user inserted from the keyboard several times"))
+                        }
+                    }
+                    if !typed.isEmpty {
+                        Section {
+                            ForEach(typed, id: \.text) { item in typedRow(item.text, count: item.count) }
+                        } header: {
+                            header(NSLocalizedString("자주 친 말", comment: "Candidates tab: section of phrases the user typed several times on the keyboard"))
+                        } footer: {
+                            Label(NSLocalizedString("친 말은 이 아이폰 안에서만 세요. 클립키보드는 따로 쓰는 서버가 없고, 친 말은 어디로도 보내지 않아요.",
+                                                    comment: "Candidates tab footer: typed phrases are counted only on this device, there is no server, nothing is sent"),
+                                  systemImage: AppSymbol.lockShieldFill)
                         }
                     }
                     if !drafts.drafts.isEmpty {
@@ -234,6 +263,42 @@ struct ShortcutCandidatesView: View {
         .accessibilityHint(NSLocalizedString("단축어로 저장", comment: "Save to memo sheet title"))
         .swipeActions(edge: .trailing, allowsFullSwipe: true) {
             Button(role: .destructive) { candidates.delete(clip) } label: {
+                Label(NSLocalizedString("Delete", comment: "Delete"), systemImage: AppSymbol.trash)
+            }
+        }
+    }
+
+    /// 자주 친 말 한 줄. 누르면 단축어로 저장 시트. 밀어서 지우면 그 말은 다시 세지 않는다.
+    private func typedRow(_ text: String, count: Int) -> some View {
+        Button {
+            HapticManager.shared.light()
+            clipToSave = SmartClipboardHistory(content: text)
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: AppSymbol.keyboard)
+                    .foregroundColor(theme.textMuted)
+                    .frame(width: 22)
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(text)
+                        .foregroundColor(theme.text)
+                        .lineLimit(2)
+                    Text(String(format: NSLocalizedString("자판으로 %d번 쳤어요", comment: "Candidates tab: how many times this phrase was typed on the keyboard. %d is the count"), count))
+                        .font(.caption)
+                        .foregroundColor(theme.textMuted)
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                Image(systemName: AppSymbol.plus)
+                    .font(.body.weight(.semibold))
+                    .foregroundColor(theme.accent)
+                    .accessibilityHidden(true)
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityHint(NSLocalizedString("단축어로 저장", comment: "Save to memo sheet title"))
+        .swipeActions(edge: .trailing, allowsFullSwipe: true) {
+            Button(role: .destructive) { candidates.dismissTyped(text) } label: {
                 Label(NSLocalizedString("Delete", comment: "Delete"), systemImage: AppSymbol.trash)
             }
         }

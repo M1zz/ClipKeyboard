@@ -386,6 +386,13 @@ enum DefaultsKey {
     static let keyboardLearnedPicks = "keyboardLearnedPicks.v1"
     /// 키보드가 배워서 띠에 꺼내 줄지. App Group. **기본 켬**. 끄면 배운 것도 지운다.
     static let keyboardLearnsPicks = "keyboardLearnsPicks.v1"
+    /// 자판으로 같은 말을 몇 번 쳤는가(`TypedPhrases.Ledger`, JSON). App Group, **이 기기에만.**
+    ///
+    /// 사용자 요청에서 왔다: "자판으로 직접 친 표현도 세서 임시함에 올려 단축어로 권하자."
+    /// ⚠️ 동기화 · 백업 · 통계에 싣지 않는다. 한 번만 친 말은 글 없이 지문만 둔다.
+    static let keyboardTypedPhrases = "keyboardTypedPhrases.v1"
+    /// 자판으로 친 말을 셀지. App Group. **기본 켬**. 끄면 센 것도 지운다.
+    static let keyboardLearnsTypedPhrases = "keyboardLearnsTypedPhrases.v1"
     /// 목록 카드의 최소 높이(pt). 표준 UserDefaults (앱 전용).
     static let memoCardHeight = "memoCardHeight"
     static let koreanEnabledMigratedV1 = "koreanEnabledMigrated_v1"
@@ -757,6 +764,8 @@ enum KeyboardPrefs {
     static let autoTextReplacement = Pref(key: DefaultsKey.keyboardAutoTextReplacement, fallback: true)
     /// 자주 넣는 단축어를 배워 띠에 꺼낸다. 기본 켬. 이유는 `DefaultsKey` 에.
     static let learnsPicks = Pref(key: DefaultsKey.keyboardLearnsPicks, fallback: true)
+    /// 자판으로 자주 친 말을 세어 임시함에 올린다. 기본 켬. 이유는 `DefaultsKey` 에.
+    static let learnsTypedPhrases = Pref(key: DefaultsKey.keyboardLearnsTypedPhrases, fallback: true)
 
     // 앱과 같이 쓰는 표시 (기본값이 다르면 앱에서는 안 보이고 키보드에서만 보인다)
     static let showVisualCues = Pref(key: DefaultsKey.showVisualCues, fallback: false)

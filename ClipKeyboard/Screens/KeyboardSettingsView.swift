@@ -32,6 +32,8 @@ struct KeyboardSettingsView: View {
     /// 자주 넣는 단축어를 배워 띠에 꺼낼지. App Group - 키보드가 같은 값을 읽는다.
     @AppStorage(KeyboardPrefs.learnsPicks.key, store: AppGroup.defaults)
     private var learnsPicks: Bool = KeyboardPrefs.learnsPicks.fallback
+    @AppStorage(KeyboardPrefs.learnsTypedPhrases.key, store: AppGroup.defaults)
+    private var learnsTypedPhrases: Bool = KeyboardPrefs.learnsTypedPhrases.fallback
 
     var body: some View {
         List {
@@ -201,6 +203,28 @@ struct KeyboardSettingsView: View {
                 }
             }
             .onChange(of: learnsPicks) { _, on in if !on { ShortcutLearning.forgetAll() } }
+            // 사용자 요청에서 왔다: "자판으로 직접 친 표현도 세서 임시함에 올려 단축어로 권하자.
+            // 대신 앱에서 강조해 줘. 우리는 서버가 없다." 끄면 센 것도 지운다(`TypedPhrases`).
+            Toggle(isOn: $learnsTypedPhrases) {
+                Label {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(NSLocalizedString("자주 친 말 단축어로 권하기", comment: "Toggle: count phrases typed on the keyboard and suggest saving frequent ones as snippets"))
+                        Text(NSLocalizedString("같은 말을 자판으로 세 번 넘게 치면 임시함에 올려 단축어로 만들자고 권해요. 이 아이폰 안에서만 세고, 클립키보드는 따로 쓰는 서버가 없어 어디로도 보내지 않아요. 한 번만 친 말은 글로 남기지 않고, 숫자·이메일·링크가 든 말과 비밀번호·번호 칸은 세지 않아요. 끄면 센 것도 지워요.",
+                                               comment: "Footer for the typed phrase suggestions toggle: on-device only, no server, what is never counted"))
+                            .font(.caption)
+                            .foregroundColor(theme.textMuted)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                } icon: {
+                    Image(systemName: AppSymbol.lockShieldFill)
+                }
+            }
+            .onChange(of: learnsTypedPhrases) { _, on in
+                if !on {
+                    TypedPhrases.forgetAll()
+                    ShortcutCandidates.shared.reload()
+                }
+            }
             // 빈칸이 여럿인 단축어를 키보드에서 채울 때의 모양.
             // 사용자 요청에서 왔다: "빈칸이 여러 개일 때 스크롤이 번거로워서요."
             Toggle(isOn: $compactPlaceholders) {

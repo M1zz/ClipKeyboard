@@ -64,6 +64,7 @@
 		4CB4DCDC24E0246DFFA5BD97 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = AFE2EA82E9F770F198C9B228 /* LeeoKit */; };
 		4CC24C1F369E3A4635DEB332 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0622D45C06C97BE4FC38AC5B /* PrivacyInfo.xcprivacy */; };
 		4D6EEE47F8B0BEB91FB5DA81 /* FrequentClips.swift in Sources */ = {isa = PBXBuildFile; fileRef = 310104D6B9DB97326527EEF0 /* FrequentClips.swift */; };
+		7A1C0E2B9F4D4B6E8C3A5D11 /* TypedPhrases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0E2B9F4D4B6E8C3A5D10 /* TypedPhrases.swift */; };
 		5122552BB078CED5A59A3AEB /* PlaceholderSequence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3877F54D058455927CBAA013 /* PlaceholderSequence.swift */; };
 		522895AA07E790D75C0A8EEB /* VaultDeposit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31FBA1FD9BD86FEB0A2DB82C /* VaultDeposit.swift */; };
 		56039E24315E99BF6402A594 /* CursorMemory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 308AA33ECDA9323BA548C0CD /* CursorMemory.swift */; };
@@ -165,6 +166,7 @@
 		5C0A15B00000000000000003 /* SquishPress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C0A15B00000000000000001 /* SquishPress.swift */; };
 		5DE3A1C7A55720E4F6CDCF39 /* FeatureLessonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 011AD653870EBB794C83148A /* FeatureLessonView.swift */; };
 		613D7F6281FA3F5BD34687C5 /* FrequentClips.swift in Sources */ = {isa = PBXBuildFile; fileRef = 310104D6B9DB97326527EEF0 /* FrequentClips.swift */; };
+		7A1C0E2B9F4D4B6E8C3A5D12 /* TypedPhrases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0E2B9F4D4B6E8C3A5D10 /* TypedPhrases.swift */; };
 		61864F395C2773BF9C2498DF /* CategorySettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98BFD7118CEB30C3953DADC1 /* CategorySettings.swift */; };
 		6458A8E49F277CF662FA4424 /* SlotPack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7650FEB679BD5AE8B3A7DD30 /* SlotPack.swift */; };
 		6827FE693A7E439E96D2F3DF /* VoiceOverWelcome.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF25DE5FA302478983ED23BA /* VoiceOverWelcome.swift */; };
@@ -508,6 +510,7 @@
 		308AA33ECDA9323BA548C0CD /* CursorMemory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CursorMemory.swift; sourceTree = "<group>"; };
 		30B5ADEDAA18483FB1E54A66 /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		310104D6B9DB97326527EEF0 /* FrequentClips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrequentClips.swift; sourceTree = "<group>"; };
+		7A1C0E2B9F4D4B6E8C3A5D10 /* TypedPhrases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypedPhrases.swift; sourceTree = "<group>"; };
 		31FBA1FD9BD86FEB0A2DB82C /* VaultDeposit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VaultDeposit.swift; sourceTree = "<group>"; };
 		321859E6D51EF831D6CABAB1 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		32BB185963826FE2C488F978 /* da */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = da; path = da.lproj/InfoPlist.strings; sourceTree = "<group>"; };
@@ -1188,6 +1191,7 @@
 				3877F54D058455927CBAA013 /* PlaceholderSequence.swift */,
 				BEFC356ABA611E8224523881 /* KeyboardSessionLedger.swift */,
 				310104D6B9DB97326527EEF0 /* FrequentClips.swift */,
+				7A1C0E2B9F4D4B6E8C3A5D10 /* TypedPhrases.swift */,
 				33A48A315EBCE9B2823C1C19 /* UsageRhythm.swift */,
 				926575C98D0A0BDDB6B6BA4D /* UsageStatsCache.swift */,
 				2C9F42D0C02B6FA782BA3DD1 /* AppLanguage.swift */,
@@ -1814,6 +1818,7 @@
 				C0102202028AA53CCE22233C /* SavedDraft.swift in Sources */,
 				998F4EE389DA350FC510ECEA /* AppGroupListFile.swift in Sources */,
 				613D7F6281FA3F5BD34687C5 /* FrequentClips.swift in Sources */,
+				7A1C0E2B9F4D4B6E8C3A5D12 /* TypedPhrases.swift in Sources */,
 				58PA00042F0000000000000106 /* PromptLedger.swift in Sources */,
 				5122552BB078CED5A59A3AEB /* PlaceholderSequence.swift in Sources */,
 				PVLBUILD000000000000000A2 /* PlaceholderValuePicker.swift in Sources */,
@@ -1888,6 +1893,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				4D6EEE47F8B0BEB91FB5DA81 /* FrequentClips.swift in Sources */,
+				7A1C0E2B9F4D4B6E8C3A5D11 /* TypedPhrases.swift in Sources */,
 				33AC12F4C3BF742487AF1AF3 /* UsageProfileSettingsView.swift in Sources */,
 				DCEA5C087399F61BEC1AC4AD /* RepeatCopyLedger.swift in Sources */,
 				779162296164CEB587E98D86 /* FeatureFit.swift in Sources */,

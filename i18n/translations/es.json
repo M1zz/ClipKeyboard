@@ -807,6 +807,10 @@
     "v": "30 plantillas de inglés que suenan naturales para quien no es nativo",
     "src": "5fa8b9ad17"
   },
+  "3분까지 담아요. 누르면 동영상이 복사돼요": {
+    "v": "Hasta 3 minutos. Al tocar la frase, se copia el video",
+    "src": "f88bc9a6e5"
+  },
   "3초": {
     "v": "3 segundos",
     "src": "56da54ebe9"
@@ -2730,6 +2734,10 @@
     "v": "Si copias el mismo texto dos veces en una semana, te recordamos una vez más que lo guardes como frase",
     "src": "2286f21bf6"
   },
+  "같은 말을 자판으로 세 번 넘게 치면 임시함에 올려 단축어로 만들자고 권해요. 이 아이폰 안에서만 세고, 클립키보드는 따로 쓰는 서버가 없어 어디로도 보내지 않아요. 한 번만 친 말은 글로 남기지 않고, 숫자·이메일·링크가 든 말과 비밀번호·번호 칸은 세지 않아요. 끄면 센 것도 지워요.": {
+    "v": "Cuando escribes la misma frase más de tres veces con el teclado, te sugiere subirla a Por ordenar para guardarla como frase. El conteo se hace solo en este iPhone. ClipKeyboard no usa un servidor propio y no envía a ningún lado lo que escribes. Una frase escrita una sola vez no se guarda como texto, y las frases con números, correos o enlaces, así como los campos de contraseña y de números, no se cuentan. Si lo desactivas, se borra lo que se había contado.",
+    "src": "8a2f3cdadc"
+  },
   "같은 문구를 잇달아 쓰면 찾아오는 시간을 한 번만 세요. 한 번 꺼내 온 값은 이미 손에 있으니까요": {
     "v": "Si usas la misma frase dos veces seguidas, contamos la búsqueda una sola vez. Un valor que ya sacaste, ya lo tienes a la mano",
     "src": "96d5fe7657"
@@ -3870,6 +3878,10 @@
     "v": "En tus otros dispositivos, %1$d frases se reemplazarán con las de este y %2$d se eliminarán. Las frases que no estén en este dispositivo se borrarán de todos y no se puede deshacer.",
     "src": "996b80e45b"
   },
+  "다른 기기에서도 동영상 단축어": {
+    "v": "Videos en tus otros dispositivos",
+    "src": "e777c1f942"
+  },
   "다른 기기와 이 기기의 단축어가 이미 같아요.": {
     "v": "Tus otros dispositivos ya tienen las mismas frases que este.",
     "src": "5be291f82a"
@@ -4702,6 +4714,46 @@
   "동물": {
     "v": "Animales",
     "src": "ebda61cca4"
+  },
+  "동영상": {
+    "v": "Video",
+    "src": "d9933f809a"
+  },
+  "동영상 단축어": {
+    "v": "Frase de video",
+    "src": "65a45ba898"
+  },
+  "동영상 복사됨 · 붙여넣기 하세요": {
+    "v": "Video copiado · Pégalo",
+    "src": "b5e770d286"
+  },
+  "동영상 붙이기": {
+    "v": "Adjuntar un video",
+    "src": "c625a376c0"
+  },
+  "동영상은 3분까지 붙일 수 있어요": {
+    "v": "Los videos pueden durar hasta 3 minutos",
+    "src": "46d478182f"
+  },
+  "동영상을 복사하지 못했어요": {
+    "v": "No se pudo copiar el video",
+    "src": "d962e68af4"
+  },
+  "동영상을 저장하지 못했어요. 다시 시도해 주세요": {
+    "v": "No se pudo guardar el video. Inténtalo de nuevo",
+    "src": "dd72445b76"
+  },
+  "동영상을 준비하는 중…": {
+    "v": "Preparando el video…",
+    "src": "b159a7f8d0"
+  },
+  "동영상이 너무 커요. 더 짧은 동영상을 골라 주세요": {
+    "v": "El video es muy grande. Elige uno más corto",
+    "src": "a991700699"
+  },
+  "동영상이 커서 키보드에서는 복사할 수 없어요. 앱에서 눌러 복사해 주세요": {
+    "v": "El video es muy grande para copiarlo desde el teclado. Tócalo en la app para copiarlo",
+    "src": "9504625a98"
   },
   "동일한 PIN을 한 번 더 입력하세요.": {
     "v": "Ingresa el mismo PIN una vez más.",
@@ -6338,6 +6390,14 @@
   "붙여넣지 않아도 버튼이 바로 넣어요": {
     "v": "El botón lo escribe, sin pegar",
     "src": "711467619d"
+  },
+  "붙인 동영상": {
+    "v": "Video adjunto",
+    "src": "36e6aefb8a"
+  },
+  "붙인 동영상 · %@": {
+    "v": "Video adjunto · %@",
+    "src": "9a40d2099b"
   },
   "브라우저에서 열기": {
     "v": "Abrir en el navegador",
@@ -8676,6 +8736,10 @@
     "v": "Este dispositivo no es compatible con Apple Intelligence",
     "src": "2b7a68d640"
   },
+  "이 기기에 동영상 파일이 없어요. 동영상은 iCloud로 옮겨지지 않아요": {
+    "v": "El video no está en este dispositivo. Los videos no se sincronizan con iCloud",
+    "src": "746b690d7e"
+  },
   "이 기기의 단축어를 읽지 못했어요. 잠시 뒤 다시 해 주세요.": {
     "v": "No se pudieron leer las frases de este dispositivo. Vuelve a intentarlo en un momento.",
     "src": "333395cf79"
@@ -8687,6 +8751,10 @@
   "이 단축어에 템플릿이 연결돼 있어요. 빈칸을 채우면 단축어 내용과 합쳐서 복사돼요. 아래 '입력될 결과'에서 미리 볼 수 있어요.": {
     "v": "Esta frase tiene una plantilla vinculada. Si llenas los campos, se copia junto con el contenido de la frase. Puedes verlo antes en 'Resultado' abajo.",
     "src": "c1011140f7"
+  },
+  "이 동영상은 읽을 수 없어요": {
+    "v": "No se puede leer este video",
+    "src": "7739ba02ae"
   },
   "이 배경 지우기": {
     "v": "Quitar este fondo",
@@ -9464,6 +9532,10 @@
     "v": "Usado seguido",
     "src": "00a684749d"
   },
+  "자주 보내는 동영상을 담아 두고 키보드에서 누르면 복사돼요. 대화창에 붙여넣어 보내요.": {
+    "v": "Guarda los videos que envías seguido, tócalos en el teclado para copiarlos y pégalos en el chat.",
+    "src": "f4a12f9e56"
+  },
   "자주 사용하는 텍스트를 저장하고 빠르게 붙여넣기": {
     "v": "Guarda textos que usas seguido y pégalos rápido",
     "src": "e7cd511f5b"
@@ -9516,6 +9588,14 @@
     "v": "Recuerda las teclas que sueles borrar y volver a escribir, así aciertas más con el uso.",
     "src": "7b77b79f3a"
   },
+  "자주 친 말": {
+    "v": "Escritas con frecuencia",
+    "src": "921cf4b90f"
+  },
+  "자주 친 말 단축어로 권하기": {
+    "v": "Sugerir frases que escribo seguido",
+    "src": "a7f664e4dd"
+  },
   "자판": {
     "v": "Teclado",
     "src": "7bb07c5f0b"
@@ -9527,6 +9607,13 @@
   "자판과 단축어 오가기": {
     "v": "Alternar entre escribir y frases",
     "src": "80cbaa2c43"
+  },
+  "자판으로 %d번 쳤어요": {
+    "v": {
+      "one": "Escrita %d vez en el teclado",
+      "other": "Escrita %d veces en el teclado"
+    },
+    "src": "efefc3d8ff"
   },
   "자판으로 치는 중에도 카드번호 칸이면 카드 단축어를 위에 띄워요.": {
     "v": "Aunque escribas con el teclado de letras, si el campo es de número de tarjeta, verás tu frase de tarjeta arriba.",
@@ -10204,6 +10291,10 @@
     "v": "Ahora no",
     "src": "cfd4f1f935"
   },
+  "지금은 동영상이 만든 기기에만 있어요. iCloud로 다른 기기에도 옮겨요.": {
+    "v": "Por ahora, el video solo está en el dispositivo donde lo agregaste. Lo pasaremos a tus otros dispositivos con iCloud.",
+    "src": "e3acf488b4"
+  },
   "지금은 모든 기능이 무료예요. %d번 남았어요": {
     "v": {
       "one": "Por ahora todo es gratis. Te queda %d uso",
@@ -10705,6 +10796,10 @@
   "친 글자를 이 단축어로 바꿉니다": {
     "v": "Reemplaza lo que escribiste con esta frase",
     "src": "b770248eda"
+  },
+  "친 말은 이 아이폰 안에서만 세요. 클립키보드는 따로 쓰는 서버가 없고, 친 말은 어디로도 보내지 않아요.": {
+    "v": "Las frases escritas se cuentan solo en este iPhone. ClipKeyboard no tiene un servidor propio y no envía lo que escribes a ningún lado.",
+    "src": "0e2f2ae7bd"
   },
   "친구들에게 알리기": {
     "v": "Avisar a tus amigos",
@@ -12200,6 +12295,10 @@
     "v": "Estudiante",
     "src": "cd9ef8f134"
   },
+  "학습, 추천, 임시함, 개인정보": {
+    "v": "aprender, sugerir, por ordenar, privacidad, sugerencias, frases",
+    "src": "236f1f03e2"
+  },
   "한": {
     "v": "Ko",
     "src": "b454aecd90"
@@ -12619,77 +12718,5 @@
   "🪪 명함": {
     "v": "🪪 Tarjeta de presentación",
     "src": "9becff2df0"
-  },
-  "3분까지 담아요. 누르면 동영상이 복사돼요": {
-    "v": "Hasta 3 minutos. Al tocar la frase, se copia el video",
-    "src": "f88bc9a6e5"
-  },
-  "다른 기기에서도 동영상 단축어": {
-    "v": "Videos en tus otros dispositivos",
-    "src": "e777c1f942"
-  },
-  "동영상": {
-    "v": "Video",
-    "src": "d9933f809a"
-  },
-  "동영상 단축어": {
-    "v": "Frase de video",
-    "src": "65a45ba898"
-  },
-  "동영상 복사됨 · 붙여넣기 하세요": {
-    "v": "Video copiado · Pégalo",
-    "src": "b5e770d286"
-  },
-  "동영상 붙이기": {
-    "v": "Adjuntar un video",
-    "src": "c625a376c0"
-  },
-  "동영상은 3분까지 붙일 수 있어요": {
-    "v": "Los videos pueden durar hasta 3 minutos",
-    "src": "46d478182f"
-  },
-  "동영상을 복사하지 못했어요": {
-    "v": "No se pudo copiar el video",
-    "src": "d962e68af4"
-  },
-  "동영상을 저장하지 못했어요. 다시 시도해 주세요": {
-    "v": "No se pudo guardar el video. Inténtalo de nuevo",
-    "src": "dd72445b76"
-  },
-  "동영상을 준비하는 중…": {
-    "v": "Preparando el video…",
-    "src": "b159a7f8d0"
-  },
-  "동영상이 너무 커요. 더 짧은 동영상을 골라 주세요": {
-    "v": "El video es muy grande. Elige uno más corto",
-    "src": "a991700699"
-  },
-  "동영상이 커서 키보드에서는 복사할 수 없어요. 앱에서 눌러 복사해 주세요": {
-    "v": "El video es muy grande para copiarlo desde el teclado. Tócalo en la app para copiarlo",
-    "src": "9504625a98"
-  },
-  "붙인 동영상": {
-    "v": "Video adjunto",
-    "src": "36e6aefb8a"
-  },
-  "붙인 동영상 · %@": {
-    "v": "Video adjunto · %@",
-    "src": "9a40d2099b"
-  },
-  "이 기기에 동영상 파일이 없어요. 동영상은 iCloud로 옮겨지지 않아요": {
-    "v": "El video no está en este dispositivo. Los videos no se sincronizan con iCloud",
-    "src": "746b690d7e"
-  },
-  "이 동영상은 읽을 수 없어요": {
-    "v": "No se puede leer este video",
-    "src": "7739ba02ae"
-  },
-  "자주 보내는 동영상을 담아 두고 키보드에서 누르면 복사돼요. 대화창에 붙여넣어 보내요.": {
-    "v": "Guarda los videos que envías seguido, tócalos en el teclado para copiarlos y pégalos en el chat.",
-    "src": "f4a12f9e56"
-  },
-  "지금은 동영상이 만든 기기에만 있어요. iCloud로 다른 기기에도 옮겨요.": {
-    "v": "Por ahora, el video solo está en el dispositivo donde lo agregaste. Lo pasaremos a tus otros dispositivos con iCloud.",
-    "src": "e3acf488b4"
   }
 }

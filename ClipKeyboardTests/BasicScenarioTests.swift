@@ -543,6 +543,51 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertNil(FrequentClips.suggestion(among: clips, ledger: FrequentClips.load(from: AppGroup.defaults), savedValues: []))
     }
 
+    /// 자판으로 같은 말을 세 번 넘게 치면 임시함 '자주 친 말' 칸에 서고, 저장하면 다시 세지 않는다(2026-12 사용자 요청).
+    /// 끄면 세지 않고 센 것도 지운다. 번호가 든 말은 처음부터 세지 않는다.
+    func test_자판으로_자주_친_말은_임시함에_오르고_끄면_지워진다() throws {
+        let ledgerKey = DefaultsKey.keyboardTypedPhrases
+        let prefKey = KeyboardPrefs.learnsTypedPhrases.key
+        let savedLedger = AppGroup.defaults?.object(forKey: ledgerKey)
+        let savedPref = AppGroup.defaults?.object(forKey: prefKey)
+        defer {
+            AppGroup.defaults?.set(savedLedger, forKey: ledgerKey)
+            AppGroup.defaults?.set(savedPref, forKey: prefKey)
+            ShortcutCandidates.shared.reload()
+        }
+        AppGroup.defaults?.removeObject(forKey: ledgerKey)
+        AppGroup.defaults?.set(true, forKey: prefKey)
+
+        let phrase = "확인하고 바로 연락드릴게요"
+        // 키보드가 줄을 끝낼 때 부르는 길 그대로(`TypedPhrases.note`). 두 번은 아직 오르지 않는다.
+        TypedPhrases.note(line: phrase)
+        TypedPhrases.note(line: phrase)
+        TypedPhrases.note(line: "카드 1234 5678 9012 3456")
+        ShortcutCandidates.shared.reload()
+        XCTAssertTrue(ShortcutCandidates.shared.typed(saved: []).isEmpty)
+        XCTAssertEqual(TypedPhrases.load().entries.count, 1, "번호가 든 말은 세지 않는다")
+
+        // 세 번째에 오르고, 탭이 서고, 배지에 센다.
+        TypedPhrases.note(line: phrase)
+        ShortcutCandidates.shared.reload()
+        let typed = ShortcutCandidates.shared.typed(saved: [])
+        XCTAssertEqual(typed.map(\.text), [phrase])
+        XCTAssertTrue(ShortcutCandidates.showsTab(drafts: [], quickNotes: [], clips: [], typed: typed.count, saved: []))
+        XCTAssertEqual(ShortcutCandidates.badge(drafts: 0, quickNotes: 0, frequent: 0, typed: typed.count), 1)
+
+        // 단축어로 저장하면 내려가고, 또 쳐도 다시 세지 않는다.
+        ShortcutCandidates.shared.noteSaved(SmartClipboardHistory(content: phrase))
+        for _ in 0..<3 { TypedPhrases.note(line: phrase) }
+        ShortcutCandidates.shared.reload()
+        XCTAssertTrue(ShortcutCandidates.shared.typed(saved: []).isEmpty)
+
+        // 끄면 세지 않는다. 설정 화면은 끌 때 `forgetAll` 로 센 것도 지운다.
+        AppGroup.defaults?.set(false, forKey: prefKey)
+        TypedPhrases.forgetAll()
+        for _ in 0..<3 { TypedPhrases.note(line: "오늘도 좋은 하루 보내세요") }
+        XCTAssertTrue(TypedPhrases.load().entries.isEmpty)
+    }
+
     /// '최근' 에서 같은 글을 세 번 넣으면 단축어로 저장할지 한 번 묻는다(2026-11 사용자 요청).
     /// 답하면 다시 묻지 않고, 이미 단축어인 글은 묻지 않는다. 기록은 키보드를 다시 띄워도 이어진다.
     func test_최근에서_같은_글을_세_번_넣으면_단축어로_저장할지_묻는다() throws {

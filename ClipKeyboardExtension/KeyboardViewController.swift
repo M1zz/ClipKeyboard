@@ -23,6 +23,9 @@ class KeyboardViewController: UIInputViewController {
     /// 이번 판에서 **우리 자판으로** 글을 쳤는가. 쳤다면 우리가 '쓰던 키보드' 이므로
     /// 단축어를 넣은 뒤에도 다른 키보드로 넘기지 않는다(`returnToPreviousKeyboardIfWanted`).
     private var typedOnTypingPanel = false
+    /// 우리 자판으로 치고 있는 줄(캐럿 앞 마지막 줄). 리턴이나 보내기로 끝나면 센다(`TypedPhrases`).
+    /// 세지 않을 칸이거나 우리 자판으로 치지 않았으면 nil.
+    private var typingLine: String?
     /// 자판이 밑줄 친 글로 보여 둔 낱말(`setComposingText`). 사람이 캐럿을 옮겨 입력칸이 그 밑줄을
     /// 확정해 버렸는지 가릴 때 본다.
     private var composingShown = ""
@@ -755,6 +758,7 @@ class KeyboardViewController: UIInputViewController {
         KeyboardSessionLedger.begin()
         sessionTypedNoted = false
         typedOnTypingPanel = false
+        typingLine = nil
         // 햅틱 엔진 사전 깨우기 - 첫 키 입력 지연 제거 (빠른 타이핑 시 버벅임 방지)
         KeyboardHaptics.prepare()
         // iOS 는 화면 가장자리 몸짓(아래에서 올리기 · 왼쪽에서 밀기)을 가리려고 키보드 창의 터치를
@@ -807,6 +811,8 @@ class KeyboardViewController: UIInputViewController {
         // 앱이 입력칸을 바꿨으면(보내고 비우기 등) 밑줄 글은 이미 확정됐다.
         // 칸이 텅 비었으면 바로 놓는다. 한 글자만 쳐서 보내면 아래 검사로는 앞 글이 같아 보여 못 가린다.
         if !proxy.hasText, (proxy.documentContextBeforeInput ?? "").isEmpty, (proxy.documentContextAfterInput ?? "").isEmpty {
+            // 친 줄이 있었는데 칸이 비었다: 앱의 보내기 단추로 보낸 것이다.
+            finishTypingLine()
             dropComposing()
         } else {
             scheduleCaretCheck()
@@ -1146,6 +1152,32 @@ class KeyboardViewController: UIInputViewController {
 
 }
 
+// MARK: - 자주 친 말 (TypedPhrases)
+
+extension KeyboardViewController {
+    /// 지금 치는 줄을 적어 둔다. 우리 자판으로 친 판에서, 셀 만한 칸일 때만.
+    ///
+    /// ⚠️ 줄은 메모리에만 들고 있다가 끝날 때 `TypedPhrases.note` 가 거른 뒤에만 센다.
+    /// ⚠️ 밑줄 친(조합 중인) 글자는 캐럿 앞 글에 아직 없을 수 있다. 리턴에서는 엔진이 먼저 확정하므로 빠지지 않는다.
+    fileprivate func trackTypingLine() {
+        let proxy = textDocumentProxy
+        guard typedOnTypingPanel,
+              TypedPhrases.countsField(contentType: proxy.textContentType ?? nil, keyboardType: proxy.keyboardType) else {
+            typingLine = nil
+            return
+        }
+        let line = (proxy.documentContextBeforeInput ?? "").components(separatedBy: "\n").last ?? ""
+        typingLine = line.isEmpty ? nil : line
+    }
+
+    /// 줄이 끝났다(리턴 · 보내기). 적어 둔 줄을 한 번 센다.
+    fileprivate func finishTypingLine() {
+        guard let line = typingLine else { return }
+        typingLine = nil
+        TypedPhrases.note(line: line)
+    }
+}
+
 // MARK: - TypingInputProxy
 
 extension KeyboardViewController: TypingInputProxy {
@@ -1157,6 +1189,7 @@ extension KeyboardViewController: TypingInputProxy {
         textDocumentProxy.insertText(text)
         updateHasTextState()
         noteTypedOnTypingPanel()
+        trackTypingLine()
     }
 
     private func noteTypedOnTypingPanel() {
@@ -1176,6 +1209,7 @@ extension KeyboardViewController: TypingInputProxy {
         if !composingShown.isEmpty { finishComposingText() }
         textDocumentProxy.deleteBackward()
         updateHasTextState()
+        trackTypingLine()
     }
     /// 짓는 낱말을 밑줄 친 글로 보인다. 기본 키보드처럼 낱말 아래에 밑줄이 생기고,
     /// 키 하나에 입력칸을 한 번만 건드린다.
@@ -1199,6 +1233,7 @@ extension KeyboardViewController: TypingInputProxy {
         // 기다리던 검사는 키가 멎을 때까지 다시 미룬다.
         if caretCheckTimer != nil { scheduleCaretCheck() }
         updateHasTextState()
+        trackTypingLine()
     }
     /// 밑줄 친 글을 그 글 그대로 넣어 확정한다.
     ///
@@ -1215,10 +1250,14 @@ extension KeyboardViewController: TypingInputProxy {
         composingShown = ""
         noteTypedOnTypingPanel()
         updateHasTextState()
+        trackTypingLine()
     }
     /// 엔터 입력
     func insertNewline() {
         print("⌨️ [TypingProxy.insertNewline]")
+        // 리턴으로 줄이 끝났다(보내기든 줄바꿈이든). 엔진은 이미 조합을 확정했다.
+        trackTypingLine()
+        finishTypingLine()
         textDocumentProxy.insertText("\n")
         updateHasTextState()
     }
@@ -1252,6 +1291,8 @@ extension KeyboardViewController: TypingInputProxy {
         textDocumentProxy.autocapitalizationType ?? .sentences
     }
     func clearAll() {
+        // 지우기 단추로 비운 줄은 보낸 말이 아니다.
+        typingLine = nil
         guard let before = textDocumentProxy.documentContextBeforeInput, !before.isEmpty else { return }
         for _ in before { textDocumentProxy.deleteBackward() }
         updateHasTextState()
