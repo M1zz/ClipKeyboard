@@ -17,13 +17,14 @@ class WindowManager {
 
     private init() {
         setupNotifications()
-        // 자동 온보딩 표시 제거: 앱 시작 시 바로 메모(더미데이터)를 만난다.
-        // 온보딩은 Help 메뉴 "Show Onboarding"에서 수동으로만 열 수 있다.
+        // 온보딩은 새로 깐 사람에게만 저절로 뜬다(`MacOnboarding.showIfFirstRun`).
+        // 도움말 메뉴 "Show Onboarding"으로 언제든 다시 볼 수 있다.
     }
 
     // MARK: - Onboarding
 
-    func openOnboardingWindow() {
+    /// - Parameter firstRun: 첫 실행에 저절로 연 것인가 (도움말 메뉴로 다시 본 것은 통계에 세지 않는다).
+    func openOnboardingWindow(firstRun: Bool = false) {
         print("👋 [WindowManager] 온보딩 윈도우 열기")
 
         let windowKey = "onboarding"
@@ -36,24 +37,20 @@ class WindowManager {
             return
         }
 
-        let contentView = OnboardingView {
-            // 온보딩 완료 후
-            print("✅ [WindowManager] 온보딩 완료")
-
-            // 온보딩 윈도우 닫기
-            if let window = self.windows[windowKey] {
-                window.close()
-            }
+        let contentView = OnboardingView(isFirstRun: firstRun) {
+            print("✅ [WindowManager] 온보딩 닫기")
+            // performClose 로 닫아야 델리게이트가 참조를 정리한다 (다시 열 때 새 창을 만든다).
+            self.windows[windowKey]?.performClose(nil)
         }
         let hostingController = NSHostingController(rootView: contentView)
 
         let window = NSWindow(
-            contentRect: NSRect(x: 0, y: 0, width: 620, height: 720),
+            contentRect: NSRect(x: 0, y: 0, width: 520, height: 480),
             styleMask: [.titled, .closable, .resizable],
             backing: .buffered,
             defer: false
         )
-        window.minSize = NSSize(width: 520, height: 620)
+        window.minSize = NSSize(width: 460, height: 440)
 
         window.center()
         window.contentViewController = hostingController

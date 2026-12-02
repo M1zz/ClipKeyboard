@@ -18,6 +18,9 @@ import LeeoKit
 extension ClipKeyboardTapSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // MARK: 다음에 만들어요
+        .init(id: "onboarding", status: .building,
+              title: NSLocalizedString("처음 쓰는 법 같이 해 보기", comment: "Roadmap item: first-run walkthrough"),
+              detail: NSLocalizedString("처음 켜면 자주 쓰는 말을 하나 저장하고, ⌃⇧V로 꺼내 붙여 넣는 것까지 함께 해 봐요.", comment: "Roadmap item detail: first-run walkthrough")),
         .init(id: "a11y.voiceover", status: .building,
               title: NSLocalizedString("VoiceOver로 더 편하게", comment: "Roadmap item: better VoiceOver support"),
               detail: NSLocalizedString("VoiceOver가 단추와 단축어를 빠짐없이, 알맞은 순서로 읽어 줘요.", comment: "Roadmap item detail: better VoiceOver support")),

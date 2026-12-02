@@ -2,7 +2,7 @@
 //  MacSampleSeeder.swift
 //  ClipKeyboard.tap
 //
-//  Mac 첫 실행 시 더미 메모를 시드한다. 온보딩 대신 바로 "쓸 수 있는 메모"를
+//  Mac 첫 실행 시 더미 메모를 시드한다. 온보딩 뒤에도 바로 "쓸 수 있는 메모"를
 //  만나게 하기 위함. iCloud 자동 복원이 끝난 뒤 호출되어, 실제 데이터(또는
 //  복원분)가 있으면 시드하지 않는다: 더미 중복/실데이터 가림을 방지.
 //
@@ -10,7 +10,7 @@
 import Foundation
 
 enum MacSampleSeeder {
-    private static let seededKey = "macDefaultSamplesSeeded_v1"
+    static let seededKey = "macDefaultSamplesSeeded_v1"
 
     /// 샘플 문구를 고를 언어. 기기 언어를 따르되, 지원하지 않는 언어는 영어로 떨어진다.
     enum SampleLanguage {

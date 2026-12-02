@@ -167,7 +167,11 @@ class AppDelegate: NSObject, NSApplicationDelegate {
                 if MacPlan.shared.allows(.cloudBackup) {
                     await CloudKitBackupService.shared.autoRestoreIfLocalEmpty()
                 }
-                await MainActor.run { MacSampleSeeder.seedIfNeeded() }
+                await MainActor.run {
+                    // 새로 깐 사람인지는 예시를 심기 전에 본다 (심고 나면 비어 있지 않다).
+                    MacOnboarding.showIfFirstRun()
+                    MacSampleSeeder.seedIfNeeded()
+                }
             }
             // 첫 부팅 부트스트랩(autoRestore) 이후에는 실시간 동기화 엔진이 인계한다.
             await MainActor.run { MemoSyncEngine.shared.startIfAllowed() }
