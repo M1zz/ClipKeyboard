@@ -190,6 +190,8 @@ struct ShortcutCandidatesView: View {
             }
         }
         .navigationTitle(NSLocalizedString("임시함", comment: "Tab bar: candidates tab collecting things that could become snippets (drafts, quick notes, copied texts)"))
+        // 목록 탭과 같은 자리에 제목을 둔다(바 안 왼쪽 큰 제목). 기본(.large)이면 바 아래로 내려가 탭을 오갈 때 제목이 뛴다.
+        .toolbarTitleDisplayMode(.inlineLarge)
         .onAppear { candidates.reload() }
         .sheet(item: $clipToSave) { clip in
             SaveToMemoSheet(item: clip) { didSave in
