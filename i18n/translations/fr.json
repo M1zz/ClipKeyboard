@@ -3442,6 +3442,10 @@
     "v": "Si vous la désactivez, le micro sous le clavier disparaît. Laissez-la activée si vous dictez.",
     "src": "8bedfb30fb"
   },
+  "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.": {
+    "v": "Si désactivé, le clavier masque la touche de saisie et n'affiche que les phrases et les textes copiés. Saisissez le texte avec votre clavier habituel.",
+    "src": "d9b6686503"
+  },
   "끌어서 스택 만들기": {
     "v": "Glisser pour empiler",
     "src": "417bafd89e"
@@ -9618,6 +9622,14 @@
   "자판": {
     "v": "Clavier",
     "src": "7bb07c5f0b"
+  },
+  "자판 끄기, 자판 감추기, 클립보드만, 단축어만": {
+    "v": "désactiver la saisie, masquer les touches, presse-papiers seul, phrases seules",
+    "src": "546bb94a34"
+  },
+  "자판 버튼 보이기": {
+    "v": "Afficher la touche de saisie",
+    "src": "640afe2d86"
   },
   "자판 위의 '단축어'를 누르면 단축어 판이 나와요": {
     "v": "Touchez « Phrases » au-dessus des touches pour ouvrir vos phrases",

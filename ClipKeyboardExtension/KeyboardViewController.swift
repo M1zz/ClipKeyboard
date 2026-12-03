@@ -1195,6 +1195,7 @@ extension KeyboardViewController: TypingInputProxy {
     private func noteTypedOnTypingPanel() {
         // 자판이 떠 있는 동안 들어온 글은 우리 자판으로 친 것이다(단축어 판의 붙여넣기 키는 단축어 판에서만 보인다).
         if !typedOnTypingPanel,
+           KeyboardPrefs.showsTypingKey.value(),
            AppGroup.defaults?.string(forKey: TypingPrefs.modeKey) == KeyboardInputMode.typing.rawValue {
             typedOnTypingPanel = true
         }

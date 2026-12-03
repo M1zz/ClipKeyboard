@@ -198,6 +198,8 @@ struct KeyboardView: View {
     @AppStorage(KeyboardPrefs.columnCount.key, store: AppGroup.defaults) private var keyboardColumnCount: Int = KeyboardPrefs.columnCount.fallback
     /// 지금 보이는 판(자판 · 단축어). 마지막에 보던 판으로 다시 연다.
     @AppStorage(TypingPrefs.modeKey, store: AppGroup.defaults) private var inputModeRaw: String = KeyboardInputMode.snippets.rawValue
+    /// 자판 버튼을 세울지(`KeyboardPrefs.showsTypingKey`). 끄면 자판으로 가지 않는다.
+    @AppStorage(KeyboardPrefs.showsTypingKey.key, store: AppGroup.defaults) private var showsTypingKey: Bool = KeyboardPrefs.showsTypingKey.fallback
     /// 자판에 켜 둔 언어 · 지금 언어. 단축어 판의 자판 키 이름을 여기서 고른다.
     @AppStorage(TypingPrefs.languagesKey, store: AppGroup.defaults) private var typingLanguagesRaw: String = ""
     @AppStorage(TypingPrefs.currentKey, store: AppGroup.defaults) private var typingCurrentRaw: String = ""
@@ -1269,7 +1271,7 @@ struct KeyboardView: View {
                             .padding(.leading, 8)
                     }
                     // 자판으로. 입력칸이 있는 자리(진짜 키보드 · 키보드 탭)에만 선다.
-                    if typingProxy != nil, hostKind != .settingsPreview {
+                    if showsTypingKey, typingProxy != nil, hostKind != .settingsPreview {
                         typingModeKey()
                             .padding(.leading, KeyboardCapability.needsInputModeSwitchKey ? 0 : 6)
                     }
@@ -2198,7 +2200,7 @@ struct KeyboardView: View {
 
     /// 자판으로 치고 있는가. 입력칸이 없는 자리(설정 미리보기)에서는 늘 단축어 판이다.
     private var isTyping: Bool {
-        inputModeRaw == KeyboardInputMode.typing.rawValue && typingProxy != nil && hostKind != .settingsPreview
+        showsTypingKey && inputModeRaw == KeyboardInputMode.typing.rawValue && typingProxy != nil && hostKind != .settingsPreview
     }
 
     /// 판 자리에 서는 것. 자판이면 자판, 아니면 예전부터 있던 단축어 판.

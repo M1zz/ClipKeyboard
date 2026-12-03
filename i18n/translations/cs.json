@@ -3548,6 +3548,10 @@
     "v": "Po vypnutí zmizí mikrofon pod klávesnicí. Pokud diktujete, nechte diktování zapnuté.",
     "src": "8bedfb30fb"
   },
+  "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.": {
+    "v": "Když je vypnuto, klávesnice skryje klávesu psaní a ukáže jen fráze a zkopírovaný text. Psát můžete na své obvyklé klávesnici.",
+    "src": "d9b6686503"
+  },
   "끌어서 스택 만들기": {
     "v": "Přetažením vytvořit zásobník",
     "src": "417bafd89e"
@@ -9802,6 +9806,14 @@
   "자판": {
     "v": "Písmena",
     "src": "7bb07c5f0b"
+  },
+  "자판 끄기, 자판 감추기, 클립보드만, 단축어만": {
+    "v": "vypnout psaní, skrýt klávesy, jen schránka, jen fráze",
+    "src": "546bb94a34"
+  },
+  "자판 버튼 보이기": {
+    "v": "Zobrazit klávesu psaní",
+    "src": "640afe2d86"
   },
   "자판 위의 '단축어'를 누르면 단축어 판이 나와요": {
     "v": "Klepnutím na Fráze nad klávesami otevřete své fráze",

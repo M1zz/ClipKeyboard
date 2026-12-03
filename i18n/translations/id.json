@@ -3287,6 +3287,10 @@
     "v": "Jika dimatikan, mikrofon di bawah keyboard akan hilang. Biarkan menyala jika Anda mendikte.",
     "src": "8bedfb30fb"
   },
+  "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.": {
+    "v": "Jika dimatikan, keyboard menyembunyikan tombol ketik dan hanya menampilkan Frasa dan teks yang disalin. Ketik dengan keyboard yang biasa Anda pakai.",
+    "src": "d9b6686503"
+  },
   "끌어서 스택 만들기": {
     "v": "Seret untuk menumpuk",
     "src": "417bafd89e"
@@ -9350,6 +9354,14 @@
   "자판": {
     "v": "Papan Ketik",
     "src": "7bb07c5f0b"
+  },
+  "자판 끄기, 자판 감추기, 클립보드만, 단축어만": {
+    "v": "matikan ketik, sembunyikan tombol, hanya papan klip, hanya frasa",
+    "src": "546bb94a34"
+  },
+  "자판 버튼 보이기": {
+    "v": "Tampilkan Tombol Ketik",
+    "src": "640afe2d86"
   },
   "자판 위의 '단축어'를 누르면 단축어 판이 나와요": {
     "v": "Ketuk Frasa di atas tombol untuk membuka frasa Anda",

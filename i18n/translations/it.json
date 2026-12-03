@@ -3442,6 +3442,10 @@
     "v": "Se lo disattivi, il microfono sotto la tastiera scompare. Lascialo attivo se usi la dettatura.",
     "src": "8bedfb30fb"
   },
+  "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.": {
+    "v": "Se è disattivato, la tastiera nasconde il tasto per scrivere e mostra solo le frasi e il testo copiato. Per scrivere usa la tua tastiera abituale.",
+    "src": "d9b6686503"
+  },
   "끌어서 스택 만들기": {
     "v": "Trascina per impilare",
     "src": "417bafd89e"
@@ -9618,6 +9622,14 @@
   "자판": {
     "v": "Tastiera",
     "src": "7bb07c5f0b"
+  },
+  "자판 끄기, 자판 감추기, 클립보드만, 단축어만": {
+    "v": "disattiva scrittura, nascondi tasti, solo appunti, solo frasi",
+    "src": "546bb94a34"
+  },
+  "자판 버튼 보이기": {
+    "v": "Mostra tasto di scrittura",
+    "src": "640afe2d86"
   },
   "자판 위의 '단축어'를 누르면 단축어 판이 나와요": {
     "v": "Tocca Frasi sopra i tasti per aprire le tue frasi",

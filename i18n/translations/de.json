@@ -3439,6 +3439,10 @@
     "v": "Wenn du es ausschaltest, verschwindet das Mikrofon unter der Tastatur. Lass es an, wenn du diktierst.",
     "src": "8bedfb30fb"
   },
+  "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.": {
+    "v": "Wenn aus, blendet die Tastatur die Buchstabentaste aus und zeigt nur Textbausteine und kopierten Text. Tippen kannst du mit deiner gewohnten Tastatur.",
+    "src": "d9b6686503"
+  },
   "끌어서 스택 만들기": {
     "v": "Zum Stapeln ziehen",
     "src": "417bafd89e"
@@ -9615,6 +9619,14 @@
   "자판": {
     "v": "ABC",
     "src": "7bb07c5f0b"
+  },
+  "자판 끄기, 자판 감추기, 클립보드만, 단축어만": {
+    "v": "Tastatur ausschalten, Tasten ausblenden, nur Zwischenablage, nur Textbausteine",
+    "src": "546bb94a34"
+  },
+  "자판 버튼 보이기": {
+    "v": "Buchstabentaste zeigen",
+    "src": "640afe2d86"
   },
   "자판 위의 '단축어'를 누르면 단축어 판이 나와요": {
     "v": "Tippe über den Tasten auf „Textbausteine“, um sie zu öffnen",

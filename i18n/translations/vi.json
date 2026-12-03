@@ -3283,6 +3283,10 @@
     "v": "Khi tắt, micro bên dưới bàn phím sẽ biến mất. Nếu bạn dùng đọc chính tả, hãy để bật.",
     "src": "8bedfb30fb"
   },
+  "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.": {
+    "v": "Khi tắt, bàn phím sẽ ẩn phím gõ và chỉ hiện cụm từ cùng nội dung đã sao chép. Bạn gõ chữ bằng bàn phím quen dùng.",
+    "src": "d9b6686503"
+  },
   "끌어서 스택 만들기": {
     "v": "Kéo để xếp chồng",
     "src": "417bafd89e"
@@ -9342,6 +9346,14 @@
   "자판": {
     "v": "Bàn phím",
     "src": "7bb07c5f0b"
+  },
+  "자판 끄기, 자판 감추기, 클립보드만, 단축어만": {
+    "v": "tắt phím gõ, ẩn phím, chỉ bảng tạm, chỉ cụm từ, ẩn bàn phím chữ",
+    "src": "546bb94a34"
+  },
+  "자판 버튼 보이기": {
+    "v": "Hiện phím gõ",
+    "src": "640afe2d86"
   },
   "자판 위의 '단축어'를 누르면 단축어 판이 나와요": {
     "v": "Nhấn Cụm từ phía trên bàn phím để mở bảng Cụm từ",

@@ -398,6 +398,11 @@ enum DefaultsKey {
     ///
     /// 사용자 요청에서 왔다: "키보드를 치다가 추천으로 뜰 여러 단어들을 앱에서 설정할 수 있게."
     static let keyboardSuggestionWords = "keyboardSuggestionWords.v1"
+    /// 단축어 판에 자판 버튼을 세울지. App Group. **기본 켬**(지금까지의 모습).
+    ///
+    /// 사용자 의견에서 왔다(2026-12): "넣은 키보드가 불편하다, 빼고 클립보드로만 쓰게 해 달라."
+    /// 끄면 자판으로 가는 길이 없어 늘 단축어 판으로 열린다. 글은 쓰던 키보드로 친다.
+    static let keyboardShowsTypingKey = "keyboardShowsTypingKey.v1"
     /// 목록 카드의 최소 높이(pt). 표준 UserDefaults (앱 전용).
     static let memoCardHeight = "memoCardHeight"
     static let koreanEnabledMigratedV1 = "koreanEnabledMigrated_v1"
@@ -771,6 +776,8 @@ enum KeyboardPrefs {
     static let learnsPicks = Pref(key: DefaultsKey.keyboardLearnsPicks, fallback: true)
     /// 자판으로 자주 친 말을 세어 임시함에 올린다. 기본 끔(켜는 사람만 센다). 이유는 `DefaultsKey` 에.
     static let learnsTypedPhrases = Pref(key: DefaultsKey.keyboardLearnsTypedPhrases, fallback: false)
+    /// 단축어 판의 자판 버튼. 기본 켬. 끄면 자판 없이 단축어 · 클립보드만. 이유는 `DefaultsKey` 에.
+    static let showsTypingKey = Pref(key: DefaultsKey.keyboardShowsTypingKey, fallback: true)
 
     // 앱과 같이 쓰는 표시 (기본값이 다르면 앱에서는 안 보이고 키보드에서만 보인다)
     static let showVisualCues = Pref(key: DefaultsKey.showVisualCues, fallback: false)

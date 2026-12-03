@@ -4913,6 +4913,12 @@
     "comment": "Only-this-keyboard guide: turning off dictation hides the microphone",
     "h": "8bedfb30fb"
   },
+  "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.": {
+    "ko": "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.",
+    "en": "When off, the keyboard hides the typing key and shows only snippets and copied text. Type with your usual keyboard.",
+    "comment": "Footer for the show typing key toggle: when off, the keyboard shows only snippets and copied text",
+    "h": "d9b6686503"
+  },
   "끌어서 스택 만들기": {
     "ko": "끌어서 스택 만들기",
     "en": "Drag to Stack",
@@ -14002,6 +14008,18 @@
     "en": "Keyboard",
     "comment": "Snippet keyboard: switch to the typing keyboard",
     "h": "7bb07c5f0b"
+  },
+  "자판 끄기, 자판 감추기, 클립보드만, 단축어만": {
+    "ko": "자판 끄기, 자판 감추기, 클립보드만, 단축어만",
+    "en": "turn off typing, hide keys, clipboard only, snippets only",
+    "comment": "Settings search keywords for the show typing key toggle. Comma-separated words a user of this language would type to find it; translate into natural search words, not literally",
+    "h": "546bb94a34"
+  },
+  "자판 버튼 보이기": {
+    "ko": "자판 버튼 보이기",
+    "en": "Show Typing Key",
+    "comment": "Toggle: show the button that switches the keyboard to its own letter keys",
+    "h": "640afe2d86"
   },
   "자판 위의 '단축어'를 누르면 단축어 판이 나와요": {
     "ko": "자판 위의 '단축어'를 누르면 단축어 판이 나와요",

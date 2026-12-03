@@ -3442,6 +3442,10 @@
     "v": "Hvis du slår den av, forsvinner mikrofonen under tastaturet. La den være på hvis du bruker diktering.",
     "src": "8bedfb30fb"
   },
+  "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.": {
+    "v": "Når den er av, skjuler tastaturet tastetasten og viser bare fraser og kopiert tekst. Skriv med det vanlige tastaturet ditt.",
+    "src": "d9b6686503"
+  },
   "끌어서 스택 만들기": {
     "v": "Dra for å stable",
     "src": "417bafd89e"
@@ -9618,6 +9622,14 @@
   "자판": {
     "v": "Tastatur",
     "src": "7bb07c5f0b"
+  },
+  "자판 끄기, 자판 감추기, 클립보드만, 단축어만": {
+    "v": "slå av tasting, skjul taster, bare utklippstavle, bare fraser",
+    "src": "546bb94a34"
+  },
+  "자판 버튼 보이기": {
+    "v": "Vis tastetast",
+    "src": "640afe2d86"
   },
   "자판 위의 '단축어'를 누르면 단축어 판이 나와요": {
     "v": "Trykk på Fraser over tastene for å åpne frasene dine",

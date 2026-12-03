@@ -480116,6 +480116,435 @@
           }
         }
       }
+    },
+    "자판 버튼 보이기" : {
+      "comment" : "Toggle: show the button that switches the keyboard to its own letter keys",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار زر الحروف"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobrazit klávesu psaní"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vis tastknap"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buchstabentaste zeigen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εμφάνιση πλήκτρου γραφής"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Typing Key"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar tecla de escritura"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näytä kirjoitusnäppäin"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher la touche de saisie"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tampilkan Tombol Ketik"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra tasto di scrittura"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字キーボタンを表示"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vis tastetast"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lettertoets tonen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokaż klawisz pisania"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar tecla de digitação"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показывать кнопку набора"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa skrivknappen"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงปุ่มพิมพ์"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yazı Tuşunu Göster"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiện phím gõ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示打字按钮"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顯示打字按鈕"
+          }
+        }
+      }
+    },
+    "자판 끄기, 자판 감추기, 클립보드만, 단축어만" : {
+      "comment" : "Settings search keywords for the show typing key toggle. Comma-separated words a user of this language would type to find it; translate into natural search words, not literally",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إيقاف الحروف، إخفاء الحروف، الحافظة فقط، العبارات فقط"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vypnout psaní, skrýt klávesy, jen schránka, jen fráze"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "slå tastatur fra, skjul taster, kun udklipsholder, kun fraser"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tastatur ausschalten, Tasten ausblenden, nur Zwischenablage, nur Textbausteine"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "απενεργοποίηση γραφής, απόκρυψη πλήκτρων, μόνο πρόχειρο, μόνο φράσεις"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "turn off typing, hide keys, clipboard only, snippets only"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "apagar escritura, ocultar teclas, solo portapapeles, solo frases"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kirjoituksen poisto, piilota näppäimet, vain leikepöytä, vain fraasit"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "désactiver la saisie, masquer les touches, presse-papiers seul, phrases seules"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "matikan ketik, sembunyikan tombol, hanya papan klip, hanya frasa"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "disattiva scrittura, nascondi tasti, solo appunti, solo frasi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文字キー オフ, キー非表示, クリップボードのみ, 定型文のみ"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "slå av tasting, skjul taster, bare utklippstavle, bare fraser"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "typen uitzetten, toetsen verbergen, alleen klembord, alleen fragmenten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "wyłącz pisanie, ukryj klawisze, tylko schowek, tylko frazy"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "desativar digitação, ocultar teclas, só área de transferência, só snippets"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "отключить набор, скрыть клавиши, только буфер обмена, только фразы"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "stäng av skrivning, dölj tangenter, bara urklipp, bara fraser"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิดปุ่มพิมพ์, ซ่อนปุ่มพิมพ์, ซ่อนแป้นพิมพ์, เฉพาะคลิปบอร์ด, เฉพาะข้อความด่วน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "yazmayı kapat, tuşları gizle, yalnızca pano, yalnızca ifadeler, yazı tuşu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tắt phím gõ, ẩn phím, chỉ bảng tạm, chỉ cụm từ, ẩn bàn phím chữ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭打字, 隐藏键盘, 只用剪贴板, 只用短语"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "關閉打字, 隱藏鍵盤, 只用剪貼簿, 只用短語"
+          }
+        }
+      }
+    },
+    "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요." : {
+      "comment" : "Footer for the show typing key toggle: when off, the keyboard shows only snippets and copied text",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند الإيقاف، تُخفي لوحة المفاتيح زر الحروف وتعرض العبارات والنصوص المنسوخة فقط. اكتب بلوحة المفاتيح المعتادة."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když je vypnuto, klávesnice skryje klávesu psaní a ukáže jen fráze a zkopírovaný text. Psát můžete na své obvyklé klávesnici."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når den er slået fra, skjuler tastaturet bogstavtasterne og viser kun fraser og kopieret tekst. Skriv med dit sædvanlige tastatur."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn aus, blendet die Tastatur die Buchstabentaste aus und zeigt nur Textbausteine und kopierten Text. Tippen kannst du mit deiner gewohnten Tastatur."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όταν είναι απενεργοποιημένο, το πληκτρολόγιο κρύβει το πλήκτρο γραφής και εμφανίζει μόνο φράσεις και αντιγραμμένο κείμενο. Πληκτρολογήστε με το συνηθισμένο σας πληκτρολόγιο."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When off, the keyboard hides the typing key and shows only snippets and copied text. Type with your usual keyboard."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si lo apagas, el teclado oculta la tecla de escritura y solo muestra frases y lo que copiaste. Escribe con tu teclado de siempre."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kun asetus on pois, näppäimistö piilottaa kirjoitusnäppäimen ja näyttää vain fraasit ja kopioidun tekstin. Kirjoita tekstit tavallisella näppäimistölläsi."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si désactivé, le clavier masque la touche de saisie et n'affiche que les phrases et les textes copiés. Saisissez le texte avec votre clavier habituel."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jika dimatikan, keyboard menyembunyikan tombol ketik dan hanya menampilkan Frasa dan teks yang disalin. Ketik dengan keyboard yang biasa Anda pakai."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se è disattivato, la tastiera nasconde il tasto per scrivere e mostra solo le frasi e il testo copiato. Per scrivere usa la tua tastiera abituale."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフにすると、キーボードから文字キーのボタンが消え、定型文とコピーした文だけが表示されます。文字は普段お使いのキーボードで入力してください。"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når den er av, skjuler tastaturet tastetasten og viser bare fraser og kopiert tekst. Skriv med det vanlige tastaturet ditt."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als dit uit staat, verbergt het toetsenbord de lettertoets en toont het alleen Fragmenten en gekopieerde tekst. Typ met je gebruikelijke toetsenbord."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Po wyłączeniu klawiatura ukrywa klawisz pisania i pokazuje tylko frazy oraz skopiowany tekst. Pisz na swojej zwykłej klawiaturze."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desativado, o teclado oculta a tecla de digitação e mostra só Snippets e textos copiados. Digite com o seu teclado de costume."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Если выключить, клавиатура скроет кнопку набора и покажет только фразы и скопированный текст. Печатайте на привычной клавиатуре."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "När det är av döljer tangentbordet skrivknappen och visar bara fraser och kopierad text. Skriv med ditt vanliga tangentbord."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมื่อปิด คีย์บอร์ดจะซ่อนปุ่มพิมพ์ และแสดงเฉพาะข้อความด่วนกับข้อความที่คัดลอก พิมพ์ด้วยคีย์บอร์ดที่ใช้อยู่ตามปกติได้เลย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kapalıyken klavye yazı tuşunu gizler, yalnızca ifadeleri ve kopyalanan metni gösterir. Yazı yazmak için her zamanki klavyenizi kullanın."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khi tắt, bàn phím sẽ ẩn phím gõ và chỉ hiện cụm từ cùng nội dung đã sao chép. Bạn gõ chữ bằng bàn phím quen dùng."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭后，键盘会隐藏打字按钮，只显示短语和复制的内容。打字请用你平时的键盘。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "關閉後，鍵盤會隱藏打字按鈕，只顯示短語和複製的內容。打字請用你平時的鍵盤。"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

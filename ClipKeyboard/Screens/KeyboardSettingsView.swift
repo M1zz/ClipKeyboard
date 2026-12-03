@@ -34,6 +34,8 @@ struct KeyboardSettingsView: View {
     private var learnsPicks: Bool = KeyboardPrefs.learnsPicks.fallback
     @AppStorage(KeyboardPrefs.learnsTypedPhrases.key, store: AppGroup.defaults)
     private var learnsTypedPhrases: Bool = KeyboardPrefs.learnsTypedPhrases.fallback
+    @AppStorage(KeyboardPrefs.showsTypingKey.key, store: AppGroup.defaults)
+    private var showsTypingKey: Bool = KeyboardPrefs.showsTypingKey.fallback
 
     var body: some View {
         List {
@@ -149,6 +151,25 @@ struct KeyboardSettingsView: View {
     /// 키보드로 입력하는 동안 일어나는 일.
     private var typingSection: some View {
         Section {
+            // 사용자 의견에서 왔다(2026-12): "넣은 키보드가 불편하다, 빼고 클립보드로만 쓰게 해 달라."
+            // 끄면 키보드가 늘 단축어 판으로 열리도록 마지막 판도 단축어로 돌려 둔다.
+            Toggle(isOn: $showsTypingKey) {
+                Label {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(NSLocalizedString("자판 버튼 보이기", comment: "Toggle: show the button that switches the keyboard to its own letter keys"))
+                        Text(NSLocalizedString("끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.",
+                                               comment: "Footer for the show typing key toggle: when off, the keyboard shows only snippets and copied text"))
+                            .font(.caption)
+                            .foregroundColor(theme.textMuted)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                } icon: {
+                    Image(systemName: AppSymbol.keyboard)
+                }
+            }
+            .onChange(of: showsTypingKey) { _, on in
+                if !on { AppGroup.defaults?.set(KeyboardInputMode.snippets.rawValue, forKey: TypingPrefs.modeKey) }
+            }
             // 사용자 요청에서 왔다: "입력 시 진동없도록 설정했으면 좋겠어서."
             Toggle(isOn: $vibrates) {
                 Label {

@@ -3442,6 +3442,10 @@
     "v": "Als je dit uitzet, verdwijnt de microfoon onder het toetsenbord. Laat het aan als je dicteert.",
     "src": "8bedfb30fb"
   },
+  "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.": {
+    "v": "Als dit uit staat, verbergt het toetsenbord de lettertoets en toont het alleen Fragmenten en gekopieerde tekst. Typ met je gebruikelijke toetsenbord.",
+    "src": "d9b6686503"
+  },
   "끌어서 스택 만들기": {
     "v": "Sleep om te stapelen",
     "src": "417bafd89e"
@@ -9618,6 +9622,14 @@
   "자판": {
     "v": "Toetsenbord",
     "src": "7bb07c5f0b"
+  },
+  "자판 끄기, 자판 감추기, 클립보드만, 단축어만": {
+    "v": "typen uitzetten, toetsen verbergen, alleen klembord, alleen fragmenten",
+    "src": "546bb94a34"
+  },
+  "자판 버튼 보이기": {
+    "v": "Lettertoets tonen",
+    "src": "640afe2d86"
   },
   "자판 위의 '단축어'를 누르면 단축어 판이 나와요": {
     "v": "Tik boven de toetsen op 'Snippets' om je snippets te openen",

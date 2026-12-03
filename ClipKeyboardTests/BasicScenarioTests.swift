@@ -543,6 +543,20 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertNil(FrequentClips.suggestion(among: clips, ledger: FrequentClips.load(from: AppGroup.defaults), savedValues: []))
     }
 
+    /// 자판 없이 단축어 · 클립보드만 쓰고 싶은 사람은 설정에서 자판 버튼을 감춘다(2026-12 사용자 의견).
+    /// 기본은 보인다(지금까지의 모습). 설정 검색으로 찾을 수 있다.
+    func test_자판_버튼은_설정에서_감출_수_있다() {
+        let key = KeyboardPrefs.showsTypingKey.key
+        let saved = AppGroup.defaults?.object(forKey: key)
+        defer { AppGroup.defaults?.set(saved, forKey: key) }
+
+        AppGroup.defaults?.removeObject(forKey: key)
+        XCTAssertTrue(KeyboardPrefs.showsTypingKey.value(), "처음에는 자판 버튼이 보인다")
+        AppGroup.defaults?.set(false, forKey: key)
+        XCTAssertFalse(KeyboardPrefs.showsTypingKey.value(), "키보드는 이 값을 읽어 자판 버튼을 감춘다")
+        XCTAssertTrue(SettingsDirectory.search(NSLocalizedString("자판 버튼 보이기", comment: "")).contains { $0.id == "keyboard.showsTypingKey" })
+    }
+
     /// 앱 설정에서 넣어 둔 추천 낱말이 키보드 띠에 서고, 누르면 그 낱말이 들어간다(2026-12 사용자 요청).
     /// 지우면 더는 서지 않는다.
     func test_설정에서_넣은_추천_낱말이_키보드_띠에_선다() throws {

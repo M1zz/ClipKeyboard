@@ -3442,6 +3442,10 @@
     "v": "Si lo desactivas, el micrófono bajo el teclado desaparece. Déjalo activado si usas dictado.",
     "src": "8bedfb30fb"
   },
+  "끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.": {
+    "v": "Si lo apagas, el teclado oculta la tecla de escritura y solo muestra frases y lo que copiaste. Escribe con tu teclado de siempre.",
+    "src": "d9b6686503"
+  },
   "끌어서 스택 만들기": {
     "v": "Arrastrar para apilar",
     "src": "417bafd89e"
@@ -9618,6 +9622,14 @@
   "자판": {
     "v": "Teclado",
     "src": "7bb07c5f0b"
+  },
+  "자판 끄기, 자판 감추기, 클립보드만, 단축어만": {
+    "v": "apagar escritura, ocultar teclas, solo portapapeles, solo frases",
+    "src": "546bb94a34"
+  },
+  "자판 버튼 보이기": {
+    "v": "Mostrar tecla de escritura",
+    "src": "640afe2d86"
   },
   "자판 위의 '단축어'를 누르면 단축어 판이 나와요": {
     "v": "Toca Frases sobre las teclas para abrir tus frases",
