@@ -14,6 +14,183 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.49.2
+
+### 앱스토어 (한국어)
+
+설정에서 켜면 자주 치는 말을 단축어로 권해요
+내가 정한 낱말이 자판 위에 추천으로 떠요
+자판 버튼을 숨기고 클립보드로만 쓸 수 있어요
+친 말은 이 아이폰 밖으로 나가지 않아요
+
+### App Store (en-US)
+
+Turn it on to get snippet ideas from what you type
+Add your own words to the suggestion bar
+Hide the typing keys and use it as a clipboard
+What you type never leaves your iPhone
+
+### App Store (en-GB)
+
+Turn it on to get snippet ideas from what you type
+Add your own words to the suggestion bar
+Hide the typing keys and use it as a clipboard
+What you type never leaves your iPhone
+
+### App Store (zh-Hans)
+
+在设置中开启后，常打的话会被推荐为快捷短语
+可自己添加词语，打字时显示在推荐栏
+可隐藏打字按钮，只当剪贴板使用
+你打的字不会离开这台 iPhone
+
+### App Store (zh-Hant)
+
+在設定中開啟後，常打的話會被推薦為快捷短語
+可自行加入詞語，打字時顯示在建議列
+可隱藏打字按鈕，只當剪貼簿使用
+你打的字不會離開這台 iPhone
+
+### App Store (Russian)
+
+Включите, и частые фразы станут подсказками
+Добавляйте свои слова в строку подсказок
+Скройте клавиши и пользуйтесь только буфером
+Набранный текст не покидает ваш iPhone
+
+### App Store (Japanese)
+
+設定でオンにすると、よく打つ言葉をスニペットに提案
+自分で決めた単語がキーボードの候補に出ます
+入力キーを隠してクリップボード専用にできます
+入力した文字はこのiPhoneの外に出ません
+
+### App Store (es-MX)
+
+Actívalo y te sugerimos fragmentos de lo que escribes
+Agrega tus propias palabras a la barra de sugerencias
+Oculta las teclas y úsalo solo como portapapeles
+Lo que escribes nunca sale de tu iPhone
+
+### App Store (de-DE)
+
+Einschalten und Textbausteine aus Getipptem erhalten
+Eigene Wörter in der Vorschlagsleiste
+Tasten ausblenden und nur als Zwischenablage nutzen
+Was du tippst, verlässt dein iPhone nie
+
+### App Store (Thai)
+
+เปิดในการตั้งค่า แล้วคำที่พิมพ์บ่อยจะถูกแนะนำเป็นข้อความด่วน
+เพิ่มคำของคุณเองให้ขึ้นในแถบคำแนะนำ
+ซ่อนปุ่มพิมพ์และใช้เป็นคลิปบอร์ดอย่างเดียวได้
+สิ่งที่คุณพิมพ์ไม่ออกไปนอก iPhone เครื่องนี้
+
+### App Store (Vietnamese)
+
+Bật lên để được gợi ý đoạn mẫu từ những gì bạn gõ
+Thêm từ của riêng bạn vào thanh gợi ý
+Ẩn phím gõ và chỉ dùng làm bảng nhớ tạm
+Những gì bạn gõ không rời khỏi iPhone
+
+### App Store (fr-FR)
+
+Activez-le pour des extraits tirés de ce que vous tapez
+Ajoutez vos propres mots à la barre de suggestions
+Masquez les touches et gardez juste le presse-papiers
+Ce que vous tapez ne quitte jamais votre iPhone
+
+### App Store (Italian)
+
+Attivalo per avere frammenti da ciò che scrivi
+Aggiungi le tue parole alla barra dei suggerimenti
+Nascondi i tasti e usalo solo come appunti
+Ciò che scrivi non lascia mai il tuo iPhone
+
+### App Store (pt-BR)
+
+Ative para receber sugestões de atalhos do que você digita
+Adicione suas próprias palavras à barra de sugestões
+Oculte as teclas e use só como área de transferência
+O que você digita nunca sai do seu iPhone
+
+### App Store (Czech)
+
+Po zapnutí navrhne zkratky z toho, co píšete
+Přidejte vlastní slova do lišty návrhů
+Skryjte klávesy a používejte jen schránku
+Co napíšete, nikdy neopustí váš iPhone
+
+### App Store (Danish)
+
+Slå det til og få tekstbidder ud fra det, du skriver
+Føj dine egne ord til forslagslinjen
+Skjul tasterne og brug den kun som udklipsholder
+Det, du skriver, forlader aldrig din iPhone
+
+### App Store (Greek)
+
+Ενεργοποιήστε το για προτάσεις από ό,τι πληκτρολογείτε
+Προσθέστε δικές σας λέξεις στη γραμμή προτάσεων
+Κρύψτε τα πλήκτρα και χρησιμοποιήστε μόνο το πρόχειρο
+Ό,τι πληκτρολογείτε δεν φεύγει από το iPhone σας
+
+### App Store (Finnish)
+
+Ota käyttöön ja saat pikatekstejä kirjoittamastasi
+Lisää omia sanoja ehdotuspalkkiin
+Piilota näppäimet ja käytä vain leikepöytänä
+Kirjoittamasi ei koskaan lähde iPhonestasi
+
+### App Store (Indonesian)
+
+Aktifkan untuk saran cuplikan dari yang Anda ketik
+Tambahkan kata Anda sendiri ke bilah saran
+Sembunyikan tombol ketik dan pakai sebagai papan klip saja
+Yang Anda ketik tidak pernah keluar dari iPhone
+
+### App Store (Norwegian)
+
+Slå det på og få tekstbiter fra det du skriver
+Legg til egne ord i forslagslinjen
+Skjul tastene og bruk den bare som utklippstavle
+Det du skriver, forlater aldri iPhonen din
+
+### App Store (Dutch)
+
+Zet het aan voor tekstfragmenten uit wat je typt
+Voeg je eigen woorden toe aan de suggestiebalk
+Verberg de toetsen en gebruik alleen het klembord
+Wat je typt, verlaat je iPhone nooit
+
+### App Store (Polish)
+
+Włącz, by dostawać skróty z tego, co piszesz
+Dodaj własne słowa do paska podpowiedzi
+Ukryj klawisze i używaj tylko schowka
+To, co piszesz, nigdy nie opuszcza iPhone'a
+
+### App Store (Swedish)
+
+Slå på för textsnuttar utifrån det du skriver
+Lägg till egna ord i förslagsraden
+Dölj tangenterna och använd bara urklipp
+Det du skriver lämnar aldrig din iPhone
+
+### App Store (Turkish)
+
+Açtığınızda sık yazdıklarınız kısayol olarak önerilir
+Öneri çubuğuna kendi kelimelerinizi ekleyin
+Tuşları gizleyip yalnızca pano olarak kullanın
+Yazdıklarınız iPhone'unuzdan asla çıkmaz
+
+### App Store (Arabic)
+
+فعّلها لتقترح عليك اختصارات مما تكتبه كثيرًا
+أضف كلماتك الخاصة إلى شريط الاقتراحات
+أخفِ أزرار الكتابة واستخدمه كحافظة فقط
+ما تكتبه لا يغادر جهاز iPhone أبدًا
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)
