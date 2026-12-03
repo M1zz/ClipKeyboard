@@ -544,7 +544,7 @@ final class BasicScenarioTests: XCTestCase {
     }
 
     /// 자판으로 같은 말을 세 번 넘게 치면 임시함 '자주 친 말' 칸에 서고, 저장하면 다시 세지 않는다(2026-12 사용자 요청).
-    /// 끄면 세지 않고 센 것도 지운다. 번호가 든 말은 처음부터 세지 않는다.
+    /// 기본은 꺼져 있어 설정에서 켠 사람만 센다. 끄면 센 것도 지운다. 번호가 든 말은 처음부터 세지 않는다.
     func test_자판으로_자주_친_말은_임시함에_오르고_끄면_지워진다() throws {
         let ledgerKey = DefaultsKey.keyboardTypedPhrases
         let prefKey = KeyboardPrefs.learnsTypedPhrases.key
@@ -556,9 +556,14 @@ final class BasicScenarioTests: XCTestCase {
             ShortcutCandidates.shared.reload()
         }
         AppGroup.defaults?.removeObject(forKey: ledgerKey)
-        AppGroup.defaults?.set(true, forKey: prefKey)
+        AppGroup.defaults?.removeObject(forKey: prefKey)
 
         let phrase = "확인하고 바로 연락드릴게요"
+        // 기본은 꺼져 있다. 설정에서 켜기 전에는 세지 않는다.
+        for _ in 0..<3 { TypedPhrases.note(line: phrase) }
+        XCTAssertTrue(TypedPhrases.load().entries.isEmpty, "켜기 전에는 세지 않는다")
+        AppGroup.defaults?.set(true, forKey: prefKey)
+
         // 키보드가 줄을 끝낼 때 부르는 길 그대로(`TypedPhrases.note`). 두 번은 아직 오르지 않는다.
         TypedPhrases.note(line: phrase)
         TypedPhrases.note(line: phrase)
