@@ -394,6 +394,10 @@ enum DefaultsKey {
     /// 자판으로 친 말을 셀지. App Group. **기본 끔**: 더 나은 추천을 원하는 사람이 설정에서 켠다(사용자 결정, 2026-12).
     /// 끄면 센 것도 지운다.
     static let keyboardLearnsTypedPhrases = "keyboardLearnsTypedPhrases.v1"
+    /// 사람이 직접 넣어 둔 추천 낱말(`SuggestionWords`, [String]). App Group, 이 기기에만.
+    ///
+    /// 사용자 요청에서 왔다: "키보드를 치다가 추천으로 뜰 여러 단어들을 앱에서 설정할 수 있게."
+    static let keyboardSuggestionWords = "keyboardSuggestionWords.v1"
     /// 목록 카드의 최소 높이(pt). 표준 UserDefaults (앱 전용).
     static let memoCardHeight = "memoCardHeight"
     static let koreanEnabledMigratedV1 = "koreanEnabledMigrated_v1"

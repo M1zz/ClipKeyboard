@@ -543,6 +543,27 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertNil(FrequentClips.suggestion(among: clips, ledger: FrequentClips.load(from: AppGroup.defaults), savedValues: []))
     }
 
+    /// 앱 설정에서 넣어 둔 추천 낱말이 키보드 띠에 서고, 누르면 그 낱말이 들어간다(2026-12 사용자 요청).
+    /// 지우면 더는 서지 않는다.
+    func test_설정에서_넣은_추천_낱말이_키보드_띠에_선다() throws {
+        let key = DefaultsKey.keyboardSuggestionWords
+        let saved = AppGroup.defaults?.object(forKey: key)
+        defer { AppGroup.defaults?.set(saved, forKey: key) }
+
+        // 설정 화면이 부르는 길 그대로: 한 칸에 여럿을 넣고 저장한다.
+        SuggestionWords.save(SuggestionWords.adding("크로코클립, 테헤란로", to: []))
+        // 키보드가 뜰 때 읽는 길 그대로.
+        let words = SuggestionWords.load()
+        XCTAssertEqual(words, ["크로코클립", "테헤란로"])
+        let pick = try XCTUnwrap(TypedShortcut.picks(for: "테헤", memos: [], replacements: [], words: words).first)
+        XCTAssertEqual(pick.text, "테헤란로")
+        XCTAssertEqual(pick.typed, "테헤", "칩을 누르면 친 '테헤' 를 지우고 낱말을 넣는다")
+
+        // 지우면 서지 않는다.
+        SuggestionWords.save(words.filter { $0 != "테헤란로" })
+        XCTAssertTrue(TypedShortcut.picks(for: "테헤", memos: [], replacements: [], words: SuggestionWords.load()).isEmpty)
+    }
+
     /// 자판으로 같은 말을 세 번 넘게 치면 임시함 '자주 친 말' 칸에 서고, 저장하면 다시 세지 않는다(2026-12 사용자 요청).
     /// 기본은 꺼져 있어 설정에서 켠 사람만 센다. 끄면 센 것도 지운다. 번호가 든 말은 처음부터 세지 않는다.
     func test_자판으로_자주_친_말은_임시함에_오르고_끄면_지워진다() throws {

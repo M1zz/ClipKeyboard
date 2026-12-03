@@ -84,6 +84,7 @@
 		58338FD62AD1A574002DC753 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 58C4733F2A109F0E009D87BC /* Assets.xcassets */; };
 		585FE9772ACC62A5003A7FF9 /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 585FE9762ACC62A5003A7FF9 /* KeyboardView.swift */; };
 		587381EE2F2A66120042ECA4 /* KeyboardLayoutSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587381ED2F2A66120042ECA4 /* KeyboardLayoutSettings.swift */; };
+		7A1C0E2B9F4D4B6E8C3A5D24 /* SuggestionWordsSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0E2B9F4D4B6E8C3A5D23 /* SuggestionWordsSettingsView.swift */; };
 		587382A42F2B7EBD0042ECA4 /* ReviewManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587382A32F2B7EBD0042ECA4 /* ReviewManager.swift */; };
 		587384852F2E7AD40042ECA4 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 587384842F2E7AD40042ECA4 /* WidgetKit.framework */; };
 		587384872F2E7AD40042ECA4 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 587384862F2E7AD40042ECA4 /* SwiftUI.framework */; };
@@ -311,6 +312,7 @@
 		DYK0BUILD000000000000001 /* DidYouKnow.swift in Sources */ = {isa = PBXBuildFile; fileRef = DYK0FILE0000000000000001 /* DidYouKnow.swift */; };
 		DYK0BUILD000000000000002 /* DidYouKnowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DYK0FILE0000000000000002 /* DidYouKnowView.swift */; };
 		E0334BEF3A7CD6F30CB4BEFF /* KeyboardSessionLedger.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEFC356ABA611E8224523881 /* KeyboardSessionLedger.swift */; };
+		7A1C0E2B9F4D4B6E8C3A5D21 /* SuggestionWords.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0E2B9F4D4B6E8C3A5D20 /* SuggestionWords.swift */; };
 		E03EC2407C9D302B3760EEFE /* TypingLayouts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C457EA7B9496AEC923BA562 /* TypingLayouts.swift */; };
 		E1CE2D342D3BE0BAB7A65B27 /* VaultSprite.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B2BAD64480FDDD9FD723377 /* VaultSprite.swift */; };
 		E246C2401B0C9BB8D44F4FE1 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1396EB22C5749F763307098D /* ShareViewController.swift */; };
@@ -319,6 +321,7 @@
 		E6F33194840B89ECC7363991 /* TypingLayouts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C457EA7B9496AEC923BA562 /* TypingLayouts.swift */; };
 		E8D756E2F761C3B669024203 /* BeaconBackgroundScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FA37B3782B1E1BF0CCBDCFD /* BeaconBackgroundScheduler.swift */; };
 		E8E893AB668C9275404C6DF1 /* KeyboardSessionLedger.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEFC356ABA611E8224523881 /* KeyboardSessionLedger.swift */; };
+		7A1C0E2B9F4D4B6E8C3A5D22 /* SuggestionWords.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0E2B9F4D4B6E8C3A5D20 /* SuggestionWords.swift */; };
 		E93A9A4F98E99C1C0644B05E /* MemoSyncCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050AEED88220E19330F5B15C /* MemoSyncCore.swift */; };
 		EC47DE462138DFBE4BCD912F /* QuickShortcutSave.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8460217AE452162D125D8E0D /* QuickShortcutSave.swift */; };
 		EMPTYSTATES00000000EE2 /* MemoListEmptyStates.swift in Sources */ = {isa = PBXBuildFile; fileRef = EMPTYSTATES00000000EE1 /* MemoListEmptyStates.swift */; };
@@ -556,6 +559,7 @@
 		5823DCC838AAB484E7497F81 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		585FE9762ACC62A5003A7FF9 /* KeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardView.swift; sourceTree = "<group>"; };
 		587381ED2F2A66120042ECA4 /* KeyboardLayoutSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardLayoutSettings.swift; sourceTree = "<group>"; };
+		7A1C0E2B9F4D4B6E8C3A5D23 /* SuggestionWordsSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuggestionWordsSettingsView.swift; sourceTree = "<group>"; };
 		587382A32F2B7EBD0042ECA4 /* ReviewManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewManager.swift; sourceTree = "<group>"; };
 		587384822F2E7AD40042ECA4 /* widgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = widgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		587384842F2E7AD40042ECA4 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
@@ -732,6 +736,7 @@
 		BBBF89BF05280384DFA22D47 /* ConversionDictionaryFile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConversionDictionaryFile.swift; sourceTree = "<group>"; };
 		BDEBF8F82F784128BD3AF5AB /* ClipboardHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardHistoryStore.swift; sourceTree = "<group>"; };
 		BEFC356ABA611E8224523881 /* KeyboardSessionLedger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardSessionLedger.swift; sourceTree = "<group>"; };
+		7A1C0E2B9F4D4B6E8C3A5D20 /* SuggestionWords.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuggestionWords.swift; sourceTree = "<group>"; };
 		BF0E625D89A01CCF79B68180 /* id */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = id; path = id.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		BGIMGFILE000000000000001 /* BackgroundImageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundImageStore.swift; sourceTree = "<group>"; };
 		BGPICKERSHEET0000000DD1 /* ListBackgroundPickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListBackgroundPickerSheet.swift; sourceTree = "<group>"; };
@@ -1190,6 +1195,7 @@
 				8ED0D52F6181F31C27433F4E /* PersonaInference.swift */,
 				3877F54D058455927CBAA013 /* PlaceholderSequence.swift */,
 				BEFC356ABA611E8224523881 /* KeyboardSessionLedger.swift */,
+				7A1C0E2B9F4D4B6E8C3A5D20 /* SuggestionWords.swift */,
 				310104D6B9DB97326527EEF0 /* FrequentClips.swift */,
 				7A1C0E2B9F4D4B6E8C3A5D10 /* TypedPhrases.swift */,
 				33A48A315EBCE9B2823C1C19 /* UsageRhythm.swift */,
@@ -1280,6 +1286,7 @@
 				TB00022F0000000000000002 /* TabBarProbe.swift */,
 				581D8A992F49B4E900F2F032 /* PaywallView.swift */,
 				587381ED2F2A66120042ECA4 /* KeyboardLayoutSettings.swift */,
+				7A1C0E2B9F4D4B6E8C3A5D23 /* SuggestionWordsSettingsView.swift */,
 				5F3FC1EC36F759AA644D2DAB /* SecurePINSettings.swift */,
 				98BFD7118CEB30C3953DADC1 /* CategorySettings.swift */,
 				AA0000B100000001F3B00030 /* CategoryCleanupNotice.swift */,
@@ -1823,6 +1830,7 @@
 				5122552BB078CED5A59A3AEB /* PlaceholderSequence.swift in Sources */,
 				PVLBUILD000000000000000A2 /* PlaceholderValuePicker.swift in Sources */,
 				E0334BEF3A7CD6F30CB4BEFF /* KeyboardSessionLedger.swift in Sources */,
+				7A1C0E2B9F4D4B6E8C3A5D21 /* SuggestionWords.swift in Sources */,
 				CE5D1C53006473157051D0F0 /* UsageRhythm.swift in Sources */,
 				D9F81F4005E5FDAAAEA43A3A /* AppLanguage.swift in Sources */,
 				KBFEED0B0000000000000002 /* KeyboardMemoFeed.swift in Sources */,
@@ -1902,6 +1910,7 @@
 				D70976F231DF49E88A74FC97 /* PlaceholderSequence.swift in Sources */,
 				PVLBUILD000000000000000A3 /* PlaceholderValuePicker.swift in Sources */,
 				E8E893AB668C9275404C6DF1 /* KeyboardSessionLedger.swift in Sources */,
+				7A1C0E2B9F4D4B6E8C3A5D22 /* SuggestionWords.swift in Sources */,
 				8FE0CD72D8835120A0F375CE /* UsageRhythm.swift in Sources */,
 				2DECE05C81C009F6FE7B1D49 /* UsageStatsCache.swift in Sources */,
 				FCD2BA0589515519BB3C32B7 /* LanguageSettingsView.swift in Sources */,
@@ -1972,6 +1981,7 @@
 				58DM00042FAA1B0100000004 /* DemoDataService.swift in Sources */,
 				58SV00052F9A1B0100000005 /* OCRService.swift in Sources */,
 				587381EE2F2A66120042ECA4 /* KeyboardLayoutSettings.swift in Sources */,
+				7A1C0E2B9F4D4B6E8C3A5D24 /* SuggestionWordsSettingsView.swift in Sources */,
 				B563C16987407051299C9A64 /* SecurePINSettings.swift in Sources */,
 				61864F395C2773BF9C2498DF /* CategorySettings.swift in Sources */,
 				AA0000B200000001F3B00031 /* CategoryCleanupNotice.swift in Sources */,

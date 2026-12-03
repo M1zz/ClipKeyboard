@@ -3518,6 +3518,10 @@
     "v": "Plat",
     "src": "d3c1298a5e"
   },
+  "낱말 넣기 (쉼표로 여럿)": {
+    "v": "Woorden toevoegen (meerdere met komma's)",
+    "src": "dd7070a022"
+  },
   "내 %@": {
     "v": "Mijn %@",
     "src": "1cc78149cf"
@@ -3681,6 +3685,13 @@
   "넣어 두신 사진이 지워져요. 사진첩의 원본은 그대로예요.": {
     "v": "De toegevoegde foto wordt verwijderd. Het origineel in je fotobibliotheek blijft staan.",
     "src": "edcc646101"
+  },
+  "넣어 둔 낱말 %d개": {
+    "v": {
+      "one": "%d woord",
+      "other": "%d woorden"
+    },
+    "src": "656231ca06"
   },
   "넣은 뒤 커서 자리 기억": {
     "v": "Cursorplek onthouden",
@@ -8269,6 +8280,10 @@
     "v": "Een verfijningsupdate op basis van de feedback die je ons hebt gestuurd",
     "src": "57c3b0e6ee"
   },
+  "여럿이 맞으면 위에 있는 낱말이 먼저 떠요. 밀어서 지울 수 있어요.": {
+    "v": "Als er meer passen, staan de woorden bovenaan het eerst. Veeg om te verwijderen.",
+    "src": "96b3bf8bbb"
+  },
   "여태 딴 데 적어 두신 것, 한 번에 옮겨요": {
     "v": "Breng alles over wat je elders hebt bewaard",
     "src": "41784ce31a"
@@ -9487,6 +9502,10 @@
   "자동 붙여넣기가 차단됩니다. 하지만 길게 눌러서 수동으로 붙여넣기는 가능합니다.": {
     "v": "Automatisch plakken wordt geblokkeerd. Je kunt wel handmatig plakken door lang te drukken.",
     "src": "3083c034e7"
+  },
+  "자동 완성, 사용자 사전, 단어 추가, 추천 단어": {
+    "v": "automatisch aanvullen, gebruikerswoordenboek, woorden toevoegen, woordsuggesties",
+    "src": "ef591da540"
   },
   "자동 추가될 카테고리": {
     "v": "Categorieën die worden toegevoegd",
@@ -10761,6 +10780,10 @@
     "v": "Beste keuze",
     "src": "9190a625fe"
   },
+  "추천 낱말": {
+    "v": "Voorgestelde woorden",
+    "src": "d084db3b23"
+  },
   "추천 단축어 %@": {
     "v": "Voorgesteld fragment %@",
     "src": "e583e5f3b5"
@@ -11266,6 +11289,10 @@
   "클립보드에서 이미지 붙여넣기": {
     "v": "Plak afbeelding vanaf klembord",
     "src": "bd4f9f2077"
+  },
+  "클립키보드 자판으로 앞 두 글자 이상을 치면 위 띠에 이 낱말이 떠요. 누르면 친 글자 대신 들어가요. 이 아이폰에만 남아요.": {
+    "v": "Typ je de eerste twee letters of meer op het ClipKeyboard-toetsenbord, dan verschijnt het woord in de balk erboven. Tik erop om te vervangen wat je typte. De woorden blijven alleen op deze iPhone.",
+    "src": "5c5235bdc4"
   },
   "클립키보드 추가": {
     "v": "Voeg ClipKeyboard toe",

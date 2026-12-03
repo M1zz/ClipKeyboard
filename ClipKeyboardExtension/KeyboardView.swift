@@ -350,6 +350,8 @@ struct KeyboardView: View {
 
     // 데이터 상태
     @State private var allMemos: [Memo] = []
+    /// 사람이 앱에서 넣어 둔 추천 낱말(`SuggestionWords`). 키보드는 뜰 때마다 새로 만들어지므로 그때 한 번 읽는다.
+    @State private var suggestionWords: [String] = SuggestionWords.load()
     /// "한도까지 n개 남음" 띠를 세워도 되는가. 키보드가 뜰 때 한 번 본다(`PromptLedger`).
     ///
     /// ⚠️ 그릴 때마다 원장을 읽지 않는다. 키보드는 자주 다시 그려진다.
@@ -2218,7 +2220,8 @@ struct KeyboardView: View {
                     guard word.count >= TypedShortcut.wordMinimum else { return [] }
                     let learned = TypedShortcut.learnedPicks(ids: ShortcutLearning.memoIDs(for: word.lowercased()),
                                                              typed: word, memos: allMemos)
-                    let named = TypedShortcut.picks(for: word, memos: allMemos, replacements: documentState.textReplacements)
+                    let named = TypedShortcut.picks(for: word, memos: allMemos, replacements: documentState.textReplacements,
+                                                    words: suggestionWords)
                     // 배운 것이 먼저. 같은 글은 한 번만.
                     var seen = Set<String>()
                     return (learned + named).filter { seen.insert($0.text).inserted }.prefix(3).map { $0 }

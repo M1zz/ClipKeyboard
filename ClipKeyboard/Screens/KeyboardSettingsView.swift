@@ -70,6 +70,11 @@ struct KeyboardSettingsView: View {
                 Label(NSLocalizedString("키보드 레이아웃", comment: "Keyboard layout"),
                       systemImage: AppSymbol.rectangle3Group)
             }
+            // 치다가 위 띠에 뜰 낱말을 직접 넣는다(`SuggestionWords`, 사용자 요청 2026-12).
+            FoldLink(destination: SuggestionWordsSettingsView()) {
+                Label(NSLocalizedString("추천 낱말", comment: "Settings: screen title for custom words suggested while typing"),
+                      systemImage: AppSymbol.textCursor)
+            }
         }
     }
 

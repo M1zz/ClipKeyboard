@@ -394,7 +394,10 @@ enum TypedShortcut {
     /// 내용으로 맞추기: 사용자 요청(2026-11). "leeo@" 까지 치면 단축어 내용 "leeo@kakao.com" 이 칩으로 서고,
     /// 누르면 친 낱말을 지우고 내용 전체가 들어간다. 잠근 단축어는 이름처럼 내용으로도 꺼내지 않는다.
     /// 들어 있는 것으로 맞추기: 사용자 요청(2026-11). 이름 · 내용에 친 글이 **들어 있으면** 선다.
-    static func picks(for word: String, memos: [Memo], replacements: [Replacement], limit: Int = 3) -> [Pick] {
+    /// 추천 낱말(`SuggestionWords`): 사용자 요청(2026-12). 사람이 직접 넣어 둔 낱말이 친 낱말로 **시작하면**
+    /// 똑같은 것 바로 다음에 선다. 사람이 일부러 넣어 둔 것이라 단축어 이름보다 앞이다.
+    static func picks(for word: String, memos: [Memo], replacements: [Replacement],
+                      words: [String] = [], limit: Int = 3) -> [Pick] {
         guard word.count >= wordMinimum else { return [] }
         let options: String.CompareOptions = [.caseInsensitive, .widthInsensitive]
         func same(_ a: String) -> Bool { a.compare(word, options: options) == .orderedSame }
@@ -418,7 +421,11 @@ enum TypedShortcut {
 
         let exact = replacements.filter { same($0.shortcut) }.map { Pick(typed: word, title: $0.phrase, text: $0.phrase, memoID: nil) }
             + usable.filter { !$0.title.isEmpty && same($0.title) }.map(pick)
+        let suggested = words
+            .filter { !same($0) && Self.place(of: word, in: $0) == .start }
+            .map { Pick(typed: word, title: $0, text: $0, memoID: nil) }
         let ordered = exact
+            + suggested
             + byTitle(.start, minimum: wordMinimum)
             + byTitle(.wordStart, minimum: wordMinimum)
             + byValue(.start, minimum: valuePrefixMinimum)

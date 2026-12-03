@@ -479042,6 +479042,1080 @@
           }
         }
       }
+    },
+    "추천 낱말" : {
+      "comment" : "Settings: screen title for custom words suggested while typing",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كلمات مقترحة"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navrhovaná slova"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foreslåede ord"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorgeschlagene Wörter"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Προτεινόμενες λέξεις"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suggested Words"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palabras sugeridas"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ehdotetut sanat"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mots suggérés"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kata Saran"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parole suggerite"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "候補の語"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foreslåtte ord"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voorgestelde woorden"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podpowiadane słowa"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palavras sugeridas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подсказки слов"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Föreslagna ord"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำแนะนำ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önerilen Kelimeler"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Từ gợi ý"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "推荐词语"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "推薦詞語"
+          }
+        }
+      }
+    },
+    "자동 완성, 사용자 사전, 단어 추가, 추천 단어" : {
+      "comment" : "Settings search keywords for the custom suggestion words screen. Comma-separated words a user of this language would type to find it; translate into natural search words, not literally",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إكمال تلقائي، قاموس المستخدم، إضافة كلمات، اقتراح كلمات"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "automatické doplňování, uživatelský slovník, přidat slova, navrhovaná slova, našeptávač"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autofuldførelse, brugerordbog, tilføj ord, ordforslag"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autovervollständigung, Benutzerwörterbuch, Wörter hinzufügen, Wortvorschläge"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "αυτόματη συμπλήρωση, λεξικό χρήστη, προσθήκη λέξεων, προτεινόμενες λέξεις"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autocomplete, user dictionary, add words, word suggestions"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autocompletar, diccionario personal, agregar palabras, palabras sugeridas"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "automaattinen täydennys, käyttäjän sanakirja, lisää sanoja, sanaehdotukset"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "saisie automatique, dictionnaire personnel, ajouter des mots, suggestions de mots"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autolengkap, kamus pengguna, tambah kata, saran kata"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "completamento automatico, dizionario personale, aggiungi parole, parole suggerite"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動入力, ユーザ辞書, 単語追加, 候補, 予測変換"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autofullfør, brukerordbok, legg til ord, ordforslag"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "automatisch aanvullen, gebruikerswoordenboek, woorden toevoegen, woordsuggesties"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autouzupełnianie, słownik użytkownika, dodaj słowa, podpowiedzi słów"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autocompletar, dicionário do usuário, adicionar palavras, sugestões de palavras"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "автозамена, пользовательский словарь, добавить слова, подсказки слов"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "autokorrigering, användarordbok, lägg till ord, ordförslag"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เติมข้อความอัตโนมัติ, พจนานุกรมผู้ใช้, เพิ่มคำ, คำแนะนำ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "otomatik tamamlama, kullanıcı sözlüğü, kelime ekle, önerilen kelimeler"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tự động hoàn thành, từ điển người dùng, thêm từ, gợi ý từ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动补全, 用户词典, 添加词语, 推荐词"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動補全, 使用者詞典, 新增詞語, 推薦詞"
+          }
+        }
+      }
+    },
+    "낱말 넣기 (쉼표로 여럿)" : {
+      "comment" : "Suggestion words: text field placeholder; several words can be separated by commas",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أضف كلمات (افصل بينها بفواصل)"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přidejte slova (oddělte čárkou)"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tilføj ord (adskil med komma)"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wörter hinzufügen (mit Komma trennen)"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Προσθήκη λέξεων (χωρισμένες με κόμμα)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add words (separate with commas)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agregar palabras (separadas por comas)"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää sanoja (erota pilkuilla)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter des mots (séparés par des virgules)"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tambah kata (pisahkan dengan koma)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi parole (separale con virgole)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力語を追加(カンマで複数)"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legg til ord (skill med komma)"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Woorden toevoegen (meerdere met komma's)"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dodaj słowa (oddziel przecinkami)"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adicionar palavras (separe com vírgulas)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавьте слова (через запятую)"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lägg till ord (separera med kommatecken)"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เพิ่มคำ (คั่นด้วยเครื่องหมายจุลภาค)"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kelime ekleyin (virgülle ayırın)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm từ (cách nhau bằng dấu phẩy)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加词语（用逗号分隔多个）"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新增詞語（用逗號分隔多個）"
+          }
+        }
+      }
+    },
+    "클립키보드 자판으로 앞 두 글자 이상을 치면 위 띠에 이 낱말이 떠요. 누르면 친 글자 대신 들어가요. 이 아이폰에만 남아요." : {
+      "comment" : "Suggestion words: explains when the words appear while typing and that they stay on this iPhone",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند كتابة أول حرفين أو أكثر على لوحة مفاتيح ClipKeyboard، تظهر الكلمة في الشريط أعلاه. اضغط عليها لتحل محل ما كتبته. تبقى الكلمات على هذا الـ iPhone فقط."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když na klávesnici ClipKeyboard napíšete první dvě nebo více písmen, slovo se zobrazí v liště nahoře. Klepnutím nahradíte napsaný text. Slova zůstávají jen v tomto iPhonu."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når du skriver de første to bogstaver eller flere på ClipKeyboard, vises ordet i linjen over tastaturet. Tryk på det for at erstatte det, du har skrevet. Ordene bliver kun på denne iPhone."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn du auf der ClipKeyboard-Tastatur die ersten zwei oder mehr Buchstaben tippst, erscheint das Wort in der Leiste darüber. Tippe darauf, um das Getippte zu ersetzen. Die Wörter bleiben nur auf diesem iPhone."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όταν πληκτρολογείτε τα δύο πρώτα γράμματα ή περισσότερα στο πληκτρολόγιο ClipKeyboard, η λέξη εμφανίζεται στη γραμμή από πάνω. Πατήστε τη για να αντικαταστήσει όσα πληκτρολογήσατε. Οι λέξεις παραμένουν μόνο σε αυτό το iPhone."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When you type the first two or more letters on the ClipKeyboard keyboard, the word appears in the bar above. Tap it to replace what you typed. Words stay only on this iPhone."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si escribes las dos primeras letras o más con el teclado de ClipKeyboard, la palabra aparece en la barra de arriba. Tócala para reemplazar lo que escribiste. Las palabras se quedan solo en este iPhone."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kun kirjoitat ClipKeyboard-näppäimistöllä vähintään kaksi ensimmäistä kirjainta, sana näkyy yllä olevassa palkissa. Napauta sitä, niin se korvaa kirjoittamasi. Sanat pysyvät vain tässä iPhonessa."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quand vous saisissez au moins les deux premières lettres avec le clavier ClipKeyboard, le mot apparaît dans la barre au-dessus. Touchez-le pour remplacer ce que vous avez saisi. Les mots restent uniquement sur cet iPhone."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saat Anda mengetik dua huruf pertama atau lebih di keyboard ClipKeyboard, kata ini muncul di bilah atas. Ketuk untuk menggantikan yang Anda ketik. Kata hanya tersimpan di iPhone ini."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando scrivi almeno le prime due lettere con la tastiera ClipKeyboard, la parola compare nella barra sopra. Toccala per sostituire ciò che hai scritto. Le parole restano solo su questo iPhone."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ClipKeyboardのキーボードで最初の2文字以上を入力すると、上のバーにこの語が表示されます。タップすると、入力した文字と置き換わります。語はこのiPhoneにだけ保存されます。"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når du skriver to eller flere bokstaver på ClipKeyboard-tastaturet, vises ordet i linjen over. Trykk på det for å erstatte det du skrev. Ordene blir bare på denne iPhonen."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typ je de eerste twee letters of meer op het ClipKeyboard-toetsenbord, dan verschijnt het woord in de balk erboven. Tik erop om te vervangen wat je typte. De woorden blijven alleen op deze iPhone."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy wpiszesz co najmniej dwie pierwsze litery na klawiaturze ClipKeyboard, słowo pojawi się na pasku powyżej. Stuknij je, aby zastąpić wpisany tekst. Słowa zostają tylko na tym iPhonie."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ao digitar as duas primeiras letras ou mais no teclado do ClipKeyboard, a palavra aparece na barra acima. Toque nela para substituir o que você digitou. As palavras ficam apenas neste iPhone."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Когда вы набираете две или больше первых букв на клавиатуре ClipKeyboard, слово появляется в строке выше. Нажмите на него, чтобы заменить набранное. Слова хранятся только на этом iPhone."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "När du skriver de två första bokstäverna eller fler på ClipKeyboard-tangentbordet visas ordet i fältet ovanför. Tryck på det för att ersätta det du skrev. Orden finns bara kvar på den här iPhone."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมื่อพิมพ์ตัวอักษรตั้งแต่สองตัวแรกขึ้นไปบนคีย์บอร์ด ClipKeyboard คำนี้จะแสดงในแถบด้านบน แตะเพื่อใช้แทนสิ่งที่พิมพ์ คำจะอยู่บน iPhone เครื่องนี้เท่านั้น"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ClipKeyboard klavyesinde ilk iki veya daha fazla harfi yazdığınızda kelime üstteki çubukta görünür. Yazdığınız harflerin yerine geçmesi için kelimeye dokunun. Kelimeler yalnızca bu iPhone'da kalır."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khi bạn gõ từ hai chữ cái đầu trở lên trên bàn phím ClipKeyboard, từ này sẽ hiện ở thanh phía trên. Chạm vào để thay cho phần bạn đã gõ. Các từ chỉ lưu trên iPhone này."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用剪贴键盘打出前两个或更多字时，这个词会出现在上方的栏里。轻点即可替换已输入的字。词语只保存在这台 iPhone 上。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用剪貼鍵盤打出前兩個或更多字時，這個詞會出現在上方的欄裡。輕點即可替換已輸入的字。詞語只儲存在這台 iPhone 上。"
+          }
+        }
+      }
+    },
+    "넣어 둔 낱말 %d개" : {
+      "comment" : "Suggestion words: list header with count. %d is the number of words",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d كلمة مضافة"
+          }
+        },
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d slovo"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d slova"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d slova"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d slov"
+                }
+              }
+            }
+          }
+        },
+        "da" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d ord"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d ord"
+                }
+              }
+            }
+          }
+        },
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d Wort"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d Wörter"
+                }
+              }
+            }
+          }
+        },
+        "el" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d λέξη"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d λέξεις"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d Words"
+          }
+        },
+        "es" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d palabra"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d palabras"
+                }
+              }
+            }
+          }
+        },
+        "fi" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d sana"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d sanaa"
+                }
+              }
+            }
+          }
+        },
+        "fr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d mot"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d mots"
+                }
+              }
+            }
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d Kata"
+          }
+        },
+        "it" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d parola"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d parole"
+                }
+              }
+            }
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力済みの語 %d件"
+          }
+        },
+        "nb" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d ord"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d ord"
+                }
+              }
+            }
+          }
+        },
+        "nl" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d woord"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d woorden"
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d słowo"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d słowa"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d słów"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d słowa"
+                }
+              }
+            }
+          }
+        },
+        "pt-BR" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d palavra"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d palavras"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d слово"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d слова"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d слов"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d слова"
+                }
+              }
+            }
+          }
+        },
+        "sv" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d ord"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d ord"
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d คำที่เพิ่มไว้"
+          }
+        },
+        "tr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d Kelime"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%d Kelime"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d từ đã thêm"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已添加 %d 个词语"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已新增 %d 個詞語"
+          }
+        }
+      }
+    },
+    "여럿이 맞으면 위에 있는 낱말이 먼저 떠요. 밀어서 지울 수 있어요." : {
+      "comment" : "Suggestion words: list footer, order matters and swipe to delete",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إذا تطابقت عدة كلمات، تظهر الكلمات الأعلى في القائمة أولاً. اسحب للحذف."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokud se shoduje více slov, zobrazí se nejdřív ta výše v seznamu. Smazat můžete přejetím."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hvis flere passer, vises de øverste ord først. Stryg for at slette."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei mehreren Treffern erscheinen die oberen Wörter zuerst. Zum Löschen wischen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αν ταιριάζουν πολλές, εμφανίζονται πρώτες οι λέξεις που βρίσκονται ψηλότερα. Σύρετε για διαγραφή."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If several match, the ones higher in the list appear first. Swipe to delete."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si coinciden varias, aparecen primero las que están más arriba. Desliza para borrar."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jos useampi täsmää, ylempänä oleva näkyy ensin. Poista pyyhkäisemällä."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si plusieurs mots correspondent, ceux du haut de la liste s'affichent en premier. Balayez pour supprimer."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jika beberapa cocok, kata yang lebih atas muncul lebih dulu. Geser untuk menghapus."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se più parole corrispondono, quelle più in alto nell'elenco compaiono per prime. Scorri per eliminare."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "複数に一致したときは、上にある語が先に出ます。スワイプで削除できます。"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hvis flere treffer, vises ordene øverst i listen først. Sveip for å slette."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als er meer passen, staan de woorden bovenaan het eerst. Veeg om te verwijderen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeśli pasuje kilka, wyżej na liście pojawi się najpierw. Przesuń, aby usunąć."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se várias corresponderem, as que estão mais acima na lista aparecem primeiro. Deslize para apagar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Если подходит несколько, сначала появится то, что выше в списке. Смахните, чтобы удалить."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Om flera matchar visas de högst upp i listan först. Svep för att ta bort."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถ้ามีหลายคำที่ตรงกัน คำที่อยู่สูงกว่าในรายการจะขึ้นก่อน ปัดเพื่อลบ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birden çok kelime eşleşirse listede üstte olan önce görünür. Silmek için kaydırın."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nếu có nhiều từ khớp, từ nằm trên sẽ hiện trước. Vuốt để xóa."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有多个匹配时，列表中靠上的词先出现。滑动即可删除。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有多個匹配時，列表中靠上的詞先出現。滑動即可刪除。"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

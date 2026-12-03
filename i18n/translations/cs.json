@@ -3624,6 +3624,10 @@
     "v": "Ploché",
     "src": "d3c1298a5e"
   },
+  "낱말 넣기 (쉼표로 여럿)": {
+    "v": "Přidejte slova (oddělte čárkou)",
+    "src": "dd7070a022"
+  },
   "내 %@": {
     "v": "Moje %@",
     "src": "1cc78149cf"
@@ -3787,6 +3791,15 @@
   "넣어 두신 사진이 지워져요. 사진첩의 원본은 그대로예요.": {
     "v": "Přidaná fotka se odstraní. Originál v knihovně fotek zůstane.",
     "src": "edcc646101"
+  },
+  "넣어 둔 낱말 %d개": {
+    "v": {
+      "one": "%d slovo",
+      "few": "%d slova",
+      "many": "%d slova",
+      "other": "%d slov"
+    },
+    "src": "656231ca06"
   },
   "넣은 뒤 커서 자리 기억": {
     "v": "Pamatovat polohu kurzoru",
@@ -8441,6 +8454,10 @@
     "v": "Vylepšení podle zpětné vazby, kterou jste nám poslali",
     "src": "57c3b0e6ee"
   },
+  "여럿이 맞으면 위에 있는 낱말이 먼저 떠요. 밀어서 지울 수 있어요.": {
+    "v": "Pokud se shoduje více slov, zobrazí se nejdřív ta výše v seznamu. Smazat můžete přejetím.",
+    "src": "96b3bf8bbb"
+  },
   "여태 딴 데 적어 두신 것, 한 번에 옮겨요": {
     "v": "Vše, co máte uložené jinde, přeneste najednou",
     "src": "41784ce31a"
@@ -9669,6 +9686,10 @@
   "자동 붙여넣기가 차단됩니다. 하지만 길게 눌러서 수동으로 붙여넣기는 가능합니다.": {
     "v": "Automatické vkládání bude zablokováno. Dlouhým stisknutím ale můžete vkládat ručně.",
     "src": "3083c034e7"
+  },
+  "자동 완성, 사용자 사전, 단어 추가, 추천 단어": {
+    "v": "automatické doplňování, uživatelský slovník, přidat slova, navrhovaná slova, našeptávač",
+    "src": "ef591da540"
   },
   "자동 추가될 카테고리": {
     "v": "Kategorie, které se přidají",
@@ -10965,6 +10986,10 @@
     "v": "Nejvýhodnější",
     "src": "9190a625fe"
   },
+  "추천 낱말": {
+    "v": "Navrhovaná slova",
+    "src": "d084db3b23"
+  },
   "추천 단축어 %@": {
     "v": "Navrhovaná fráze %@",
     "src": "e583e5f3b5"
@@ -11474,6 +11499,10 @@
   "클립보드에서 이미지 붙여넣기": {
     "v": "Vložit obrázek ze schránky",
     "src": "bd4f9f2077"
+  },
+  "클립키보드 자판으로 앞 두 글자 이상을 치면 위 띠에 이 낱말이 떠요. 누르면 친 글자 대신 들어가요. 이 아이폰에만 남아요.": {
+    "v": "Když na klávesnici ClipKeyboard napíšete první dvě nebo více písmen, slovo se zobrazí v liště nahoře. Klepnutím nahradíte napsaný text. Slova zůstávají jen v tomto iPhonu.",
+    "src": "5c5235bdc4"
   },
   "클립키보드 추가": {
     "v": "Přidat ClipKeyboard",

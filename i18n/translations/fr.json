@@ -3518,6 +3518,10 @@
     "v": "Plat",
     "src": "d3c1298a5e"
   },
+  "낱말 넣기 (쉼표로 여럿)": {
+    "v": "Ajouter des mots (séparés par des virgules)",
+    "src": "dd7070a022"
+  },
   "내 %@": {
     "v": "Mon %@",
     "src": "1cc78149cf"
@@ -3681,6 +3685,13 @@
   "넣어 두신 사진이 지워져요. 사진첩의 원본은 그대로예요.": {
     "v": "La photo ajoutée sera supprimée. L'original reste dans votre photothèque.",
     "src": "edcc646101"
+  },
+  "넣어 둔 낱말 %d개": {
+    "v": {
+      "one": "%d mot",
+      "other": "%d mots"
+    },
+    "src": "656231ca06"
   },
   "넣은 뒤 커서 자리 기억": {
     "v": "Mémoriser la position du curseur",
@@ -8269,6 +8280,10 @@
     "v": "Une mise à jour de finition fondée sur vos retours",
     "src": "57c3b0e6ee"
   },
+  "여럿이 맞으면 위에 있는 낱말이 먼저 떠요. 밀어서 지울 수 있어요.": {
+    "v": "Si plusieurs mots correspondent, ceux du haut de la liste s'affichent en premier. Balayez pour supprimer.",
+    "src": "96b3bf8bbb"
+  },
   "여태 딴 데 적어 두신 것, 한 번에 옮겨요": {
     "v": "Importez en une fois ce que vous avez gardé ailleurs",
     "src": "41784ce31a"
@@ -9487,6 +9502,10 @@
   "자동 붙여넣기가 차단됩니다. 하지만 길게 눌러서 수동으로 붙여넣기는 가능합니다.": {
     "v": "Le collage automatique sera bloqué. Vous pourrez toujours coller manuellement par un appui long.",
     "src": "3083c034e7"
+  },
+  "자동 완성, 사용자 사전, 단어 추가, 추천 단어": {
+    "v": "saisie automatique, dictionnaire personnel, ajouter des mots, suggestions de mots",
+    "src": "ef591da540"
   },
   "자동 추가될 카테고리": {
     "v": "Catégories à ajouter",
@@ -10758,6 +10777,10 @@
     "v": "Recommandé",
     "src": "9190a625fe"
   },
+  "추천 낱말": {
+    "v": "Mots suggérés",
+    "src": "d084db3b23"
+  },
   "추천 단축어 %@": {
     "v": "Phrase suggérée %@",
     "src": "e583e5f3b5"
@@ -11263,6 +11286,10 @@
   "클립보드에서 이미지 붙여넣기": {
     "v": "Coller l'image depuis le presse-papiers",
     "src": "bd4f9f2077"
+  },
+  "클립키보드 자판으로 앞 두 글자 이상을 치면 위 띠에 이 낱말이 떠요. 누르면 친 글자 대신 들어가요. 이 아이폰에만 남아요.": {
+    "v": "Quand vous saisissez au moins les deux premières lettres avec le clavier ClipKeyboard, le mot apparaît dans la barre au-dessus. Touchez-le pour remplacer ce que vous avez saisi. Les mots restent uniquement sur cet iPhone.",
+    "src": "5c5235bdc4"
   },
   "클립키보드 추가": {
     "v": "Ajouter ClipKeyboard",
