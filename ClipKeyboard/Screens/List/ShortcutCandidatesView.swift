@@ -129,6 +129,9 @@ struct ShortcutCandidatesView: View {
     @State private var clipToSave: SmartClipboardHistory?
     @State private var draftToResume: SavedDraft?
     @State private var noteToEdit: QuickNote?
+    /// '자주 친 말' 은 기본 꺼짐이다. 켜는 줄을 설정 깊은 곳만이 아니라 그 말이 올라올 이 자리에도 둔다.
+    @AppStorage(KeyboardPrefs.learnsTypedPhrases.key, store: AppGroup.defaults)
+    private var learnsTypedPhrases: Bool = KeyboardPrefs.learnsTypedPhrases.fallback
 
     private var saved: Set<String> { ShortcutCandidates.savedValues(memos.memos) }
 
@@ -137,7 +140,7 @@ struct ShortcutCandidatesView: View {
         let typed = candidates.typed(saved: saved)
         let others = candidates.otherClips(saved: saved, excluding: Set(frequent.map(\.clip.id)))
         Group {
-            if frequent.isEmpty && typed.isEmpty && drafts.drafts.isEmpty && quickNotes.quickNotes.isEmpty && others.isEmpty {
+            if learnsTypedPhrases && frequent.isEmpty && typed.isEmpty && drafts.drafts.isEmpty && quickNotes.quickNotes.isEmpty && others.isEmpty {
                 emptyState
             } else {
                 List {
@@ -150,9 +153,13 @@ struct ShortcutCandidatesView: View {
                             header(NSLocalizedString("자주 넣은 글", comment: "Candidates tab: section of copied texts the user inserted from the keyboard several times"))
                         }
                     }
-                    if !typed.isEmpty {
+                    if !typed.isEmpty || !learnsTypedPhrases {
                         Section {
-                            ForEach(typed, id: \.text) { item in typedRow(item.text, count: item.count) }
+                            if learnsTypedPhrases {
+                                ForEach(typed, id: \.text) { item in typedRow(item.text, count: item.count) }
+                            } else {
+                                typedToggle
+                            }
                         } header: {
                             header(NSLocalizedString("자주 친 말", comment: "Candidates tab: section of phrases the user typed several times on the keyboard"))
                         } footer: {
@@ -372,6 +379,16 @@ struct ShortcutCandidatesView: View {
             Button(role: .destructive) { quickNotes.remove(note.id, deleteImages: true) } label: {
                 Label(NSLocalizedString("Delete", comment: "Delete"), systemImage: AppSymbol.trash)
             }
+        }
+    }
+
+    // MARK: - 자주 친 말 켜기
+
+    /// 꺼져 있을 때만 '자주 친 말' 칸에 선다. 켜면 친 말이 여기 오르기 시작하고, 끄기는 설정 ▸ 키보드에서 한다.
+    private var typedToggle: some View {
+        Toggle(isOn: $learnsTypedPhrases) {
+            Text(NSLocalizedString("자주 친 말 단축어로 권하기", comment: "Toggle: count phrases typed on the keyboard and suggest saving frequent ones as snippets"))
+                .foregroundColor(theme.text)
         }
     }
 
