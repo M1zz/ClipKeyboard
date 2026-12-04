@@ -1,0 +1,244 @@
+//
+//  ShortcutSuggester.swift
+//  ClipKeyboard / ClipKeyboardShareExtension / ClipKeyboardActionExtension
+//
+//  복사하거나 공유한 글을 보고 **단축어로 쓰기 좋은 모습**을 제안한다 - 순수 함수.
+//
+//  하는 일
+//  - 이름: 글의 모양에서 고른다(이메일은 도메인, 링크는 사이트, 계좌는 은행 이름을 붙인다).
+//  - 값: 쓸 때 걸리적거리는 것을 걷는다(앞뒤 공백 · `mailto:` · `tel:` · 링크의 추적 꼬리표).
+//  - 빈칸: 오늘 날짜가 든 글이면 그 자리를 `{날짜}` 로 바꿔, 내일 써도 맞는 글이 되게 한다.
+//
+//  ⚠️ 익스텐션은 메인 앱의 `ClipboardClassificationService` 를 못 쓴다(타겟이 다르다).
+//     그래서 여기는 Foundation 만 쓰고, 앱 · 공유 확장 · 동작 확장이 **같은 파일**을 컴파일한다.
+//     앱에서는 분류기가 더 많은 종류를 안다. 여기가 `.text` 라고 답하면 앱은 분류기의 이름을 쓴다
+//     (`ClipKeyboardListViewModel.clipboardSuggestion`).
+//
+//  ⚠️ 확신 없이 "계좌번호" 라 부르지 않는다. 숫자 10~14자리만으로는 주문번호와 구별이 안 된다
+//     (1점 리뷰 "Scam", `FreshClipboardPresentation` 머리말). 은행 이름이나 "계좌" 라는 말이
+//     같이 있을 때만 계좌로 본다.
+//
+
+import Foundation
+
+struct ShortcutSuggestion: Equatable {
+
+    enum Kind: String {
+        case email, phone, url, bankAccount, creditCard, iban, address
+        /// 오늘 날짜가 든 글. 그 자리를 `{날짜}` 빈칸으로 바꿨다.
+        case datedText
+        case text
+    }
+
+    let kind: Kind
+    /// 제안하는 이름.
+    let title: String
+    /// 다듬은 값. 저장할 때 이것을 쓴다.
+    let value: String
+    /// 저장할 분류. 종류를 아는 것은 그 이름(`ClipboardItemType.rawValue`), 모르면 "기본".
+    let category: String
+    /// 새어 나가면 돈이나 신원이 걸리는가.
+    let isSensitive: Bool
+}
+
+enum ShortcutSuggester {
+
+    /// 이름으로 쓰는 첫 줄의 최대 길이.
+    static let titleLimit = 20
+
+    static func suggest(for raw: String, now: Date = Date(), calendar: Calendar = .current) -> ShortcutSuggestion {
+        let text = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+        // 구체적인 모양부터 본다.
+        if let hit = email(text) { return hit }
+        if let hit = url(text) { return hit }
+        if let hit = iban(text) { return hit }
+        if let hit = creditCard(text) { return hit }
+        if let hit = bankAccount(text) { return hit }
+        if let hit = phone(text) { return hit }
+        if let hit = address(text) { return hit }
+        if let hit = datedText(text, now: now, calendar: calendar) { return hit }
+        return ShortcutSuggestion(kind: .text, title: firstLineTitle(text), value: text,
+                                  category: "기본", isSensitive: false)
+    }
+
+    // MARK: - 종류별
+
+    private static func email(_ text: String) -> ShortcutSuggestion? {
+        var value = text
+        if value.lowercased().hasPrefix("mailto:") { value = String(value.dropFirst(7)) }
+        guard matches(#"^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$"#, value) else { return nil }
+        let domain = value.split(separator: "@").last.map(String.init)?.lowercased() ?? ""
+        let name = NSLocalizedString("이메일", comment: "Email")
+        return ShortcutSuggestion(kind: .email, title: joined(name, domain), value: value,
+                                  category: "이메일", isSensitive: false)
+    }
+
+    /// 링크에 붙어 다니는 추적 꼬리표. 지워도 같은 곳으로 간다.
+    static let trackingParameters: Set<String> = [
+        "fbclid", "gclid", "igshid", "igsh", "si", "mc_cid", "mc_eid", "ref_src", "ref_url", "spm", "share_id"
+    ]
+
+    private static func url(_ text: String) -> ShortcutSuggestion? {
+        guard !text.contains(where: { $0.isWhitespace }),
+              matches(#"^https?://[^\s]+$"#, text.lowercased()),
+              var components = URLComponents(string: text),
+              let host = components.host, !host.isEmpty else { return nil }
+        if let items = components.queryItems {
+            let kept = items.filter { item in
+                let name = item.name.lowercased()
+                return !name.hasPrefix("utm_") && !trackingParameters.contains(name)
+            }
+            if kept.count != items.count { components.queryItems = kept.isEmpty ? nil : kept }
+        }
+        let cleaned = components.string ?? text
+        return ShortcutSuggestion(kind: .url, title: siteName(host), value: cleaned,
+                                  category: "URL", isSensitive: false)
+    }
+
+    /// `www.` · `m.` 을 뗀 사이트 이름.
+    static func siteName(_ host: String) -> String {
+        var name = host.lowercased()
+        for prefix in ["www.", "m.", "mobile."] where name.hasPrefix(prefix) {
+            name = String(name.dropFirst(prefix.count))
+        }
+        return name
+    }
+
+    private static func iban(_ text: String) -> ShortcutSuggestion? {
+        let compact = text.replacingOccurrences(of: " ", with: "").uppercased()
+        guard matches(#"^[A-Z]{2}\d{2}[A-Z0-9]{10,30}$"#, compact) else { return nil }
+        return ShortcutSuggestion(kind: .iban, title: "IBAN", value: text, category: "IBAN", isSensitive: true)
+    }
+
+    private static func creditCard(_ text: String) -> ShortcutSuggestion? {
+        guard matches(#"^[\d \-]+$"#, text) else { return nil }
+        let digits = text.filter(\.isNumber)
+        guard (13...19).contains(digits.count), passesLuhn(digits) else { return nil }
+        return ShortcutSuggestion(kind: .creditCard,
+                                  title: NSLocalizedString("카드번호", comment: "Card Number"),
+                                  value: text, category: "카드번호", isSensitive: true)
+    }
+
+    /// 글에 적힌 은행 이름. 이름 그대로 제목에 붙인다(글에서 온 말이라 번역하지 않는다).
+    static let bankNames: [String] = [
+        "카카오뱅크", "토스뱅크", "케이뱅크", "새마을금고", "우체국", "국민", "신한", "우리", "하나", "농협", "기업",
+        "수협", "신협", "산업", "부산", "대구", "경남", "광주", "전북", "제주", "씨티", "SC제일", "KB", "NH", "IBK"
+    ]
+
+    private static func bankAccount(_ text: String) -> ShortcutSuggestion? {
+        // 한두 줄짜리만. 긴 글 속의 숫자는 계좌라고 하지 않는다.
+        guard text.count <= 60, text.components(separatedBy: .newlines).count <= 2,
+              let numberRange = text.range(of: #"\d[\d\-]{8,18}\d"#, options: .regularExpression) else { return nil }
+        let digits = text[numberRange].filter(\.isNumber)
+        guard (10...14).contains(digits.count) else { return nil }
+        let bank = bankNames.first { text.localizedCaseInsensitiveContains($0) }
+        let saysAccount = text.contains("계좌") || text.localizedCaseInsensitiveContains("account")
+        guard bank != nil || saysAccount else { return nil }
+        let name = NSLocalizedString("계좌번호", comment: "Account Number")
+        return ShortcutSuggestion(kind: .bankAccount, title: bank.map { "\($0) \(name)" } ?? name,
+                                  value: text, category: "계좌번호", isSensitive: true)
+    }
+
+    private static func phone(_ text: String) -> ShortcutSuggestion? {
+        var value = text
+        if value.lowercased().hasPrefix("tel:") { value = String(value.dropFirst(4)) }
+        guard matches(#"^\+?[\d\-\s().]{9,20}$"#, value) else { return nil }
+        let digits = value.filter(\.isNumber)
+        let isKoreanMobile = matches(#"^01[016789]\d{7,8}$"#, digits)
+        let isKoreanLandline = matches(#"^0(2|[3-6]\d)\d{7,8}$"#, digits)
+        let isInternational = value.hasPrefix("+") && (10...15).contains(digits.count)
+        guard isKoreanMobile || isKoreanLandline || isInternational else { return nil }
+        let name = NSLocalizedString("전화번호", comment: "Phone Number")
+        // 휴대폰은 대개 내 것이다. 지역 번호는 가게 · 회사일 때가 많아 '내' 를 붙이지 않는다.
+        let title = isKoreanMobile || isInternational
+            ? String(format: NSLocalizedString("내 %@", comment: "Suggested memo title: My <type>"), name)
+            : name
+        return ShortcutSuggestion(kind: .phone, title: title, value: value,
+                                  category: "전화번호", isSensitive: false)
+    }
+
+    private static func address(_ text: String) -> ShortcutSuggestion? {
+        guard text.count <= 120, text.components(separatedBy: .newlines).count <= 3 else { return nil }
+        let korean = matches(#"(특별시|광역시|특별자치시|[가-힣]+도|[가-힣]+시)\s?[가-힣]+(구|군|시)\s?[가-힣0-9]+(로|길|동|읍|면)\s?\d"#, text)
+        let english = matches(#"\d+\s+[A-Za-z0-9 .]+\s(Street|St\.?|Avenue|Ave\.?|Road|Rd\.?|Boulevard|Blvd\.?|Drive|Dr\.?|Lane|Ln\.?)\b"#, text)
+        guard korean || english else { return nil }
+        let name = NSLocalizedString("주소", comment: "Address")
+        return ShortcutSuggestion(kind: .address,
+                                  title: String(format: NSLocalizedString("내 %@", comment: "Suggested memo title: My <type>"), name),
+                                  value: text, category: "주소", isSensitive: false)
+    }
+
+    /// 오늘 날짜가 든 글이면 그 자리를 `{날짜}` 로 바꾼다. 날짜만 있는 글은 건드리지 않는다.
+    private static func datedText(_ text: String, now: Date, calendar: Calendar) -> ShortcutSuggestion? {
+        let parts = calendar.dateComponents([.year, .month, .day], from: now)
+        guard let year = parts.year, let month = parts.month, let day = parts.day else { return nil }
+        let mm = String(format: "%02d", month), dd = String(format: "%02d", day)
+        // 긴 모양부터. 짧은 것이 먼저 걸리면 긴 것의 일부만 바뀐다.
+        let spellings = [
+            "\(year)년 \(month)월 \(day)일", "\(year)-\(mm)-\(dd)", "\(year).\(mm).\(dd)", "\(year)/\(mm)/\(dd)",
+            "\(year). \(month). \(day).", "\(month)월 \(day)일"
+        ]
+        guard let found = spellings.first(where: { text.contains($0) }) else { return nil }
+        let rest = text.replacingOccurrences(of: found, with: "").trimmingCharacters(in: .whitespacesAndNewlines)
+        // 날짜 말고도 글이 있어야 틀이다.
+        guard rest.count >= 5 else { return nil }
+        let token = NSLocalizedString("{날짜}", comment: "Date token variable")
+        let value = text.replacingOccurrences(of: found, with: token)
+        return ShortcutSuggestion(kind: .datedText, title: firstLineTitle(rest), value: value,
+                                  category: "기본", isSensitive: false)
+    }
+
+    // MARK: - 공유로 받은 것 합치기
+
+    /// 받은 글과 링크를 값 하나로 합친다.
+    ///
+    /// ⚠️ 예전에는 한 변수에 차례로 덮어써서, 글과 링크를 같이 넘기는 앱에서는 **늦게 온 쪽만** 남았다
+    ///    (콜백 순서는 정해져 있지 않다).
+    /// - 글이 링크를 이미 담고 있으면 글.
+    /// - 글이 짧은 한 줄이면 그건 페이지 제목이다. 값은 링크, 제목은 따로 돌려준다.
+    /// - 그 밖에는 글 아래에 링크를 붙인다.
+    static func combineShared(texts: [String], urls: [String]) -> (value: String, title: String?) {
+        let text = texts.map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+            .filter { !$0.isEmpty }.joined(separator: "\n")
+        let links = urls.filter { !$0.isEmpty && !text.contains($0) }
+        guard !links.isEmpty else { return (text, nil) }
+        let link = links.joined(separator: "\n")
+        guard !text.isEmpty else { return (link, nil) }
+        if !text.contains("\n") && text.count <= 80 { return (link, text) }
+        return (text + "\n" + link, nil)
+    }
+
+    // MARK: - 거들기
+
+    /// 첫 줄을 이름으로. 길면 자르고 말줄임표를 붙인다.
+    static func firstLineTitle(_ text: String) -> String {
+        let firstLine = text.components(separatedBy: .newlines)
+            .map { $0.trimmingCharacters(in: .whitespaces) }
+            .first { !$0.isEmpty } ?? ""
+        guard !firstLine.isEmpty else {
+            return NSLocalizedString("단축어", comment: "Default snippet title")
+        }
+        return firstLine.count <= titleLimit ? firstLine : String(firstLine.prefix(titleLimit - 1)) + "…"
+    }
+
+    private static func joined(_ name: String, _ detail: String) -> String {
+        detail.isEmpty ? name : "\(name) · \(detail)"
+    }
+
+    private static func matches(_ pattern: String, _ text: String) -> Bool {
+        text.range(of: pattern, options: .regularExpression) != nil
+    }
+
+    private static func passesLuhn(_ digits: String) -> Bool {
+        var sum = 0
+        for (index, character) in digits.reversed().enumerated() {
+            guard var digit = character.wholeNumberValue else { return false }
+            if index % 2 == 1 {
+                digit *= 2
+                if digit > 9 { digit -= 9 }
+            }
+            sum += digit
+        }
+        return sum > 0 && sum % 10 == 0
+    }
+}

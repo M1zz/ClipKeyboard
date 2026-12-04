@@ -138,6 +138,17 @@ enum DefaultsKey {
     static let memosExternalChangeAt = "memos.externalChangeAt"
     /// 앱이 마지막으로 위 변경을 반영한 시각 (standard UD) - 같은 변경을 두 번 읽지 않기 위한 표식.
     static let memosExternalChangeSeenAt = "memos.externalChangeSeenAt"
+    /// 공유 · 동작 확장이 **방금 단축어로 저장한 것의 이름** (App Group).
+    /// 앱이 돌아오면 한 번 읽고 지운다. 그 단축어가 있는 탭으로 가서 알린다
+    /// (`ClipKeyboardListViewModel.consumeSharedShortcutNotice`).
+    static let sharedShortcutPendingTitle = "share.pendingShortcutTitle"
+    /// 이미지 단축어에서 읽은 날짜 기록 (standard UD, JSON `[ImageDateRecord]`). 그림 하나를 한 번만 읽으려고 남긴다.
+    static let imageDateRecords = "imageDate.records.v1"
+    /// 이미지에 적힌 날짜 · 쿠폰 만료를 알릴지 (standard UD). 기본 켬.
+    static let imageDateReminders = "imageDate.reminders.enabled"
+    /// + 를 눌렀을 때 "복사한 글로 만들까요?" 를 이미 물어본 글의 지문 (standard UD).
+    /// 같은 글로 두 번 묻지 않는다.
+    static let clipboardCreateAskedDigest = "clipboard.createAskedDigest"
 
     /// 키보드를 쓴 **날짜별** 횟수 (App Group, `"yyyy-MM-dd"` → Int).
     /// ⚠️ pendingCount와 역할이 다르다 - 저쪽엔 "언제"가 없어서, 앱을 2주 만에 열면
@@ -915,4 +926,6 @@ enum AppPrefs {
     /// 목록 카드를 누르면 메뉴, 꾹 누르면 복사로 뒤집는다(표준 UD, 앱 안에서만 쓴다). 기본은 누르면 복사.
     /// 앱은 고치러 들어오는 곳이고 쓰는 일은 키보드에서 한다는 사람을 위한 것(2026-11 사용자 요청).
     static let cardTapOpensMenu = Pref(key: DefaultsKey.cardTapOpensMenu, fallback: false)
+    /// 이미지 단축어에 적힌 날짜 · 쿠폰 만료를 미리 알릴지(표준 UD). 기본 켬(`ImageDateReminderCenter`).
+    static let imageDateReminders = Pref(key: DefaultsKey.imageDateReminders, fallback: true)
 }

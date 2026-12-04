@@ -6141,6 +6141,18 @@
     "v": "Kopioidut tekstit, keskeneräiset fraasit ja pikamuistiinpanot kertyvät tänne. Valitse ne, joista haluat tehdä fraaseja.",
     "src": "b3866934a5"
   },
+  "복사한 글로 단축어를 만들까요?": {
+    "v": "Tehdäänkö kopioidusta tekstistä fraasi?",
+    "src": "08ab6d55a6"
+  },
+  "복사한 글로 만들기": {
+    "v": "Käytä kopioitua tekstiä",
+    "src": "881b2eb7b8"
+  },
+  "복사한 글에 맞는 단축어 제안": {
+    "v": "Fraasiehdotukset kopioidun tekstin pohjalta",
+    "src": "be882f04fa"
+  },
   "복사한 글을 이 목록에 저장": {
     "v": "Tallenna kopioitu teksti tähän listaan",
     "src": "8639d8b966"
@@ -6171,6 +6183,10 @@
   "복사한 글이 7일이 아니라 30일 동안 남아요": {
     "v": "Kopioitu teksti säilyy nyt 30 päivää eikä 7",
     "src": "3a3d50e79e"
+  },
+  "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
+    "v": "Tunnistaa, onko kopioitu teksti sähköposti, linkki vai tilinumero. Nimeää fraasin ja siistii arvon.",
+    "src": "966d56ddb3"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Kopioimasi teksti säilyy automaattisesti",
@@ -6457,6 +6473,10 @@
   "빈 곳을 길게 누르고 '제어 항목 추가'를 눌러요": {
     "v": "Paina tyhjää kohtaa pitkään ja valitse Lisää säädin",
     "src": "1fb602d714"
+  },
+  "빈 단축어로 시작": {
+    "v": "Aloita tyhjästä",
+    "src": "0957aa8e0e"
   },
   "빈칸": {
     "v": "kenttä",
@@ -9105,6 +9125,10 @@
     "v": "Lisää kuvafraasi",
     "src": "d762bee0ea"
   },
+  "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
+    "v": "Jos kuvafraasi on kuponki, saat muistutuksen 3 päivää ja 1 päivä ennen erääntymistä. Muista päivämäärällisistä kuvista saat muistutuksen päivää ennen. Teksti luetaan vain tällä laitteella.",
+    "src": "63c242ca7b"
+  },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Kun napautat kuvafraasia, näet heti, mitä kopioitiin",
     "src": "9b24bc0f45"
@@ -9112,6 +9136,10 @@
   "이미지 단축어를 누르면 미리보기 입력창에 바로 붙고, 보내면 그대로 올라가요": {
     "v": "Napauta kuvafraasia, niin kuva liitetään suoraan esikatselun kirjoituskenttään. Lähetä, niin se julkaistaan sellaisenaan.",
     "src": "c909951c13"
+  },
+  "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
+    "v": "Lukee kuvafraasiin kirjatun kupongin voimassaolon tai päivämäärän ja muistuttaa ennen sitä.",
+    "src": "1d30a0b7e8"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "v": "Kuvafraasin pyöristetyt kulmat reagoivat nyt napautukseen",
@@ -9136,6 +9164,10 @@
   "이미지 붙이기": {
     "v": "Liitä kuva",
     "src": "56b22ac483"
+  },
+  "이미지 속 날짜 알림": {
+    "v": "Muistutukset kuvien päivämääristä",
+    "src": "c669f21ad3"
   },
   "이미지 제거": {
     "v": "Poista kuva",
@@ -9168,6 +9200,14 @@
   "이미지를 추가해보세요": {
     "v": "Lisää kuva",
     "src": "16dc2b1a0b"
+  },
+  "이미지에 적힌 날짜가 다가와요": {
+    "v": "Kuvassasi oleva päivämäärä lähestyy",
+    "src": "08fe7cacdb"
+  },
+  "이미지에서 날짜를 찾았어요. %@ 전에 알려 드릴게요": {
+    "v": "Löysin kuvasta päivämäärän. Muistutan sinua ennen: %@",
+    "src": "c7351d555b"
   },
   "이미지에서 인식한 텍스트예요. 단축어 값으로 담을 줄을 골라주세요.": {
     "v": "Kuvasta tunnistettu teksti. Valitse rivit, jotka tallennetaan fraasin arvoksi.",
@@ -11202,6 +11242,22 @@
   "콤보를 키보드에서 값 하나씩 골라 넣을 수 있어요": {
     "v": "Valitse kombosta yksi arvo kerrallaan näppäimistöllä",
     "src": "2c5dba2c04"
+  },
+  "쿠폰 만료 미리 알림": {
+    "v": "Kuponkien erääntymismuistutukset",
+    "src": "23bb4e43fd"
+  },
+  "쿠폰 만료가 다가와요": {
+    "v": "Kuponkisi erääntyy pian",
+    "src": "5f4d147f8b"
+  },
+  "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
+    "v": "kuponki, lahjakortti, erääntyminen, voimassaolo, muistutus, ilmoitus, päivämäärä, tekstintunnistus, OCR",
+    "src": "5a213d8a56"
+  },
+  "쿠폰으로 보여요. %@ 만료 전에 알려 드릴게요": {
+    "v": "Näyttää kupongilta. Muistutan ennen erääntymistä: %@",
+    "src": "6684c0d121"
   },
   "크게": {
     "v": "Suuri",

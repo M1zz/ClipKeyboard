@@ -6141,6 +6141,18 @@
     "v": "Kopyalanan metinler, yarım kalan ifadeler ve hızlı notlar burada toplanır. İfade yapmak istediklerinizi seçin.",
     "src": "b3866934a5"
   },
+  "복사한 글로 단축어를 만들까요?": {
+    "v": "Kopyaladığınız metinden İfade oluşturulsun mu?",
+    "src": "08ab6d55a6"
+  },
+  "복사한 글로 만들기": {
+    "v": "Kopyalanan metni kullan",
+    "src": "881b2eb7b8"
+  },
+  "복사한 글에 맞는 단축어 제안": {
+    "v": "Kopyaladığınız metne uygun İfade önerileri",
+    "src": "be882f04fa"
+  },
   "복사한 글을 이 목록에 저장": {
     "v": "Kopyalanan metni bu listeye kaydet",
     "src": "8639d8b966"
@@ -6171,6 +6183,10 @@
   "복사한 글이 7일이 아니라 30일 동안 남아요": {
     "v": "Kopyalanan metin artık 7 yerine 30 gün kalır",
     "src": "3a3d50e79e"
+  },
+  "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
+    "v": "Kopyaladığınız şeyin e-posta, bağlantı ya da hesap numarası olduğunu anlar, İfadeyi adlandırır ve değeri düzenler.",
+    "src": "966d56ddb3"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Kopyaladıklarınız otomatik saklanır",
@@ -6457,6 +6473,10 @@
   "빈 곳을 길게 누르고 '제어 항목 추가'를 눌러요": {
     "v": "Boş bir yere uzun basın, sonra 'Denetim Ekle'ye dokunun",
     "src": "1fb602d714"
+  },
+  "빈 단축어로 시작": {
+    "v": "Boş başla",
+    "src": "0957aa8e0e"
   },
   "빈칸": {
     "v": "alan",
@@ -9105,6 +9125,10 @@
     "v": "Görsel ifade ekle",
     "src": "d762bee0ea"
   },
+  "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
+    "v": "Görsel İfadesi bir kuponsa, son kullanma tarihinden 3 gün önce ve 1 gün önce bildirim alırsınız. Tarihi olan diğer görsellerde 1 gün önce bildirim gelir. Metin yalnızca bu cihazda okunur.",
+    "src": "63c242ca7b"
+  },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Görsel ifadeye dokunduğunuzda neyin kopyalandığı hemen görünür",
     "src": "9b24bc0f45"
@@ -9112,6 +9136,10 @@
   "이미지 단축어를 누르면 미리보기 입력창에 바로 붙고, 보내면 그대로 올라가요": {
     "v": "Görsel ifadesine dokunun, önizleme alanına hemen eklenir. Gönderirseniz olduğu gibi paylaşılır.",
     "src": "c909951c13"
+  },
+  "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
+    "v": "Görsel İfadesinde yazan kupon son kullanma tarihini veya tarihi okur ve o gün gelmeden önce size bildirir.",
+    "src": "1d30a0b7e8"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "v": "Görsel ifadesi tuşunun yuvarlak köşeleri de artık dokunuşa yanıt veriyor",
@@ -9136,6 +9164,10 @@
   "이미지 붙이기": {
     "v": "Görsel ekle",
     "src": "56b22ac483"
+  },
+  "이미지 속 날짜 알림": {
+    "v": "Görsellerdeki tarih bildirimleri",
+    "src": "c669f21ad3"
   },
   "이미지 제거": {
     "v": "Görseli Kaldır",
@@ -9168,6 +9200,14 @@
   "이미지를 추가해보세요": {
     "v": "Görsel ekleyin",
     "src": "16dc2b1a0b"
+  },
+  "이미지에 적힌 날짜가 다가와요": {
+    "v": "Görselinizdeki bir tarih yaklaşıyor",
+    "src": "08fe7cacdb"
+  },
+  "이미지에서 날짜를 찾았어요. %@ 전에 알려 드릴게요": {
+    "v": "Görselde bir tarih bulundu. %@ tarihinden önce size bildireceğiz",
+    "src": "c7351d555b"
   },
   "이미지에서 인식한 텍스트예요. 단축어 값으로 담을 줄을 골라주세요.": {
     "v": "Görselden okunan metin. İfade değeri olarak kullanılacak satırları seçin.",
@@ -11202,6 +11242,22 @@
   "콤보를 키보드에서 값 하나씩 골라 넣을 수 있어요": {
     "v": "Klavyede bir kombodan değerleri tek tek seçebilirsiniz",
     "src": "2c5dba2c04"
+  },
+  "쿠폰 만료 미리 알림": {
+    "v": "Kupon bitiş hatırlatmaları",
+    "src": "23bb4e43fd"
+  },
+  "쿠폰 만료가 다가와요": {
+    "v": "Kuponunuzun süresi yakında doluyor",
+    "src": "5f4d147f8b"
+  },
+  "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
+    "v": "kupon, hediye kartı, hediye çeki, son kullanma, süre, bitiş, hatırlatma, bildirim, tarih, metin tanıma, OCR",
+    "src": "5a213d8a56"
+  },
+  "쿠폰으로 보여요. %@ 만료 전에 알려 드릴게요": {
+    "v": "Kupon gibi görünüyor. %@ tarihinde süresi dolmadan önce size bildireceğiz",
+    "src": "6684c0d121"
   },
   "크게": {
     "v": "Büyük",

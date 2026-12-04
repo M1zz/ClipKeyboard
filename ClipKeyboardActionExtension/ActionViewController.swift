@@ -27,6 +27,8 @@ class ActionViewController: UIViewController {
 
     private var text: String = ""
     private var images: [UIImage] = []
+    /// 링크와 같이 온 페이지 제목.
+    private var pageTitle: String?
 
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -36,51 +38,21 @@ class ActionViewController: UIViewController {
     }
 
     private func loadInput() {
-        guard let item = (extensionContext?.inputItems as? [NSExtensionItem])?.first,
-              let providers = item.attachments else {
+        // 덩어리가 여럿이면 전부 본다. 첫 덩어리만 보면 글과 링크를 따로 넘기는 앱에서 한쪽을 잃는다.
+        let providers = (extensionContext?.inputItems as? [NSExtensionItem] ?? []).flatMap { $0.attachments ?? [] }
+        guard !providers.isEmpty else {
             finish()
             return
         }
 
-        let imageType = UTType.image.identifier
-        let textType = UTType.plainText.identifier
-        let urlType = UTType.url.identifier
-        let group = DispatchGroup()
-
-        for provider in providers {
-            if provider.hasItemConformingToTypeIdentifier(imageType) {
-                group.enter()
-                // ⚠️ 콜백은 여러 백그라운드 스레드에서 동시에 온다. 줄이는 것은 그 자리에서,
-                //    배열에 담는 것은 메인에서만 한다(공유 확장과 같은 이유).
-                provider.loadItem(forTypeIdentifier: imageType, options: nil) { [weak self] item, _ in
-                    let image = QuickShortcutSave.downsampledImage(from: item)
-                    DispatchQueue.main.async {
-                        if let image { self?.images.append(image) }
-                        group.leave()
-                    }
-                }
-            } else if provider.hasItemConformingToTypeIdentifier(textType) {
-                group.enter()
-                provider.loadItem(forTypeIdentifier: textType, options: nil) { [weak self] item, _ in
-                    let str = item as? String
-                    DispatchQueue.main.async {
-                        if let str { self?.text = str }
-                        group.leave()
-                    }
-                }
-            } else if provider.hasItemConformingToTypeIdentifier(urlType) {
-                group.enter()
-                provider.loadItem(forTypeIdentifier: urlType, options: nil) { [weak self] item, _ in
-                    let str = (item as? URL)?.absoluteString
-                    DispatchQueue.main.async {
-                        if let str { self?.text = str }
-                        group.leave()
-                    }
-                }
-            }
+        // 읽는 길은 공유 확장과 **같은 곳**에 있다(`QuickShortcutSave.loadShared`).
+        QuickShortcutSave.loadShared(from: providers) { [weak self] text, pageTitle, images in
+            guard let self else { return }
+            self.text = images.isEmpty ? QuickShortcutSave.cleanedValue(text) : text
+            self.pageTitle = pageTitle
+            self.images = images
+            self.save()
         }
-
-        group.notify(queue: .main) { [weak self] in self?.save() }
     }
 
     private func save() {
@@ -93,7 +65,9 @@ class ActionViewController: UIViewController {
 
         // 제목·분류 판정은 공유 확장과 같은 규칙을 쓴다.
         let detected = QuickShortcutSave.detect(text: text, hasImages: !images.isEmpty)
-        let outcome = QuickShortcutSave.saveAsShortcut(title: detected.title,
+        // 링크와 같이 온 페이지 제목이 있으면 그것이 가장 좋은 이름이다.
+        let title = images.isEmpty ? (pageTitle.map(ShortcutSuggester.firstLineTitle) ?? detected.title) : detected.title
+        let outcome = QuickShortcutSave.saveAsShortcut(title: title,
                                                        value: text,
                                                        category: detected.category,
                                                        images: images)

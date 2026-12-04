@@ -480545,6 +480545,2008 @@
           }
         }
       }
+    },
+    "이미지 속 날짜 알림" : {
+      "comment" : "Settings toggle: read dates written in image shortcuts (coupon expiry, reservations) and send a reminder before that date",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تذكير بالتواريخ في الصور"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připomínky dat v obrázcích"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Påmindelser om datoer i billeder"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerung an Daten in Bildern"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Υπενθυμίσεις για ημερομηνίες σε εικόνες"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reminders for dates in images"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avisos de fechas en imágenes"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muistutukset kuvien päivämääristä"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rappels pour les dates dans les images"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pengingat tanggal di gambar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Promemoria per le date nelle immagini"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像内の日付の通知"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Påminnelser om datoer i bilder"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herinneringen voor datums in afbeeldingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przypomnienia o datach na obrazach"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lembretes de datas em imagens"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Напоминания о датах на изображениях"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Påminnelser om datum i bilder"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แจ้งเตือนวันที่ในรูปภาพ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görsellerdeki tarih bildirimleri"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhắc ngày trong hình ảnh"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "图片中的日期提醒"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圖片中的日期提醒"
+          }
+        }
+      }
+    },
+    "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식" : {
+      "comment" : "Settings search keywords for the image date reminder toggle (coupon expiry reminders from text recognized in images). Comma-separated words a user of this language would type to find it; translate into natural search words, not literally",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قسيمة، كوبون، بطاقة هدية، انتهاء، صلاحية، تذكير، إشعار، تاريخ، التعرف على النص، OCR"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kupón, dárkový poukaz, poukaz, platnost, expirace, připomínka, upozornění, datum, rozpoznání textu, OCR"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kupon, gavekort, voucher, udløb, udløbsdato, påmindelse, notifikation, dato, tekstgenkendelse, OCR"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gutschein, Coupon, Geschenkkarte, Ablauf, Gültigkeit, Erinnerung, Benachrichtigung, Datum, Texterkennung, OCR"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "κουπόνι, δωροκάρτα, βαουτσερ, λήξη, ημερομηνία λήξης, υπενθύμιση, ειδοποίηση, ημερομηνία, αναγνώριση κειμένου, OCR"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "coupon, gift card, voucher, expiry, expiration, reminder, notification, date, text recognition, OCR"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cupón, vale, certificado de regalo, vencimiento, vence, caducidad, aviso, recordatorio, notificación, fecha, reconocimiento de texto, OCR"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kuponki, lahjakortti, erääntyminen, voimassaolo, muistutus, ilmoitus, päivämäärä, tekstintunnistus, OCR"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "coupon, carte cadeau, bon, expiration, validité, rappel, notification, date, reconnaissance de texte, OCR"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kupon, voucher, gift card, kedaluwarsa, masa berlaku, pengingat, notifikasi, tanggal, pengenalan teks, OCR"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "coupon, buono, voucher, scadenza, promemoria, notifica, avviso, data, riconoscimento testo, OCR"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クーポン, ギフト券, 期限, 有効期限, 通知, 日付, 文字認識, OCR"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kupong, gavekort, utløp, utløpsdato, gyldighet, påminnelse, varsel, dato, tekstgjenkjenning, OCR"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "coupon, cadeaubon, voucher, tegoedbon, vervaldatum, verlopen, geldigheid, herinnering, melding, datum, tekstherkenning, OCR"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kupon, karta podarunkowa, voucher, ważność, wygaśnięcie, przypomnienie, powiadomienie, data, rozpoznawanie tekstu, OCR"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cupom, vale-presente, voucher, validade, vencimento, lembrete, notificação, data, reconhecimento de texto, OCR"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "купон, подарочная карта, ваучер, срок действия, истекает, напоминание, уведомление, дата, распознавание текста, OCR"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kupong, presentkort, voucher, utgång, utgångsdatum, giltighetstid, påminnelse, avisering, datum, textigenkänning, OCR"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คูปอง, บัตรของขวัญ, กิฟต์การ์ด, วอเชอร์, หมดอายุ, วันหมดอายุ, แจ้งเตือน, การแจ้งเตือน, วันที่, อ่านข้อความ, OCR"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kupon, hediye kartı, hediye çeki, son kullanma, süre, bitiş, hatırlatma, bildirim, tarih, metin tanıma, OCR"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "phiếu giảm giá, mã giảm giá, voucher, quà tặng, hết hạn, hạn sử dụng, nhắc nhở, thông báo, ngày, nhận dạng chữ, OCR"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "优惠券, 礼品卡, 兑换券, 过期, 有效期, 提醒, 通知, 日期, 文字识别"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "優惠券, 禮品卡, 兌換券, 過期, 有效期, 提醒, 通知, 日期, 文字識別"
+          }
+        }
+      }
+    },
+    "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요." : {
+      "comment" : "Footer for the image date reminder toggle: coupons get reminders 3 days and 1 day before expiry, other images with a date get one the day before; text recognition stays on device",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إذا كانت عبارة الصورة قسيمة، يصلك تذكير قبل انتهائها بثلاثة أيام وبيوم واحد. أما الصور الأخرى التي تحمل تاريخًا فيصلك تذكير قبله بيوم. تتم قراءة النص على هذا الجهاز فقط."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokud je obrázková fráze kupón, připomeneme vám to 3 dny a 1 den před koncem platnosti. U ostatních obrázků s datem připomeneme den předem. Text se čte jen v tomto zařízení."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hvis en billed-Frase er en kupon, får du en påmindelse 3 dage og 1 dag før den udløber. Andre billeder med en dato får én dagen før. Tekst læses kun på denne enhed."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ist ein Bild-Textbaustein ein Gutschein, erinnern wir dich 3 Tage und 1 Tag vor Ablauf. Bei anderen Bildern mit Datum erinnern wir dich 1 Tag vorher. Text wird nur auf diesem Gerät gelesen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αν μια φράση εικόνας είναι κουπόνι, θα λάβετε υπενθύμιση 3 ημέρες και 1 ημέρα πριν λήξει. Για άλλες εικόνες με ημερομηνία, θα λάβετε μία την προηγούμενη ημέρα. Το κείμενο διαβάζεται μόνο σε αυτή τη συσκευή."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If an image Snippet is a coupon, you get a reminder 3 days and 1 day before it expires. Other images with a date get one the day before. Text is read only on this device."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si una Frase de imagen es un cupón, te avisamos 3 días y 1 día antes de que venza. Si es otra imagen con fecha, te avisamos 1 día antes. El texto se lee solo en este dispositivo."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jos kuvafraasi on kuponki, saat muistutuksen 3 päivää ja 1 päivä ennen erääntymistä. Muista päivämäärällisistä kuvista saat muistutuksen päivää ennen. Teksti luetaan vain tällä laitteella."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si une Phrase image est un coupon, vous êtes prévenu 3 jours et 1 jour avant son expiration. Pour les autres images avec une date, vous l'êtes la veille. Le texte est lu uniquement sur cet appareil."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jika Frasa gambar berupa kupon, Anda diingatkan 3 hari dan 1 hari sebelum kedaluwarsa. Gambar lain yang memuat tanggal diingatkan sehari sebelumnya. Teks hanya dibaca di perangkat ini."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se una Frase immagine è un coupon, ricevi un promemoria 3 giorni e 1 giorno prima della scadenza. Le altre immagini con una data ne ricevono uno il giorno prima. Il testo viene letto solo su questo dispositivo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の定型文がクーポンなら、期限の3日前と1日前にお知らせします。ほかに日付がある画像は1日前にお知らせします。文字の読み取りはこのデバイス内だけで行います。"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hvis en bilde-Frase er en kupong, får du en påminnelse 3 dager og 1 dag før den utløper. Andre bilder med dato får en påminnelse dagen før. Tekst leses bare på denne enheten."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Is een afbeeldingssnippet een coupon, dan krijg je een herinnering 3 dagen en 1 dag voor de vervaldatum. Bij andere afbeeldingen met een datum krijg je er een de dag ervoor. Tekst wordt alleen op dit apparaat gelezen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeśli fraza z obrazem to kupon, dostaniesz przypomnienie na 3 dni i na 1 dzień przed końcem ważności. Przy innych obrazach z datą przypomnimy dzień wcześniej. Tekst jest odczytywany tylko na tym urządzeniu."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se um Snippet de imagem for um cupom, você recebe um lembrete 3 dias e 1 dia antes de vencer. Outras imagens com data recebem um lembrete 1 dia antes. O texto é lido somente neste aparelho."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Если картинка-сниппет является купоном, напоминание придёт за 3 дня и за день до окончания срока. Для остальных изображений с датой напомним за день. Текст распознаётся только на этом устройстве."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Om en bildfras är en kupong får du en påminnelse 3 dagar och 1 dag före utgångsdatumet. Andra bilder med ett datum får en dagen innan. Text läses bara på den här enheten."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หากข้อความด่วนรูปภาพเป็นคูปอง จะแจ้งเตือนก่อนหมดอายุ 3 วันและ 1 วัน ส่วนรูปภาพอื่นที่มีวันที่จะแจ้งเตือนก่อน 1 วัน ระบบอ่านตัวอักษรบนอุปกรณ์เครื่องนี้เท่านั้น"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görsel İfadesi bir kuponsa, son kullanma tarihinden 3 gün önce ve 1 gün önce bildirim alırsınız. Tarihi olan diğer görsellerde 1 gün önce bildirim gelir. Metin yalnızca bu cihazda okunur."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nếu Cụm từ hình ảnh là phiếu giảm giá, bạn sẽ được nhắc trước 3 ngày và 1 ngày khi hết hạn. Hình ảnh khác có ngày sẽ được nhắc trước 1 ngày. Chữ chỉ được đọc trên thiết bị này."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "图片短语是优惠券时，会在到期前 3 天和前 1 天提醒你。其他写有日期的图片会在前一天提醒。文字只在本机上识别。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圖片短語是優惠券時，會在到期前 3 天和前 1 天提醒你。其他寫有日期的圖片會在前一天提醒。文字只在本機上識別。"
+          }
+        }
+      }
+    },
+    "복사한 글로 단축어를 만들까요?" : {
+      "comment" : "Alert title when tapping + while the clipboard holds text that is not a shortcut yet",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل تريد إنشاء عبارة من النص المنسوخ؟"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vytvořit frázi z toho, co jste zkopírovali?"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vil du lave en Frase af det, du har kopieret?"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textbaustein aus dem kopierten Text erstellen?"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Να δημιουργηθεί φράση από το κείμενο που αντιγράψατε;"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Make a Snippet from what you copied?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Crear una Frase con lo que copiaste?"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tehdäänkö kopioidusta tekstistä fraasi?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créer une phrase à partir du texte copié ?"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buat Frasa dari teks yang Anda salin?"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creare una Frase da quello che hai copiato?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピーした文章から定型文を作成しますか?"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lage en Frase av det du kopierte?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Een Snippet maken van wat je kopieerde?"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utworzyć frazę ze skopiowanego tekstu?"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criar um Snippet com o que você copiou?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создать фразу из скопированного текста?"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skapa en Fras av det du kopierade?"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สร้างข้อความด่วนจากสิ่งที่คัดลอกไหม"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopyaladığınız metinden İfade oluşturulsun mu?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tạo Cụm từ từ nội dung bạn vừa sao chép?"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用刚复制的内容创建短语吗？"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用剛複製的內容建立短語嗎？"
+          }
+        }
+      }
+    },
+    "복사한 글로 만들기" : {
+      "comment" : "Alert button: create the shortcut from the clipboard text",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استخدام النص المنسوخ"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Použít zkopírovaný text"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brug kopieret tekst"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopierten Text verwenden"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χρήση αντιγραμμένου κειμένου"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use copied text"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usar texto copiado"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Käytä kopioitua tekstiä"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utiliser le texte copié"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pakai teks yang disalin"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa il testo copiato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピーした文章を使う"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bruk kopiert tekst"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gekopieerde tekst gebruiken"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Użyj skopiowanego tekstu"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usar texto copiado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Взять скопированное"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Använd kopierad text"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้ข้อความที่คัดลอก"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopyalanan metni kullan"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dùng nội dung đã sao chép"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用复制的内容创建"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用複製的內容建立"
+          }
+        }
+      }
+    },
+    "빈 단축어로 시작" : {
+      "comment" : "Alert button: start with an empty shortcut instead of the clipboard text",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البدء بعبارة فارغة"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Začít prázdnou"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start tom"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leer beginnen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έναρξη με κενή φράση"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start empty"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empezar en blanco"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aloita tyhjästä"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commencer vide"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mulai kosong"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inizia da zero"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空の定型文で始める"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start tom"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leeg beginnen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zacznij od pustej"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Começar em branco"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Начать с пустой"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Börja tom"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เริ่มจากว่างเปล่า"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boş başla"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bắt đầu từ trống"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从空白开始"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "從空白開始"
+          }
+        }
+      }
+    },
+    "쿠폰 만료 미리 알림" : {
+      "comment" : "Roadmap item: reminders before the expiry date read from coupon images saved as shortcuts",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تذكير بانتهاء القسائم"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připomínky konce platnosti kupónů"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Påmindelser om kuponudløb"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gutschein-Ablauf erinnern"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Υπενθυμίσεις λήξης κουπονιών"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coupon expiry reminders"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avisos de vencimiento de cupones"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuponkien erääntymismuistutukset"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rappels d'expiration des coupons"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pengingat kedaluwarsa kupon"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Promemoria scadenza coupon"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クーポン期限のお知らせ"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Påminnelser om kupongutløp"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herinneringen voor vervallende coupons"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przypomnienia o ważności kuponów"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lembretes de validade de cupom"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Напоминания о сроке купонов"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Påminnelser om kupongens utgång"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แจ้งเตือนคูปองใกล้หมดอายุ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kupon bitiş hatırlatmaları"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhắc phiếu giảm giá sắp hết hạn"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "优惠券到期提醒"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "優惠券到期提醒"
+          }
+        }
+      }
+    },
+    "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요." : {
+      "comment" : "Roadmap item detail: dates are read from image shortcuts on device and a reminder is sent before that date",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يقرأ تاريخ انتهاء القسيمة أو أي تاريخ مكتوب في عبارة الصورة، ويذكّرك قبل ذلك اليوم."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přečte datum konce platnosti kupónu nebo jiné datum v obrázkové frázi a připomene vám ho předem."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Læser kuponens udløbsdato eller en anden dato i en billed-Frase og minder dig om den før dagen."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liest das Ablaufdatum oder Datum aus einem Bild-Textbaustein und erinnert dich rechtzeitig davor."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαβάζει την ημερομηνία λήξης κουπονιού ή άλλη ημερομηνία σε μια φράση εικόνας και σας υπενθυμίζει πριν από εκείνη την ημέρα."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reads the coupon expiry or date written in an image Snippet and reminds you before that day."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lee la fecha de vencimiento del cupón o la fecha escrita en una Frase de imagen y te avisa antes de ese día."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lukee kuvafraasiin kirjatun kupongin voimassaolon tai päivämäärän ja muistuttaa ennen sitä."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lit la date d'expiration du coupon ou la date écrite dans une Phrase image, et vous prévient avant ce jour."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Membaca tanggal kedaluwarsa kupon atau tanggal lain pada Frasa gambar, lalu mengingatkan Anda sebelum hari itu."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legge la scadenza del coupon o la data scritta in una Frase immagine e ti avvisa prima di quel giorno."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の定型文に書かれたクーポンの期限や日付を読み取り、その日の前にお知らせします。"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leser utløpsdatoen eller datoen som står på en bilde-Frase, og minner deg på det før dagen kommer."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leest de vervaldatum of datum van een coupon in een afbeeldingssnippet en herinnert je er vóór die dag aan."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odczytuje datę ważności kuponu lub inną datę z obrazu we frazie i przypomina przed tym dniem."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lê a validade do cupom ou a data escrita em um Snippet de imagem e avisa antes desse dia."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Читает срок купона или дату на изображении во фразе и напоминает до этого дня."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läser kupongens utgångsdatum eller ett datum som står i en bildfras och påminner dig före den dagen."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อ่านวันหมดอายุคูปองหรือวันที่ที่ระบุในข้อความด่วนรูปภาพ แล้วแจ้งเตือนก่อนถึงวันนั้น"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görsel İfadesinde yazan kupon son kullanma tarihini veya tarihi okur ve o gün gelmeden önce size bildirir."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đọc ngày hết hạn phiếu giảm giá hoặc ngày ghi trong Cụm từ hình ảnh và nhắc bạn trước ngày đó."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "读取图片短语上的优惠券到期日或日期，在那天之前提醒你。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "讀取圖片短語上的優惠券到期日或日期，在那天之前提醒你。"
+          }
+        }
+      }
+    },
+    "복사한 글에 맞는 단축어 제안" : {
+      "comment" : "Roadmap item: when making a shortcut from copied text, the app suggests a fitting name and a cleaned-up value",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اقتراحات عبارات تناسب النص المنسوخ"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Návrhy frází podle zkopírovaného textu"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frase-forslag til det, du har kopieret"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textbaustein-Vorschläge zum Kopierten"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Προτάσεις φράσεων για όσα αντιγράψατε"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snippet suggestions that fit what you copied"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sugerencias de Frase según lo que copiaste"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fraasiehdotukset kopioidun tekstin pohjalta"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phrases suggérées selon le texte copié"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saran Frasa yang sesuai dengan teks yang Anda salin"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frasi suggerite in base a ciò che copi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピーした文章に合う定型文の提案"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frasetips som passer det du kopierte"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snippetsuggesties op basis van wat je kopieerde"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podpowiedzi fraz do skopiowanego tekstu"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sugestões de Snippet para o que você copiou"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подсказки для фраз по скопированному тексту"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frasförslag som passar det du kopierade"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อความด่วนที่เหมาะกับสิ่งที่คัดลอก"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopyaladığınız metne uygun İfade önerileri"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gợi ý Cụm từ phù hợp với nội dung đã sao chép"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "根据复制内容推荐短语"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "根據複製內容推薦短語"
+          }
+        }
+      }
+    },
+    "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요." : {
+      "comment" : "Roadmap item detail: recognizes email, link, bank account in copied text, names the shortcut and cleans the value",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتعرف على نوع النص المنسوخ، سواء بريد إلكتروني أو رابط أو حساب بنكي، ويسمّي العبارة لك وينسّق القيمة."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pozná, zda jste zkopírovali e-mail, odkaz nebo číslo účtu, pojmenuje frázi a upraví hodnotu."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genkender, om du har kopieret en e-mail, et link eller en konto, navngiver din Frase og gør værdien klar til brug."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erkennt, ob du eine E-Mail, einen Link oder eine Kontonummer kopiert hast, benennt den Textbaustein und bereinigt den Wert."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βλέπει αν αντιγράψατε email, σύνδεσμο ή λογαριασμό τράπεζας, δίνει όνομα στη φράση και τακτοποιεί την τιμή."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sees whether you copied an email, a link or a bank account, names the Snippet for you and tidies the value."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detecta si copiaste un correo, un enlace o una cuenta bancaria, le pone nombre a la Frase y deja el valor listo para usar."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tunnistaa, onko kopioitu teksti sähköposti, linkki vai tilinumero. Nimeää fraasin ja siistii arvon."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repère si le texte copié est un e-mail, un lien ou un compte bancaire, nomme la Phrase et met la valeur en forme."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mengenali apakah yang Anda salin berupa email, tautan, atau rekening bank, memberi nama Frasa, dan merapikan isinya."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riconosce se hai copiato un'email, un link o un IBAN, dà un nome alla Frase e sistema il valore."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピーした文章がメール、リンク、口座のどれかを見分けて名前を付け、値も使いやすく整えます。"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ser om du kopierte en e-post, en lenke eller en bankkonto, gir Frasen et navn og rydder opp i verdien."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herkent of je een e-mailadres, een link of een bankrekening kopieerde, geeft de Snippet een naam en maakt de waarde netjes."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rozpoznaje, czy skopiowano e-mail, link czy konto bankowe, nazywa frazę i porządkuje wartość."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vê se o que você copiou é um e-mail, um link ou uma conta bancária, dá um nome ao Snippet e ajeita o valor."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Определяет, что вы скопировали: почту, ссылку или счёт, называет фразу и приводит значение в порядок."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ser om du kopierade en e-postadress, en länk eller ett bankkonto, ger Frasen ett namn och rensar upp värdet."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูว่าที่คัดลอกเป็นอีเมล ลิงก์ หรือบัญชีธนาคาร แล้วตั้งชื่อข้อความด่วนให้ พร้อมจัดค่าให้ใช้งานง่าย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopyaladığınız şeyin e-posta, bağlantı ya da hesap numarası olduğunu anlar, İfadeyi adlandırır ve değeri düzenler."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhận biết bạn đã sao chép email, liên kết hay số tài khoản, đặt tên cho Cụm từ và chỉnh giá trị cho gọn."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "判断复制的是邮箱、链接还是账号，自动起名并整理内容。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "判斷複製的是信箱、連結還是帳號，自動起名並整理內容。"
+          }
+        }
+      }
+    },
+    "쿠폰으로 보여요. %@ 만료 전에 알려 드릴게요" : {
+      "comment" : "Toast after reading an image shortcut: it looks like a coupon, a reminder is set before the expiry date. %@ is the date",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تبدو كقسيمة. سنذكّرك قبل انتهائها في %@"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vypadá to na kupón. Připomeneme vám to před koncem platnosti %@"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ser ud til at være en kupon. Du får en påmindelse, før den udløber %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieht nach einem Gutschein aus. Wir erinnern dich vor dem Ablauf am %@"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μοιάζει με κουπόνι. Θα σας υπενθυμίσουμε πριν λήξει στις %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Looks like a coupon. We will remind you before it expires on %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parece un cupón. Te avisaremos antes de que venza el %@"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näyttää kupongilta. Muistutan ennen erääntymistä: %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On dirait un coupon. Nous vous préviendrons avant son expiration le %@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sepertinya ini kupon. Kami akan mengingatkan Anda sebelum kedaluwarsa pada %@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sembra un coupon. Ti avviseremo prima della scadenza del %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クーポンのようです。%@の期限前にお知らせします"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ser ut som en kupong. Du får en påminnelse før den utløper %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lijkt op een coupon. Je krijgt een herinnering vóór de vervaldatum op %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To wygląda na kupon. Przypomnimy przed końcem ważności: %@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parece um cupom. Vamos avisar antes de vencer em %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Похоже на купон. Напомним до окончания срока: %@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ser ut som en kupong. Du får en påminnelse före utgångsdatumet %@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูเหมือนคูปอง จะแจ้งเตือนก่อนหมดอายุวันที่ %@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kupon gibi görünüyor. %@ tarihinde süresi dolmadan önce size bildireceğiz"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Có vẻ là phiếu giảm giá. Sẽ nhắc bạn trước khi hết hạn vào %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "看起来是优惠券。会在 %@ 到期前提醒你"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "看起來是優惠券。會在 %@ 到期前提醒你"
+          }
+        }
+      }
+    },
+    "이미지에서 날짜를 찾았어요. %@ 전에 알려 드릴게요" : {
+      "comment" : "Toast after reading an image shortcut: a date was found in the image, a reminder is set before that date. %@ is the date",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عُثر على تاريخ في الصورة. سنذكّرك قبل %@"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "V obrázku bylo nalezeno datum. Připomeneme vám to před %@"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fandt en dato i billedet. Du får en påmindelse før %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datum im Bild gefunden. Wir erinnern dich vor dem %@"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βρέθηκε ημερομηνία στην εικόνα. Θα σας υπενθυμίσουμε πριν από %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Found a date in the image. We will remind you before %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encontramos una fecha en la imagen. Te avisaremos antes del %@"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Löysin kuvasta päivämäärän. Muistutan sinua ennen: %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date trouvée dans l'image. Nous vous préviendrons avant le %@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tanggal ditemukan di gambar. Kami akan mengingatkan Anda sebelum %@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data trovata nell'immagine. Ti avviseremo prima del %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像から日付を見つけました。%@の前にお知らせします"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fant en dato i bildet. Du får en påminnelse før %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datum gevonden in de afbeelding. Je krijgt een herinnering vóór %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Znaleziono datę na obrazie. Przypomnimy przed %@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encontramos uma data na imagem. Vamos avisar antes de %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нашли дату на изображении. Напомним до %@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hittade ett datum i bilden. Du får en påminnelse före %@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พบวันที่ในรูปภาพ จะแจ้งเตือนก่อนวันที่ %@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görselde bir tarih bulundu. %@ tarihinden önce size bildireceğiz"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã tìm thấy ngày trong hình ảnh. Sẽ nhắc bạn trước %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在图片里找到了日期。会在 %@ 之前提醒你"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在圖片裡找到了日期。會在 %@ 之前提醒你"
+          }
+        }
+      }
+    },
+    "쿠폰 만료가 다가와요" : {
+      "comment" : "Local notification title: a coupon saved as an image shortcut expires soon",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قسيمتك على وشك الانتهاء"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Platnost kupónu brzy skončí"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Din kupon udløber snart"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Gutschein läuft bald ab"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το κουπόνι σας λήγει σύντομα"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your coupon expires soon"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu cupón vence pronto"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuponkisi erääntyy pian"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Votre coupon expire bientôt"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kupon Anda segera kedaluwarsa"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il tuo coupon sta per scadere"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クーポンの期限が近づいています"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kupongen din utløper snart"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je coupon verloopt binnenkort"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Twój kupon wkrótce traci ważność"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seu cupom vence em breve"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Срок купона скоро истекает"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Din kupong går snart ut"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คูปองของคุณใกล้หมดอายุ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuponunuzun süresi yakında doluyor"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phiếu giảm giá của bạn sắp hết hạn"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "优惠券快到期了"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "優惠券快到期了"
+          }
+        }
+      }
+    },
+    "이미지에 적힌 날짜가 다가와요" : {
+      "comment" : "Local notification title: a date written in a saved image shortcut is coming up",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يقترب تاريخ مكتوب في صورتك"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datum z vašeho obrázku se blíží"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En dato i dit billede nærmer sig"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Datum in deinem Bild rückt näher"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Πλησιάζει μια ημερομηνία στην εικόνα σας"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A date in your image is coming up"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se acerca una fecha de tu imagen"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuvassasi oleva päivämäärä lähestyy"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une date dans votre image approche"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ada tanggal di gambar Anda yang segera tiba"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Una data nella tua immagine si avvicina"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像に書かれた日付が近づいています"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En dato i bildet nærmer seg"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Een datum in je afbeelding komt eraan"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zbliża się data z Twojego obrazu"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uma data na sua imagem está chegando"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дата на изображении приближается"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ett datum i din bild närmar sig"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วันที่ในรูปภาพของคุณใกล้ถึงแล้ว"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görselinizdeki bir tarih yaklaşıyor"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sắp đến ngày ghi trong hình ảnh của bạn"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "图片上的日期快到了"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圖片上的日期快到了"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

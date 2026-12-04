@@ -61,6 +61,7 @@ extension ClipKeyboardList {
             value: viewModel.value,
             detectedType: viewModel.clipboardDetectedType,
             suggestedTitle: viewModel.suggestedClipboardTitle,
+            editValue: viewModel.clipboardSuggestion.value,
             repeatCopies: viewModel.clipboardRepeatCopies,
             onDismiss: {
                 withAnimation(reduceMotion ? nil : .easeOut(duration: 0.25)) {
@@ -277,6 +278,20 @@ extension ClipKeyboardList {
                         }
                 }
             }
+            // + 를 눌렀는데 클립보드에 아직 단축어로 만들지 않은 글이 있다. 같은 글로는 한 번만 묻는다.
+            .alert(NSLocalizedString("복사한 글로 단축어를 만들까요?", comment: "Alert title when tapping + while the clipboard holds text that is not a shortcut yet"),
+                   isPresented: Binding(get: { clipboardCreateOffer != nil },
+                                        set: { if !$0 { clipboardCreateOffer = nil } }),
+                   presenting: clipboardCreateOffer) { offer in
+                Button(NSLocalizedString("복사한 글로 만들기", comment: "Alert button: create the shortcut from the clipboard text")) {
+                    answerClipboardCreate(offer, useClipboard: true)
+                }
+                Button(NSLocalizedString("빈 단축어로 시작", comment: "Alert button: start with an empty shortcut instead of the clipboard text"), role: .cancel) {
+                    answerClipboardCreate(offer, useClipboard: false)
+                }
+            } message: { offer in
+                Text(offer.preview)
+            }
             .sheet(isPresented: $showAddTemplateSheet, onDismiss: { viewModel.loadMemos() }) {
                 NavigationStack {
                     MemoAdd(insertedIsTemplate: true)
@@ -312,6 +327,11 @@ extension ClipKeyboardList {
                 insertedIsFavorite: draft.isFavorite,
                 resumeDraftId: draft.id
             )
+        } else if let prefill = clipboardPrefill {
+            // + 에서 "복사한 글로 만들기" 를 골랐다. 이름과 다듬은 값을 채워서 연다.
+            MemoAdd(insertedKeyword: prefill.title,
+                    insertedValue: prefill.suggestion.value,
+                    insertedCategory: addMemoSheetCategory.isEmpty ? "텍스트" : addMemoSheetCategory)
         } else {
             MemoAdd(insertedCategory: addMemoSheetCategory.isEmpty ? "텍스트" : addMemoSheetCategory)
         }
@@ -323,7 +343,7 @@ extension ClipKeyboardList {
                           label: NSLocalizedString("단축어 추가", comment: "Add memo menu label")) {
             HapticManager.shared.light()
             addMemoSheetCategory = viewModel.newSnippetCategory
-            openAddMemoWithSlot()
+            openAddMemoAskingClipboard()
         }
     }
 
@@ -348,7 +368,7 @@ extension ClipKeyboardList {
             Button {
                 HapticManager.shared.light()
                 addMemoSheetCategory = viewModel.newSnippetCategory
-                openAddMemoWithSlot()
+                openAddMemoAskingClipboard()
             } label: {
                 Label(NSLocalizedString("새 단축어 만들기", comment: "Menu: new memo"), systemImage: AppSymbol.squareAndPencil)
             }

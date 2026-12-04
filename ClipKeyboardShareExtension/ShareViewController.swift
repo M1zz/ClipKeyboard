@@ -30,64 +30,28 @@ class ShareViewController: UIViewController {
     }
 
     private func loadSharedItems() {
-        guard let item = (extensionContext?.inputItems as? [NSExtensionItem])?.first,
-              let providers = item.attachments else {
+        // 덩어리가 여럿이면 전부 본다. 첫 덩어리만 보면 글과 링크를 따로 넘기는 앱에서 한쪽을 잃는다.
+        let providers = (extensionContext?.inputItems as? [NSExtensionItem] ?? []).flatMap { $0.attachments ?? [] }
+        guard !providers.isEmpty else {
             presentSheet()
             return
         }
 
-        let imageType = UTType.image.identifier
-        let textType = UTType.plainText.identifier
-        let urlType = UTType.url.identifier
-        let group = DispatchGroup()
-
-        for provider in providers {
-            if provider.hasItemConformingToTypeIdentifier(imageType) {
-                group.enter()
-                // ⚠️ 콜백은 **여러 백그라운드 스레드에서 동시에** 온다. 그림은 그 자리에서 줄이고,
-                //    배열에 담는 것은 메인에서만 한다(같은 배열에 동시에 쓰면 메모리가 깨져 죽는다).
-                provider.loadItem(forTypeIdentifier: imageType, options: nil) { [weak self] item, error in
-                    // UIImage · 파일 URL · Data(스크린샷 공유 등) 어느 것이 와도 줄인 그림이 된다.
-                    let image = QuickShortcutSave.downsampledImage(from: item)
-                    if image == nil {
-                        shareLog.error("📤 [Share] 이미지 로드 실패: item=\(String(describing: type(of: item))), error=\(String(describing: error))")
-                    }
-                    DispatchQueue.main.async {
-                        if let image { self?.sharedImages.append(image) }
-                        group.leave()
-                    }
-                }
-            } else if provider.hasItemConformingToTypeIdentifier(textType) {
-                group.enter()
-                provider.loadItem(forTypeIdentifier: textType, options: nil) { [weak self] item, _ in
-                    let str = item as? String
-                    DispatchQueue.main.async {
-                        if let str { self?.sharedText = str }
-                        group.leave()
-                    }
-                }
-            } else if provider.hasItemConformingToTypeIdentifier(urlType) {
-                group.enter()
-                provider.loadItem(forTypeIdentifier: urlType, options: nil) { [weak self] item, _ in
-                    let str = (item as? URL)?.absoluteString
-                    DispatchQueue.main.async {
-                        if let str { self?.sharedText = str }
-                        group.leave()
-                    }
-                }
-            }
-        }
-
-        group.notify(queue: .main) { [weak self] in
-            self?.computeDefaults()
-            self?.presentSheet()
+        // 읽는 길은 동작 확장과 **같은 곳**에 있다(`QuickShortcutSave.loadShared`).
+        QuickShortcutSave.loadShared(from: providers) { [weak self] text, pageTitle, images in
+            guard let self else { return }
+            self.sharedText = images.isEmpty ? QuickShortcutSave.cleanedValue(text) : text
+            self.sharedImages = images
+            self.computeDefaults(pageTitle: pageTitle)
+            self.presentSheet()
         }
     }
 
-    private func computeDefaults() {
+    private func computeDefaults(pageTitle: String?) {
         // 판정 규칙은 동작 확장과 **같은 곳**에 있다 - 두 곳이 다르게 이름 지으면 안 된다.
         let detected = QuickShortcutSave.detect(text: sharedText, hasImages: !sharedImages.isEmpty)
-        detectedTitle = detected.title
+        // 링크와 같이 온 페이지 제목이 있으면 그것이 가장 좋은 이름이다.
+        detectedTitle = sharedImages.isEmpty ? (pageTitle.map(ShortcutSuggester.firstLineTitle) ?? detected.title) : detected.title
         detectedCategory = detected.category
     }
 
@@ -211,7 +175,7 @@ private struct ShareSaveView: View {
                         imagePreview
                     } else {
                         Text(text)
-                            .font(.footnote)
+                            .font(.body)
                             .foregroundColor(.secondary)
                             .lineLimit(8)
                     }
@@ -231,7 +195,7 @@ private struct ShareSaveView: View {
                             .foregroundColor(.secondary)
                             .accessibilityHidden(true)
                         Text(destination.explanation)
-                            .font(.footnote)
+                            .font(.body)
                             .foregroundColor(.secondary)
                         Spacer(minLength: 0)
                     }
@@ -288,7 +252,7 @@ private struct ShareSaveView: View {
                 .padding(.vertical, 4)
             }
             Text(String(format: NSLocalizedString("%d images", comment: "Image count label"), images.count))
-                .font(.caption)
+                .font(.body)
                 .foregroundColor(.secondary)
         }
     }

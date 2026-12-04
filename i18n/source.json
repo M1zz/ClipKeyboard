@@ -8867,6 +8867,24 @@
     "comment": "Candidates tab: empty state description",
     "h": "b3866934a5"
   },
+  "복사한 글로 단축어를 만들까요?": {
+    "ko": "복사한 글로 단축어를 만들까요?",
+    "en": "Make a Snippet from what you copied?",
+    "comment": "Alert title when tapping + while the clipboard holds text that is not a shortcut yet",
+    "h": "08ab6d55a6"
+  },
+  "복사한 글로 만들기": {
+    "ko": "복사한 글로 만들기",
+    "en": "Use copied text",
+    "comment": "Alert button: create the shortcut from the clipboard text",
+    "h": "881b2eb7b8"
+  },
+  "복사한 글에 맞는 단축어 제안": {
+    "ko": "복사한 글에 맞는 단축어 제안",
+    "en": "Snippet suggestions that fit what you copied",
+    "comment": "Roadmap item: when making a shortcut from copied text, the app suggests a fitting name and a cleaned-up value",
+    "h": "be882f04fa"
+  },
   "복사한 글을 이 목록에 저장": {
     "ko": "복사한 글을 이 목록에 저장",
     "en": "Save copied text to this list",
@@ -8908,6 +8926,12 @@
     "en": "Copied text now stays for 30 days instead of 7",
     "comment": "Changelog 5.1.8 retention 30 days",
     "h": "3a3d50e79e"
+  },
+  "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
+    "ko": "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.",
+    "en": "Sees whether you copied an email, a link or a bank account, names the Snippet for you and tidies the value.",
+    "comment": "Roadmap item detail: recognizes email, link, bank account in copied text, names the shortcut and cleans the value",
+    "h": "966d56ddb3"
   },
   "복사한 글이 저절로 남아요": {
     "ko": "복사한 글이 저절로 남아요",
@@ -9328,6 +9352,12 @@
     "en": "Touch and hold an empty spot, then tap Add a Control",
     "comment": "Control Center setup step 2",
     "h": "1fb602d714"
+  },
+  "빈 단축어로 시작": {
+    "ko": "빈 단축어로 시작",
+    "en": "Start empty",
+    "comment": "Alert button: start with an empty shortcut instead of the clipboard text",
+    "h": "0957aa8e0e"
   },
   "빈칸": {
     "ko": "빈칸",
@@ -13241,6 +13271,12 @@
     "comment": "Add image memo card",
     "h": "d762bee0ea"
   },
+  "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
+    "ko": "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.",
+    "en": "If an image Snippet is a coupon, you get a reminder 3 days and 1 day before it expires. Other images with a date get one the day before. Text is read only on this device.",
+    "comment": "Footer for the image date reminder toggle: coupons get reminders 3 days and 1 day before expiry, other images with a date get one the day before; text recognition stays on device",
+    "h": "63c242ca7b"
+  },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "ko": "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요",
     "en": "Tap an image snippet and you can see what was copied",
@@ -13252,6 +13288,12 @@
     "en": "Tap an image snippet and it attaches right in the preview composer. Send it and it posts as is.",
     "comment": "Changelog 4.4.7 item 1",
     "h": "c909951c13"
+  },
+  "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
+    "ko": "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.",
+    "en": "Reads the coupon expiry or date written in an image Snippet and reminds you before that day.",
+    "comment": "Roadmap item detail: dates are read from image shortcuts on device and a reminder is sent before that date",
+    "h": "1d30a0b7e8"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "ko": "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요",
@@ -13288,6 +13330,12 @@
     "en": "Attach an image",
     "comment": "Attach image row title",
     "h": "56b22ac483"
+  },
+  "이미지 속 날짜 알림": {
+    "ko": "이미지 속 날짜 알림",
+    "en": "Reminders for dates in images",
+    "comment": "Settings toggle: read dates written in image shortcuts (coupon expiry, reservations) and send a reminder before that date",
+    "h": "c669f21ad3"
   },
   "이미지 제거": {
     "ko": "이미지 제거",
@@ -13336,6 +13384,18 @@
     "en": "Add an image",
     "comment": "Empty image hint",
     "h": "16dc2b1a0b"
+  },
+  "이미지에 적힌 날짜가 다가와요": {
+    "ko": "이미지에 적힌 날짜가 다가와요",
+    "en": "A date in your image is coming up",
+    "comment": "Local notification title: a date written in a saved image shortcut is coming up",
+    "h": "08fe7cacdb"
+  },
+  "이미지에서 날짜를 찾았어요. %@ 전에 알려 드릴게요": {
+    "ko": "이미지에서 날짜를 찾았어요. %@ 전에 알려 드릴게요",
+    "en": "Found a date in the image. We will remind you before %@",
+    "comment": "Toast after reading an image shortcut: a date was found in the image, a reminder is set before that date. %@ is the date",
+    "h": "c7351d555b"
   },
   "이미지에서 인식한 텍스트예요. 단축어 값으로 담을 줄을 골라주세요.": {
     "ko": "이미지에서 인식한 텍스트예요. 단축어 값으로 담을 줄을 골라주세요.",
@@ -16324,6 +16384,30 @@
     "en": "Take one value at a time from a combo in the keyboard",
     "comment": "Changelog 4.4.1 item 1",
     "h": "2c5dba2c04"
+  },
+  "쿠폰 만료 미리 알림": {
+    "ko": "쿠폰 만료 미리 알림",
+    "en": "Coupon expiry reminders",
+    "comment": "Roadmap item: reminders before the expiry date read from coupon images saved as shortcuts",
+    "h": "23bb4e43fd"
+  },
+  "쿠폰 만료가 다가와요": {
+    "ko": "쿠폰 만료가 다가와요",
+    "en": "Your coupon expires soon",
+    "comment": "Local notification title: a coupon saved as an image shortcut expires soon",
+    "h": "5f4d147f8b"
+  },
+  "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
+    "ko": "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식",
+    "en": "coupon, gift card, voucher, expiry, expiration, reminder, notification, date, text recognition, OCR",
+    "comment": "Settings search keywords for the image date reminder toggle (coupon expiry reminders from text recognized in images). Comma-separated words a user of this language would type to find it; translate into natural search words, not literally",
+    "h": "5a213d8a56"
+  },
+  "쿠폰으로 보여요. %@ 만료 전에 알려 드릴게요": {
+    "ko": "쿠폰으로 보여요. %@ 만료 전에 알려 드릴게요",
+    "en": "Looks like a coupon. We will remind you before it expires on %@",
+    "comment": "Toast after reading an image shortcut: it looks like a coupon, a reminder is set before the expiry date. %@ is the date",
+    "h": "6684c0d121"
   },
   "크게": {
     "ko": "크게",

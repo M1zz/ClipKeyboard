@@ -210,6 +210,10 @@ struct ClipKeyboardList: View {
     // Sheet modals for MemoAdd
     @State var showAddMemoSheet: Bool = false
     @State var addMemoSheetCategory: String = ""
+    /// + 를 눌렀을 때 "복사한 글로 만들까요?" 로 물어볼 것. nil 이 아니면 질문이 떠 있다.
+    @State var clipboardCreateOffer: ClipKeyboardListViewModel.ClipboardCreateOffer?
+    /// 그 질문에 "만들기" 라고 답했다. 만들기 시트가 이 제안으로 채워져 열린다.
+    @State var clipboardPrefill: ClipKeyboardListViewModel.ClipboardCreateOffer?
     @State var showAddTemplateSheet: Bool = false
     @State var showAddStackSheet: Bool = false
     @State var memoToEdit: Memo?

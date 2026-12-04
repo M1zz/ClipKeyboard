@@ -28,10 +28,15 @@ struct ShortcutsSettingsView: View {
     @AppStorage(AppPrefs.cardTapOpensMenu.key)
     private var cardTapOpensMenu: Bool = AppPrefs.cardTapOpensMenu.fallback
 
+    /// 이미지 단축어에 적힌 날짜 · 쿠폰 만료를 미리 알릴지.
+    @AppStorage(AppPrefs.imageDateReminders.key)
+    private var imageDateReminders: Bool = AppPrefs.imageDateReminders.fallback
+
     var body: some View {
         List {
             usageSection
             cardTapSection
+            imageDateSection
             organizeSection
         }
         .settingsCategoryChrome(title: NSLocalizedString("단축어", comment: "Settings section: shortcuts"))
@@ -79,6 +84,25 @@ struct ShortcutsSettingsView: View {
         } footer: {
             Text(NSLocalizedString("켜면 앱에서 단축어를 눌렀을 때 복사하지 않고 편집 · 삭제 메뉴를 열어요. 복사는 길게 눌러서 해요. 키보드는 그대로예요.",
                                    comment: "Footer for the tap-opens-menu toggle: with it on, tapping a Phrase in the app opens the edit/delete menu instead of copying, long press copies, and the keyboard is unchanged"))
+                .font(.body)
+        }
+    }
+
+    /// 이미지에 적힌 날짜를 읽어 미리 알리기(`ImageDateReminderCenter`).
+    private var imageDateSection: some View {
+        Section {
+            Toggle(isOn: $imageDateReminders) {
+                Label(NSLocalizedString("이미지 속 날짜 알림", comment: "Settings toggle: read dates written in image shortcuts (coupon expiry, reservations) and send a reminder before that date"),
+                      systemImage: AppSymbol.calendarBadgeClock)
+            }
+            .onChange(of: imageDateReminders) { _, isOn in
+                #if os(iOS)
+                if isOn { ImageDateReminderCenter.shared.refresh() } else { ImageDateReminderCenter.shared.disable() }
+                #endif
+            }
+        } footer: {
+            Text(NSLocalizedString("이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.",
+                                   comment: "Footer for the image date reminder toggle: coupons get reminders 3 days and 1 day before expiry, other images with a date get one the day before; text recognition stays on device"))
                 .font(.body)
         }
     }

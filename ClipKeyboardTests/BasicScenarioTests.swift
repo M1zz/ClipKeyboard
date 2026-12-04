@@ -1202,6 +1202,108 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertFalse(decoded.isVideo)
     }
 
+    // MARK: - 복사한 글로 만들기 · 공유 · 이미지 속 날짜 (2026-12-04)
+
+    func test_복사한_글로_만들면_모양에_맞는_이름과_다듬은_값이_제안되고_더하기에서는_같은_글로_한_번만_묻는다() throws {
+        let list = ClipKeyboardListViewModel()
+
+        // 1. 링크: 사이트가 이름이 되고 추적 꼬리표가 떨어진다. 한 번 눌러 저장해도 다듬은 값이다
+        let link = "https://www.example.com/item/42?utm_source=share&id=7&fbclid=abc"
+        list.value = link
+        list.clipboardDetectedType = .url
+        XCTAssertEqual(list.suggestedClipboardTitle, "example.com")
+        XCTAssertEqual(list.clipboardSuggestion.value, "https://www.example.com/item/42?id=7")
+        list.saveClipboardAsMemo()
+        XCTAssertNotNil(try MemoStore.shared.load(type: .memo).first { $0.value == "https://www.example.com/item/42?id=7" })
+
+        // 2. 은행 이름이 같이 있으면 계좌라고 부르고, 그 이름을 붙인다
+        let account = ShortcutSuggester.suggest(for: "국민 123456-01-234567 홍길동")
+        XCTAssertEqual(account.kind, .bankAccount)
+        XCTAssertTrue(account.title.hasPrefix("국민"))
+        XCTAssertTrue(account.isSensitive)
+
+        // 3. 제안기가 모르는 종류는 분류기의 이름을 쓴다
+        let plain = ShortcutSuggester.suggest(for: "M12345678")
+        XCTAssertEqual(ClipKeyboardListViewModel.suggestedTitle(for: plain, detectedType: .passportNumber),
+                       ClipboardItemType.passportNumber.suggestedMemoTitle)
+
+        // 4. + 를 눌렀을 때: 지금 클립보드에 있고, 저장한 적 없고, 물어본 적 없을 때만 묻는다
+        let text = "회의실 예약은 총무팀에 문의해 주세요"
+        func asks(current: Int = 5, saved: [String] = [], asked: String? = nil) -> Bool {
+            ClipKeyboardListViewModel.shouldOfferClipboardCreate(text: text, readChangeCount: 5, currentChangeCount: current,
+                                                                 savedValues: saved, askedDigest: asked)
+        }
+        XCTAssertTrue(asks())
+        XCTAssertFalse(asks(current: 6), "그 뒤에 다른 것을 복사했으면 묻지 않는다")
+        XCTAssertFalse(asks(saved: [text]), "이미 단축어로 있는 글은 묻지 않는다")
+        XCTAssertFalse(asks(asked: ClipKeyboardListViewModel.clipboardDigest(text)), "같은 글로 두 번 묻지 않는다")
+        XCTAssertFalse(ClipKeyboardListViewModel.shouldOfferClipboardCreate(text: nil, readChangeCount: nil, currentChangeCount: 5,
+                                                                             savedValues: [], askedDigest: nil))
+    }
+
+    func test_공유로_단축어를_만들고_앱에_돌아오면_그_단축어가_있는_탭으로_가서_알린다() throws {
+        // 1. 글과 링크를 따로 넘기는 앱: 짧은 한 줄은 제목, 값은 링크
+        let page = ShortcutSuggester.combineShared(texts: ["오늘의 뉴스"], urls: ["https://news.example.com/1"])
+        XCTAssertEqual(page.value, "https://news.example.com/1")
+        XCTAssertEqual(page.title, "오늘의 뉴스")
+        // 글이 링크를 이미 담고 있으면 글 그대로, 긴 글이면 아래에 링크를 붙인다
+        XCTAssertEqual(ShortcutSuggester.combineShared(texts: ["보세요 https://a.example.com"], urls: ["https://a.example.com"]).value,
+                       "보세요 https://a.example.com")
+        XCTAssertEqual(ShortcutSuggester.combineShared(texts: ["첫 줄\n둘째 줄"], urls: ["https://b.example.com"]).value,
+                       "첫 줄\n둘째 줄\nhttps://b.example.com")
+
+        // 2. 확장이 저장하고 이름을 남겼다. 앱이 '최근' 탭을 보고 있어도 그 단축어가 있는 탭으로 간다
+        let title = "공유로 온 것 \(UUID().uuidString.prefix(6))"
+        var memos = try MemoStore.shared.load(type: .memo)
+        memos.insert(Memo(title: title, value: "https://news.example.com/1"), at: 0)
+        try MemoStore.shared.save(memos: memos, type: .memo)
+        AppGroup.defaults?.set(title, forKey: DefaultsKey.sharedShortcutPendingTitle)
+
+        let list = ClipKeyboardListViewModel()
+        list.loadMemos()
+        list.selectedCategoryTab = .recent
+        list.consumeSharedShortcutNotice()
+        XCTAssertNotEqual(list.selectedCategoryTab, .recent)
+        XCTAssertTrue(list.memos(for: list.selectedCategoryTab).contains { $0.title == title })
+        XCTAssertTrue(list.toastMessage.contains(title))
+        XCTAssertNil(AppGroup.defaults?.string(forKey: DefaultsKey.sharedShortcutPendingTitle), "한 번 알리면 끝이다")
+    }
+
+    func test_이미지에서_읽은_글이_쿠폰이면_만료_전에_날짜만_있으면_하루_전에_알린다() throws {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(identifier: "Asia/Seoul")!
+        let now = try XCTUnwrap(calendar.date(from: DateComponents(year: 2026, month: 12, day: 4, hour: 15)))
+        func day(_ year: Int, _ month: Int, _ day: Int) -> Date {
+            calendar.date(from: DateComponents(year: year, month: month, day: day))!
+        }
+
+        // 1. 쿠폰: 기간이 적혀 있으면 끝나는 날이 만료일이다
+        let coupon = try XCTUnwrap(ImageDateFinder.find(in: "스타벅스 아메리카노 T\n모바일 교환권\n유효기간 2026.12.01 ~ 2026.12.31",
+                                                        now: now, calendar: calendar))
+        XCTAssertTrue(coupon.isCoupon)
+        XCTAssertEqual(coupon.date, day(2026, 12, 31))
+        // 3일 전 · 하루 전 아침 9시
+        let couponFires = ImageDateReminderCenter.fireDates(for: coupon.date, isCoupon: true, now: now, calendar: calendar)
+        XCTAssertEqual(couponFires, [calendar.date(from: DateComponents(year: 2026, month: 12, day: 28, hour: 9))!,
+                                     calendar.date(from: DateComponents(year: 2026, month: 12, day: 30, hour: 9))!])
+
+        // 2. 쿠폰이 아니어도 다가올 날짜가 있으면 하루 전에
+        let ticket = try XCTUnwrap(ImageDateFinder.find(in: "치과 예약 안내\n12월 10일 오후 2시", now: now, calendar: calendar))
+        XCTAssertFalse(ticket.isCoupon)
+        XCTAssertEqual(ticket.date, day(2026, 12, 10))
+        XCTAssertEqual(ImageDateReminderCenter.fireDates(for: ticket.date, isCoupon: false, now: now, calendar: calendar),
+                       [calendar.date(from: DateComponents(year: 2026, month: 12, day: 9, hour: 9))!])
+
+        // 3. 내일이 그날이고 하루 전 아침이 이미 지났으면 그날 아침에
+        XCTAssertEqual(ImageDateReminderCenter.fireDates(for: day(2026, 12, 5), isCoupon: true, now: now, calendar: calendar),
+                       [calendar.date(from: DateComponents(year: 2026, month: 12, day: 5, hour: 9))!])
+
+        // 4. 지난 날짜뿐이거나 날짜가 없으면 알릴 것이 없다
+        XCTAssertNil(ImageDateFinder.find(in: "쿠폰 유효기간 2026.11.30 까지", now: now, calendar: calendar))
+        XCTAssertNil(ImageDateFinder.find(in: "영수증 합계 12,000원", now: now, calendar: calendar))
+        XCTAssertEqual(ImageDateFinder.find(in: "Gift Card\nValid until Dec 31, 2026", now: now, calendar: calendar)?.date, day(2026, 12, 31))
+    }
+
     /// 키보드의 단축어 키를 누른 것과 같다(`KeyboardView.insertMemo` 가 쏘는 알림 그대로).
     /// 쓰면 지우기면 그쪽과 똑같이 윗줄 하나만 쏜다.
     private func tapOnKeyboard(_ memo: Memo) {

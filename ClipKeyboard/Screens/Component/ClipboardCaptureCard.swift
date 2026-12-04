@@ -68,6 +68,9 @@ struct ClipboardCaptureCard: View {
     let detectedType: ClipboardItemType
     /// 자동 제안된 제목(키) - 원탭 저장 시 그대로 사용.
     let suggestedTitle: String
+    /// 편집 화면에 채울 값. 다듬은 것(추적 꼬리표를 뗀 링크, 오늘 날짜를 빈칸으로 바꾼 글)이다.
+    /// nil 이면 복사한 글 그대로.
+    var editValue: String? = nil
     /// 최근 7일 안에 이 글을 복사한 횟수(`RepeatCopyLedger`). 2 이상이면 한 줄로 짚어 준다.
     var repeatCopies: Int = 0
     let onDismiss: () -> Void
@@ -198,7 +201,7 @@ struct ClipboardCaptureCard: View {
     private var preview: some View {
         if showsEdit {
             FoldLink {
-                MemoAdd(insertedKeyword: suggestedTitle, insertedValue: value)
+                MemoAdd(insertedKeyword: suggestedTitle, insertedValue: editValue ?? value)
             } label: {
                 previewText
             }

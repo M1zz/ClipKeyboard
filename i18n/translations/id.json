@@ -5925,6 +5925,18 @@
     "v": "Teks yang disalin, frasa yang belum selesai, dan catatan cepat terkumpul di sini. Pilih mana yang mau dijadikan frasa.",
     "src": "b3866934a5"
   },
+  "복사한 글로 단축어를 만들까요?": {
+    "v": "Buat Frasa dari teks yang Anda salin?",
+    "src": "08ab6d55a6"
+  },
+  "복사한 글로 만들기": {
+    "v": "Pakai teks yang disalin",
+    "src": "881b2eb7b8"
+  },
+  "복사한 글에 맞는 단축어 제안": {
+    "v": "Saran Frasa yang sesuai dengan teks yang Anda salin",
+    "src": "be882f04fa"
+  },
   "복사한 글을 이 목록에 저장": {
     "v": "Simpan teks yang disalin ke daftar ini",
     "src": "8639d8b966"
@@ -5952,6 +5964,10 @@
   "복사한 글이 7일이 아니라 30일 동안 남아요": {
     "v": "Teks yang disalin kini tersimpan 30 hari, bukan 7",
     "src": "3a3d50e79e"
+  },
+  "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
+    "v": "Mengenali apakah yang Anda salin berupa email, tautan, atau rekening bank, memberi nama Frasa, dan merapikan isinya.",
+    "src": "966d56ddb3"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Yang Anda salin tersimpan otomatis",
@@ -6232,6 +6248,10 @@
   "빈 곳을 길게 누르고 '제어 항목 추가'를 눌러요": {
     "v": "Tekan lama area kosong, lalu ketuk Tambah Kontrol",
     "src": "1fb602d714"
+  },
+  "빈 단축어로 시작": {
+    "v": "Mulai kosong",
+    "src": "0957aa8e0e"
   },
   "빈칸": {
     "v": "isian",
@@ -8841,6 +8861,10 @@
     "v": "Tambah frasa gambar",
     "src": "d762bee0ea"
   },
+  "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
+    "v": "Jika Frasa gambar berupa kupon, Anda diingatkan 3 hari dan 1 hari sebelum kedaluwarsa. Gambar lain yang memuat tanggal diingatkan sehari sebelumnya. Teks hanya dibaca di perangkat ini.",
+    "src": "63c242ca7b"
+  },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Ketuk frasa gambar untuk melihat apa yang disalin",
     "src": "9b24bc0f45"
@@ -8848,6 +8872,10 @@
   "이미지 단축어를 누르면 미리보기 입력창에 바로 붙고, 보내면 그대로 올라가요": {
     "v": "Ketuk frasa gambar dan gambar langsung terpasang di kolom pratinjau. Kirim, dan gambar terunggah apa adanya.",
     "src": "c909951c13"
+  },
+  "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
+    "v": "Membaca tanggal kedaluwarsa kupon atau tanggal lain pada Frasa gambar, lalu mengingatkan Anda sebelum hari itu.",
+    "src": "1d30a0b7e8"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "v": "Sudut membulat pada tombol frasa gambar kini ikut merespons ketukan",
@@ -8872,6 +8900,10 @@
   "이미지 붙이기": {
     "v": "Lampirkan gambar",
     "src": "56b22ac483"
+  },
+  "이미지 속 날짜 알림": {
+    "v": "Pengingat tanggal di gambar",
+    "src": "c669f21ad3"
   },
   "이미지 제거": {
     "v": "Hapus Gambar",
@@ -8904,6 +8936,14 @@
   "이미지를 추가해보세요": {
     "v": "Coba tambahkan gambar",
     "src": "16dc2b1a0b"
+  },
+  "이미지에 적힌 날짜가 다가와요": {
+    "v": "Ada tanggal di gambar Anda yang segera tiba",
+    "src": "08fe7cacdb"
+  },
+  "이미지에서 날짜를 찾았어요. %@ 전에 알려 드릴게요": {
+    "v": "Tanggal ditemukan di gambar. Kami akan mengingatkan Anda sebelum %@",
+    "src": "c7351d555b"
   },
   "이미지에서 인식한 텍스트예요. 단축어 값으로 담을 줄을 골라주세요.": {
     "v": "Teks yang dikenali dari gambar. Pilih baris untuk dijadikan nilai frasa.",
@@ -10898,6 +10938,22 @@
   "콤보를 키보드에서 값 하나씩 골라 넣을 수 있어요": {
     "v": "Ambil satu nilai dari kombo di keyboard",
     "src": "2c5dba2c04"
+  },
+  "쿠폰 만료 미리 알림": {
+    "v": "Pengingat kedaluwarsa kupon",
+    "src": "23bb4e43fd"
+  },
+  "쿠폰 만료가 다가와요": {
+    "v": "Kupon Anda segera kedaluwarsa",
+    "src": "5f4d147f8b"
+  },
+  "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
+    "v": "kupon, voucher, gift card, kedaluwarsa, masa berlaku, pengingat, notifikasi, tanggal, pengenalan teks, OCR",
+    "src": "5a213d8a56"
+  },
+  "쿠폰으로 보여요. %@ 만료 전에 알려 드릴게요": {
+    "v": "Sepertinya ini kupon. Kami akan mengingatkan Anda sebelum kedaluwarsa pada %@",
+    "src": "6684c0d121"
   },
   "크게": {
     "v": "Besar",

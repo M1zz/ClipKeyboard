@@ -56,11 +56,22 @@ extension ClipKeyboardList {
     /// 타입 메타데이터 깊이 때문에 AnyView 로 끊는다(`mainColumn` 주석).
     var recentClipsPage: AnyView {
         AnyView(trackPageScroll(ScrollView {
-            RecentClipsPage(
-                searchQuery: viewModel.searchQueryString,
-                onToast: { viewModel.showPlainToast($0) },
-                onSnippetSaved: { viewModel.loadMemos() }
-            )
+            VStack(spacing: 0) {
+                // ⚠️ '최근' 이 맨 앞 탭이라 앱을 열면 대개 여기부터 본다. 예전에는 "방금 복사함" 타일이
+                //    단축어 격자 페이지에만 서서, 이 탭에서는 복사한 글로 단축어를 만드는 길이 없는 것처럼
+                //    보였다(사용자 신고 2026-12-04).
+                if showsFreshClipboard(on: .recent) {
+                    LazyVGrid(columns: gridColumns, spacing: 12) { freshClipboardCell(on: .recent) }
+                        .padding(.horizontal, 16)
+                        .padding(.top, 2)
+                        .padding(.bottom, 12)
+                }
+                RecentClipsPage(
+                    searchQuery: viewModel.searchQueryString,
+                    onToast: { viewModel.showPlainToast($0) },
+                    onSnippetSaved: { viewModel.loadMemos() }
+                )
+            }
             .padding(.bottom, 110)
         })
         .scrollEdgeEffectHidden(true, for: .all)
@@ -347,9 +358,33 @@ extension ClipKeyboardList {
     ///
     /// ⚠️ 움직임 줄이기를 켠 사람에게는 기다리게 하지 않는다. 그쪽에는 자리가 자라는
     ///    것을 안 보여 주므로 기다릴 이유도 없다.
-    func openAddMemoWithSlot() {
+    /// + 를 눌렀다. 클립보드에 아직 단축어로 만들지 않은 글이 있으면 **그 글로 만들지 한 번 묻고**,
+    /// 없으면 곧장 빈 만들기 화면을 연다.
+    ///
+    /// ⚠️ 펼친 듀오에서는 묻지 않는다. 거기서는 시트가 아니라 옆 판에 열리는데, 그 길은 채울 글을 못 받는다.
+    func openAddMemoAskingClipboard() {
+        guard !foldLayout.isUnfolded else { openAddMemoWithSlot(); return }
+        viewModel.clipboardCreateOffer { offer in
+            guard let offer, !showAddMemoSheet else { openAddMemoWithSlot(); return }
+            clipboardCreateOffer = offer
+        }
+    }
+
+    /// 질문에 답했다. 어느 쪽이든 같은 글로 다시 묻지 않는다.
+    func answerClipboardCreate(_ offer: ClipKeyboardListViewModel.ClipboardCreateOffer, useClipboard: Bool) {
+        viewModel.markClipboardCreateAsked(offer)
+        clipboardCreateOffer = nil
+        if useClipboard {
+            // 같은 글의 "방금 복사함" 타일은 거둔다. 지금 그 글로 만드는 중이다.
+            viewModel.markClipboardSaved()
+        }
+        openAddMemoWithSlot(prefill: useClipboard ? offer : nil)
+    }
+
+    func openAddMemoWithSlot(prefill: ClipKeyboardListViewModel.ClipboardCreateOffer? = nil) {
         memoIDsBeforeAdd = Set(viewModel.memos.map(\.id))
         resumingDraft = nil
+        clipboardPrefill = prefill
         // 펼친 듀오: 시트 대신 결과 쪽 판에 연다. 시트는 27.1 에서 접힌 선 한가운데에 선다
         if foldLayout.isUnfolded {
             FoldComposeRouter.shared.open(category: addMemoSheetCategory)
@@ -381,6 +416,7 @@ extension ClipKeyboardList {
             .max { $0.lastEdited < $1.lastEdited }
         memoIDsBeforeAdd = []
         resumingDraft = nil
+        clipboardPrefill = nil
         guard let born else { clearPendingSlot(); return }
         var still = Transaction()
         still.disablesAnimations = true

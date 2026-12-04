@@ -4,6 +4,7 @@
 //
 
 import AppIntents
+import CryptoKit
 import SwiftUI
 import LocalAuthentication
 import TipKit
@@ -820,6 +821,10 @@ final class ClipKeyboardListViewModel: ObservableObject {
     private var pendingActiveClipboardCheck: NSObjectProtocol?
     #endif
 
+    /// 마지막으로 읽은 클립보드 글과 그때의 복사 번호. + 를 눌렀을 때 다시 읽지 않고 이것을 쓴다
+    /// (다시 읽으면 iOS 붙여넣기 허용 창이 한 번 더 뜬다).
+    private var lastClipboardRead: (text: String, changeCount: Int)?
+
     /// 마지막으로 사용자가 "숨기기"한 클립보드 값. 같은 값이 다시 나타나면 재노출하지 않는다.
     private let lastDismissedClipboardKey = "lastDismissedClipboard"
 
@@ -863,7 +868,13 @@ final class ClipKeyboardListViewModel: ObservableObject {
         migrateExistingMemosClassification()
 
         checkFreshClipboard()
+        consumeSharedShortcutNotice()
         lastKnownPasteCount = currentPasteCount
+        #if os(iOS)
+        // 이미지 단축어에 적힌 날짜(쿠폰 만료 등)를 읽어 알림을 건다. 새로 찾으면 한 줄 알린다.
+        ImageDateReminderCenter.shared.onFound = { [weak self] message in self?.showPlainToast(message) }
+        ImageDateReminderCenter.shared.start()
+        #endif
 
         print("✅ [ClipKeyboardListViewModel] onAppear 완료")
     }
@@ -872,6 +883,7 @@ final class ClipKeyboardListViewModel: ObservableObject {
 
     func onSceneResume() {
         reloadIfChangedOutsideApp()
+        consumeSharedShortcutNotice()
         checkFreshClipboard()
         let newCount = currentPasteCount
         if lastKnownPasteCount == 0 && newCount > 0 {
@@ -1423,6 +1435,9 @@ final class ClipKeyboardListViewModel: ObservableObject {
                 return
             }
 
+            // + 를 눌렀을 때 "이 글로 만들까요?" 를 물으려고 기억해 둔다(`clipboardCreateOffer`).
+            self.lastClipboardRead = (clipboardString, changeCount)
+
             // 이미 단축어로 저장한 글이면 몇 번을 복사했든 권할 것이 없다.
             let alreadySaved = self.loadedData.contains { $0.value == clipboardString }
             let repeatInfo = RepeatCopyLedger.note(text: clipboardString, changeCount: changeCount)
@@ -1481,19 +1496,117 @@ final class ClipKeyboardListViewModel: ObservableObject {
         hasFreshClipboard = false
     }
 
-    /// 감지 타입 기반 자동 제목(키) 제안. 분류 안 된 텍스트는 본문 첫 줄에서 추출.
+    /// 방금 복사한 글을 단축어로 쓰기 좋게 다듬은 제안(이름 · 값 · 빈칸). 규칙은 `ShortcutSuggester`.
+    var clipboardSuggestion: ShortcutSuggestion { ShortcutSuggester.suggest(for: value) }
+
+    /// 자동 제목(키) 제안.
     var suggestedClipboardTitle: String {
-        if clipboardDetectedType == .text {
-            let firstLine = value
-                .components(separatedBy: .newlines)
-                .first?
-                .trimmingCharacters(in: .whitespaces) ?? value
-            let snippet = String(firstLine.prefix(20))
-            return snippet.isEmpty
-                ? NSLocalizedString("단축어", comment: "Default snippet title")
-                : snippet
+        Self.suggestedTitle(for: clipboardSuggestion, detectedType: clipboardDetectedType)
+    }
+
+    /// 제안기와 분류기 가운데 **더 구체적으로 아는 쪽**의 이름 - 순수 함수.
+    ///
+    /// 제안기는 모양이 뚜렷한 것(이메일 도메인 · 사이트 · 은행 이름)에 강하고, 분류기는 종류를 더 많이 안다
+    /// (여권번호 · 통관번호 …). 제안기가 그냥 글이라 했는데 분류기가 종류를 알면 분류기의 이름을 쓴다.
+    static func suggestedTitle(for suggestion: ShortcutSuggestion, detectedType: ClipboardItemType) -> String {
+        let isPlain = suggestion.kind == .text || suggestion.kind == .datedText
+        if isPlain && detectedType != .text && detectedType != .image {
+            return detectedType.suggestedMemoTitle
         }
-        return clipboardDetectedType.suggestedMemoTitle
+        return suggestion.title
+    }
+
+    // MARK: - + 를 눌렀을 때 복사한 글로 만들지 묻기
+
+    /// "복사한 글로 만들까요?" 에 실어 보낼 것.
+    struct ClipboardCreateOffer: Identifiable, Equatable {
+        let id = UUID()
+        /// 클립보드에 있던 원문(이미 물어봤다고 적는 데 쓴다).
+        let source: String
+        let suggestion: ShortcutSuggestion
+        let title: String
+        /// 질문에 보일 글. 돈 · 신원이 걸린 것은 끝 네 자리만.
+        let preview: String
+
+        static func == (lhs: Self, rhs: Self) -> Bool { lhs.id == rhs.id }
+    }
+
+    /// 물어볼 것이 있는가 - **순수 함수.**
+    ///
+    /// 묻는 때: 마지막으로 읽은 글이 **지금도 클립보드에 있고**(복사 번호가 같다), 아직 단축어로 저장하지
+    /// 않았고, 이 글로 **물어본 적이 없을 때.** 같은 글로 두 번 묻지 않는다(사용자: "한 번만 물어봐 주고").
+    static func shouldOfferClipboardCreate(text: String?, readChangeCount: Int?, currentChangeCount: Int,
+                                           savedValues: [String], askedDigest: String?) -> Bool {
+        guard let text, let readChangeCount, readChangeCount == currentChangeCount else { return false }
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty else { return false }
+        guard !savedValues.contains(where: { $0 == text || $0 == trimmed }) else { return false }
+        return askedDigest != clipboardDigest(text)
+    }
+
+    /// 글의 지문. 클립보드 원문을 설정에 그대로 남기지 않으려고 쓴다.
+    static func clipboardDigest(_ text: String) -> String {
+        SHA256.hash(data: Data(text.utf8)).map { String(format: "%02x", $0) }.joined()
+    }
+
+    /// + 를 눌렀다. 물어볼 것이 있으면 그것을, 없으면 nil 을 **메인에서** 돌려준다.
+    /// 클립보드 글은 다시 읽지 않는다. 복사 번호만 본다(붙여넣기 허용 창이 뜨지 않는다).
+    func clipboardCreateOffer(completion: @escaping (ClipboardCreateOffer?) -> Void) {
+        #if os(iOS)
+        guard let read = lastClipboardRead else { completion(nil); return }
+        PasteboardReader.changeCount { [weak self] current in
+            guard let self else { completion(nil); return }
+            let asked = UserDefaults.standard.string(forKey: DefaultsKey.clipboardCreateAskedDigest)
+            guard Self.shouldOfferClipboardCreate(text: read.text, readChangeCount: read.changeCount,
+                                                  currentChangeCount: current,
+                                                  savedValues: self.loadedData.map(\.value),
+                                                  askedDigest: asked) else { completion(nil); return }
+            let suggestion = ShortcutSuggester.suggest(for: read.text)
+            let classification = ClipboardClassificationService.shared.classify(content: read.text)
+            let type = FreshClipboardPresentation.displayedType(classification.type,
+                                                                confidence: classification.confidence)
+            let masks = suggestion.isSensitive || type.isSensitive
+            let shown = masks
+                ? FreshClipboardPresentation.preview(read.text, type: .bankAccount)
+                : String(read.text.trimmingCharacters(in: .whitespacesAndNewlines).prefix(120))
+            completion(ClipboardCreateOffer(source: read.text, suggestion: suggestion,
+                                            title: Self.suggestedTitle(for: suggestion, detectedType: type),
+                                            preview: shown))
+        }
+        #else
+        completion(nil)
+        #endif
+    }
+
+    /// 물어봤다고 적는다(만들든 말든). 같은 글로 다시 묻지 않는다.
+    func markClipboardCreateAsked(_ offer: ClipboardCreateOffer) {
+        UserDefaults.standard.set(Self.clipboardDigest(offer.source), forKey: DefaultsKey.clipboardCreateAskedDigest)
+    }
+
+    // MARK: - 공유로 들어온 단축어 알리기
+
+    /// 공유 · 동작 확장이 방금 단축어를 만들었으면 그것이 있는 탭으로 가서 알린다.
+    ///
+    /// ⚠️ 예전에는 공유로 저장해도 앱에서는 아무 일도 없었다. 맨 앞 '최근' 탭을 보고 있으면 새 단축어는
+    ///    다른 탭에 있어서, 공유가 안 된 것처럼 보였다(사용자 신고 2026-12-04).
+    func consumeSharedShortcutNotice() {
+        guard let title = AppGroup.defaults?.string(forKey: DefaultsKey.sharedShortcutPendingTitle),
+              !title.isEmpty else { return }
+        AppGroup.defaults?.removeObject(forKey: DefaultsKey.sharedShortcutPendingTitle)
+        loadMemos()
+        if let memo = loadedData.first(where: { $0.title == title }) {
+            selectedCategoryTab = tabShowing(memo)
+        }
+        showPlainToast(String(format: NSLocalizedString("'%@' 단축어로 저장했어요", comment: "Saved clipboard as memo toast"), title))
+        print("📤 [consumeSharedShortcutNotice] 공유로 만든 단축어 '\(title)' 을 보여 준다")
+    }
+
+    /// 그 단축어가 보이는 탭. 사용자 카테고리에 들어 있으면 그 탭, 아니면 기본(카테고리를 끄면 전체).
+    private func tabShowing(_ memo: Memo) -> CategoryTab {
+        let custom = CategoryTab.custom(memo.category)
+        if allCategoryTabs.contains(custom) { return custom }
+        if allCategoryTabs.contains(.basic) { return .basic }
+        return allCategoryTabs.first { $0 != .recent } ?? selectedCategoryTab
     }
 
     /// 원탭 저장: 방금 복사한 클립보드를 제안된 제목으로 즉시 메모로 저장한다.
@@ -1506,9 +1619,12 @@ final class ClipKeyboardListViewModel: ObservableObject {
         }
 
         let title = suggestedClipboardTitle
+        // 다듬은 값으로 저장한다(추적 꼬리표 · `mailto:` 를 뗀 것). 오늘 날짜를 빈칸으로 바꾸는 제안은
+        // 편집 화면에서만 쓴다. 한 번 눌러 저장한 글이 말없이 다른 글이 되면 안 된다.
+        let suggestion = clipboardSuggestion
         let memo = Memo(
             title: title,
-            value: value,
+            value: suggestion.kind == .datedText ? trimmed : suggestion.value,
             autoDetectedType: clipboardDetectedType
         )
 
@@ -1521,6 +1637,8 @@ final class ClipKeyboardListViewModel: ObservableObject {
             hasFreshClipboard = false
             // 같은 값이 다시 카드로 뜨지 않도록 기록 (저장했으니 재노출 불필요).
             UserDefaults.standard.set(value, forKey: lastDismissedClipboardKey)
+            // 방금 저장한 글로 + 에서 또 묻지 않는다.
+            UserDefaults.standard.set(Self.clipboardDigest(value), forKey: DefaultsKey.clipboardCreateAskedDigest)
             #if os(iOS)
             HapticManager.shared.success()
             #endif

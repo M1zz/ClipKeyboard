@@ -6141,6 +6141,18 @@
     "v": "Kopiert tekst, uferdige fraser og raske notater samles her. Velg det du vil beholde som fraser.",
     "src": "b3866934a5"
   },
+  "복사한 글로 단축어를 만들까요?": {
+    "v": "Lage en Frase av det du kopierte?",
+    "src": "08ab6d55a6"
+  },
+  "복사한 글로 만들기": {
+    "v": "Bruk kopiert tekst",
+    "src": "881b2eb7b8"
+  },
+  "복사한 글에 맞는 단축어 제안": {
+    "v": "Frasetips som passer det du kopierte",
+    "src": "be882f04fa"
+  },
   "복사한 글을 이 목록에 저장": {
     "v": "Lagre kopiert tekst i denne listen",
     "src": "8639d8b966"
@@ -6171,6 +6183,10 @@
   "복사한 글이 7일이 아니라 30일 동안 남아요": {
     "v": "Kopiert tekst blir nå værende i 30 dager, ikke 7",
     "src": "3a3d50e79e"
+  },
+  "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
+    "v": "Ser om du kopierte en e-post, en lenke eller en bankkonto, gir Frasen et navn og rydder opp i verdien.",
+    "src": "966d56ddb3"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Det du kopierer, blir beholdt",
@@ -6457,6 +6473,10 @@
   "빈 곳을 길게 누르고 '제어 항목 추가'를 눌러요": {
     "v": "Trykk og hold på et tomt område, og trykk på Legg til en kontroll",
     "src": "1fb602d714"
+  },
+  "빈 단축어로 시작": {
+    "v": "Start tom",
+    "src": "0957aa8e0e"
   },
   "빈칸": {
     "v": "felt",
@@ -9105,6 +9125,10 @@
     "v": "Legg til bildefrase",
     "src": "d762bee0ea"
   },
+  "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
+    "v": "Hvis en bilde-Frase er en kupong, får du en påminnelse 3 dager og 1 dag før den utløper. Andre bilder med dato får en påminnelse dagen før. Tekst leses bare på denne enheten.",
+    "src": "63c242ca7b"
+  },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Trykk på en bildefrase, så ser du hva som ble kopiert",
     "src": "9b24bc0f45"
@@ -9112,6 +9136,10 @@
   "이미지 단축어를 누르면 미리보기 입력창에 바로 붙고, 보내면 그대로 올라가요": {
     "v": "Trykk på en bildefrase, så legges den rett inn i forhåndsvisningen. Send, så publiseres den som den er.",
     "src": "c909951c13"
+  },
+  "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
+    "v": "Leser utløpsdatoen eller datoen som står på en bilde-Frase, og minner deg på det før dagen kommer.",
+    "src": "1d30a0b7e8"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "v": "De avrundede hjørnene på en bildefrase reagerer nå på trykk",
@@ -9136,6 +9164,10 @@
   "이미지 붙이기": {
     "v": "Legg ved bilde",
     "src": "56b22ac483"
+  },
+  "이미지 속 날짜 알림": {
+    "v": "Påminnelser om datoer i bilder",
+    "src": "c669f21ad3"
   },
   "이미지 제거": {
     "v": "Fjern bilde",
@@ -9168,6 +9200,14 @@
   "이미지를 추가해보세요": {
     "v": "Legg til et bilde",
     "src": "16dc2b1a0b"
+  },
+  "이미지에 적힌 날짜가 다가와요": {
+    "v": "En dato i bildet nærmer seg",
+    "src": "08fe7cacdb"
+  },
+  "이미지에서 날짜를 찾았어요. %@ 전에 알려 드릴게요": {
+    "v": "Fant en dato i bildet. Du får en påminnelse før %@",
+    "src": "c7351d555b"
   },
   "이미지에서 인식한 텍스트예요. 단축어 값으로 담을 줄을 골라주세요.": {
     "v": "Tekst gjenkjent fra bildet. Velg linjene som skal være frasens verdi.",
@@ -11202,6 +11242,22 @@
   "콤보를 키보드에서 값 하나씩 골라 넣을 수 있어요": {
     "v": "Velg én verdi om gangen fra en kombo på tastaturet",
     "src": "2c5dba2c04"
+  },
+  "쿠폰 만료 미리 알림": {
+    "v": "Påminnelser om kupongutløp",
+    "src": "23bb4e43fd"
+  },
+  "쿠폰 만료가 다가와요": {
+    "v": "Kupongen din utløper snart",
+    "src": "5f4d147f8b"
+  },
+  "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
+    "v": "kupong, gavekort, utløp, utløpsdato, gyldighet, påminnelse, varsel, dato, tekstgjenkjenning, OCR",
+    "src": "5a213d8a56"
+  },
+  "쿠폰으로 보여요. %@ 만료 전에 알려 드릴게요": {
+    "v": "Ser ut som en kupong. Du får en påminnelse før den utløper %@",
+    "src": "6684c0d121"
   },
   "크게": {
     "v": "Stor",

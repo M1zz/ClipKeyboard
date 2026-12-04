@@ -21,9 +21,17 @@
 import Foundation
 import UIKit
 import ImageIO
+import UniformTypeIdentifiers
 import os
 
 private let saveLog = Logger(subsystem: "com.Ysoup.TokenMemo.share", category: "quicksave")
+
+/// `loadShared` 가 읽은 것을 모으는 그릇. **메인에서만** 쓴다.
+private final class SharedItemsBox: @unchecked Sendable {
+    var images: [UIImage] = []
+    var texts: [String] = []
+    var urls: [String] = []
+}
 
 enum QuickShortcutSave {
 
@@ -43,18 +51,99 @@ enum QuickShortcutSave {
         if hasImages {
             return (NSLocalizedString("Image", comment: "Default title for image memo"), "기본")
         }
-        if text.contains("@") && text.contains(".") {
-            return ("Email", "이메일")
+        // 글의 모양을 보는 규칙은 앱과 **같은 곳**에 있다(`ShortcutSuggester`).
+        let suggestion = ShortcutSuggester.suggest(for: text)
+        return (suggestion.title, suggestion.category)
+    }
+
+    /// 저장할 값. 걸리적거리는 것(앞뒤 공백 · `mailto:` · 링크의 추적 꼬리표)을 걷는다.
+    ///
+    /// ⚠️ 오늘 날짜를 `{날짜}` 로 바꾸는 제안은 여기서 쓰지 않는다. 확장에는 그 바뀐 모습을
+    ///    고칠 편집 화면이 없어서, 공유한 글이 말없이 다른 글이 된다.
+    static func cleanedValue(_ text: String) -> String {
+        let suggestion = ShortcutSuggester.suggest(for: text)
+        return suggestion.kind == .datedText ? text.trimmingCharacters(in: .whitespacesAndNewlines) : suggestion.value
+    }
+
+    // MARK: - 받은 글 읽기
+
+    /// `loadItem` 이 넘긴 것을 글로 바꾼다. 앱마다 넘기는 모양이 다르다.
+    ///
+    /// ⚠️ 예전에는 `item as? String` 하나만 봤다. 서식 있는 글(`NSAttributedString`) · `Data` ·
+    ///    글 파일의 주소로 넘기는 앱에서는 빈 글이 되어 저장 단추가 꺼진 채로 떴다.
+    static func text(from item: Any?) -> String? {
+        switch item {
+        case let string as String:
+            return string
+        case let attributed as NSAttributedString:
+            return attributed.string
+        case let url as URL:
+            // 파일이면 그 안의 글을, 웹 주소면 주소를.
+            if url.isFileURL { return try? String(contentsOf: url, encoding: .utf8) }
+            return url.absoluteString
+        case let data as Data:
+            return String(data: data, encoding: .utf8)
+        default:
+            return nil
         }
-        if text.lowercased().hasPrefix("http") {
-            return ("URL", "URL")
+    }
+
+    /// 공유 시트가 넘긴 것(그림 · 글 · 링크)을 모두 읽는다. 공유 확장과 동작 확장이 같은 길로 읽는다.
+    /// `completion` 은 메인에서 한 번 불린다. `pageTitle` 은 링크와 같이 온 짧은 한 줄(페이지 제목)이다.
+    static func loadShared(from providers: [NSItemProvider],
+                           completion: @escaping (_ text: String, _ pageTitle: String?, _ images: [UIImage]) -> Void) {
+        let imageType = UTType.image.identifier
+        let textType = UTType.plainText.identifier
+        let urlType = UTType.url.identifier
+        let group = DispatchGroup()
+        // ⚠️ 콜백은 **여러 백그라운드 스레드에서 동시에** 온다. 그림은 그 자리에서 줄이고,
+        //    배열에 담는 것은 메인에서만 한다(같은 배열에 동시에 쓰면 메모리가 깨져 죽는다).
+        let box = SharedItemsBox()
+
+        for provider in providers {
+            if provider.hasItemConformingToTypeIdentifier(imageType) {
+                group.enter()
+                provider.loadItem(forTypeIdentifier: imageType, options: nil) { item, error in
+                    // UIImage · 파일 URL · Data(스크린샷 공유 등) 어느 것이 와도 줄인 그림이 된다.
+                    let image = downsampledImage(from: item)
+                    if image == nil {
+                        saveLog.error("📤 [QuickSave] 이미지 로드 실패: item=\(String(describing: type(of: item))), error=\(String(describing: error))")
+                    }
+                    DispatchQueue.main.async {
+                        if let image { box.images.append(image) }
+                        group.leave()
+                    }
+                }
+                continue
+            }
+            // 글과 링크는 **둘 다** 본다. 한 덩어리가 둘을 같이 들고 올 때가 있다.
+            if provider.hasItemConformingToTypeIdentifier(textType) {
+                group.enter()
+                provider.loadItem(forTypeIdentifier: textType, options: nil) { item, _ in
+                    let string = text(from: item)
+                    DispatchQueue.main.async {
+                        if let string { box.texts.append(string) }
+                        group.leave()
+                    }
+                }
+            }
+            if provider.hasItemConformingToTypeIdentifier(urlType) {
+                group.enter()
+                provider.loadItem(forTypeIdentifier: urlType, options: nil) { item, _ in
+                    // 파일 주소는 링크가 아니다. 그 글은 위의 글 갈래가 읽는다.
+                    let link = (item as? URL).flatMap { $0.isFileURL ? nil : $0.absoluteString }
+                    DispatchQueue.main.async {
+                        if let link { box.urls.append(link) }
+                        group.leave()
+                    }
+                }
+            }
         }
-        if text.range(of: #"^[A-Z]{2}\d{2}[A-Z0-9]{10,30}$"#, options: .regularExpression) != nil {
-            return ("IBAN", "IBAN")
+
+        group.notify(queue: .main) {
+            let combined = ShortcutSuggester.combineShared(texts: box.texts, urls: box.urls)
+            completion(combined.value, combined.title, box.images)
         }
-        let firstLine = text.split(separator: "\n", maxSplits: 1).first.map(String.init) ?? text
-        let title = firstLine.count <= 30 ? firstLine : String(firstLine.prefix(27)) + "…"
-        return (title, "기본")
     }
 
     // MARK: - 단축어로 저장
@@ -106,6 +195,8 @@ enum QuickShortcutSave {
             let data = try JSONSerialization.data(withJSONObject: memos, options: [])
             try data.write(to: memosURL, options: .atomic)
             markExternalChange()
+            // 앱이 돌아왔을 때 "방금 공유한 것이 여기 있다" 를 보여 주게 이름을 남긴다.
+            AppGroup.defaults?.set(newMemo["title"] as? String ?? title, forKey: DefaultsKey.sharedShortcutPendingTitle)
             saveLog.info("📤 [QuickSave] 단축어로 저장 완료, 총 \(memos.count)개")
             return .shortcut
         } catch {

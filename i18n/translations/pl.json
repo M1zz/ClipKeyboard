@@ -6289,6 +6289,18 @@
     "v": "Skopiowane teksty, niedokończone frazy i szybkie notatki trafiają tutaj. Wybierz te, które zostaną frazami.",
     "src": "b3866934a5"
   },
+  "복사한 글로 단축어를 만들까요?": {
+    "v": "Utworzyć frazę ze skopiowanego tekstu?",
+    "src": "08ab6d55a6"
+  },
+  "복사한 글로 만들기": {
+    "v": "Użyj skopiowanego tekstu",
+    "src": "881b2eb7b8"
+  },
+  "복사한 글에 맞는 단축어 제안": {
+    "v": "Podpowiedzi fraz do skopiowanego tekstu",
+    "src": "be882f04fa"
+  },
   "복사한 글을 이 목록에 저장": {
     "v": "Zapisz skopiowany tekst na tej liście",
     "src": "8639d8b966"
@@ -6321,6 +6333,10 @@
   "복사한 글이 7일이 아니라 30일 동안 남아요": {
     "v": "Skopiowany tekst zostaje na 30 dni zamiast 7",
     "src": "3a3d50e79e"
+  },
+  "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
+    "v": "Rozpoznaje, czy skopiowano e-mail, link czy konto bankowe, nazywa frazę i porządkuje wartość.",
+    "src": "966d56ddb3"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Skopiowane teksty zostają same",
@@ -6611,6 +6627,10 @@
   "빈 곳을 길게 누르고 '제어 항목 추가'를 눌러요": {
     "v": "Przytrzymaj puste miejsce i stuknij Dodaj element sterujący",
     "src": "1fb602d714"
+  },
+  "빈 단축어로 시작": {
+    "v": "Zacznij od pustej",
+    "src": "0957aa8e0e"
   },
   "빈칸": {
     "v": "pole",
@@ -9285,6 +9305,10 @@
     "v": "Dodaj frazę z obrazem",
     "src": "d762bee0ea"
   },
+  "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
+    "v": "Jeśli fraza z obrazem to kupon, dostaniesz przypomnienie na 3 dni i na 1 dzień przed końcem ważności. Przy innych obrazach z datą przypomnimy dzień wcześniej. Tekst jest odczytywany tylko na tym urządzeniu.",
+    "src": "63c242ca7b"
+  },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Dotknij frazy z obrazem, a zobaczysz, co zostało skopiowane",
     "src": "9b24bc0f45"
@@ -9292,6 +9316,10 @@
   "이미지 단축어를 누르면 미리보기 입력창에 바로 붙고, 보내면 그대로 올라가요": {
     "v": "Stuknij frazę z obrazem, a dołączy się w podglądzie pola wiadomości. Po wysłaniu opublikuje się bez zmian.",
     "src": "c909951c13"
+  },
+  "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
+    "v": "Odczytuje datę ważności kuponu lub inną datę z obrazu we frazie i przypomina przed tym dniem.",
+    "src": "1d30a0b7e8"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "v": "Zaokrąglone rogi klawisza frazy z obrazem też reagują na stuknięcie",
@@ -9316,6 +9344,10 @@
   "이미지 붙이기": {
     "v": "Dołącz obraz",
     "src": "56b22ac483"
+  },
+  "이미지 속 날짜 알림": {
+    "v": "Przypomnienia o datach na obrazach",
+    "src": "c669f21ad3"
   },
   "이미지 제거": {
     "v": "Usuń obraz",
@@ -9348,6 +9380,14 @@
   "이미지를 추가해보세요": {
     "v": "Dodaj obraz",
     "src": "16dc2b1a0b"
+  },
+  "이미지에 적힌 날짜가 다가와요": {
+    "v": "Zbliża się data z Twojego obrazu",
+    "src": "08fe7cacdb"
+  },
+  "이미지에서 날짜를 찾았어요. %@ 전에 알려 드릴게요": {
+    "v": "Znaleziono datę na obrazie. Przypomnimy przed %@",
+    "src": "c7351d555b"
   },
   "이미지에서 인식한 텍스트예요. 단축어 값으로 담을 줄을 골라주세요.": {
     "v": "To tekst rozpoznany z obrazu. Wybierz wiersze, które mają trafić do frazy.",
@@ -11410,6 +11450,22 @@
   "콤보를 키보드에서 값 하나씩 골라 넣을 수 있어요": {
     "v": "Wybieraj wartości z Kombo po jednej, prosto z klawiatury",
     "src": "2c5dba2c04"
+  },
+  "쿠폰 만료 미리 알림": {
+    "v": "Przypomnienia o ważności kuponów",
+    "src": "23bb4e43fd"
+  },
+  "쿠폰 만료가 다가와요": {
+    "v": "Twój kupon wkrótce traci ważność",
+    "src": "5f4d147f8b"
+  },
+  "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
+    "v": "kupon, karta podarunkowa, voucher, ważność, wygaśnięcie, przypomnienie, powiadomienie, data, rozpoznawanie tekstu, OCR",
+    "src": "5a213d8a56"
+  },
+  "쿠폰으로 보여요. %@ 만료 전에 알려 드릴게요": {
+    "v": "To wygląda na kupon. Przypomnimy przed końcem ważności: %@",
+    "src": "6684c0d121"
   },
   "크게": {
     "v": "Duży",
