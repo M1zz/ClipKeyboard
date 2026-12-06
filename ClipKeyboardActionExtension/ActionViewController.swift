@@ -41,7 +41,10 @@ class ActionViewController: UIViewController {
         // 덩어리가 여럿이면 전부 본다. 첫 덩어리만 보면 글과 링크를 따로 넘기는 앱에서 한쪽을 잃는다.
         let providers = (extensionContext?.inputItems as? [NSExtensionItem] ?? []).flatMap { $0.attachments ?? [] }
         guard !providers.isEmpty else {
-            finish()
+            // ⚠️ viewDidLoad 는 시스템이 요청을 시작하는 도중(`beginRequest`)에 불린다. 그 자리에서 곧장
+            //    completeRequest 를 부르면 ExtensionFoundation 이 예외를 던져 확장이 죽는다(SIGABRT).
+            //    한 차례 뒤로 미룬다.
+            DispatchQueue.main.async { [weak self] in self?.finish() }
             return
         }
 
@@ -78,7 +81,12 @@ class ActionViewController: UIViewController {
         finish()
     }
 
+    /// 요청은 한 번만 끝낸다. 두 번 끝내면 ExtensionFoundation 이 예외를 던진다.
+    private var didFinish = false
+
     private func finish() {
+        guard !didFinish else { return }
+        didFinish = true
         extensionContext?.completeRequest(returningItems: nil)
     }
 }

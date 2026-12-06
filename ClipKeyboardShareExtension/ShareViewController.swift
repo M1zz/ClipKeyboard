@@ -79,6 +79,7 @@ class ShareViewController: UIViewController {
 
     /// 바로 쓸 수 있는 단축어로 저장 - 실제 쓰기는 `QuickShortcutSave` 가 한다.
     private func saveAsShortcut(title: String, value: String) {
+        guard !didFinish else { return }
         let outcome = QuickShortcutSave.saveAsShortcut(title: title, value: value,
                                                        category: detectedCategory, images: sharedImages)
         finish(outcome)
@@ -86,6 +87,7 @@ class ShareViewController: UIViewController {
 
     /// 나중에 정하도록 보관함에 담는다.
     private func saveToInbox(title: String, value: String) {
+        guard !didFinish else { return }
         let outcome = QuickShortcutSave.saveToInbox(title: title, value: value,
                                                     category: detectedCategory, images: sharedImages)
         finish(outcome)
@@ -96,13 +98,21 @@ class ShareViewController: UIViewController {
             shareLog.error("📤 [Share] 저장 실패, 시트를 닫지 않는다")
             return
         }
+        guard !didFinish else { return }
+        didFinish = true
         UINotificationFeedbackGenerator().notificationOccurred(.success)
         extensionContext?.completeRequest(returningItems: nil)
     }
 
     private func cancel() {
+        guard !didFinish else { return }
+        didFinish = true
         extensionContext?.cancelRequest(withError: NSError(domain: "ClipKeyboardShareCancel", code: 0))
     }
+
+    /// 요청은 한 번만 끝낸다. 저장을 두 번 누르거나 저장 뒤 취소가 오면
+    /// ExtensionFoundation 이 예외를 던져 확장이 죽는다(SIGABRT).
+    private var didFinish = false
 }
 
 // MARK: - SwiftUI sheet
