@@ -5,6 +5,7 @@
 //  단축어 하나하나를 Siri · Spotlight · 단축어 앱이 알아보게 한다.
 //
 //  "Siri야, 클립키보드에서 계좌번호 복사해줘". 앱을 열지 않고 그 값이 클립보드에 들어간다.
+//  "Siri야, 클립키보드에서 계좌번호 알려 줘". 값을 말해 주고 글로 돌려준다(단축어에서 메시지 · 메일로 이어진다).
 //  Spotlight 에서 이름을 쳐도 나오고, 누르면 앱이 열리며 복사된다(위젯을 누른 것과 같다).
 //
 //  ⚠️ 싣는 것은 **보통 단축어뿐**이다. 보안 단축어는 음성 명령이나 검색 결과로 새면 안 되고,
@@ -122,6 +123,34 @@ struct CopyClipMemoIntent: AppIntent {
     }
 }
 
+/// 단축어 값을 말해 주고 글로 돌려준다. 단축어 앱에서는 다음 동작(메시지 보내기 · 메일)의 입력이 된다.
+/// 복사와 같은 단축어만, 같은 잠금 해제 조건으로 내준다.
+struct GetClipMemoValueIntent: AppIntent {
+    static let title = LocalizedStringResource("단축어 값 가져오기", comment: "Siri/Shortcuts: get a saved snippet's value as text")
+    static let description = IntentDescription(
+        LocalizedStringResource("저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.", comment: "Siri: get snippet value description")
+    )
+    static let openAppWhenRun = false
+    static let authenticationPolicy = IntentAuthenticationPolicy.requiresAuthentication
+
+    @Parameter(title: LocalizedStringResource("단축어", comment: "Siri: snippet parameter"),
+               requestValueDialog: IntentDialog(LocalizedStringResource("어떤 단축어를 알려 드릴까요?", comment: "Siri: ask which snippet to tell")))
+    var memo: ClipMemoEntity
+
+    init() {}
+
+    func perform() async throws -> some IntentResult & ReturnsValue<String> & ProvidesDialog {
+        guard let taken = ClipMemoCopier.take(memo.id) else {
+            return .result(value: "", dialog: IntentDialog(LocalizedStringResource("그 단축어를 찾지 못했어요.", comment: "Siri: snippet not found")))
+        }
+        await MainActor.run { LaunchGuard.closeIfBackgroundLaunch("get-clip-memo-value-intent") }
+        return .result(
+            value: taken.text,
+            dialog: IntentDialog(LocalizedStringResource("‘\(taken.title)’ 알려 드릴게요. \(taken.text)", comment: "Siri: tells a snippet's value. Arguments: snippet name, value"))
+        )
+    }
+}
+
 /// Spotlight 에서 단축어를 누르면 앱이 열리며 복사된다. 위젯을 누른 것과 같다.
 struct OpenClipMemoIntent: OpenIntent {
     static let title = LocalizedStringResource("단축어 열기", comment: "Siri/Spotlight: open a snippet")
@@ -147,14 +176,20 @@ struct OpenClipMemoIntent: OpenIntent {
 enum ClipMemoCopier {
     /// 값을 클립보드에 넣고 그 단축어 이름을 돌려준다. 못 찾거나 실어선 안 되는 단축어면 nil.
     static func copy(_ id: UUID) -> String? {
+        guard let taken = take(id) else { return nil }
+        #if os(iOS)
+        UIPasteboard.general.string = taken.text
+        #endif
+        return taken.title
+    }
+
+    /// 내줄 값을 꺼낸다(복사 · 값 가져오기가 같이 쓴다). 못 찾거나 실어선 안 되는 단축어면 nil.
+    static func take(_ id: UUID) -> (title: String, text: String)? {
         guard let memo = ((try? MemoStore.shared.load(type: .memo)) ?? []).first(where: { $0.id == id }),
               ClipMemoEntity.isOffered(memo), !memo.isUsedUp else { return nil }
         let text = memo.textToUse()
-        #if os(iOS)
-        UIPasteboard.general.string = text
-        #endif
         // 쓰면 지우기 코드는 Siri 로 줬어도 준 것이다. 그 줄을 지운다.
         MemoStore.shared.consumeIfNeeded(memo, copiedText: text)
-        return memo.title
+        return (memo.title, text)
     }
 }

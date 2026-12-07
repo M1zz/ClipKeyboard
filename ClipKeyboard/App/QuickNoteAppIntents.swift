@@ -90,6 +90,16 @@ struct ClipKeyboardAppShortcuts: AppShortcutsProvider {
             systemImageName: "doc.on.doc"
         )
         AppShortcut(
+            intent: GetClipMemoValueIntent(),
+            phrases: [
+                "What’s my \(\.$memo) in \(.applicationName)",
+                "Tell me \(\.$memo) from \(.applicationName)",
+                "Get a snippet from \(.applicationName)"
+            ],
+            shortTitle: "Get Snippet",
+            systemImageName: "text.quote"
+        )
+        AppShortcut(
             intent: OpenQuickNoteInboxIntent(),
             phrases: [
                 "Open \(.applicationName) inbox"

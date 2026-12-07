@@ -200,6 +200,26 @@ final class BasicScenarioTests: XCTestCase {
 
     // MARK: - 시나리오 1-2: 앱에는 고치러 들어온다 - 설정에서 뒤집으면 누르면 메뉴, 꾹 누르면 복사
 
+    func test_Siri로_단축어_값을_물으면_글로_돌려주고_보안_단축어는_내주지_않는다() throws {
+        let add = makeAddViewModel()
+        add.keyword = "계좌번호"
+        add.value = "국민 123-456-789"
+        add.saveMemo {}
+        let secure = makeAddViewModel()
+        secure.keyword = "카드 비밀번호"
+        secure.value = "1234"
+        secure.isSecure = true
+        secure.saveMemo {}
+
+        let account = try XCTUnwrap(stored(titled: "계좌번호"))
+        let taken = try XCTUnwrap(ClipMemoCopier.take(account.id), "보통 단축어는 Siri 가 값을 말해 줄 수 있어야 한다")
+        XCTAssertEqual(taken.title, "계좌번호")
+        XCTAssertEqual(taken.text, "국민 123-456-789", "다음 동작(메시지 보내기)에 그대로 넘어갈 값")
+
+        let card = try XCTUnwrap(stored(titled: "카드 비밀번호"))
+        XCTAssertNil(ClipMemoCopier.take(card.id), "보안 단축어는 음성 · 단축어로 새면 안 된다")
+    }
+
     func test_설정에서_뒤집으면_카드를_누르면_메뉴가_열리고_꾹_눌러야_복사된다() {
         // 기본은 꺼짐이다. 쓰던 사람의 손이 업데이트로 바뀌면 안 된다
         XCTAssertFalse(AppPrefs.cardTapOpensMenu.fallback, "기본은 누르면 복사여야 한다")

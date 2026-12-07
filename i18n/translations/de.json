@@ -12807,5 +12807,25 @@
   "🪪 명함": {
     "v": "🪪 Visitenkarte",
     "src": "9becff2df0"
+  },
+  "단축어 값 가져오기": {
+    "v": "Inhalt des Textbausteins abrufen",
+    "src": "b0a931618a"
+  },
+  "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
+    "v": "Sagt dir den Inhalt eines gespeicherten Textbausteins und gibt ihn als Text weiter.",
+    "src": "c3e17d960f"
+  },
+  "어떤 단축어를 알려 드릴까요?": {
+    "v": "Welchen Textbaustein möchtest du?",
+    "src": "c32047b016"
+  },
+  "‘%@’ 알려 드릴게요. %@": {
+    "v": "Hier ist „%1$@“: %2$@",
+    "src": "19b5f9412c"
+  },
+  "Get Snippet": {
+    "v": "Textbaustein abrufen",
+    "src": "0eb1d8a87e"
   }
 }

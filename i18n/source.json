@@ -1697,6 +1697,12 @@
     "comment": "Auto-registered",
     "h": "078a4035fb"
   },
+  "Get Snippet": {
+    "ko": "단축어 값",
+    "en": "Get Snippet",
+    "comment": "",
+    "h": "0eb1d8a87e"
+  },
   "Global Shortcuts": {
     "ko": "Global Shortcuts",
     "en": "Global Shortcuts",
@@ -3478,6 +3484,12 @@
     "en": "Dear {company} Hiring Team,\nHello, I'm {name} from {school/major}. I'm interested in the {role} internship and wanted to reach out.",
     "comment": "Empty state seed content: internship inquiry",
     "h": "7f951fa167"
+  },
+  "‘%@’ 알려 드릴게요. %@": {
+    "ko": "‘%@’ 알려 드릴게요. %@",
+    "en": "Here’s “%1$@”: %2$@",
+    "comment": "Siri: tells a snippet's value. Arguments: snippet name, value",
+    "h": "19b5f9412c"
   },
   "‘%@’을 복사했어요.": {
     "ko": "‘%@’을 복사했어요.",
@@ -5950,6 +5962,12 @@
     "en": "Unlimited snippets and templates",
     "comment": "Paywall Plus highlight: unlimited snippets and templates",
     "h": "9d1de3462e"
+  },
+  "단축어 값 가져오기": {
+    "ko": "단축어 값 가져오기",
+    "en": "Get Snippet Value",
+    "comment": "Siri/Shortcuts: get a saved snippet's value as text",
+    "h": "b0a931618a"
   },
   "단축어 개수": {
     "ko": "단축어 개수",
@@ -11795,6 +11813,12 @@
     "comment": "Siri: ask which snippet",
     "h": "3950396e54"
   },
+  "어떤 단축어를 알려 드릴까요?": {
+    "ko": "어떤 단축어를 알려 드릴까요?",
+    "en": "Which snippet do you want?",
+    "comment": "Siri: ask which snippet to tell",
+    "h": "c32047b016"
+  },
   "어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.": {
     "ko": "어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.",
     "en": "Counts, on this device only, which snippet you insert after a word, then shows it next to the snippets button when you type that word again. What you type is not kept. Turning this off erases what it learned.",
@@ -14308,6 +14332,12 @@
     "en": "Tap your saved IBAN or passport to fill in forms instantly",
     "comment": "Practice step 3 for nomad persona",
     "h": "4a1aaf8fe6"
+  },
+  "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
+    "ko": "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.",
+    "en": "Tells you a saved snippet and passes it on as text.",
+    "comment": "Siri: get snippet value description",
+    "h": "c3e17d960f"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "ko": "저장한 단축어의 값을 클립보드에 복사합니다.",

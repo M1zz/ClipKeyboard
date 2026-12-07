@@ -12807,5 +12807,25 @@
   "🪪 명함": {
     "v": "🪪 Cartão de visita",
     "src": "9becff2df0"
+  },
+  "단축어 값 가져오기": {
+    "v": "Obter conteúdo da frase",
+    "src": "b0a931618a"
+  },
+  "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
+    "v": "Diz o conteúdo de uma frase salva e o passa adiante como texto.",
+    "src": "c3e17d960f"
+  },
+  "어떤 단축어를 알려 드릴까요?": {
+    "v": "Qual frase você quer?",
+    "src": "c32047b016"
+  },
+  "‘%@’ 알려 드릴게요. %@": {
+    "v": "Aqui está “%1$@”: %2$@",
+    "src": "19b5f9412c"
+  },
+  "Get Snippet": {
+    "v": "Obter frase",
+    "src": "0eb1d8a87e"
   }
 }

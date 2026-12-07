@@ -12494,5 +12494,25 @@
   "🪪 명함": {
     "v": "🪪 Kartu Nama",
     "src": "9becff2df0"
+  },
+  "단축어 값 가져오기": {
+    "v": "Ambil isi frasa",
+    "src": "b0a931618a"
+  },
+  "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
+    "v": "Memberi tahu isi frasa tersimpan dan meneruskannya sebagai teks.",
+    "src": "c3e17d960f"
+  },
+  "어떤 단축어를 알려 드릴까요?": {
+    "v": "Frasa mana yang kamu mau?",
+    "src": "c32047b016"
+  },
+  "‘%@’ 알려 드릴게요. %@": {
+    "v": "Ini “%1$@”: %2$@",
+    "src": "19b5f9412c"
+  },
+  "Get Snippet": {
+    "v": "Ambil frasa",
+    "src": "0eb1d8a87e"
   }
 }

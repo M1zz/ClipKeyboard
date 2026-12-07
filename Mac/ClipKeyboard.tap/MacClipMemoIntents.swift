@@ -125,6 +125,30 @@ struct CopyClipMemoIntent: AppIntent {
     }
 }
 
+/// 단축어 값을 말해 주고 글로 돌려준다(iOS `GetClipMemoValueIntent` 와 같다). 단축어에서 다음 동작의 입력이 된다.
+struct GetClipMemoValueIntent: AppIntent {
+    static let title = LocalizedStringResource("Get Snippet Value", comment: "Siri/Shortcuts: get a saved snippet's value as text")
+    static let description = IntentDescription(
+        LocalizedStringResource("Tells you a saved snippet and passes it on as text.", comment: "Siri: get snippet value description")
+    )
+    static let openAppWhenRun = false
+
+    @Parameter(title: LocalizedStringResource("Snippet", comment: "Siri: snippet parameter"),
+               requestValueDialog: IntentDialog(LocalizedStringResource("Which snippet do you want?", comment: "Siri: ask which snippet to tell")))
+    var memo: ClipMemoEntity
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<String> & ProvidesDialog {
+        guard let taken = ClipMemoCopier.value(memo.id) else {
+            return .result(value: "", dialog: IntentDialog(LocalizedStringResource("Couldn’t find that snippet.", comment: "Siri: snippet not found")))
+        }
+        return .result(
+            value: taken.text,
+            dialog: IntentDialog(LocalizedStringResource("Here’s “\(taken.title)”: \(taken.text)", comment: "Siri: tells a snippet's value. Arguments: snippet name, value"))
+        )
+    }
+}
+
 /// Spotlight 에서 단축어를 누르면 복사된다.
 struct OpenClipMemoIntent: OpenIntent {
     static let title = LocalizedStringResource("Open Snippet", comment: "Siri/Spotlight: open a snippet")
@@ -147,11 +171,17 @@ enum ClipMemoCopier {
     /// 값을 클립보드에 넣고 그 단축어 이름을 돌려준다. 못 찾거나 실어선 안 되는 단축어면 nil.
     @MainActor
     static func copy(_ id: UUID) -> String? {
+        guard let taken = value(id) else { return nil }
+        NSPasteboard.general.clearContents()
+        NSPasteboard.general.setString(taken.text, forType: .string)
+        return taken.title
+    }
+
+    /// 내줄 값(복사 · 값 가져오기가 같이 쓴다). 못 찾거나 실어선 안 되는 단축어면 nil.
+    static func value(_ id: UUID) -> (title: String, text: String)? {
         guard let memo = ((try? MemoStore.shared.load(type: .memo)) ?? []).first(where: { $0.id == id }),
               ClipMemoEntity.isOffered(memo) else { return nil }
-        NSPasteboard.general.clearContents()
-        NSPasteboard.general.setString(memo.value, forType: .string)
-        return memo.title
+        return (memo.title, memo.value)
     }
 }
 
@@ -167,6 +197,16 @@ struct ClipKeyboardTapShortcuts: AppShortcutsProvider {
             ],
             shortTitle: "Copy Snippet",
             systemImageName: "doc.on.clipboard"
+        )
+        AppShortcut(
+            intent: GetClipMemoValueIntent(),
+            phrases: [
+                "What’s my \(\.$memo) in \(.applicationName)",
+                "Tell me \(\.$memo) from \(.applicationName)",
+                "Get a snippet from \(.applicationName)"
+            ],
+            shortTitle: "Get Snippet",
+            systemImageName: "text.quote"
         )
     }
 }

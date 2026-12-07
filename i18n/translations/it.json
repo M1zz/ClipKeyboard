@@ -12810,5 +12810,25 @@
   "🪪 명함": {
     "v": "🪪 Biglietto da visita",
     "src": "9becff2df0"
+  },
+  "단축어 값 가져오기": {
+    "v": "Ottieni contenuto della frase",
+    "src": "b0a931618a"
+  },
+  "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
+    "v": "Ti dice il contenuto di una frase salvata e lo passa come testo.",
+    "src": "c3e17d960f"
+  },
+  "어떤 단축어를 알려 드릴까요?": {
+    "v": "Quale frase vuoi?",
+    "src": "c32047b016"
+  },
+  "‘%@’ 알려 드릴게요. %@": {
+    "v": "Ecco “%1$@”: %2$@",
+    "src": "19b5f9412c"
+  },
+  "Get Snippet": {
+    "v": "Ottieni frase",
+    "src": "0eb1d8a87e"
   }
 }
