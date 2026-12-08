@@ -14,6 +14,208 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.50.1
+
+### 앱스토어 (한국어)
+
+복사한 글로 단축어를 만들면 이름을 지어 줘요
+쿠폰 이미지의 만료일을 미리 알려 줘요
+Siri에게 단축어 값을 물어볼 수 있어요
+공유로 저장할 때 꺼지던 문제를 고쳤어요
+맥에서 처음 켜면 쓰는 법을 함께 해 봐요
+
+### App Store (en-US)
+
+Name suggestions for text you copied
+Reminders before coupon images expire
+Ask Siri to read out a snippet
+Fixed a crash when saving from Share
+New first-run walkthrough on Mac
+
+### App Store (en-GB)
+
+Name suggestions for text you copied
+Reminders before coupon images expire
+Ask Siri to read out a snippet
+Fixed a crash when saving from Share
+New first-run walkthrough on Mac
+
+### App Store (zh-Hans)
+
+用复制的文字创建短语时会自动起名
+提前提醒优惠券图片的到期日
+可以让 Siri 告诉你短语的内容
+修复了通过共享保存时闪退的问题
+在 Mac 上首次打开时会带你上手
+
+### App Store (zh-Hant)
+
+用拷貝的文字建立短語時會自動命名
+提前提醒優惠券圖片的到期日
+可以請 Siri 告訴你短語的內容
+修正透過分享儲存時閃退的問題
+在 Mac 上首次開啟時會帶你上手
+
+### App Store (Russian)
+
+Имя фрагмента подбирается по тексту
+Напомним до истечения купона на фото
+Siri может зачитать ваш фрагмент
+Сохранение через «Поделиться» без сбоев
+На Mac при первом запуске есть обучение
+
+### App Store (Japanese)
+
+コピーした文から定型文を作ると名前を提案します
+クーポン画像の期限が近づくとお知らせします
+Siriに定型文の内容を聞けます
+共有から保存するときに落ちる問題を修正しました
+Macでは初回起動時に使い方を案内します
+
+### App Store (es-MX)
+
+Nombre sugerido al guardar texto copiado
+Te avisamos antes de que venza un cupón
+Pídele a Siri que lea un fragmento
+Guardar desde Compartir ya no falla
+Nueva guía de primeros pasos en Mac
+
+### App Store (de-DE)
+
+Namensvorschlag für kopierten Text
+Erinnerung, bevor Gutscheine ablaufen
+Siri liest dir ein Snippet vor
+Absturz beim Sichern über Teilen behoben
+Neue Einführung beim ersten Start am Mac
+
+### App Store (Thai)
+
+ตั้งชื่อให้เมื่อสร้างจากข้อความที่คัดลอก
+เตือนก่อนคูปองในรูปภาพหมดอายุ
+ให้ Siri บอกข้อความที่บันทึกไว้ได้
+แก้ปัญหาแอปปิดเองเมื่อบันทึกจากการแชร์
+บน Mac มีแนะนำวิธีใช้เมื่อเปิดครั้งแรก
+
+### App Store (Vietnamese)
+
+Gợi ý tên khi tạo từ văn bản đã sao chép
+Nhắc trước khi phiếu giảm giá hết hạn
+Nhờ Siri đọc nội dung đoạn văn đã lưu
+Đã sửa lỗi thoát khi lưu từ Chia sẻ
+Có hướng dẫn khi mở lần đầu trên Mac
+
+### App Store (fr-FR)
+
+Un nom est proposé pour le texte copié
+Rappel avant l’expiration d’un coupon
+Demandez à Siri de lire un snippet
+Correction d’un plantage au partage
+Nouveau guide de démarrage sur Mac
+
+### App Store (Italian)
+
+Nome suggerito per il testo copiato
+Promemoria prima che scada un coupon
+Chiedi a Siri di leggere uno snippet
+Risolto un crash salvando da Condividi
+Nuova guida al primo avvio su Mac
+
+### App Store (pt-BR)
+
+Nome sugerido para o texto copiado
+Lembrete antes de um cupom vencer
+Peça à Siri para ler um trecho
+Salvar pelo Compartilhar não falha mais
+Novo guia de primeiros passos no Mac
+
+### App Store (Czech)
+
+Návrh názvu pro zkopírovaný text
+Připomínka před vypršením kupónu
+Siri vám přečte uložený úryvek
+Opraven pád při ukládání ze sdílení
+Nový průvodce prvním spuštěním na Macu
+
+### App Store (Danish)
+
+Navneforslag til kopieret tekst
+Påmindelse før en kupon udløber
+Bed Siri om at læse et tekststykke op
+Rettede et nedbrud ved lagring fra Del
+Ny introduktion ved første start på Mac
+
+### App Store (Greek)
+
+Προτείνουμε όνομα για ό,τι αντιγράψατε
+Υπενθύμιση πριν λήξει ένα κουπόνι
+Το Siri σάς διαβάζει ένα απόσπασμα
+Διόρθωση σφάλματος στην Κοινή χρήση
+Νέος οδηγός πρώτης εκκίνησης σε Mac
+
+### App Store (Finnish)
+
+Nimiehdotus kopioidulle tekstille
+Muistutus ennen kupongin vanhenemista
+Pyydä Siriä lukemaan tallennettu teksti
+Jaosta tallentaminen ei enää kaadu
+Uusi aloitusopastus Macissa
+
+### App Store (Indonesian)
+
+Saran nama untuk teks yang disalin
+Pengingat sebelum kupon kedaluwarsa
+Minta Siri membacakan cuplikan
+Perbaikan crash saat simpan dari Bagikan
+Panduan baru saat pertama buka di Mac
+
+### App Store (Norwegian)
+
+Navneforslag for kopiert tekst
+Påminnelse før en kupong utløper
+Be Siri lese opp en tekstbit
+Fikset en krasj ved lagring fra Del
+Ny innføring ved første start på Mac
+
+### App Store (Dutch)
+
+Naamsuggestie voor gekopieerde tekst
+Herinnering voordat een coupon verloopt
+Vraag Siri een snippet voor te lezen
+Crash bij bewaren via Deel verholpen
+Nieuwe rondleiding bij de start op Mac
+
+### App Store (Polish)
+
+Propozycja nazwy dla skopiowanego tekstu
+Przypomnienie przed wygaśnięciem kuponu
+Poproś Siri o odczytanie wstawki
+Zapis z Udostępnij już się nie zawiesza
+Nowy samouczek na start na Macu
+
+### App Store (Swedish)
+
+Namnförslag för kopierad text
+Påminnelse innan en kupong går ut
+Be Siri läsa upp en textbit
+Fixade en krasch vid sparande från Dela
+Ny introduktion vid första start på Mac
+
+### App Store (Turkish)
+
+Kopyalanan metin için ad önerisi
+Kupon süresi dolmadan önce hatırlatma
+Siri’den kayıtlı metni okumasını isteyin
+Paylaş’tan kaydederken çökme giderildi
+Mac’te ilk açılışta yeni tanıtım
+
+### App Store (Arabic)
+
+اقتراح اسم عند الإنشاء من نص منسوخ
+تذكير قبل انتهاء صلاحية القسيمة
+اطلب من Siri قراءة مقتطف محفوظ
+أصلحنا توقفًا عند الحفظ من المشاركة
+جولة تعريفية جديدة عند أول تشغيل على Mac
+
 ## 2026.49.2
 
 ### 앱스토어 (한국어)
