@@ -107,6 +107,7 @@
 | 빈 기기가 백업을 덮지 않는다 | 새 폰을 켜자마자 백업이 비었다 | `CloudKitBackupIntegrityTests/testAutoBackup_EmptyLocal_DoesNotOverwriteExistingBackup` |
 | 두 기기 동기화 | 두 기기가 서로 다른 목록으로 굳는다 | `MemoSyncConvergenceTests/mergeIsOrderIndependent` |
 | 크래시 보고가 읽힌다 | (사용자는 모름) 고칠 수 없는 크래시가 쌓인다 | `DiagnosticsStackTests/test_실제_페이로드_모양에서_dyld_는_맨_끝에_온다` |
+| 한 번에 많이 가져온다 (일괄 가져오기) | 앱 소개 49개를 붙여 넣고 저장하자마자 내 목록과 키보드가 통째로 바뀐다. 가져온 것은 임시함에서 기다리고, 누른 것 · 모두 추가한 것만 내 단축어에 들어가야 하며, 밀어서 지운 것은 들어가지 않아야 한다 (2026-12 사용자 요청) | `BasicScenarioTests/test_일괄_가져오기는_임시함에서_기다렸다가_고른_것만_내_단축어에_들어간다` |
 
 새 기능을 내면 이 표에 한 줄을 더하고, 그 줄의 시험을 같이 쓴다. 시험 없는 줄은 검사에 걸린다.
 

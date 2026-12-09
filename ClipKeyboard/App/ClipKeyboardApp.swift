@@ -1822,6 +1822,7 @@ struct MainTabView: View {
     @ObservedObject private var draftStore = DraftStore.shared
     @ObservedObject private var quickNoteStore = QuickNoteStore.shared
     @ObservedObject private var memoStore = MemoStore.shared
+    @ObservedObject private var importInbox = ImportInbox.shared
 
     /// 단축어가 될 만한 것(복사한 글 · 만들다 만 것 · 빠른 메모)이 있을 때만 선다.
     /// 첫날 사람은 후보가 없으니 지금처럼 목록 · 설정 두 칸이다.
@@ -1829,6 +1830,7 @@ struct MainTabView: View {
         !blank && ShortcutCandidates.showsTab(drafts: draftStore.drafts, quickNotes: quickNoteStore.quickNotes,
                                               clips: candidates.clips,
                                               typed: candidates.typed(saved: ShortcutCandidates.savedValues(memoStore.memos)).count,
+                                              imported: importInbox.items.count,
                                               saved: ShortcutCandidates.savedValues(memoStore.memos))
     }
 
@@ -1837,7 +1839,8 @@ struct MainTabView: View {
         ShortcutCandidates.badge(drafts: draftStore.drafts.count,
                                  quickNotes: quickNoteStore.quickNotes.count,
                                  frequent: candidates.frequent(saved: ShortcutCandidates.savedValues(memoStore.memos)).count,
-                                 typed: candidates.typed(saved: ShortcutCandidates.savedValues(memoStore.memos)).count)
+                                 typed: candidates.typed(saved: ShortcutCandidates.savedValues(memoStore.memos)).count,
+                                 imported: importInbox.items.count)
     }
 
     private var snippetsStyle: SnippetsTabStyle {

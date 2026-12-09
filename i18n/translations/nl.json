@@ -1271,6 +1271,10 @@
     "v": "Algemeen",
     "src": "078a4035fb"
   },
+  "Get Snippet": {
+    "v": "Fragment ophalen",
+    "src": "0eb1d8a87e"
+  },
   "Global Shortcuts": {
     "v": "Globale sneltoetsen",
     "src": "b7511a79ac"
@@ -2468,6 +2472,10 @@
     "v": "Beste HR-team van {bedrijf},\nIk ben {naam}, student aan {school/studie}. Ik heb interesse in de stage als {functie} en wil graag meer informatie.",
     "src": "7f951fa167"
   },
+  "‘%@’ 알려 드릴게요. %@": {
+    "v": "Hier is ‘%1$@’: %2$@",
+    "src": "19b5f9412c"
+  },
   "‘%@’을 복사했어요.": {
     "v": "“%@” gekopieerd.",
     "src": "4c7eb35030"
@@ -2579,6 +2587,10 @@
   "가져오기 완료": {
     "v": "Importeren voltooid",
     "src": "139ad8a3c5"
+  },
+  "가져온 단축어 %d개": {
+    "v": "%d geïmporteerde fragmenten",
+    "src": "39a950aacd"
   },
   "가져올 글자 위를 손가락으로 쓸어 보세요. 두 손가락으로 벌리면 확대됩니다.": {
     "v": "Veeg met je vinger over de tekst die je wilt hebben. Knijp met twee vingers om in te zoomen.",
@@ -3554,6 +3566,10 @@
     "v": "Ze staan onderaan bij je fragmenten. Pas de tekst gerust aan",
     "src": "fe9ae132cb"
   },
+  "내 단축어에 추가": {
+    "v": "Voeg toe aan mijn fragmenten",
+    "src": "02047e2b47"
+  },
   "내 데이터": {
     "v": "Mijn gegevens",
     "src": "9ecb84740c"
@@ -4157,6 +4173,10 @@
   "단축어 · 템플릿 무제한": {
     "v": "Onbeperkt snippets en sjablonen",
     "src": "9d1de3462e"
+  },
+  "단축어 값 가져오기": {
+    "v": "Inhoud van fragment ophalen",
+    "src": "b0a931618a"
   },
   "단축어 개수": {
     "v": "Fragmenten",
@@ -5236,6 +5256,10 @@
   "모두 지우기": {
     "v": "Wis alles",
     "src": "11ba45a302"
+  },
+  "모두 추가": {
+    "v": "Voeg alles toe",
+    "src": "5d79160f93"
   },
   "모든 AI 처리는 기기 안에서만 이루어져요. 텍스트가 기기 밖으로 전송되지 않습니다.": {
     "v": "Alle AI-verwerking gebeurt op je apparaat. Je tekst verlaat het nooit.",
@@ -8132,6 +8156,10 @@
     "v": "Welk fragment moet ik kopiëren?",
     "src": "3950396e54"
   },
+  "어떤 단축어를 알려 드릴까요?": {
+    "v": "Welk fragment wil je?",
+    "src": "c32047b016"
+  },
   "어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.": {
     "v": "Telt alleen op dit apparaat welke snelkoppeling je na een woord invoegt en toont die naast de snelkoppelingsknop als je dat woord weer typt. Wat je typt wordt niet bewaard. Uitzetten wist wat er geleerd is.",
     "src": "aa1f5813cb"
@@ -9423,6 +9451,14 @@
     "v": "Te sorteren",
     "src": "1371072d55"
   },
+  "임시함에 %d개": {
+    "v": "%d naar Te sorteren",
+    "src": "60e5095db6"
+  },
+  "임시함에 %d개를 넣었어요": {
+    "v": "%d toegevoegd aan Te sorteren",
+    "src": "c6a2b06f49"
+  },
   "입금 계좌": {
     "v": "Bankrekening",
     "src": "cf8af22a18"
@@ -9825,6 +9861,10 @@
   "저장한 IBAN이나 여권번호를 탭하면 양식에 바로 입력돼요": {
     "v": "Tik op je bewaarde IBAN of paspoort om formulieren direct in te vullen",
     "src": "4a1aaf8fe6"
+  },
+  "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
+    "v": "Vertelt je de inhoud van een bewaard fragment en geeft die door als tekst.",
+    "src": "c3e17d960f"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "v": "Kopieert de waarde van een opgeslagen fragment naar het klembord.",
@@ -12294,6 +12334,10 @@
     "v": "Pixeldorp",
     "src": "b1fce73d1b"
   },
+  "필요 없는 것은 밀어서 지우고, 남은 것을 내 단축어에 추가하세요": {
+    "v": "Veeg weg wat je niet nodig hebt en voeg de rest toe aan je fragmenten",
+    "src": "e999966eb7"
+  },
   "필요 없으면 꺼 두세요": {
     "v": "Zet het uit als je het niet nodig hebt",
     "src": "9eeff236a8"
@@ -12726,6 +12770,10 @@
     "v": "Bedankt voor de review",
     "src": "d09bcb77d4"
   },
+  "훑어보고 넣을 것만 내 단축어에 추가하세요": {
+    "v": "Bekijk ze en voeg alleen de fragmenten toe die je wilt",
+    "src": "e77b6e3896"
+  },
   "휴대폰 번호": {
     "v": "Mobiel nummer",
     "src": "1447351842"
@@ -12813,25 +12861,5 @@
   "🪪 명함": {
     "v": "🪪 Visitekaartje",
     "src": "9becff2df0"
-  },
-  "단축어 값 가져오기": {
-    "v": "Inhoud van fragment ophalen",
-    "src": "b0a931618a"
-  },
-  "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
-    "v": "Vertelt je de inhoud van een bewaard fragment en geeft die door als tekst.",
-    "src": "c3e17d960f"
-  },
-  "어떤 단축어를 알려 드릴까요?": {
-    "v": "Welk fragment wil je?",
-    "src": "c32047b016"
-  },
-  "‘%@’ 알려 드릴게요. %@": {
-    "v": "Hier is ‘%1$@’: %2$@",
-    "src": "19b5f9412c"
-  },
-  "Get Snippet": {
-    "v": "Fragment ophalen",
-    "src": "0eb1d8a87e"
   }
 }

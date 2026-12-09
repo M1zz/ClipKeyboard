@@ -260,6 +260,7 @@
 		AIS0BUILD000000000000001 /* AppleIntelligenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AIS0FILE0000000000000001 /* AppleIntelligenceService.swift */; };
 		AIV0BUILD000000000000003 /* AISettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AIV0FILE0000000000000003 /* AISettingsView.swift */; };
 		B2C3D4E5F6A1B2C3D4E5F6A1 /* CategoryIconSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A1B2C3D4E5F6 /* CategoryIconSettings.swift */; };
+		B2DFEE55161C63F5E36C7D6C /* ImportInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA394E6501B07CF4D270C581 /* ImportInbox.swift */; };
 		B3C4D5E6F7A8B9C0D1E2F302 /* ClipKeyboardListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C4D5E6F7A8B9C0D1E2F301 /* ClipKeyboardListViewModel.swift */; };
 		B3D4BFBC2978C6B78156E1B6 /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9F42D0C02B6FA782BA3DD1 /* AppLanguage.swift */; };
 		B41E7C09D5A2F3610E88AA12 /* UUIDExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1918BE258EB10A3CD937D48F /* UUIDExtension.swift */; };
@@ -776,6 +777,7 @@
 		D4FBC824006A33AB722B82C5 /* nb */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nb; path = nb.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		D663A47B0F30561381AFD709 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		D6B8DA5DE589A8AD6F7F0604 /* CardSurfaceEffects.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CardSurfaceEffects.swift; sourceTree = "<group>"; };
+		DA394E6501B07CF4D270C581 /* ImportInbox.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ImportInbox.swift; sourceTree = "<group>"; };
 		DA76D71209A54B77AB57B637 /* MemoAddViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoAddViewModel.swift; sourceTree = "<group>"; };
 		DC80C83D38691863F9E226D5 /* DataRecoveryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DataRecoveryView.swift; sourceTree = "<group>"; };
 		DCN00022F0000000000000002 /* DefaultCategoryNamePrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultCategoryNamePrompt.swift; sourceTree = "<group>"; };
@@ -1311,6 +1313,7 @@
 				5F07A0E4C73AABE872783F4E /* ReplyStarterPack.swift */,
 				F4EA17CC32DACA23701D4FD9 /* ImageDateFinder.swift */,
 				7FBC76429350F2E700EBF566 /* ImageDateReminderCenter.swift */,
+				DA394E6501B07CF4D270C581 /* ImportInbox.swift */,
 			);
 			path = Service;
 			sourceTree = "<group>";
@@ -2222,6 +2225,7 @@
 				45F8BACE9FACD1B153D47FE7 /* ShortcutSuggester.swift in Sources */,
 				E8460273ADF1F9EB11D24807 /* ImageDateFinder.swift in Sources */,
 				51D03F227B014CA52E5241DA /* ImageDateReminderCenter.swift in Sources */,
+				B2DFEE55161C63F5E36C7D6C /* ImportInbox.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -3003,7 +3007,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.69.0;
+				minimumVersion = 3.71.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

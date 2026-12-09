@@ -1268,6 +1268,10 @@
     "v": "Allgemein",
     "src": "078a4035fb"
   },
+  "Get Snippet": {
+    "v": "Textbaustein abrufen",
+    "src": "0eb1d8a87e"
+  },
   "Global Shortcuts": {
     "v": "Globale Kurzbefehle",
     "src": "b7511a79ac"
@@ -2465,6 +2469,10 @@
     "v": "Sehr geehrtes Recruiting-Team von {Firma},\nich bin {Name} von {Hochschule/Studiengang} und interessiere mich für ein Praktikum als {Rolle}.",
     "src": "7f951fa167"
   },
+  "‘%@’ 알려 드릴게요. %@": {
+    "v": "Hier ist „%1$@“: %2$@",
+    "src": "19b5f9412c"
+  },
   "‘%@’을 복사했어요.": {
     "v": "„%@“ kopiert.",
     "src": "4c7eb35030"
@@ -2576,6 +2584,13 @@
   "가져오기 완료": {
     "v": "Import abgeschlossen",
     "src": "139ad8a3c5"
+  },
+  "가져온 단축어 %d개": {
+    "v": {
+      "one": "%d importierter Textbaustein",
+      "other": "%d importierte Textbausteine"
+    },
+    "src": "39a950aacd"
   },
   "가져올 글자 위를 손가락으로 쓸어 보세요. 두 손가락으로 벌리면 확대됩니다.": {
     "v": "Streiche mit dem Finger über den gewünschten Text. Mit zwei Fingern kannst du zoomen.",
@@ -3551,6 +3566,10 @@
     "v": "Sie stehen ganz unten bei deinen Textbausteinen. Passe den Ton gern an",
     "src": "fe9ae132cb"
   },
+  "내 단축어에 추가": {
+    "v": "Zu meinen Textbausteinen hinzufügen",
+    "src": "02047e2b47"
+  },
   "내 데이터": {
     "v": "Meine Daten",
     "src": "9ecb84740c"
@@ -4154,6 +4173,10 @@
   "단축어 · 템플릿 무제한": {
     "v": "Unbegrenzt Textbausteine und Vorlagen",
     "src": "9d1de3462e"
+  },
+  "단축어 값 가져오기": {
+    "v": "Inhalt des Textbausteins abrufen",
+    "src": "b0a931618a"
   },
   "단축어 개수": {
     "v": "Textbausteine",
@@ -5233,6 +5256,10 @@
   "모두 지우기": {
     "v": "Alle löschen",
     "src": "11ba45a302"
+  },
+  "모두 추가": {
+    "v": "Alle hinzufügen",
+    "src": "5d79160f93"
   },
   "모든 AI 처리는 기기 안에서만 이루어져요. 텍스트가 기기 밖으로 전송되지 않습니다.": {
     "v": "Die KI verarbeitet alles nur auf deinem Gerät. Dein Text wird nie übertragen.",
@@ -8129,6 +8156,10 @@
     "v": "Welchen Textbaustein soll ich kopieren?",
     "src": "3950396e54"
   },
+  "어떤 단축어를 알려 드릴까요?": {
+    "v": "Welchen Textbaustein möchtest du?",
+    "src": "c32047b016"
+  },
   "어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.": {
     "v": "Zählt nur auf diesem Gerät, welchen Textbaustein du nach einem Wort einfügst, und zeigt ihn neben der Bausteintaste, wenn du das Wort wieder tippst. Getippter Text wird nicht gespeichert. Beim Ausschalten wird das Gelernte gelöscht.",
     "src": "aa1f5813cb"
@@ -9420,6 +9451,20 @@
     "v": "Zu sortieren",
     "src": "1371072d55"
   },
+  "임시함에 %d개": {
+    "v": {
+      "one": "%d in Zu sortieren",
+      "other": "%d in Zu sortieren"
+    },
+    "src": "60e5095db6"
+  },
+  "임시함에 %d개를 넣었어요": {
+    "v": {
+      "one": "%d in Zu sortieren abgelegt",
+      "other": "%d in Zu sortieren abgelegt"
+    },
+    "src": "c6a2b06f49"
+  },
   "입금 계좌": {
     "v": "Bankkonto",
     "src": "cf8af22a18"
@@ -9822,6 +9867,10 @@
   "저장한 IBAN이나 여권번호를 탭하면 양식에 바로 입력돼요": {
     "v": "Tippe auf deine gespeicherte IBAN oder Passnummer, um Formulare sofort auszufüllen",
     "src": "4a1aaf8fe6"
+  },
+  "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
+    "v": "Sagt dir den Inhalt eines gespeicherten Textbausteins und gibt ihn als Text weiter.",
+    "src": "c3e17d960f"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "v": "Kopiert den Wert eines gespeicherten Textbausteins in die Zwischenablage.",
@@ -12288,6 +12337,10 @@
     "v": "Pixeldorf",
     "src": "b1fce73d1b"
   },
+  "필요 없는 것은 밀어서 지우고, 남은 것을 내 단축어에 추가하세요": {
+    "v": "Wische zum Löschen, was du nicht brauchst, und füge den Rest zu deinen Textbausteinen hinzu",
+    "src": "e999966eb7"
+  },
   "필요 없으면 꺼 두세요": {
     "v": "Schalte ihn aus, wenn du ihn nicht brauchst",
     "src": "9eeff236a8"
@@ -12720,6 +12773,10 @@
     "v": "Dank für Bewertung",
     "src": "d09bcb77d4"
   },
+  "훑어보고 넣을 것만 내 단축어에 추가하세요": {
+    "v": "Sieh sie dir an und füge nur die gewünschten zu deinen Textbausteinen hinzu",
+    "src": "e77b6e3896"
+  },
   "휴대폰 번호": {
     "v": "Handynummer",
     "src": "1447351842"
@@ -12807,25 +12864,5 @@
   "🪪 명함": {
     "v": "🪪 Visitenkarte",
     "src": "9becff2df0"
-  },
-  "단축어 값 가져오기": {
-    "v": "Inhalt des Textbausteins abrufen",
-    "src": "b0a931618a"
-  },
-  "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
-    "v": "Sagt dir den Inhalt eines gespeicherten Textbausteins und gibt ihn als Text weiter.",
-    "src": "c3e17d960f"
-  },
-  "어떤 단축어를 알려 드릴까요?": {
-    "v": "Welchen Textbaustein möchtest du?",
-    "src": "c32047b016"
-  },
-  "‘%@’ 알려 드릴게요. %@": {
-    "v": "Hier ist „%1$@“: %2$@",
-    "src": "19b5f9412c"
-  },
-  "Get Snippet": {
-    "v": "Textbaustein abrufen",
-    "src": "0eb1d8a87e"
   }
 }

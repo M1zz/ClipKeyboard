@@ -1139,6 +1139,10 @@
     "v": "General",
     "src": "078a4035fb"
   },
+  "Get Snippet": {
+    "v": "Lấy cụm từ",
+    "src": "0eb1d8a87e"
+  },
   "Global Shortcuts": {
     "v": "Global Shortcuts",
     "src": "b7511a79ac"
@@ -2327,6 +2331,10 @@
     "v": "Kính gửi bộ phận nhân sự {công ty},\nEm là {tên}, sinh viên {trường/ngành}. Em rất quan tâm đến vị trí thực tập {vị trí} và xin được hỏi thêm thông tin.",
     "src": "7f951fa167"
   },
+  "‘%@’ 알려 드릴게요. %@": {
+    "v": "Đây là “%1$@”: %2$@",
+    "src": "19b5f9412c"
+  },
   "‘%@’을 복사했어요.": {
     "v": "Đã sao chép “%@”.",
     "src": "4c7eb35030"
@@ -2438,6 +2446,10 @@
   "가져오기 완료": {
     "v": "Đã nhập xong",
     "src": "139ad8a3c5"
+  },
+  "가져온 단축어 %d개": {
+    "v": "%d cụm từ đã nhập",
+    "src": "39a950aacd"
   },
   "가져올 글자 위를 손가락으로 쓸어 보세요. 두 손가락으로 벌리면 확대됩니다.": {
     "v": "Vuốt ngón tay lên phần chữ bạn muốn lấy. Banh hai ngón tay để phóng to.",
@@ -3395,6 +3407,10 @@
     "v": "Chúng nằm cuối danh sách cụm từ của bạn. Bạn cứ sửa lời theo ý",
     "src": "fe9ae132cb"
   },
+  "내 단축어에 추가": {
+    "v": "Thêm vào cụm từ của tôi",
+    "src": "02047e2b47"
+  },
   "내 데이터": {
     "v": "Dữ liệu của tôi",
     "src": "9ecb84740c"
@@ -3974,6 +3990,10 @@
   "단축어 · 템플릿 무제한": {
     "v": "Cụm từ và mẫu không giới hạn",
     "src": "9d1de3462e"
+  },
+  "단축어 값 가져오기": {
+    "v": "Lấy nội dung cụm từ",
+    "src": "b0a931618a"
   },
   "단축어 개수": {
     "v": "Cụm từ",
@@ -5038,6 +5058,10 @@
   "모두 지우기": {
     "v": "Xóa tất cả",
     "src": "11ba45a302"
+  },
+  "모두 추가": {
+    "v": "Thêm tất cả",
+    "src": "5d79160f93"
   },
   "모든 AI 처리는 기기 안에서만 이루어져요. 텍스트가 기기 밖으로 전송되지 않습니다.": {
     "v": "Mọi xử lý AI đều diễn ra ngay trên thiết bị. Văn bản của bạn không bao giờ rời khỏi thiết bị.",
@@ -7871,6 +7895,10 @@
     "v": "Bạn muốn sao chép cụm từ nào?",
     "src": "3950396e54"
   },
+  "어떤 단축어를 알려 드릴까요?": {
+    "v": "Bạn muốn cụm từ nào?",
+    "src": "c32047b016"
+  },
   "어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.": {
     "v": "Chỉ trên thiết bị này, đếm phím tắt nào bạn chèn sau một từ, rồi hiện nó cạnh nút phím tắt khi bạn gõ lại từ đó. Không lưu những gì bạn gõ. Tắt đi thì những gì đã học cũng bị xóa.",
     "src": "aa1f5813cb"
@@ -9147,6 +9175,14 @@
     "v": "Cần sắp xếp",
     "src": "1371072d55"
   },
+  "임시함에 %d개": {
+    "v": "%d vào Cần sắp xếp",
+    "src": "60e5095db6"
+  },
+  "임시함에 %d개를 넣었어요": {
+    "v": "Đã thêm %d vào Cần sắp xếp",
+    "src": "c6a2b06f49"
+  },
   "입금 계좌": {
     "v": "Tài khoản nhận tiền",
     "src": "cf8af22a18"
@@ -9546,6 +9582,10 @@
   "저장한 IBAN이나 여권번호를 탭하면 양식에 바로 입력돼요": {
     "v": "Chạm vào IBAN hoặc số hộ chiếu đã lưu để điền ngay vào biểu mẫu",
     "src": "4a1aaf8fe6"
+  },
+  "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
+    "v": "Cho bạn biết nội dung cụm từ đã lưu và chuyển tiếp dưới dạng chữ.",
+    "src": "c3e17d960f"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "v": "Sao chép giá trị của cụm từ đã lưu vào bảng tạm.",
@@ -11967,6 +12007,10 @@
     "v": "Làng pixel",
     "src": "b1fce73d1b"
   },
+  "필요 없는 것은 밀어서 지우고, 남은 것을 내 단축어에 추가하세요": {
+    "v": "Vuốt để xóa mục bạn không cần, rồi thêm phần còn lại vào cụm từ của bạn",
+    "src": "e999966eb7"
+  },
   "필요 없으면 꺼 두세요": {
     "v": "Tắt đi nếu bạn không cần",
     "src": "9eeff236a8"
@@ -12399,6 +12443,10 @@
     "v": "Cảm ơn đánh giá",
     "src": "d09bcb77d4"
   },
+  "훑어보고 넣을 것만 내 단축어에 추가하세요": {
+    "v": "Xem qua và chỉ thêm những mục bạn muốn vào cụm từ của bạn",
+    "src": "e77b6e3896"
+  },
   "휴대폰 번호": {
     "v": "Số điện thoại",
     "src": "1447351842"
@@ -12486,25 +12534,5 @@
   "🪪 명함": {
     "v": "🪪 Danh thiếp",
     "src": "9becff2df0"
-  },
-  "단축어 값 가져오기": {
-    "v": "Lấy nội dung cụm từ",
-    "src": "b0a931618a"
-  },
-  "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
-    "v": "Cho bạn biết nội dung cụm từ đã lưu và chuyển tiếp dưới dạng chữ.",
-    "src": "c3e17d960f"
-  },
-  "어떤 단축어를 알려 드릴까요?": {
-    "v": "Bạn muốn cụm từ nào?",
-    "src": "c32047b016"
-  },
-  "‘%@’ 알려 드릴게요. %@": {
-    "v": "Đây là “%1$@”: %2$@",
-    "src": "19b5f9412c"
-  },
-  "Get Snippet": {
-    "v": "Lấy cụm từ",
-    "src": "0eb1d8a87e"
   }
 }

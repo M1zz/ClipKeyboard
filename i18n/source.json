@@ -3659,6 +3659,12 @@
     "comment": "Import completed",
     "h": "139ad8a3c5"
   },
+  "가져온 단축어 %d개": {
+    "ko": "가져온 단축어 %d개",
+    "en": "%d Imported Snippets",
+    "comment": "Candidates tab: section of snippets made by bulk import, waiting for review. %d is the count",
+    "h": "39a950aacd"
+  },
   "가져올 글자 위를 손가락으로 쓸어 보세요. 두 손가락으로 벌리면 확대됩니다.": {
     "ko": "가져올 글자 위를 손가락으로 쓸어 보세요. 두 손가락으로 벌리면 확대됩니다.",
     "en": "Swipe your finger over the text you want. Pinch with two fingers to zoom in.",
@@ -5092,6 +5098,12 @@
     "en": "They're at the bottom of your snippets. Edit the wording as you like",
     "comment": "Settings: where the reply starter pack went",
     "h": "fe9ae132cb"
+  },
+  "내 단축어에 추가": {
+    "ko": "내 단축어에 추가",
+    "en": "Add to My Snippets",
+    "comment": "Candidates tab: accessibility hint, adds this imported snippet to my snippets",
+    "h": "02047e2b47"
   },
   "내 데이터": {
     "ko": "내 데이터",
@@ -7564,6 +7576,12 @@
     "en": "Clear all",
     "comment": "Delete all unused placeholders\nSmear picker tool: clear selection",
     "h": "11ba45a302"
+  },
+  "모두 추가": {
+    "ko": "모두 추가",
+    "en": "Add All",
+    "comment": "Candidates tab: add every imported snippet to my snippets",
+    "h": "5d79160f93"
   },
   "모든 AI 처리는 기기 안에서만 이루어져요. 텍스트가 기기 밖으로 전송되지 않습니다.": {
     "ko": "모든 AI 처리는 기기 안에서만 이루어져요. 텍스트가 기기 밖으로 전송되지 않습니다.",
@@ -13733,6 +13751,18 @@
     "comment": "Tab bar: candidates tab collecting things that could become snippets (drafts, quick notes, copied texts)",
     "h": "1371072d55"
   },
+  "임시함에 %d개": {
+    "ko": "임시함에 %d개",
+    "en": "%d to To Sort",
+    "comment": "Bulk import save button: send this many snippets to the Inbox tab for review. %d is the count",
+    "h": "60e5095db6"
+  },
+  "임시함에 %d개를 넣었어요": {
+    "ko": "임시함에 %d개를 넣었어요",
+    "en": "Added %d to To Sort",
+    "comment": "Bulk import success: imported snippets went to the Inbox tab for review. %d is the count",
+    "h": "c6a2b06f49"
+  },
   "입금 계좌": {
     "ko": "입금 계좌",
     "en": "Bank account",
@@ -17969,6 +17999,12 @@
     "comment": "Living skin name: pixel village",
     "h": "b1fce73d1b"
   },
+  "필요 없는 것은 밀어서 지우고, 남은 것을 내 단축어에 추가하세요": {
+    "ko": "필요 없는 것은 밀어서 지우고, 남은 것을 내 단축어에 추가하세요",
+    "en": "Swipe to delete what you don't need, then add the rest to your snippets",
+    "comment": "Candidates tab footer: swipe to delete imported snippets you do not need, then add the rest",
+    "h": "e999966eb7"
+  },
   "필요 없으면 꺼 두세요": {
     "ko": "필요 없으면 꺼 두세요",
     "en": "Turn it off if you don’t need it",
@@ -18616,6 +18652,12 @@
     "en": "Thanks for the review",
     "comment": "Reply starter pack: title of the review thank-you memo",
     "h": "d09bcb77d4"
+  },
+  "훑어보고 넣을 것만 내 단축어에 추가하세요": {
+    "ko": "훑어보고 넣을 것만 내 단축어에 추가하세요",
+    "en": "Look them over and add the ones you want to your snippets",
+    "comment": "Bulk import success: review imported snippets in the Inbox tab and add the ones you want",
+    "h": "e77b6e3896"
   },
   "휴대폰 번호": {
     "ko": "휴대폰 번호",

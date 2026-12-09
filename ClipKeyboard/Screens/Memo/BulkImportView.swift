@@ -579,8 +579,12 @@ struct BulkImportView: View {
                 Image(systemName: AppSymbol.checkmarkCircleFill)
                     .font(.system(size: 44))
                     .foregroundColor(Color.checkGreen)
-                Text(String(format: NSLocalizedString("Imported %d memos", comment: "Bulk import success"), savedCount ?? 0))
+                Text(String(format: NSLocalizedString("임시함에 %d개를 넣었어요", comment: "Bulk import success: imported snippets went to the Inbox tab for review. %d is the count"), savedCount ?? 0))
                     .font(.headline)
+                Text(NSLocalizedString("훑어보고 넣을 것만 내 단축어에 추가하세요", comment: "Bulk import success: review imported snippets in the Inbox tab and add the ones you want"))
+                    .font(.subheadline)
+                    .foregroundColor(theme.textMuted)
+                    .multilineTextAlignment(.center)
             }
             .frame(maxWidth: .infinity)
             .padding(.vertical, 32)
@@ -628,7 +632,8 @@ struct BulkImportView: View {
 
     private var saveButtonLabel: String {
         if selectedCount == 0 { return NSLocalizedString("Save", comment: "Save") }
-        return String(format: NSLocalizedString("Save %d", comment: "Save with count"), selectedCount)
+        // 저장은 내 단축어가 아니라 임시함으로 간다. 단추가 그렇게 말해야 한다.
+        return String(format: NSLocalizedString("임시함에 %d개", comment: "Bulk import save button: send this many snippets to the Inbox tab for review. %d is the count"), selectedCount)
     }
 
     private func regenerate() {
@@ -834,8 +839,9 @@ struct BulkImportView: View {
         let toSave = drafts.filter { $0.include && !$0.value.isEmpty }
         guard !toSave.isEmpty else { return }
 
+        // 내 단축어에 바로 넣지 않고 임시함으로 보낸다. 한 번 훑어보고 넣게(`ImportInbox`).
         do {
-            var existing = (try? MemoStore.shared.load(type: .memo)) ?? []
+            var staged: [Memo] = []
             for d in toSave {
                 let title = d.title.trimmingCharacters(in: .whitespacesAndNewlines)
                 let finalTitle = title.isEmpty
@@ -855,7 +861,7 @@ struct BulkImportView: View {
                             isSecure = false
                         }
                     }
-                    existing.append(Memo(
+                    staged.append(Memo(
                         title: finalTitle,
                         value: "",
                         isSecure: isSecure,
@@ -882,9 +888,9 @@ struct BulkImportView: View {
                     category: category,
                     isSecure: isSecure
                 )
-                existing.append(memo)
+                staged.append(memo)
             }
-            try MemoStore.shared.save(memos: existing, type: .memo)
+            try ImportInbox.shared.stage(staged)
             AnalyticsService.logBulkImported(count: toSave.count)
             UINotificationFeedbackGenerator().notificationOccurred(.success)
             savedCount = toSave.count

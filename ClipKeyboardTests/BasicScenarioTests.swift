@@ -1324,6 +1324,44 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertEqual(ImageDateFinder.find(in: "Gift Card\nValid until Dec 31, 2026", now: now, calendar: calendar)?.date, day(2026, 12, 31))
     }
 
+    // MARK: - 일괄 가져오기는 임시함을 거친다 (2026-12 사용자 요청)
+
+    /// 한 번에 수십 개를 가져오면 저장하는 순간 내 목록과 키보드가 통째로 바뀐다.
+    /// 가져온 것은 임시함에서 기다리고, 고른 것 · 전부만 내 단축어에 들어가고, 버린 것은 들어가지 않는다.
+    func test_일괄_가져오기는_임시함에서_기다렸다가_고른_것만_내_단축어에_들어간다() throws {
+        let inbox = ImportInbox.shared
+        for memo in inbox.items { try inbox.discard(memo.id) }
+        defer { for memo in inbox.items { try? inbox.discard(memo.id) } }
+
+        let kept = Memo(title: "세끼", value: "세끼: 사진 식단 일기 https://apps.apple.com/app/id6755164924")
+        let dropped = Memo(title: "라포맵", value: "https://apps.apple.com/app/id6754888089")
+        let rest = Memo(title: "달빛", value: "https://apps.apple.com/app/id1626715109")
+
+        // 1. 가져오면 임시함에만 있다. 내 단축어 · 키보드는 그대로다
+        try inbox.stage([kept, dropped, rest])
+        XCTAssertEqual(inbox.items.map(\.id), [kept.id, dropped.id, rest.id])
+        XCTAssertTrue(try MemoStore.shared.load(type: .memo).isEmpty, "가져오기만 했는데 내 단축어에 들어갔다")
+
+        // 2. 하나를 누르면 그것만 들어가고 임시함에서 빠진다
+        XCTAssertEqual(try inbox.accept([kept.id]), 1)
+        XCTAssertEqual(try MemoStore.shared.load(type: .memo).map(\.id), [kept.id])
+        XCTAssertFalse(inbox.items.contains { $0.id == kept.id })
+
+        // 3. 버린 것은 들어가지 않는다
+        try inbox.discard(dropped.id)
+
+        // 4. 모두 추가는 남은 것을 뒤에 붙이고 임시함을 비운다. 두 번 눌러도 두 벌이 되지 않는다
+        XCTAssertEqual(try inbox.acceptAll(), 1)
+        XCTAssertEqual(try inbox.acceptAll(), 0)
+        XCTAssertEqual(try MemoStore.shared.load(type: .memo).map(\.id), [kept.id, rest.id])
+        XCTAssertTrue(inbox.items.isEmpty)
+        XCTAssertEqual(ImportInbox.appending([rest], to: [kept, rest]).map(\.id), [kept.id, rest.id])
+
+        // 5. 임시함 탭이 서고, 기다리는 개수가 배지에 든다
+        XCTAssertTrue(ShortcutCandidates.showsTab(drafts: [], quickNotes: [], clips: [], imported: 2, saved: []))
+        XCTAssertEqual(ShortcutCandidates.badge(drafts: 0, quickNotes: 0, frequent: 0, imported: 2), 2)
+    }
+
     /// 키보드의 단축어 키를 누른 것과 같다(`KeyboardView.insertMemo` 가 쏘는 알림 그대로).
     /// 쓰면 지우기면 그쪽과 똑같이 윗줄 하나만 쏜다.
     private func tapOnKeyboard(_ memo: Memo) {

@@ -13,6 +13,8 @@ enum StorageFile {
     static let clipboardHistory = "clipboard.history.data"
     static let combos = "combos.data"
     static let drafts = "drafts.data"
+    /// 일괄 가져오기로 만든 단축어가 내 단축어에 들기 전에 머무는 곳(`ImportInbox`, 임시함 탭).
+    static let importInbox = "import.inbox.data"
     static let memoHistory = "memo.history.data"
     static let memos = "memos.data"
     /// 빠른 메모(Inbox) - 키보드 메모로 쓸지 결정 보류 중인 의도적 캡처 보관함.

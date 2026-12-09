@@ -8,7 +8,10 @@
 //  빠른 메모는 설정 안 보관함에, 복사한 글은 목록의 '최근' 카테고리에. 셋 다 "나중에 정리하자"
 //  하고 둔 것인데, 정리하러 갈 한 자리가 없어서 정리되지 않았다(2026-11 사용자 요청).
 //
-//  칸은 다섯이다. 위에서부터 손이 가장 덜 가는 순서다.
+//  맨 위 칸은 '가져온 단축어'(`ImportInbox`): 일괄 가져오기로 만든 것이 내 단축어에 들기 전에 기다린다.
+//  누르면 하나, 칸 머리의 '모두 추가' 로 전부 넣는다. 이미 다 만들어진 것이라 손이 가장 덜 간다.
+//
+//  그 아래 칸은 다섯이다. 위에서부터 손이 가장 덜 가는 순서다.
 //  1. 자주 넣은 글: 키보드 '최근' 에서 두 번 넘게 넣은 것(`FrequentClips`). 사라지면 아쉬울 글이다.
 //  2. 자주 친 말: 우리 자판으로 세 번 넘게 친 말(`TypedPhrases`). 이 기기 안에서만 센다는 것을 칸 아래에 밝힌다.
 //  3. 만들다 만 단축어(`SavedDraft`): 누르면 이어 쓴다.
@@ -105,15 +108,15 @@ final class ShortcutCandidates: ObservableObject {
 
     /// 탭을 세울까. 후보가 하나라도 있으면 선다(이미 단축어인 복사 글은 후보가 아니다).
     static func showsTab(drafts: [SavedDraft], quickNotes: [QuickNote],
-                         clips: [SmartClipboardHistory], typed: Int = 0, saved: Set<String>) -> Bool {
-        !drafts.isEmpty || !quickNotes.isEmpty || typed > 0
+                         clips: [SmartClipboardHistory], typed: Int = 0, imported: Int = 0, saved: Set<String>) -> Bool {
+        !drafts.isEmpty || !quickNotes.isEmpty || typed > 0 || imported > 0
             || clips.contains { $0.contentType == .text && !saved.contains($0.content.trimmingCharacters(in: .whitespacesAndNewlines)) }
     }
 
     /// 탭 배지. 손을 대야 할 것만 센다(자주 넣은 글 · 자주 친 말 · 만들다 만 것 · 빠른 메모).
     /// 복사한 글은 저절로 쌓이는 것이라 세지 않는다. 세면 배지가 늘 떠서 아무 뜻이 없어진다.
-    static func badge(drafts: Int, quickNotes: Int, frequent: Int, typed: Int = 0) -> Int {
-        drafts + quickNotes + frequent + typed
+    static func badge(drafts: Int, quickNotes: Int, frequent: Int, typed: Int = 0, imported: Int = 0) -> Int {
+        drafts + quickNotes + frequent + typed + imported
     }
 }
 
@@ -124,7 +127,9 @@ struct ShortcutCandidatesView: View {
     @ObservedObject private var drafts = DraftStore.shared
     @ObservedObject private var quickNotes = QuickNoteStore.shared
     @ObservedObject private var memos = MemoStore.shared
+    @ObservedObject private var imports = ImportInbox.shared
     @Environment(\.appTheme) private var theme
+    @State private var showImportError = false
 
     @State private var clipToSave: SmartClipboardHistory?
     @State private var draftToResume: SavedDraft?
@@ -140,10 +145,13 @@ struct ShortcutCandidatesView: View {
         let typed = candidates.typed(saved: saved)
         let others = candidates.otherClips(saved: saved, excluding: Set(frequent.map(\.clip.id)))
         Group {
-            if learnsTypedPhrases && frequent.isEmpty && typed.isEmpty && drafts.drafts.isEmpty && quickNotes.quickNotes.isEmpty && others.isEmpty {
+            if learnsTypedPhrases && imports.items.isEmpty && frequent.isEmpty && typed.isEmpty && drafts.drafts.isEmpty && quickNotes.quickNotes.isEmpty && others.isEmpty {
                 emptyState
             } else {
                 List {
+                    if !imports.items.isEmpty {
+                        importedSection
+                    }
                     if !frequent.isEmpty {
                         Section {
                             ForEach(frequent, id: \.clip.id) { item in
@@ -200,6 +208,11 @@ struct ShortcutCandidatesView: View {
         // 목록 탭과 같은 자리에 제목을 둔다(바 안 왼쪽 큰 제목). 기본(.large)이면 바 아래로 내려가 탭을 오갈 때 제목이 뛴다.
         .toolbarTitleDisplayMode(.inlineLarge)
         .onAppear { candidates.reload() }
+        .alert(NSLocalizedString("가져오기 실패", comment: "Bulk import failed alert title"), isPresented: $showImportError) {
+            Button(NSLocalizedString("확인", comment: "Confirm")) {}
+        } message: {
+            Text(NSLocalizedString("단축어를 가져오지 못했습니다. 잠시 후 다시 시도해주세요.", comment: "Bulk import failed alert message"))
+        }
         .sheet(item: $clipToSave) { clip in
             SaveToMemoSheet(item: clip) { didSave in
                 clipToSave = nil
@@ -229,6 +242,78 @@ struct ShortcutCandidatesView: View {
                 quickNotes.update(promoted)
                 quickNotes.promoteToMemo(promoted)
             }
+        }
+    }
+
+    // MARK: - 가져온 단축어
+
+    /// 일괄 가져오기로 만든 것. 누르면 하나, 머리의 '모두 추가' 로 전부 내 단축어에 넣는다.
+    private var importedSection: some View {
+        Section {
+            ForEach(imports.items) { memo in importedRow(memo) }
+        } header: {
+            HStack {
+                header(String(format: NSLocalizedString("가져온 단축어 %d개", comment: "Candidates tab: section of snippets made by bulk import, waiting for review. %d is the count"), imports.items.count))
+                Spacer()
+                Button(NSLocalizedString("모두 추가", comment: "Candidates tab: add every imported snippet to my snippets")) {
+                    acceptImports { try imports.acceptAll() }
+                }
+                .font(.subheadline.weight(.semibold))
+                .foregroundColor(theme.accent)
+                .textCase(nil)
+            }
+        } footer: {
+            Text(NSLocalizedString("필요 없는 것은 밀어서 지우고, 남은 것을 내 단축어에 추가하세요", comment: "Candidates tab footer: swipe to delete imported snippets you do not need, then add the rest"))
+        }
+    }
+
+    /// 가져온 단축어 한 줄. 보안 단축어는 본문을 보이지 않는다.
+    private func importedRow(_ memo: Memo) -> some View {
+        Button {
+            HapticManager.shared.light()
+            acceptImports { try imports.accept([memo.id]) }
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: memo.isSecure ? AppSymbol.lockFill : AppSymbol.trayFull)
+                    .foregroundColor(theme.textMuted)
+                    .frame(width: 22)
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(memo.title)
+                        .foregroundColor(theme.text)
+                        .lineLimit(1)
+                    if !memo.isSecure, !memo.value.isEmpty {
+                        Text(memo.value)
+                            .font(.caption)
+                            .foregroundColor(theme.textMuted)
+                            .lineLimit(2)
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                Image(systemName: AppSymbol.plus)
+                    .font(.body.weight(.semibold))
+                    .foregroundColor(theme.accent)
+                    .accessibilityHidden(true)
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityHint(NSLocalizedString("내 단축어에 추가", comment: "Candidates tab: accessibility hint, adds this imported snippet to my snippets"))
+        .swipeActions(edge: .trailing, allowsFullSwipe: true) {
+            Button(role: .destructive) {
+                do { try imports.discard(memo.id) } catch { showImportError = true }
+            } label: {
+                Label(NSLocalizedString("Delete", comment: "Delete"), systemImage: AppSymbol.trash)
+            }
+        }
+    }
+
+    private func acceptImports(_ work: () throws -> Int) {
+        do {
+            if try work() > 0 { HapticManager.shared.success() }
+        } catch {
+            AppLog.error(.store, "❌ [ShortcutCandidatesView] 가져온 단축어를 넣지 못했다(임시함에 남김): \(error.localizedDescription)")
+            showImportError = true
         }
     }
 
