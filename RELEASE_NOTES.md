@@ -14,6 +14,158 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.50.2
+
+### 앱스토어 (한국어)
+
+여러 개를 가져올 때 훑어보고 고른 것만 담아요
+업데이트하면 새로 좋아진 점을 바로 보여 드려요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en-US, en-US)
+
+Review bulk imports and keep only what you pick
+See what's new right after each update
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Review bulk imports and keep only what you pick
+See what's new right after each update
+Smoother and more reliable overall
+
+### App Store (zh-Hans, zh-Hans)
+
+批量导入时，先浏览再只保留选中的
+每次更新后，立即看到新的改进
+整体更稳定、更流畅
+
+### App Store (zh-Hant, zh-Hant)
+
+批次匯入時，先瀏覽再只保留選取的
+每次更新後，立刻看到新的改進
+整體更穩定、更流暢
+
+### App Store (Russian, ru)
+
+При импорте оставляйте только нужное
+После обновления сразу видно, что нового
+Приложение стало стабильнее и плавнее
+
+### App Store (ja, ja)
+
+まとめて取り込むとき選んだものだけ残せます
+アップデート後に新しくなった点をすぐ確認できます
+全体の安定性と動きを改善しました
+
+### App Store (es-MX, es-MX)
+
+Revisa la importación y quédate con lo elegido
+Descubre las novedades justo al actualizar
+Más estable y fluida en general
+
+### App Store (de-DE, de-DE)
+
+Beim Import nur Ausgewähltes übernehmen
+Neuerungen siehst du direkt nach dem Update
+Insgesamt stabiler und flüssiger
+
+### App Store (Thai, th)
+
+นำเข้าหลายรายการ แล้วเก็บเฉพาะที่เลือก
+ดูสิ่งใหม่ได้ทันทีหลังอัปเดต
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (Vietnamese, vi)
+
+Nhập nhiều mục, chỉ giữ những gì bạn chọn
+Xem ngay điểm mới sau mỗi lần cập nhật
+Ổn định và mượt mà hơn
+
+### App Store (fr-FR, fr-FR)
+
+Importez en lot et gardez seulement vos choix
+Découvrez les nouveautés dès la mise à jour
+Plus stable et plus fluide
+
+### App Store (Italian, it)
+
+Nell'importazione tieni solo ciò che scegli
+Scopri le novità subito dopo l'aggiornamento
+Più stabile e fluida in generale
+
+### App Store (pt-BR, pt-BR)
+
+Revise a importação e fique só com o escolhido
+Veja as novidades logo depois de atualizar
+Mais estável e fluido no geral
+
+### App Store (Czech, cs)
+
+Při hromadném importu ponechte jen vybrané
+Novinky uvidíte hned po aktualizaci
+Celkově stabilnější a plynulejší
+
+### App Store (Danish, da)
+
+Gennemse importen og behold kun det valgte
+Se nyhederne lige efter opdateringen
+Generelt mere stabil og smidig
+
+### App Store (Greek, el)
+
+Στην εισαγωγή κρατήστε μόνο όσα διαλέγετε
+Δείτε τι νέο υπάρχει μόλις ενημερώσετε
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (Finnish, fi)
+
+Tuonnissa säilytät vain valitsemasi
+Näet uudistukset heti päivityksen jälkeen
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (Indonesian, id)
+
+Tinjau impor massal, simpan yang dipilih saja
+Lihat yang baru langsung setelah memperbarui
+Lebih stabil dan lancar
+
+### App Store (Norwegian, nb)
+
+Se gjennom importen og behold det du velger
+Se nyhetene rett etter oppdateringen
+Mer stabil og jevnere i bruk
+
+### App Store (Dutch, nl)
+
+Bekijk de import en houd alleen je keuze
+Zie direct na de update wat er nieuw is
+Stabieler en soepeler in gebruik
+
+### App Store (Polish, pl)
+
+Przy imporcie zachowasz tylko wybrane
+Nowości zobaczysz zaraz po aktualizacji
+Stabilniejsze i płynniejsze działanie
+
+### App Store (Swedish, sv)
+
+Granska importen och behåll bara det du väljer
+Se nyheterna direkt efter uppdateringen
+Stabilare och smidigare överlag
+
+### App Store (Turkish, tr)
+
+Toplu içe aktarmada yalnızca seçtiklerinizi tutun
+Güncellemeden hemen sonra yenilikleri görün
+Daha kararlı ve akıcı çalışma
+
+### App Store (Arabic, ar)
+
+راجع الاستيراد واحتفظ بما تختاره فقط
+اطّلع على الجديد فور التحديث
+أداء أكثر استقرارًا وسلاسة
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)
