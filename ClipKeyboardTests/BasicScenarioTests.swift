@@ -1324,6 +1324,31 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertEqual(ImageDateFinder.find(in: "Gift Card\nValid until Dec 31, 2026", now: now, calendar: calendar)?.date, day(2026, 12, 31))
     }
 
+    // MARK: - QR 코드로 넘긴다 (2026-12 사용자 요청)
+
+    /// 가진 링크 · 연락처를 상대 카메라로 넘긴다. 찍으면 바로 열려야 하니 전화번호는 걸기,
+    /// 이메일은 메일 쓰기 모양으로 담는다. 보안 단축어 · 빈칸이 남은 템플릿 · 스택은 담지 않는다.
+    func test_링크_전화번호_이메일은_카메라가_바로_여는_QR로_담고_보안_템플릿은_담지_않는다() throws {
+        let link = Memo(title: "포트폴리오", value: " https://m1zz.github.io/ClipKeyboard ")
+        let phone = Memo(title: "내 번호", value: "010-1234-5678", autoDetectedType: .phone)
+        let email = Memo(title: "메일", value: "hello@example.com", autoDetectedType: .email)
+
+        // 1. 담는 글: 링크는 그대로, 번호는 tel:, 이메일은 mailto:
+        XCTAssertEqual(QRShare.payload(for: link), "https://m1zz.github.io/ClipKeyboard")
+        XCTAssertEqual(QRShare.payload(for: phone), "tel:01012345678")
+        XCTAssertEqual(QRShare.payload(for: email), "mailto:hello@example.com")
+
+        // 2. 그림이 실제로 만들어진다
+        XCTAssertNotNil(QRShare.image(for: QRShare.payload(for: link)))
+
+        // 3. 담을 수 있는 것과 없는 것
+        XCTAssertTrue(QRShare.canShare(link))
+        XCTAssertFalse(QRShare.canShare(Memo(title: "카드", value: "smenc1:abc", isSecure: true)), "보안 단축어가 QR 로 샌다")
+        XCTAssertFalse(QRShare.canShare(Memo(title: "인사", value: "안녕하세요 {이름}님", templateVariables: ["{이름}"])), "빈칸이 남은 템플릿")
+        XCTAssertFalse(QRShare.canShare(Memo(title: "빈", value: "   ")))
+        XCTAssertFalse(QRShare.canShare(Memo(title: "긴 글", value: String(repeating: "가", count: 500))), "카메라가 못 읽을 만큼 길다")
+    }
+
     // MARK: - 일괄 가져오기는 임시함을 거친다 (2026-12 사용자 요청)
 
     /// 한 번에 수십 개를 가져오면 저장하는 순간 내 목록과 키보드가 통째로 바뀐다.

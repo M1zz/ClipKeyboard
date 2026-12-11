@@ -202,6 +202,17 @@ extension ClipKeyboardList {
         onToggleSecure: blank && !FeatureSet.isOn(.secure) ? nil : {
             HapticManager.shared.selection()
             viewModel.toggleSecure(memoId: memo.id)
+        },
+        // 새 기능이라 Pro 에 둔다(요금제 규칙). 아니면 줄은 보이고 누르면 요금제를 연다.
+        onShowQR: {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
+                if ProFeatureManager.isQRShareAvailable {
+                    memoForQR = memo
+                } else {
+                    paywallTrigger = .qrShare
+                    showPaywallFromKeyboard = true
+                }
+            }
         }
     )
     }
@@ -215,6 +226,9 @@ extension ClipKeyboardList {
         content
             .sheet(isPresented: $viewModel.isCategoryPickerShown) {
                 CategoryPickerSheet(viewModel: viewModel)
+            }
+            .sheet(item: $memoForQR) { memo in
+                QRCodeSheet(memo: memo)
             }
             .sheet(isPresented: $showBulkImport) {
                 BulkImportView()

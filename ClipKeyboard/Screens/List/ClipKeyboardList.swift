@@ -164,6 +164,8 @@ struct ClipKeyboardList: View {
     @State var tapBounceCount = 0
     @State var longPressProgress: CGFloat = 0
     @State var memoForActions: Memo?
+    /// QR 코드로 보여 줄 단축어(`QRCodeSheet`).
+    @State var memoForQR: Memo?
     @State var showMemoActions: Bool = false
     /// 끌어서 스택 만들기 화면(`MemoStackScreen`).
     @State var showStackScreen: Bool = false

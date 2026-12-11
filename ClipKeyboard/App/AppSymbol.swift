@@ -142,6 +142,7 @@ enum AppSymbol {
     static let pencilTip = "pencil.tip"
     static let personCropCircleBadgeCheckmark = "person.crop.circle.badge.checkmark"
     static let photo = "photo"
+    static let qrcode = "qrcode"
     static let photoFill = "photo.fill"
     static let videoFill = "video.fill"
     static let videoBadgePlus = "video.badge.plus"

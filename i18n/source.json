@@ -2477,6 +2477,12 @@
     "comment": "Cloud backup desc",
     "h": "5b1258f01c"
   },
+  "Pro 버전에서 링크 · 연락처를 QR 코드로 보여 줄 수 있습니다.": {
+    "ko": "Pro 버전에서 링크 · 연락처를 QR 코드로 보여 줄 수 있습니다.",
+    "en": "Showing links and contacts as a QR code is available with Pro.",
+    "comment": "QR share paywall desc",
+    "h": "350fde0d3c"
+  },
   "Pro 버전에서 테마를 변경할 수 있습니다.": {
     "ko": "Pro 버전에서 테마를 변경할 수 있습니다.",
     "en": "Theme customization is available with Pro.",
@@ -2554,6 +2560,24 @@
     "en": "You're using Pro",
     "comment": "Free use guide: already Pro",
     "h": "a5b97d7277"
+  },
+  "QR 그림 보내기": {
+    "ko": "QR 그림 보내기",
+    "en": "Share QR Image",
+    "comment": "Button: share the QR code image",
+    "h": "18e685f1fc"
+  },
+  "QR 코드": {
+    "ko": "QR 코드",
+    "en": "QR code",
+    "comment": "Accessibility: QR code image",
+    "h": "53b7bc01dc"
+  },
+  "QR 코드로 보여 주기": {
+    "ko": "QR 코드로 보여 주기",
+    "en": "Show as QR Code",
+    "comment": "Action: show the memo value as a QR code",
+    "h": "ff57a1e3d4"
   },
   "Quick Note": {
     "ko": "메모",
@@ -7169,6 +7193,12 @@
     "comment": "Usage stats section: weekly retention",
     "h": "d5bf041e1c"
   },
+  "링크 · 전화번호 · 이메일 단축어를 QR 코드로 띄워요. 상대가 카메라로 찍으면 바로 열려요.": {
+    "ko": "링크 · 전화번호 · 이메일 단축어를 QR 코드로 띄워요. 상대가 카메라로 찍으면 바로 열려요.",
+    "en": "Show link, phone and email snippets as a QR code. Scanning it with a camera opens it right away.",
+    "comment": "Roadmap item detail: QR code sharing of a shortcut",
+    "h": "d30639511a"
+  },
   "링크 단축어 미리보기": {
     "ko": "링크 단축어 미리보기",
     "en": "Link previews",
@@ -9904,6 +9934,12 @@
     "en": "Couldn't delete",
     "comment": "Delete failed toast",
     "h": "c8705c8c45"
+  },
+  "상대 휴대폰 카메라로 찍으면 바로 열려요.": {
+    "ko": "상대 휴대폰 카메라로 찍으면 바로 열려요.",
+    "en": "Scan it with the other phone's camera to open it right away.",
+    "comment": "QR sheet hint: scan with the other phone's camera",
+    "h": "15e66ff9ba"
   },
   "상태 새로고침": {
     "ko": "상태 새로고침",

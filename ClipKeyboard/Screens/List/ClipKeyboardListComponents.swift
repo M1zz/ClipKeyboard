@@ -346,6 +346,9 @@ struct MemoActionSheet: View {
     var highlightsMakeTemplate: Bool = false
     /// "보안 메모로 설정 / 보안 해제" - 값을 암호화/복호화. 해제 시 호스트에서 생체 인증.
     var onToggleSecure: (() -> Void)?
+    /// "QR 코드로 보여 주기" - 링크 · 전화번호 · 이메일 같은 값을 앞사람 카메라로 넘긴다.
+    /// nil 이거나 담을 수 없는 단축어(`QRShare.canShare`)면 행을 숨긴다.
+    var onShowQR: (() -> Void)?
     /// 층에 걸린 줄(즐겨찾기 · 순서 바꾸기 · 템플릿으로 만들기)을 낼지 본다.
     /// 자세한 설계: docs/design/PROGRESSIVE_DISCLOSURE.md 2절
     @ObservedObject private var userState = UserStateStore.shared
@@ -481,6 +484,16 @@ struct MemoActionSheet: View {
                     ) {
                         close()
                         onReorder()
+                    }
+                }
+                if let onShowQR, QRShare.canShare(memo) {
+                    Divider().padding(.leading, 56)
+                    actionRow(
+                        label: NSLocalizedString("QR 코드로 보여 주기", comment: "Action: show the memo value as a QR code"),
+                        systemImage: AppSymbol.qrcode
+                    ) {
+                        close()
+                        onShowQR()
                     }
                 }
                 Divider().padding(.leading, 56)

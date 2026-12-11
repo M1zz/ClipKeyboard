@@ -202,7 +202,8 @@ struct PaywallComparisonTable: View {
                   free: ProFeatureManager.freeClipboardHistoryLimit, paid: .count(100)),
             proOnly(NSLocalizedString("iCloud 백업", comment: "iCloud")),
             proOnly(NSLocalizedString("생체인증 잠금", comment: "Biometric")),
-            proOnly(NSLocalizedString("기기 간 동기화 (베타)", comment: "Cross-device sync section header"))
+            proOnly(NSLocalizedString("기기 간 동기화 (베타)", comment: "Cross-device sync section header")),
+            proOnly(NSLocalizedString("QR 코드로 보여 주기", comment: "Action: show the memo value as a QR code"))
         ]
     }
 

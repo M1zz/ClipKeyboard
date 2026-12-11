@@ -1794,6 +1794,10 @@
     "v": "O backup do iCloud está disponível no Pro.",
     "src": "5b1258f01c"
   },
+  "Pro 버전에서 링크 · 연락처를 QR 코드로 보여 줄 수 있습니다.": {
+    "v": "Mostrar links e contatos como QR code está disponível no Pro.",
+    "src": "350fde0d3c"
+  },
   "Pro 버전에서 테마를 변경할 수 있습니다.": {
     "v": "A personalização de temas está disponível no Pro.",
     "src": "2271160a3f"
@@ -1845,6 +1849,18 @@
   "Pro를 쓰고 있어요": {
     "v": "Você está usando o Pro",
     "src": "a5b97d7277"
+  },
+  "QR 그림 보내기": {
+    "v": "Compartilhar imagem do QR",
+    "src": "18e685f1fc"
+  },
+  "QR 코드": {
+    "v": "QR code",
+    "src": "53b7bc01dc"
+  },
+  "QR 코드로 보여 주기": {
+    "v": "Mostrar como QR code",
+    "src": "ff57a1e3d4"
   },
   "Quick Note": {
     "v": "Nota",
@@ -4985,6 +5001,10 @@
     "v": "Retenção (coortes semanais)",
     "src": "d5bf041e1c"
   },
+  "링크 · 전화번호 · 이메일 단축어를 QR 코드로 띄워요. 상대가 카메라로 찍으면 바로 열려요.": {
+    "v": "Mostre snippets de link, telefone e e-mail como QR code. Ao escanear com a câmera, abre na hora.",
+    "src": "d30639511a"
+  },
   "링크 단축어 미리보기": {
     "v": "Prévias de links",
     "src": "9f0893b4a2"
@@ -6847,6 +6867,10 @@
   "삭제하지 못했습니다": {
     "v": "Não foi possível excluir",
     "src": "c8705c8c45"
+  },
+  "상대 휴대폰 카메라로 찍으면 바로 열려요.": {
+    "v": "Escaneie com a câmera do outro celular para abrir na hora.",
+    "src": "15e66ff9ba"
   },
   "상태 새로고침": {
     "v": "Atualizar status",

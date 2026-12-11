@@ -36,6 +36,9 @@ extension ClipKeyboardSpec {
         .init(id: "snippet.video", status: .building,
               title: NSLocalizedString("동영상 단축어", comment: "Roadmap item: save a video as a shortcut and copy it from the keyboard"),
               detail: NSLocalizedString("자주 보내는 동영상을 담아 두고 키보드에서 누르면 복사돼요. 대화창에 붙여넣어 보내요.", comment: "Roadmap item detail: video shortcuts are copied, then pasted into the chat")),
+        .init(id: "share.qr", status: .building,
+              title: NSLocalizedString("QR 코드로 보여 주기", comment: "Action: show the memo value as a QR code"),
+              detail: NSLocalizedString("링크 · 전화번호 · 이메일 단축어를 QR 코드로 띄워요. 상대가 카메라로 찍으면 바로 열려요.", comment: "Roadmap item detail: QR code sharing of a shortcut")),
 
         // MARK: 다음에 만들어요
         .init(id: "snippet.video.sync", status: .planned,

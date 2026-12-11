@@ -126,6 +126,9 @@ struct ProFeatureManager {
     /// 생체인증 잠금 사용 가능 여부 - 프로 이상.
     static var isBiometricLockAvailable: Bool { hasProTier }
 
+    /// 단축어를 QR 코드로 보여 주기 (2026-12 새 기능이라 Pro).
+    static var isQRShareAvailable: Bool { hasProTier }
+
     /// 기기 사이 동기화 사용 가능 여부.
     ///
     /// 프로 이상이면 되고, **두 대째 상품(`TwoDevicePack`)만 산 사람도 된다.**
@@ -649,6 +652,7 @@ struct ProFeatureManager {
         case imageMemo
         /// 두 번째 기기가 나타났다 - 파는 것은 Pro 가 아니라 **두 대째**다.
         case deviceSync
+        case qrShare
 
         /// Analytics 슬라이싱용 안정된 영문 키 (locale 무관)
         var analyticsKey: String {
@@ -662,6 +666,7 @@ struct ProFeatureManager {
             case .themeCustomization: return "theme"
             case .imageMemo: return "image_memo"
             case .deviceSync: return "device_sync"
+            case .qrShare: return "qr_share"
             }
         }
 
@@ -685,6 +690,8 @@ struct ProFeatureManager {
                 return NSLocalizedString("이미지 단축어", comment: "Image memo")
             case .deviceSync:
                 return NSLocalizedString("기기 사이 동기화", comment: "Device sync")
+            case .qrShare:
+                return NSLocalizedString("QR 코드로 보여 주기", comment: "Action: show the memo value as a QR code")
             }
         }
 
@@ -709,6 +716,8 @@ struct ProFeatureManager {
                 return String(format: NSLocalizedString("무료 버전에서는 최대 %d개의 이미지 단축어를 저장할 수 있습니다.", comment: "Image memo limit desc"), freeImageMemoLimit)
             case .deviceSync:
                 return NSLocalizedString("같은 iCloud 계정의 다른 기기에서도 같은 단축어를 쓸 수 있습니다.", comment: "Device sync desc")
+            case .qrShare:
+                return NSLocalizedString("Pro 버전에서 링크 · 연락처를 QR 코드로 보여 줄 수 있습니다.", comment: "QR share paywall desc")
             }
         }
     }
