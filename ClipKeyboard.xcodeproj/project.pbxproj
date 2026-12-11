@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		QRS0000B2F00000000000006 /* QRPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = QRS0000A2F00000000000005 /* QRPayload.swift */; };
 		QRS0000B2F00000000000004 /* QRCodeSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = QRS0000A2F00000000000003 /* QRCodeSheet.swift */; };
 		QRS0000B2F00000000000002 /* QRShare.swift in Sources */ = {isa = PBXBuildFile; fileRef = QRS0000A2F00000000000001 /* QRShare.swift */; };
 		0400F328680C4EA8C66511B2 /* UsageBreakdownCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91A5192FEC743DF68940A67D /* UsageBreakdownCharts.swift */; };
@@ -478,6 +479,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		QRS0000A2F00000000000005 /* QRPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRPayload.swift; sourceTree = "<group>"; };
 		QRS0000A2F00000000000003 /* QRCodeSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeSheet.swift; sourceTree = "<group>"; };
 		QRS0000A2F00000000000001 /* QRShare.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRShare.swift; sourceTree = "<group>"; };
 		00088770840B929117A6A9FE /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/InfoPlist.strings; sourceTree = "<group>"; };
@@ -1275,6 +1277,7 @@
 				FBS0FILE0000000000000002 /* ClipKeyboardSpec.swift */,
 				TIPF06A9F4812181311ACE3B /* ClipKeyboardRoadmap.swift */,
 				QRS0000A2F00000000000001 /* QRShare.swift */,
+				QRS0000A2F00000000000005 /* QRPayload.swift */,
 				CF25DE5FA302478983ED23BA /* VoiceOverWelcome.swift */,
 				6A875E559BF8538E7E299AB9 /* DraftStore.swift */,
 				4499B9EF970CED3D7A1C04AA /* DataWipeService.swift */,
@@ -2130,6 +2133,7 @@
 				FBS0BUILD000000000000002 /* ClipKeyboardSpec.swift in Sources */,
 				TIPB63195257997906A9F481 /* ClipKeyboardRoadmap.swift in Sources */,
 				QRS0000B2F00000000000002 /* QRShare.swift in Sources */,
+				QRS0000B2F00000000000006 /* QRPayload.swift in Sources */,
 				6827FE693A7E439E96D2F3DF /* VoiceOverWelcome.swift in Sources */,
 				AIV0BUILD000000000000003 /* AISettingsView.swift in Sources */,
 				TOKENFMT0BUILD0000000001 /* TokenFormatSettingsView.swift in Sources */,

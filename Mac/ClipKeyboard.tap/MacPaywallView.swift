@@ -21,6 +21,7 @@ enum MacPaywallReason: Equatable {
     case sync
     case backup
     case stacksAndSecure
+    case qrCode
     /// 설정의 '평생으로 바꾸기'(구독 중이 아닐 때)
     case lifetime
     /// 구독 졸업 제안
@@ -29,7 +30,7 @@ enum MacPaywallReason: Equatable {
     var focus: MacTier {
         switch self {
         case .settings, .receipt, .limit: return .plus
-        case .sync, .backup, .stacksAndSecure, .lifetime, .graduation: return .pro
+        case .sync, .backup, .stacksAndSecure, .qrCode, .lifetime, .graduation: return .pro
         }
     }
 
@@ -120,6 +121,8 @@ struct MacPaywallView: View {
             return (NSLocalizedString("iCloud 백업과 되돌리기는 Pro에서 써요", comment: "Paywall: iCloud backup needs Pro"), nil)
         case .stacksAndSecure:
             return (NSLocalizedString("아이폰에서 만든 스택 · 보안 단축어는 Pro에서 꺼내 써요", comment: "Paywall: stacks and secure snippets need Pro"), nil)
+        case .qrCode:
+            return (NSLocalizedString("Pro 버전에서 링크 · 연락처를 QR 코드로 보여 줄 수 있습니다.", comment: "QR share paywall desc"), nil)
         case .settings, .lifetime, .graduation:
             return nil
         }
@@ -391,6 +394,7 @@ struct MacPlanCompareTable: View {
         (NSLocalizedString("iCloud 백업 · 되돌리기", comment: "Plan compare row"), .no, .no, .yes),
         (NSLocalizedString("아이폰과 실시간 동기화", comment: "Plan compare row"), .no, .no, .yes),
         (NSLocalizedString("스택 · 보안 단축어 (Touch ID)", comment: "Plan compare row"), .no, .no, .yes),
+        (NSLocalizedString("QR 코드로 보여 주기", comment: "Action: show the memo value as a QR code"), .no, .no, .yes),
     ]}
 
     var body: some View {

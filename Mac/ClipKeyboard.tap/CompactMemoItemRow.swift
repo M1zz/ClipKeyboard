@@ -102,6 +102,11 @@ struct CompactMemoItemRow: View {
             Button(memo.isFavorite
                    ? NSLocalizedString("즐겨찾기 해제", comment: "Context: unfavorite")
                    : NSLocalizedString("즐겨찾기", comment: "Favorite toggle")) { onToggleFavorite() }
+            if MacQRCode.canShow(memo) {
+                Button(NSLocalizedString("QR 코드로 보여 주기", comment: "Action: show the memo value as a QR code")) {
+                    MacQRCode.show(memo)
+                }
+            }
             Divider()
             Button(NSLocalizedString("삭제", comment: "Delete button"), role: .destructive) { onDelete() }
         }

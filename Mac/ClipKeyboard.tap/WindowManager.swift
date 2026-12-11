@@ -197,6 +197,16 @@ class WindowManager {
         )
     }
 
+    /// 단축어를 QR 코드로 띄우는 창. 단축어마다 창 키가 달라 둘을 나란히 띄울 수 있다.
+    func openQRCodeWindow(_ memo: Memo) {
+        openWindow(
+            key: "qr-\(memo.id.uuidString)",
+            title: NSLocalizedString("QR 코드", comment: "Accessibility: QR code image"),
+            size: NSSize(width: 400, height: 520),
+            content: MacQRCodeView(memo: memo)
+        )
+    }
+
     func openClipboardHistoryWindow() {
         openWindow(
             key: "clipboard-history",

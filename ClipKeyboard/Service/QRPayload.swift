@@ -1,0 +1,50 @@
+//
+//  QRPayload.swift
+//  ClipKeyboard
+//
+//  QR 에 무엇을 담고 어떻게 그리는지. 아이폰과 맥이 같이 쓴다(`Mac/Shared/` 링크).
+//  앞사람이 카메라로 찍으면 바로 열리게 값을 그 모양으로 담는다: 링크는 그대로,
+//  전화번호는 걸기(tel:), 이메일은 메일 쓰기(mailto:).
+//  ⚠️ UIKit · AppKit 을 들이지 않는다. 두 플랫폼이 같이 빌드한다.
+//
+
+import CoreImage.CIFilterBuiltins
+import Foundation
+
+enum QRPayload {
+
+    // MARK: - Public Methods
+
+    /// 이보다 길면 점이 너무 촘촘해 휴대폰 카메라가 잘 못 읽는다.
+    static let maxBytes = 1_200
+
+    /// 담을 만한 값인가(비어 있지 않고 너무 길지 않다).
+    static func canEncode(_ value: String) -> Bool {
+        let trimmed = value.trimmingCharacters(in: .whitespacesAndNewlines)
+        return !trimmed.isEmpty && trimmed.utf8.count <= maxBytes
+    }
+
+    /// QR 에 담을 글.
+    static func text(for value: String, type: ClipboardItemType?) -> String {
+        let trimmed = value.trimmingCharacters(in: .whitespacesAndNewlines)
+        switch type {
+        case .phone:
+            let dialable = trimmed.filter { $0.isNumber || $0 == "+" }
+            return dialable.isEmpty ? trimmed : "tel:\(dialable)"
+        case .email:
+            return trimmed.lowercased().hasPrefix("mailto:") ? trimmed : "mailto:\(trimmed)"
+        default:
+            return trimmed
+        }
+    }
+
+    /// 선명한 QR 그림. 점 하나를 `scale` 픽셀로 키운다(흐리게 늘리지 않는다).
+    static func cgImage(for text: String, scale: CGFloat = 12) -> CGImage? {
+        let filter = CIFilter.qrCodeGenerator()
+        filter.message = Data(text.utf8)
+        filter.correctionLevel = "M"
+        guard let output = filter.outputImage?
+            .transformed(by: CGAffineTransform(scaleX: scale, y: scale)) else { return nil }
+        return CIContext().createCGImage(output, from: output.extent)
+    }
+}

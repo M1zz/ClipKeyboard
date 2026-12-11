@@ -7,7 +7,7 @@
 //  - 무료: 단축어를 100번 붙여넣을 때까지 모든 기능. 그 뒤로는 새로 만들기 단축어 10 · 템플릿 3 ·
 //          이미지 단축어 5, 클립보드 기록 50개. 이미 만든 것은 한도를 넘어도 그대로 쓰고 지운다.
 //  - Plus: 만들기 무제한, 클립보드 기록 100개.
-//  - Pro:  + iCloud 백업 · 되돌리기, 아이폰과 실시간 동기화, 스택 · 보안 단축어 꺼내기.
+//  - Pro:  + iCloud 백업 · 되돌리기, 아이폰과 실시간 동기화, 스택 · 보안 단축어 꺼내기, QR 코드.
 //
 //  아이폰 앱과 번들 ID 가 같다(`com.Ysoup.TokenMemo`, App Store 레코드 하나 · 유니버설 구매).
 //  그래서 상품도 아이폰 것 그대로다. 아이폰에서 산 칸은 맥에서 열리고, 맥에서 사도 아이폰에서 열린다.
@@ -41,11 +41,13 @@ enum MacPlanFeature {
     case sync
     /// 아이폰에서 만든 스택 · 보안 단축어 꺼내기
     case stacksAndSecure
+    /// 단축어를 QR 코드로 띄우기 (2026-12 새 기능이라 Pro)
+    case qrCode
 
     var tier: MacTier {
         switch self {
         case .unlimitedItems, .longHistory: return .plus
-        case .cloudBackup, .sync, .stacksAndSecure: return .pro
+        case .cloudBackup, .sync, .stacksAndSecure, .qrCode: return .pro
         }
     }
 }

@@ -192,6 +192,12 @@ struct MenuBarPopoverView: View {
                                 WindowManager.shared.openEditMemoWindow(memo)
                                 NSApp.activate(ignoringOtherApps: true)
                             }
+                            if MacQRCode.canShow(memo) {
+                                Button(NSLocalizedString("QR 코드로 보여 주기", comment: "Action: show the memo value as a QR code")) {
+                                    dismiss()
+                                    MacQRCode.show(memo)
+                                }
+                            }
                             Button(NSLocalizedString("삭제…", comment: "Context: delete with confirm"),
                                    role: .destructive) {
                                 deleteCandidate = memo
