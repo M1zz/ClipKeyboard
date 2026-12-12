@@ -28,6 +28,19 @@ struct MemoAddView: View {
                     .textFieldStyle(.roundedBorder)
                     .font(MacFont.body)
 
+                // 저장하면 메뉴 막대 목록에 생길 줄. 목록이 쓰는 `PopoverRow` 그대로 그린다(2026-12 사용자 요청).
+                if !title.isEmpty || !textContent.isEmpty {
+                    VStack(alignment: .leading, spacing: MacSpacing.xs) {
+                        Text(NSLocalizedString("미리보기", comment: "Preview"))
+                            .font(MacFont.secondary)
+                            .foregroundStyle(.secondary)
+                        PopoverRow(memo: Memo(title: title, value: textContent),
+                                   index: 0, isSelected: false, showShortcut: false, isCopied: false, onTap: {})
+                            .allowsHitTesting(false)
+                            .macSurface()
+                    }
+                }
+
                 // 카테고리 선택
                 HStack(spacing: MacSpacing.sm) {
                     Text(NSLocalizedString("Category Label", comment: "Category inline label (with colon)"))
@@ -54,6 +67,15 @@ struct MemoAddView: View {
 
                         TextEditor(text: $textContent)
                             .font(MacFont.body)
+                            // 붙여넣으면(한 번에 여러 글자) 글 모양을 보고 빈 이름을 채운다. 아이폰과 같은 규칙.
+                            // ⚠️ 맥은 스택 · 보안 단축어를 만들지 않는다(아이폰에서 만든 것을 Pro 에서 꺼내 쓴다).
+                            //    그래서 로그인 · 카드 묶음도 나누지 않고 이름만 채운다.
+                            .onChange(of: textContent) { old, new in
+                                guard new.count - old.count > 1,
+                                      title.trimmingCharacters(in: .whitespaces).isEmpty else { return }
+                                let suggestion = ShortcutSuggester.suggest(for: new)
+                                if suggestion.kind != .text, suggestion.kind != .datedText { title = suggestion.title }
+                            }
                         .accessibilityLabel(NSLocalizedString("내용", comment: "Content section header"))
                             .scrollContentBackground(.hidden)
                             .frame(minHeight: 150)

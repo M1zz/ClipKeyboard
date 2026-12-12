@@ -1622,10 +1622,12 @@ final class ClipKeyboardListViewModel: ObservableObject {
         // 다듬은 값으로 저장한다(추적 꼬리표 · `mailto:` 를 뗀 것). 오늘 날짜를 빈칸으로 바꾸는 제안은
         // 편집 화면에서만 쓴다. 한 번 눌러 저장한 글이 말없이 다른 글이 되면 안 된다.
         let suggestion = clipboardSuggestion
+        // 여러 값짜리(로그인 · 카드 묶음 · 연락처)는 한 키가 차례로 넣는 스택으로. 새 단축어 화면과 같은 모양이다.
         let memo = Memo(
             title: title,
-            value: suggestion.kind == .datedText ? trimmed : suggestion.value,
-            autoDetectedType: clipboardDetectedType
+            value: suggestion.steps.first ?? (suggestion.kind == .datedText ? trimmed : suggestion.value),
+            stackValues: suggestion.steps,
+            autoDetectedType: suggestion.steps.isEmpty ? clipboardDetectedType : nil
         )
 
         do {

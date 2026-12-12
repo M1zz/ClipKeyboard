@@ -13,14 +13,17 @@ enum QRShare {
     // MARK: - Public Methods
 
     /// 이 단축어를 QR 로 보여 줄 수 있는가.
-    /// 보안 단축어(값이 암호문) · 템플릿(빈칸이 남음) · 스택 · 이미지는 담지 않는다.
+    /// 보안 단축어(값이 암호문) · 템플릿(빈칸이 남음) · 이미지는 담지 않는다.
+    /// 스택은 연락처(이름 · 전화번호)일 때만, 연락처 카드로 담는다.
     static func canShare(_ memo: Memo) -> Bool {
-        memo.contentType == .text && !memo.isSecure && !memo.isTemplate && !memo.isStack
-            && QRPayload.canEncode(memo.value)
+        guard memo.contentType == .text, !memo.isSecure, !memo.isTemplate else { return false }
+        if memo.isStack { return QRPayload.contactCard(steps: memo.stackValues) != nil }
+        return QRPayload.canEncode(memo.value)
     }
 
     /// QR 에 담을 글. 분류가 저장돼 있지 않으면 지금 분류한다.
     static func payload(for memo: Memo) -> String {
+        if memo.isStack, let card = QRPayload.contactCard(steps: memo.stackValues) { return card }
         let type = memo.autoDetectedType
             ?? ClipboardClassificationService.shared.classify(content: memo.value).type
         return QRPayload.text(for: memo.value, type: type)

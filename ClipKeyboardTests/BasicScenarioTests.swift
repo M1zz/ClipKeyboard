@@ -1379,6 +1379,38 @@ final class BasicScenarioTests: XCTestCase {
         login.saveMemo {}
         let saved = try XCTUnwrap(stored(titled: loginTitle))
         XCTAssertEqual(SecureMemoCrypto.decryptSteps(saved.stackValues), ["me@example.com", "hunter22"])
+
+        // 6-1. 쓰는 중에 이메일로 먼저 알아봤어도, 로그인이 되면 앱이 채운 이름은 로그인 이름으로 바뀐다
+        let typing = makeAddViewModel()
+        typing.value = "me@example.com"
+        typing.recognizePattern()
+        XCTAssertEqual(typing.recognizedKind, .email)
+        typing.value = "me@example.com\nhunter22"
+        typing.recognizePattern()
+        XCTAssertEqual(typing.recognizedKind, .login)
+        XCTAssertEqual(typing.keyword, loginTitle)
+
+        // 7. 카드 묶음: 번호 · 유효기간 · CVC 를 차례로. 카드 이름이 키 이름
+        let card = ShortcutSuggester.suggest(for: "신한카드\n4111 1111 1111 1111\n12/28\nCVC 123")
+        XCTAssertEqual(card.kind, .creditCard)
+        XCTAssertEqual(card.title, "신한카드")
+        XCTAssertEqual(card.steps, ["4111 1111 1111 1111", "12/28", "123"])
+        XCTAssertTrue(card.isSensitive)
+        XCTAssertTrue(ShortcutSuggester.suggest(for: "4111 1111 1111 1111").steps.isEmpty, "번호 한 줄은 그냥 카드번호")
+
+        // 8. 연락처: 이름 · 전화번호 · 이메일을 차례로. QR 로는 연락처 카드
+        let contact = ShortcutSuggester.suggest(for: "홍길동\n010-1234-5678\nhong@example.com")
+        XCTAssertEqual(contact.kind, .contact)
+        XCTAssertEqual(contact.title, "홍길동")
+        XCTAssertEqual(contact.steps, ["홍길동", "010-1234-5678", "hong@example.com"])
+        XCTAssertFalse(contact.isSensitive)
+        let contactMemo = Memo(title: "홍길동", value: "홍길동", stackValues: contact.steps)
+        XCTAssertTrue(QRShare.canShare(contactMemo))
+        XCTAssertEqual(QRShare.payload(for: contactMemo),
+                       "BEGIN:VCARD\nVERSION:3.0\nFN:홍길동\nTEL:010-1234-5678\nEMAIL:hong@example.com\nEND:VCARD")
+        XCTAssertFalse(QRShare.canShare(Memo(title: "로그인", value: "a", stackValues: ["me@example.com", "hunter22"])),
+                       "로그인 스택은 QR 로 담지 않는다")
+        XCTAssertNotEqual(ShortcutSuggester.suggest(for: "국민\n123456-01-234567").kind, .contact)
     }
 
     // MARK: - QR 코드로 넘긴다 (2026-12 사용자 요청)

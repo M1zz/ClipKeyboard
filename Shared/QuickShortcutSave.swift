@@ -177,17 +177,22 @@ enum QuickShortcutSave {
         let hasText = !value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
         let contentType = imageFileNames.isEmpty ? "text" : (hasText ? "mixed" : "image")
 
+        // 여러 값짜리(로그인 · 카드 묶음 · 연락처)는 한 키가 차례로 넣는 스택으로. 앱과 같은 규칙이다.
+        // 옛 키 `comboValues` 로 적는다. 앱이 이름 없는 칸으로 옮겨 읽는다(Memo.init(from:)).
+        let steps = imageFileNames.isEmpty ? ShortcutSuggester.suggest(for: value).steps : []
+
         // 빠진 키는 앱의 관용적 디코더가 기본값으로 채운다(Memo.init(from:)).
-        let newMemo: [String: Any] = [
+        var newMemo: [String: Any] = [
             "id": id,
             "title": title.isEmpty ? String(value.prefix(20)) : title,
-            "value": value,
+            "value": steps.first ?? value,
             "lastEdited": Date().timeIntervalSinceReferenceDate,
             "category": category,
             "contentType": contentType,
             "imageFileNames": imageFileNames,
             "isFavorite": false
         ]
+        if !steps.isEmpty { newMemo["comboValues"] = steps }
         // 맨 앞에 둔다 - 방금 담은 것이 목록 위에 보여야 "들어갔구나"가 확인된다.
         memos.insert(newMemo, at: 0)
 

@@ -14,11 +14,19 @@ enum MacQRCode {
 
     // MARK: - Public Methods
 
-    /// 이 단축어를 QR 로 띄울 수 있는가. 보안 · 템플릿 · 스택 · 이미지는 담지 않는다.
+    /// 이 단축어를 QR 로 띄울 수 있는가. 보안 · 템플릿 · 이미지는 담지 않는다.
+    /// 스택은 연락처(이름 · 전화번호)일 때만, 연락처 카드로 담는다.
     static func canShow(_ memo: Memo) -> Bool {
-        memo.contentType != .image && memo.imageFileName == nil && memo.imageFileNames.isEmpty
-            && !memo.isSecure && !memo.isTemplate && !memo.isStack
-            && QRPayload.canEncode(memo.value)
+        guard memo.contentType != .image, memo.imageFileName == nil, memo.imageFileNames.isEmpty,
+              !memo.isSecure, !memo.isTemplate else { return false }
+        if memo.isStack { return QRPayload.contactCard(steps: memo.stackValues) != nil }
+        return QRPayload.canEncode(memo.value)
+    }
+
+    /// QR 에 담을 글. 아이폰 `QRShare.payload` 와 같은 규칙이다.
+    static func text(for memo: Memo) -> String {
+        if memo.isStack, let card = QRPayload.contactCard(steps: memo.stackValues) { return card }
+        return QRPayload.text(for: memo.value, type: memo.autoDetectedType)
     }
 
     /// 우클릭 메뉴에서 부른다. 새 기능이라 Pro(요금제 규칙), 아니면 요금제를 연다.
@@ -33,7 +41,7 @@ struct MacQRCodeView: View {
     let memo: Memo
 
     var body: some View {
-        let text = QRPayload.text(for: memo.value, type: memo.autoDetectedType)
+        let text = MacQRCode.text(for: memo)
         let image = QRPayload.cgImage(for: text)
             .map { Image(nsImage: NSImage(cgImage: $0, size: NSSize(width: $0.width, height: $0.height))) }
         VStack(spacing: MacSpacing.lg) {

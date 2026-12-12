@@ -707,10 +707,10 @@ struct BulkImportView: View {
             return [Draft(title: makeTitle(for: line), values: [line])]
         }
 
-        // 아이디 · 비밀번호는 키 하나가 차례로 넣는다. 새 단축어 화면과 같은 규칙(`ShortcutSuggester`).
-        let login = ShortcutSuggester.suggest(for: chunk)
-        if login.kind == .login {
-            return [Draft(title: login.title, values: login.steps, isSecure: true)]
+        // 로그인 · 카드 묶음 · 연락처는 키 하나가 차례로 넣는다. 새 단축어 화면과 같은 규칙(`ShortcutSuggester`).
+        let suggestion = ShortcutSuggester.suggest(for: chunk)
+        if !suggestion.steps.isEmpty {
+            return [Draft(title: suggestion.title, values: suggestion.steps, isSecure: suggestion.isSensitive)]
         }
 
         // 첫 줄이 서비스명(라벨)인지 - 짧고, 값 타입으로 분류되지 않는 텍스트.

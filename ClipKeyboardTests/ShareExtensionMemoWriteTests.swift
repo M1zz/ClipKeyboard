@@ -55,6 +55,15 @@ final class ShareExtensionMemoWriteTests: XCTestCase {
         XCTAssertFalse(memos[0].isFavorite)
     }
 
+    /// 로그인 · 카드 묶음 · 연락처를 공유하면 `comboValues` 를 같이 적는다. 앱이 스택으로 읽어야 한다.
+    func testSharedStepsDecodeIntoStack() throws {
+        var payload = shareExtensionPayload(title: "홍길동", value: "홍길동")
+        payload["comboValues"] = ["홍길동", "010-1234-5678"]
+        let memo = try XCTUnwrap(try decode([payload]).first)
+        XCTAssertTrue(memo.isStack)
+        XCTAssertEqual(memo.stackValues, ["홍길동", "010-1234-5678"])
+    }
+
     /// 31년 어긋남을 막는 테스트 - epoch 로 적었다면 여기서 걸린다.
     func testLastEditedUsesReferenceDateNotEpoch() throws {
         let now = Date()

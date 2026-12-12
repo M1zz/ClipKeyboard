@@ -109,7 +109,7 @@ final class MemoAddViewModel: ObservableObject {
     // 붙여넣거나 다 쓴 내용의 모양(로그인 · 이메일 · 카드번호 …)을 보고 그에 맞게 맞춰 둔다.
     // 규칙은 복사 · 공유로 만들 때와 같은 `ShortcutSuggester` 에 있다.
     // - 이름이 비어 있으면 이름을 채운다
-    // - 로그인이면 아이디 → 비밀번호를 한 키가 차례로 넣게 나눈다
+    // - 여러 값짜리(로그인 · 카드 묶음 · 연락처)는 한 키가 차례로 넣게 나눈다
     // - 새면 안 되는 것은 잠근다(잠금을 쓸 수 있는 사람만, 켜기만 하고 끄지 않는다)
     // ⚠️ 사람이 정한 것은 덮지 않는다. 바꾼 것은 한 줄로 말하고 되돌릴 수 있게 한다.
 
@@ -118,6 +118,9 @@ final class MemoAddViewModel: ObservableObject {
     private var recognitionUndo: (keyword: String, value: String, continuations: [ContinuationStep], isSecure: Bool)?
     /// 이미 본 글. 같은 글로 두 번 맞추지 않는다(되돌린 뒤 다시 바뀌지 않게).
     private var recognizedText: String?
+    /// 앞서 알아보며 **앱이** 채운 이름. 쓰는 중에 이메일로 먼저 알아봤다가 로그인으로 바뀌면
+    /// 그 이름은 사람이 지은 것이 아니므로 새 이름으로 바꾼다.
+    private var autoFilledTitle: String?
 
     func recognizePattern() {
         guard editingMemo == nil, attachedImages.isEmpty, attachedVideoURL == nil,
@@ -130,8 +133,11 @@ final class MemoAddViewModel: ObservableObject {
         guard suggestion.kind != .text, suggestion.kind != .datedText else { return }
 
         let before = (keyword: keyword, value: value, continuations: continuations, isSecure: isSecure)
-        if keyword.trimmingCharacters(in: .whitespaces).isEmpty { keyword = suggestion.title }
-        if suggestion.kind == .login, let first = suggestion.steps.first {
+        if keyword.trimmingCharacters(in: .whitespaces).isEmpty || keyword == autoFilledTitle {
+            keyword = suggestion.title
+            autoFilledTitle = suggestion.title
+        }
+        if let first = suggestion.steps.first {
             value = first
             continuations = suggestion.steps.dropFirst().map(ContinuationStep.init(text:))
         } else {
@@ -156,6 +162,7 @@ final class MemoAddViewModel: ObservableObject {
         isSecure = before.isSecure
         recognitionUndo = nil
         recognizedKind = nil
+        autoFilledTitle = nil
         recognizedText = value.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 

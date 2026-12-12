@@ -27,6 +27,8 @@ struct ShortcutSuggestion: Equatable {
         case email, phone, url, bankAccount, creditCard, iban, address
         /// 아이디와 비밀번호. 한 키가 차례로 넣는다(`steps`).
         case login
+        /// 이름 · 전화번호(· 이메일). 한 키가 차례로 넣는다.
+        case contact
         /// 오늘 날짜가 든 글. 그 자리를 `{날짜}` 빈칸으로 바꿨다.
         case datedText
         case text
@@ -41,7 +43,8 @@ struct ShortcutSuggestion: Equatable {
     let category: String
     /// 새어 나가면 돈이나 신원이 걸리는가.
     let isSensitive: Bool
-    /// 차례로 넣을 값들(스택). 로그인이면 [아이디, 비밀번호], 그 밖에는 비어 있다.
+    /// 차례로 넣을 값들(스택). 로그인이면 [아이디, 비밀번호], 카드 묶음이면 [번호, 유효기간, CVC],
+    /// 연락처면 [이름, 전화번호, 이메일]. 한 값짜리 모양은 비어 있다.
     var steps: [String] = []
 }
 
@@ -54,6 +57,8 @@ enum ShortcutSuggester {
         let text = raw.trimmingCharacters(in: .whitespacesAndNewlines)
         // 구체적인 모양부터 본다. 로그인은 여러 줄의 짜임이라 한 줄짜리 모양보다 먼저 본다.
         if let hit = login(text) { return hit }
+        if let hit = cardSet(text) { return hit }
+        if let hit = contact(text) { return hit }
         if let hit = email(text) { return hit }
         if let hit = url(text) { return hit }
         if let hit = iban(text) { return hit }
@@ -119,6 +124,74 @@ enum ShortcutSuggester {
 
     /// ⚠️ `value` 는 받은 글 **그대로** 둔다. 한 번 눌러 저장 · 공유 확장은 `value` 하나만 저장하므로,
     ///    아이디만 넣어 두면 비밀번호가 말없이 사라진다. 나눠 쓰는 곳(새 단축어 · 일괄 추가)은 `steps` 를 본다.
+    /// 줄 머리의 이름표(`카드번호:` · `CVC` · `이름:` …)를 뗀 값.
+    private static func strippedLabel(_ line: String, _ labels: String) -> String? {
+        guard let regex = try? NSRegularExpression(pattern: "^(\(labels))\\s*([:：=]\\s*|\\s+)(\\S.*)$", options: .caseInsensitive),
+              let match = regex.firstMatch(in: line, range: NSRange(line.startIndex..., in: line)),
+              let range = Range(match.range(at: 3), in: line) else { return nil }
+        return String(line[range]).trimmingCharacters(in: .whitespaces)
+    }
+
+    /// 카드 묶음: 카드번호 + 유효기간(+ CVC). 결제 칸을 차례로 채운다.
+    /// 번호 한 줄뿐이면 아래 `creditCard` 가 본다. 그 위 짧은 한 줄은 카드 이름(키 이름)이다.
+    private static func cardSet(_ text: String) -> ShortcutSuggestion? {
+        let lines = text.components(separatedBy: .newlines)
+            .map { $0.trimmingCharacters(in: .whitespaces) }
+            .filter { !$0.isEmpty }
+        guard (2...4).contains(lines.count) else { return nil }
+        var number: String?, expiry: String?, cvc: String?, rest: [String] = []
+        for line in lines {
+            let bare = strippedLabel(line, "카드번호|카드|card ?number|card|번호|no\\.?") ?? line
+            if number == nil, matches(#"^[\d \-]+$"#, bare),
+               (13...19).contains(bare.filter(\.isNumber).count), passesLuhn(bare.filter(\.isNumber)) {
+                number = bare
+            } else if expiry == nil,
+                      let value = strippedLabel(line, "유효기간|만료|exp(iry|iration)?( date)?|valid( thru)?|mm/yy") ?? Optional(line),
+                      matches(#"^(0[1-9]|1[0-2])\s*/\s*(\d{2}|\d{4})$"#, value) {
+                expiry = value
+            } else if cvc == nil, let value = strippedLabel(line, "cvc2?|cvv2?|보안코드|security code"),
+                      matches(#"^\d{3,4}$"#, value) {
+                cvc = value
+            } else {
+                rest.append(line)
+            }
+        }
+        // 이름표 없는 3~4자리 숫자 한 줄은 번호 · 기간이 있을 때만 CVC 로 본다.
+        if cvc == nil, number != nil, expiry != nil, let index = rest.firstIndex(where: { matches(#"^\d{3,4}$"#, $0) }) {
+            cvc = rest.remove(at: index)
+        }
+        guard let number, let expiry, rest.count <= 1 else { return nil }
+        let name = NSLocalizedString("카드번호", comment: "Card Number")
+        let title = rest.first.map(firstLineTitle) ?? name
+        return ShortcutSuggestion(kind: .creditCard, title: title, value: text, category: "카드번호",
+                                  isSensitive: true, steps: [number, expiry] + (cvc.map { [$0] } ?? []))
+    }
+
+    /// 연락처: 이름 한 줄 + 전화번호(+ 이메일). 이름은 숫자가 없는 짧은 줄이다.
+    private static func contact(_ text: String) -> ShortcutSuggestion? {
+        let lines = text.components(separatedBy: .newlines)
+            .map { $0.trimmingCharacters(in: .whitespaces) }
+            .filter { !$0.isEmpty }
+        guard (2...3).contains(lines.count) else { return nil }
+        var name: String?, phoneNumber: String?, mail: String?
+        for line in lines {
+            let bare = strippedLabel(line, "이름|성명|name|전화번호|전화|휴대폰|핸드폰|연락처|phone|mobile|tel|이메일|메일|e-?mail") ?? line
+            if phoneNumber == nil, let hit = phone(bare) {
+                phoneNumber = hit.value
+            } else if mail == nil, let hit = email(bare) {
+                mail = hit.value
+            } else if name == nil, (1...20).contains(bare.count), !bare.contains(where: \.isNumber),
+                      !bare.contains("@"), !bare.contains("://") {
+                name = bare
+            } else {
+                return nil
+            }
+        }
+        guard let name, let phoneNumber else { return nil }
+        return ShortcutSuggestion(kind: .contact, title: name, value: text, category: "기본",
+                                  isSensitive: false, steps: [name, phoneNumber] + (mail.map { [$0] } ?? []))
+    }
+
     private static func makeLogin(_ text: String, service: String?, id: String, password: String) -> ShortcutSuggestion {
         let title: String
         if let service, !service.isEmpty {

@@ -38,6 +38,27 @@ enum QRPayload {
         }
     }
 
+    /// 연락처 스택([이름, 전화번호, 이메일?])이면 연락처 카드(vCard). 찍으면 '연락처에 추가' 가 뜬다.
+    /// 연락처 모양이 아니면 nil (다른 스택은 QR 로 담지 않는다).
+    static func contactCard(steps: [String]) -> String? {
+        let parts = steps.map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+        guard (2...3).contains(parts.count) else { return nil }
+        let name = parts[0], phone = parts[1]
+        let digits = phone.filter(\.isNumber)
+        guard !name.isEmpty, !name.contains(where: \.isNumber),
+              (9...15).contains(digits.count),
+              phone.allSatisfy({ $0.isNumber || "+-() .".contains($0) }) else { return nil }
+        let mail = parts.count == 3 ? parts[2] : nil
+        if let mail, !mail.contains("@") { return nil }
+        // vCard 에서 뜻이 있는 글자는 앞에 \ 를 붙인다.
+        let escapedName = name.replacingOccurrences(of: "\\", with: "\\\\")
+            .replacingOccurrences(of: ",", with: "\\,").replacingOccurrences(of: ";", with: "\\;")
+        var lines = ["BEGIN:VCARD", "VERSION:3.0", "FN:\(escapedName)", "TEL:\(phone)"]
+        if let mail { lines.append("EMAIL:\(mail)") }
+        lines.append("END:VCARD")
+        return lines.joined(separator: "\n")
+    }
+
     /// 선명한 QR 그림. 점 하나를 `scale` 픽셀로 키운다(흐리게 늘리지 않는다).
     static func cgImage(for text: String, scale: CGFloat = 12) -> CGImage? {
         let filter = CIFilter.qrCodeGenerator()

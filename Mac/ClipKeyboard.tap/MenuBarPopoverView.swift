@@ -391,7 +391,8 @@ extension MenuBarPopoverView {
 
 // MARK: - Row
 
-private struct PopoverRow: View {
+/// 메뉴 막대 목록의 한 줄. 새 단축어 창의 미리보기(`MemoAddView`)도 이것으로 그린다.
+struct PopoverRow: View {
     let memo: Memo
     let index: Int
     let isSelected: Bool

@@ -30,6 +30,8 @@ final class ClipKeyboardUITests: XCTestCase {
             "-tutorialChaptersDone.v1", "YES", "-keyboardStageOffered.v1", "YES",
             "-didYouKnow.optOut.v1", "YES", "-ghostSuggestionsOff_v1", "YES",
             "-defaultSamplesInserted_v1", "YES", "-demoSampleOfferResolved_v1", "YES",
+            // 백지 첫 실행 덮개(BlankStartView). 이것이 없으면 덮개가 + 를 가려 모든 흐름이 멈춘다.
+            "-blankStart.v1", "NO", "-blankStart.finished.v1", "YES",
         ] + Self.asPaidUser
         app.launch()
         return app
@@ -38,6 +40,9 @@ final class ClipKeyboardUITests: XCTestCase {
     private func openAddShortcut(in app: XCUIApplication) {
         let add = app.buttons["단축어 추가"].firstMatch
         XCTAssertTrue(add.waitForExistence(timeout: 20), "첫 화면에 단축어 추가 단추가 없다")
+        // 실행 1초 뒤 새 소식 안내가 하나 뜰 수 있다(`runLaunchPrompt`). 떠 있으면 닫고 간다.
+        let later = app.buttons["나중에"].firstMatch
+        if later.waitForExistence(timeout: 3) { later.tap() }
         add.tap()
         // 쓰던 사람에게 + 는 메뉴를 연다(새 단축어 만들기 · 단축어 마트 · 한번에 정리 · 빈칸 관리).
         // 백지로 시작한 사람에게는 메뉴 없이 곧바로 만들기 화면이 뜬다. 두 경우를 다 받는다.
@@ -82,6 +87,34 @@ final class ClipKeyboardUITests: XCTestCase {
             found = card.waitForExistence(timeout: 2)
         }
         XCTAssertTrue(found, "저장한 단축어가 첫 화면에 보이지 않는다")
+    }
+
+    /// 만들면서 키보드 키를 미리 보고, 아이디 · 비밀번호를 넣으면 로그인으로 알아본다(2026-12 사용자 요청).
+    func testAddShortcutPreviewsKeyAndRecognizesLogin() throws {
+        let app = launchApp()
+        openAddShortcut(in: app)
+
+        let body = bodyField(in: app)
+        body.tap()
+        body.typeText("me@example.com\nhunter22")
+        // 내용 칸을 떠나면 모양을 알아본다.
+        app.textFields["키보드에 표시할 이름"].tap()
+
+        XCTAssertTrue(app.staticTexts["알아본 모양: 로그인"].waitForExistence(timeout: 5), "로그인으로 알아보지 못했다")
+        XCTAssertEqual(app.textFields["키보드에 표시할 이름"].value as? String, "로그인 · example.com")
+        XCTAssertTrue(app.otherElements.matching(NSPredicate(format: "label BEGINSWITH '키보드에서 이렇게 보여요'")).firstMatch.exists,
+                      "키 미리보기가 없다")
+        let shot = XCTAttachment(screenshot: app.screenshot())
+        shot.name = "add-login-preview"
+        shot.lifetime = .keepAlways
+        add(shot)
+
+        app.buttons["되돌리기"].firstMatch.tap()
+        XCTAssertTrue(app.staticTexts["알아본 모양: 로그인"].waitForNonExistence(timeout: 5))
+        let undone = XCTAttachment(screenshot: app.screenshot())
+        undone.name = "add-login-undone"
+        undone.lifetime = .keepAlways
+        add(undone)
     }
 
     /// 목록 화면에서 단축어를 만들어도 첫 화면이 **제자리에 있다.**

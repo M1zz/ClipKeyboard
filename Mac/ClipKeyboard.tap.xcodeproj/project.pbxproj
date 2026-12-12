@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		QRP0000B2F00000000000006 /* ShortcutSuggester.swift in Sources */ = {isa = PBXBuildFile; fileRef = QRP0000A2F00000000000005 /* ShortcutSuggester.swift */; };
 		QRP0000B2F00000000000004 /* MacQRCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = QRP0000A2F00000000000003 /* MacQRCodeView.swift */; };
 		QRP0000B2F00000000000002 /* QRPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = QRP0000A2F00000000000001 /* QRPayload.swift */; };
 		13D9AF3ED9CC12AB3FE8A3C5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1BCD3CBE05A8FAAF56059A6A /* Assets.xcassets */; };
@@ -83,6 +84,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		QRP0000A2F00000000000005 /* ShortcutSuggester.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShortcutSuggester.swift; sourceTree = "<group>"; };
 		QRP0000A2F00000000000003 /* MacQRCodeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacQRCodeView.swift; sourceTree = "<group>"; };
 		QRP0000A2F00000000000001 /* QRPayload.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = QRPayload.swift; sourceTree = "<group>"; };
 		019C6320E48AC18494616D45 /* AppSymbol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppSymbol.swift; sourceTree = "<group>"; };
@@ -212,6 +214,7 @@
 				ABBBEDB8FF82221F95A69EBF /* AppNotification.swift */,
 				019C6320E48AC18494616D45 /* AppSymbol.swift */,
 				QRP0000A2F00000000000001 /* QRPayload.swift */,
+				QRP0000A2F00000000000005 /* ShortcutSuggester.swift */,
 				FA460ABA273DDE92E8E0C9B8 /* DefaultsKey.swift */,
 				4D8BE9C3A32B044F895D2F73 /* MemoSyncCore.swift */,
 				8C81B85D608D7A57A5D8739F /* MemoSyncEngine.swift */,
@@ -460,6 +463,7 @@
 				ECEA821DBD7F783F2A3CCD66 /* AppNotification.swift in Sources */,
 				269EE510A9E7D507D7153DC5 /* AppSymbol.swift in Sources */,
 				QRP0000B2F00000000000002 /* QRPayload.swift in Sources */,
+				QRP0000B2F00000000000006 /* ShortcutSuggester.swift in Sources */,
 				80F55198E028391E59C3D134 /* DefaultsKey.swift in Sources */,
 				507DA8E449F93E5487B4175B /* MemoSyncCore.swift in Sources */,
 				F8E9771F8BD145C6D3131B37 /* MemoSyncEngine.swift in Sources */,

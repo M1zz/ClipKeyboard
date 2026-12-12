@@ -589,13 +589,11 @@ struct MemoAdd: View {
                 }
             }  // ScrollViewReader
         }
-        // 글 모양 알아보기: 붙여넣었을 때(한 번에 여러 글자) · 내용 칸을 떠날 때 · 글을 들고 열렸을 때.
-        // 쓰는 한 글자마다 보면 이름이 치는 동안 바뀐다.
+        // 글 모양 알아보기: 내용 칸을 떠날 때 · 글을 들고 열렸을 때.
+        // ⚠️ 쓰는 중(칸에 커서가 있을 때)에는 하지 않는다. 붙여넣기 · 자동 완성으로 여러 글자가 한 번에
+        //    들어온 순간 값을 나누면, 이어 치는 글자가 엉뚱한 칸에 들어간다(UI 시험에서 "me@example.comr22").
         .onAppear { viewModel.recognizePattern() }
         .onChange(of: isFocused) { _, focused in if !focused { viewModel.recognizePattern() } }
-        .onChange(of: viewModel.value) { old, new in
-            if new.count - old.count > 1 { viewModel.recognizePattern() }
-        }
     }
 
     /// 알아보고 맞춰 둔 모양을 한 줄로 말하고, 되돌릴 길을 둔다.
@@ -619,6 +617,7 @@ struct MemoAdd: View {
     static func kindName(_ kind: ShortcutSuggestion.Kind) -> String {
         switch kind {
         case .login: return NSLocalizedString("로그인", comment: "Suggested title for an ID and password shortcut")
+        case .contact: return NSLocalizedString("연락처", comment: "Recognized kind: a name with a phone number (and email)")
         case .email: return ClipboardItemType.email.localizedName
         case .phone: return ClipboardItemType.phone.localizedName
         case .url: return ClipboardItemType.url.localizedName
