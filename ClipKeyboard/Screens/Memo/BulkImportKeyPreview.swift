@@ -14,6 +14,9 @@
 //     열 수·키 높이·글자 크기·색은 **같은 App Group 설정 키**를 읽는다.
 //     여기서 새로 정하는 값은 하나도 없다 - 설정을 바꾸면 이 미리보기도 같이 변한다.
 //
+//  새 단축어 화면(`MemoAdd`)도 이 화면을 키 하나짜리로 빌려 쓴다. 둘이 다르게 그리면
+//  "만들 때 본 것" 과 "키보드에서 본 것" 이 어긋나므로 그리는 곳을 하나로 둔다.
+//
 //  ⚠️ 진짜 `KeyboardView`를 그대로 띄우지 않는 이유: 그건 **저장된** `clipMemos` 전역을
 //     읽고 입력·템플릿·PIN·카테고리 탭까지 얹힌 물건이다. 아직 저장되지 않은 초안을
 //     고르는 화면과는 하는 일이 다르다. 공유해야 할 것은 동작이 아니라 **생김새**라
@@ -191,7 +194,8 @@ struct BulkImportKeyPreview: View {
     private func previewMemo(for draft: BulkImportView.Draft) -> Memo {
         draft.isStack
             ? Memo(title: draft.title, value: "", isSecure: draft.isSecure, stackValues: draft.values)
-            : Memo(title: draft.title, value: draft.value, isSecure: draft.isSecure)
+            : Memo(title: draft.title, value: draft.value, isSecure: draft.isSecure,
+                   templateVariables: TemplatePlaceholder.names(in: draft.value))
     }
 
     /// 타입 테두리는 "색상 없이 구별"(구분 표시)이 켜졌을 때만 그린다 - 키보드와 같은 기준.

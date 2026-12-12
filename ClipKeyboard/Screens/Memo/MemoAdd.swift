@@ -468,6 +468,16 @@ struct MemoAdd: View {
                         titleInputSection
                             .memoAddCoachRipple(coachStep == .name, radius: theme.radiusMd)
 
+                        // 저장하면 키보드에 생길 키. 이름 · 내용을 쓰는 대로 바뀐다(2026-12 사용자 요청).
+                        if !viewModel.keyword.isEmpty || !viewModel.value.isEmpty {
+                            keyPreviewSection
+                                .padding(.top, -12)
+                        }
+                        if let kind = viewModel.recognizedKind {
+                            recognitionRow(kind)
+                                .padding(.top, -16)
+                        }
+
                         if simple {
                             simpleContentSection
                                 .id("contentField")
@@ -579,6 +589,45 @@ struct MemoAdd: View {
                 }
             }  // ScrollViewReader
         }
+        // 글 모양 알아보기: 붙여넣었을 때(한 번에 여러 글자) · 내용 칸을 떠날 때 · 글을 들고 열렸을 때.
+        // 쓰는 한 글자마다 보면 이름이 치는 동안 바뀐다.
+        .onAppear { viewModel.recognizePattern() }
+        .onChange(of: isFocused) { _, focused in if !focused { viewModel.recognizePattern() } }
+        .onChange(of: viewModel.value) { old, new in
+            if new.count - old.count > 1 { viewModel.recognizePattern() }
+        }
+    }
+
+    /// 알아보고 맞춰 둔 모양을 한 줄로 말하고, 되돌릴 길을 둔다.
+    private func recognitionRow(_ kind: ShortcutSuggestion.Kind) -> some View {
+        HStack(spacing: 8) {
+            Image(systemName: AppSymbol.wandAndSparkles)
+                .foregroundColor(theme.accent)
+                .accessibilityHidden(true)
+            Text(String(format: NSLocalizedString("알아본 모양: %@", comment: "New snippet screen: the content was recognized as this kind and the snippet was set up for it"),
+                        Self.kindName(kind)))
+                .font(.footnote)
+                .foregroundColor(theme.textMuted)
+            Spacer(minLength: 0)
+            Button(NSLocalizedString("되돌리기", comment: "Undo")) {
+                withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) { viewModel.undoRecognition() }
+            }
+            .font(.footnote.weight(.semibold))
+        }
+    }
+
+    static func kindName(_ kind: ShortcutSuggestion.Kind) -> String {
+        switch kind {
+        case .login: return NSLocalizedString("로그인", comment: "Suggested title for an ID and password shortcut")
+        case .email: return ClipboardItemType.email.localizedName
+        case .phone: return ClipboardItemType.phone.localizedName
+        case .url: return ClipboardItemType.url.localizedName
+        case .bankAccount: return ClipboardItemType.bankAccount.localizedName
+        case .creditCard: return ClipboardItemType.creditCard.localizedName
+        case .iban: return ClipboardItemType.iban.localizedName
+        case .address: return ClipboardItemType.address.localizedName
+        case .datedText, .text: return ClipboardItemType.text.localizedName
+        }
     }
 
     // MARK: - View Sections
@@ -642,6 +691,29 @@ struct MemoAdd: View {
                 .accessibilityLabel(NSLocalizedString("키보드에 표시할 이름", comment: "Memo title label: what user sees on the keyboard"))
             }
         }
+    }
+
+    /// 저장하면 키보드에 생길 키 한 장. 일괄 추가와 같은 `BulkImportKeyPreview` 로 그린다
+    /// (열 수 · 키 높이 · 글자 크기 · 색이 키보드 설정 그대로다).
+    private var keyPreviewSection: some View {
+        let heading = NSLocalizedString("키보드에서 이렇게 보여요", comment: "New snippet screen: live preview of the keyboard key")
+        let steps = viewModel.continuations
+            .map { $0.text.trimmingCharacters(in: .whitespacesAndNewlines) }
+            .filter { !$0.isEmpty }
+        let draft = BulkImportView.Draft(title: viewModel.keyword,
+                                         values: [viewModel.value] + steps,
+                                         isSecure: viewModel.isSecure)
+        return VStack(alignment: .leading, spacing: 8) {
+            Text(heading)
+                .font(.footnote)
+                .foregroundColor(theme.textMuted)
+            BulkImportKeyPreview(drafts: .constant([draft]), bundleSelection: .constant([]))
+                .clipShape(RoundedRectangle(cornerRadius: theme.radiusMd, style: .continuous))
+                // 보기만 한다. 일괄 추가에서는 누르면 넣고 빼지만 여기서는 뺄 것이 없다.
+                .allowsHitTesting(false)
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(heading + ", " + (viewModel.keyword.isEmpty ? viewModel.value : viewModel.keyword))
     }
 
     /// 이름 칸 왼쪽의 아이콘 단추. 고른 것이 없으면 흐린 웃는 얼굴 + 표시.

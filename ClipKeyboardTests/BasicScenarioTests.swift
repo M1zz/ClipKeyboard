@@ -1324,6 +1324,63 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertEqual(ImageDateFinder.find(in: "Gift Card\nValid until Dec 31, 2026", now: now, calendar: calendar)?.date, day(2026, 12, 31))
     }
 
+    // MARK: - 넣은 글의 모양을 알아보고 맞춘다 (2026-12 사용자 요청)
+
+    /// 아이디 · 비밀번호를 붙여넣으면 키 하나가 차례로 넣는 로그인으로, 이메일 · 카드번호는 그 이름으로 만든다.
+    /// 사람이 지은 이름은 덮지 않고, 맞춘 것은 되돌릴 수 있다. 일괄 추가도 같은 규칙이다.
+    func test_넣은_글이_로그인이면_한_키가_아이디와_비밀번호를_차례로_넣고_되돌릴_수_있다() throws {
+        // 1. 알아보는 모양들
+        let labeled = ShortcutSuggester.suggest(for: "네이버\n아이디: leeo99\n비밀번호: abc123!")
+        XCTAssertEqual(labeled.kind, .login)
+        XCTAssertEqual(labeled.title, "네이버")
+        XCTAssertEqual(labeled.steps, ["leeo99", "abc123!"])
+        XCTAssertTrue(labeled.isSensitive)
+        XCTAssertEqual(labeled.value, "네이버\n아이디: leeo99\n비밀번호: abc123!", "값 하나만 저장하는 길에서 비밀번호가 사라지면 안 된다")
+        XCTAssertEqual(ShortcutSuggester.suggest(for: "PW: hunter22\nID: me@example.com").steps, ["me@example.com", "hunter22"])
+        XCTAssertEqual(ShortcutSuggester.suggest(for: "me@example.com\nhunter22").kind, .login)
+
+        // 2. 로그인이 아닌 두 줄
+        XCTAssertNotEqual(ShortcutSuggester.suggest(for: "홍길동\n010-1234-5678").kind, .login)
+        XCTAssertNotEqual(ShortcutSuggester.suggest(for: "me@example.com\n안녕하세요").kind, .login)
+        XCTAssertNotEqual(ShortcutSuggester.suggest(for: "회의는 3시\n장소는 2층 회의실").kind, .login)
+
+        // 3. 새 단축어 화면: 붙여넣으면 맞춰 둔다
+        let add = makeAddViewModel()
+        add.value = "me@example.com\nhunter22"
+        add.recognizePattern()
+        XCTAssertEqual(add.recognizedKind, .login)
+        let loginTitle = ShortcutSuggester.suggest(for: "me@example.com\nhunter22").title
+        XCTAssertTrue(loginTitle.hasSuffix("example.com"))
+        XCTAssertEqual(add.keyword, loginTitle)
+        XCTAssertEqual(add.value, "me@example.com")
+        XCTAssertEqual(add.continuations.map(\.text), ["hunter22"])
+
+        // 4. 되돌리면 넣은 그대로, 같은 글로 다시 맞추지 않는다
+        add.undoRecognition()
+        XCTAssertEqual(add.value, "me@example.com\nhunter22")
+        XCTAssertTrue(add.continuations.isEmpty)
+        XCTAssertEqual(add.keyword, "")
+        add.recognizePattern()
+        XCTAssertNil(add.recognizedKind, "되돌린 것을 다시 바꾸면 안 된다")
+
+        // 5. 사람이 지은 이름은 덮지 않는다. 이메일은 이메일로
+        let email = makeAddViewModel()
+        email.keyword = "회사 메일"
+        email.value = "mailto:leeo@company.com"
+        email.recognizePattern()
+        XCTAssertEqual(email.keyword, "회사 메일")
+        XCTAssertEqual(email.value, "leeo@company.com")
+        XCTAssertEqual(email.recognizedKind, .email)
+
+        // 6. 저장하면 스택 하나
+        let login = makeAddViewModel()
+        login.value = "me@example.com\nhunter22"
+        login.recognizePattern()
+        login.saveMemo {}
+        let saved = try XCTUnwrap(stored(titled: loginTitle))
+        XCTAssertEqual(SecureMemoCrypto.decryptSteps(saved.stackValues), ["me@example.com", "hunter22"])
+    }
+
     // MARK: - QR 코드로 넘긴다 (2026-12 사용자 요청)
 
     /// 가진 링크 · 연락처를 상대 카메라로 넘긴다. 찍으면 바로 열려야 하니 전화번호는 걸기,

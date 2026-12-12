@@ -104,6 +104,61 @@ final class MemoAddViewModel: ObservableObject {
         return extra.isEmpty ? [] : ([value] + extra)
     }
 
+    // MARK: - 글 모양 알아보기 (2026-12 사용자 요청)
+    //
+    // 붙여넣거나 다 쓴 내용의 모양(로그인 · 이메일 · 카드번호 …)을 보고 그에 맞게 맞춰 둔다.
+    // 규칙은 복사 · 공유로 만들 때와 같은 `ShortcutSuggester` 에 있다.
+    // - 이름이 비어 있으면 이름을 채운다
+    // - 로그인이면 아이디 → 비밀번호를 한 키가 차례로 넣게 나눈다
+    // - 새면 안 되는 것은 잠근다(잠금을 쓸 수 있는 사람만, 켜기만 하고 끄지 않는다)
+    // ⚠️ 사람이 정한 것은 덮지 않는다. 바꾼 것은 한 줄로 말하고 되돌릴 수 있게 한다.
+
+    /// 방금 알아보고 맞춰 둔 모양. 화면이 한 줄로 말한다.
+    @Published var recognizedKind: ShortcutSuggestion.Kind?
+    private var recognitionUndo: (keyword: String, value: String, continuations: [ContinuationStep], isSecure: Bool)?
+    /// 이미 본 글. 같은 글로 두 번 맞추지 않는다(되돌린 뒤 다시 바뀌지 않게).
+    private var recognizedText: String?
+
+    func recognizePattern() {
+        guard editingMemo == nil, attachedImages.isEmpty, attachedVideoURL == nil,
+              detectedPlaceholders.isEmpty, continuations.isEmpty else { return }
+        let text = value.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty, text != recognizedText else { return }
+        recognizedText = text
+        let suggestion = ShortcutSuggester.suggest(for: text)
+        // 그냥 글은 맞출 것이 없다. 오늘 날짜를 빈칸으로 바꾸는 제안은 쓰는 중인 글을 말없이 바꾸므로 여기서 쓰지 않는다.
+        guard suggestion.kind != .text, suggestion.kind != .datedText else { return }
+
+        let before = (keyword: keyword, value: value, continuations: continuations, isSecure: isSecure)
+        if keyword.trimmingCharacters(in: .whitespaces).isEmpty { keyword = suggestion.title }
+        if suggestion.kind == .login, let first = suggestion.steps.first {
+            value = first
+            continuations = suggestion.steps.dropFirst().map(ContinuationStep.init(text:))
+        } else {
+            value = suggestion.value
+            autoDetectedType = ClipboardClassificationService.shared.classify(content: suggestion.value).type
+        }
+        if suggestion.isSensitive, ProFeatureManager.isBiometricLockAvailable { isSecure = true }
+
+        guard before.keyword != keyword || before.value != value
+                || !continuations.isEmpty || before.isSecure != isSecure else { return }
+        recognitionUndo = before
+        recognizedKind = suggestion.kind
+        recognizedText = value.trimmingCharacters(in: .whitespacesAndNewlines)
+        print("🔍 [MemoAddViewModel.recognizePattern] \(suggestion.kind.rawValue) 로 맞춤")
+    }
+
+    func undoRecognition() {
+        guard let before = recognitionUndo else { return }
+        keyword = before.keyword
+        value = before.value
+        continuations = before.continuations
+        isSecure = before.isSecure
+        recognitionUndo = nil
+        recognizedKind = nil
+        recognizedText = value.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
     // MARK: - Template Placeholder 관련
 
     @Published var detectedPlaceholders: [String] = []

@@ -4961,6 +4961,10 @@
     "v": "Agora há suporte para russo.",
     "src": "6015bd85cb"
   },
+  "로그인": {
+    "v": "Login",
+    "src": "6625eef60d"
+  },
   "로마자": {
     "v": "Romaji",
     "src": "deac789fe7"
@@ -8000,6 +8004,10 @@
   "알려 주기": {
     "v": "Avisar",
     "src": "4d885eaa68"
+  },
+  "알아본 모양: %@": {
+    "v": "Reconhecido como: %@",
+    "src": "3be7170fdd"
   },
   "앞 4자리(국가코드+검증번호)를 다시 확인해 주세요. 나머지는 형식이 맞습니다.": {
     "v": "Confira os 4 primeiros caracteres (código do país + dígitos de verificação). O restante está correto.",
@@ -11828,6 +11836,10 @@
   "키보드에서 이 순서로 입력돼요": {
     "v": "Digitado nesta ordem no teclado",
     "src": "a38f57bb10"
+  },
+  "키보드에서 이렇게 보여요": {
+    "v": "Como aparece no teclado",
+    "src": "7d1eaf55c7"
   },
   "키보드에서 이름이 잠시 이 힌트로 바뀌었다 돌아와요.": {
     "v": "No teclado, o nome muda por um instante para esta dica e depois volta.",

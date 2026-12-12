@@ -707,6 +707,12 @@ struct BulkImportView: View {
             return [Draft(title: makeTitle(for: line), values: [line])]
         }
 
+        // 아이디 · 비밀번호는 키 하나가 차례로 넣는다. 새 단축어 화면과 같은 규칙(`ShortcutSuggester`).
+        let login = ShortcutSuggester.suggest(for: chunk)
+        if login.kind == .login {
+            return [Draft(title: login.title, values: login.steps, isSecure: true)]
+        }
+
         // 첫 줄이 서비스명(라벨)인지 - 짧고, 값 타입으로 분류되지 않는 텍스트.
         let first = lines[0]
         let firstIsLabel = isLabelLine(first)
@@ -731,24 +737,10 @@ struct BulkImportView: View {
         return labeledDrafts(base: base, values: values)
     }
 
-    /// 값 여러 개 블록 → 아이디/비밀번호(2개) 또는 타입 라벨(3개 이상)로 항목 분리.
+    /// 값 여러 개 블록 → 값마다 타입 라벨을 붙여 항목 분리.
+    /// ⚠️ 예전에는 두 줄이면 무엇이든 [아이디, 비밀번호] 로 불렀다. "홍길동 / 010-..." 도 그랬다.
+    ///    로그인은 위에서 `ShortcutSuggester` 가 알아본 것만이다.
     private func labeledDrafts(base: String, values: [String]) -> [Draft] {
-        let idLabel = NSLocalizedString("아이디", comment: "Bulk import: inferred label for login id")
-        let pwLabel = NSLocalizedString("비밀번호", comment: "Bulk import: inferred label for password")
-
-        if values.count == 2 {
-            // 이메일이 있으면 그쪽이 아이디, 아니면 순서대로 [아이디, 비밀번호]
-            let idIndex = values.firstIndex(where: isEmailLike) ?? 0
-            let idValue = values[idIndex]
-            let pwValue = values[1 - idIndex]
-            // "구글아이디"처럼 라벨이 이미 '아이디'로 끝나면 접미어를 겹쳐 붙이지 않는다.
-            let idTitle = (!base.isEmpty && base.hasSuffix(idLabel)) ? base : joinedTitle(base, idLabel)
-            return [
-                Draft(title: idTitle, values: [idValue]),
-                Draft(title: joinedTitle(base, pwLabel), values: [pwValue], isSecure: true)
-            ]
-        }
-
         return values.enumerated().map { index, value in
             let detected = ClipboardClassificationService.shared.classify(content: value)
             let label = detected.confidence >= 0.7
@@ -763,10 +755,6 @@ struct BulkImportView: View {
     private func isLabelLine(_ text: String) -> Bool {
         guard text.count <= 25 else { return false }
         return ClipboardClassificationService.shared.classify(content: text).confidence < 0.7
-    }
-
-    private func isEmailLike(_ text: String) -> Bool {
-        text.range(of: #"^[^\s@]+@[^\s@]+\.[^\s@]+$"#, options: .regularExpression) != nil
     }
 
     /// 라벨에 비밀번호류 키워드가 있으면 보안 기본 ON.

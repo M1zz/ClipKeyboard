@@ -7133,6 +7133,12 @@
     "comment": "Changelog 5.0.8 russian",
     "h": "6015bd85cb"
   },
+  "로그인": {
+    "ko": "로그인",
+    "en": "Login",
+    "comment": "Suggested title for an ID and password shortcut",
+    "h": "6625eef60d"
+  },
   "로마자": {
     "ko": "로마자",
     "en": "Romaji",
@@ -11602,6 +11608,12 @@
     "en": "Tell Them",
     "comment": "Share moment: open share sheet",
     "h": "4d885eaa68"
+  },
+  "알아본 모양: %@": {
+    "ko": "알아본 모양: %@",
+    "en": "Recognized as: %@",
+    "comment": "New snippet screen: the content was recognized as this kind and the snippet was set up for it",
+    "h": "3be7170fdd"
   },
   "앞 4자리(국가코드+검증번호)를 다시 확인해 주세요. 나머지는 형식이 맞습니다.": {
     "ko": "앞 4자리(국가코드+검증번호)를 다시 확인해 주세요. 나머지는 형식이 맞습니다.",
@@ -17236,6 +17248,12 @@
     "en": "Typed in this order on the keyboard",
     "comment": "Combo preview: typed in this order on the keyboard",
     "h": "a38f57bb10"
+  },
+  "키보드에서 이렇게 보여요": {
+    "ko": "키보드에서 이렇게 보여요",
+    "en": "How it looks on the keyboard",
+    "comment": "New snippet screen: live preview of the keyboard key",
+    "h": "7d1eaf55c7"
   },
   "키보드에서 이름이 잠시 이 힌트로 바뀌었다 돌아와요.": {
     "ko": "키보드에서 이름이 잠시 이 힌트로 바뀌었다 돌아와요.",

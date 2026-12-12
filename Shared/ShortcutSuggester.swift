@@ -25,6 +25,8 @@ struct ShortcutSuggestion: Equatable {
 
     enum Kind: String {
         case email, phone, url, bankAccount, creditCard, iban, address
+        /// 아이디와 비밀번호. 한 키가 차례로 넣는다(`steps`).
+        case login
         /// 오늘 날짜가 든 글. 그 자리를 `{날짜}` 빈칸으로 바꿨다.
         case datedText
         case text
@@ -39,6 +41,8 @@ struct ShortcutSuggestion: Equatable {
     let category: String
     /// 새어 나가면 돈이나 신원이 걸리는가.
     let isSensitive: Bool
+    /// 차례로 넣을 값들(스택). 로그인이면 [아이디, 비밀번호], 그 밖에는 비어 있다.
+    var steps: [String] = []
 }
 
 enum ShortcutSuggester {
@@ -48,7 +52,8 @@ enum ShortcutSuggester {
 
     static func suggest(for raw: String, now: Date = Date(), calendar: Calendar = .current) -> ShortcutSuggestion {
         let text = raw.trimmingCharacters(in: .whitespacesAndNewlines)
-        // 구체적인 모양부터 본다.
+        // 구체적인 모양부터 본다. 로그인은 여러 줄의 짜임이라 한 줄짜리 모양보다 먼저 본다.
+        if let hit = login(text) { return hit }
         if let hit = email(text) { return hit }
         if let hit = url(text) { return hit }
         if let hit = iban(text) { return hit }
@@ -62,6 +67,70 @@ enum ShortcutSuggester {
     }
 
     // MARK: - 종류별
+
+    /// 아이디 · 비밀번호로 읽는 머리말. 뒤에 `:` · `=` 나 빈칸이 와야 한다("idaho" 는 아니다).
+    private static let idLabel = #"^(아이디|계정|id|user ?name|user|login|이메일|e-?mail)\s*([:：=]\s*|\s+)(\S.*)$"#
+    private static let passwordLabel = #"^(비밀번호|비번|패스워드|암호|pw|pwd|pass ?word|pass)\s*([:：=]\s*|\s+)(\S.*)$"#
+
+    /// 로그인 정보. 둘 중 하나면 알아본다.
+    /// - 머리말이 붙은 줄: `아이디: leeo` / `PW: abc123` (순서는 상관없다)
+    /// - 머리말 없이 두 줄: 첫 줄이 이메일이거나 영문이 든 아이디, 둘째 줄이 빈칸 없는 비밀번호
+    ///   (글자와 숫자가 섞였다). "홍길동 / 010-1234-5678" 같은 두 줄을 로그인으로 오해하지 않으려는 문턱이다.
+    /// 그 위에 짧은 한 줄이 더 있으면 서비스 이름으로 보고 키 이름으로 쓴다.
+    private static func login(_ text: String) -> ShortcutSuggestion? {
+        let lines = text.components(separatedBy: .newlines)
+            .map { $0.trimmingCharacters(in: .whitespaces) }
+            .filter { !$0.isEmpty }
+        guard (2...3).contains(lines.count) else { return nil }
+
+        func labeled(_ pattern: String, _ line: String) -> String? {
+            guard let regex = try? NSRegularExpression(pattern: pattern, options: .caseInsensitive),
+                  let match = regex.firstMatch(in: line, range: NSRange(line.startIndex..., in: line)),
+                  let range = Range(match.range(at: 3), in: line) else { return nil }
+            return String(line[range]).trimmingCharacters(in: .whitespaces)
+        }
+
+        var id: String?, password: String?, rest: [String] = []
+        for line in lines {
+            if id == nil, let value = labeled(idLabel, line) { id = value }
+            else if password == nil, let value = labeled(passwordLabel, line) { password = value }
+            else { rest.append(line) }
+        }
+        var service: String?
+        if let id, let password, rest.count <= 1 {
+            service = rest.first
+            return makeLogin(text, service: service, id: id, password: password)
+        }
+
+        // 머리말 없는 두 줄
+        let pair = Array(lines.suffix(2))
+        service = lines.count == 3 ? lines[0] : nil
+        let candidateID = pair[0], candidatePassword = pair[1]
+        let isEmail = matches(#"^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$"#, candidateID)
+        let idLooksLikeID = isEmail || matches(#"^[A-Za-z0-9._\-]{3,40}$"#, candidateID) && candidateID.contains(where: \.isLetter)
+        // 비밀번호는 자판에 있는 영문 · 숫자 · 기호뿐이다. "a@b.com / 안녕하세요" 는 로그인이 아니다.
+        let passwordLooksSecret = matches(#"^[\x21-\x7E]{4,64}$"#, candidatePassword)
+            && !candidatePassword.contains("://")
+            && (isEmail || candidatePassword.contains(where: \.isLetter) && candidatePassword.contains(where: \.isNumber))
+        guard idLooksLikeID, passwordLooksSecret else { return nil }
+        if let name = service, name.count > titleLimit { return nil }
+        return makeLogin(text, service: service, id: candidateID, password: candidatePassword)
+    }
+
+    /// ⚠️ `value` 는 받은 글 **그대로** 둔다. 한 번 눌러 저장 · 공유 확장은 `value` 하나만 저장하므로,
+    ///    아이디만 넣어 두면 비밀번호가 말없이 사라진다. 나눠 쓰는 곳(새 단축어 · 일괄 추가)은 `steps` 를 본다.
+    private static func makeLogin(_ text: String, service: String?, id: String, password: String) -> ShortcutSuggestion {
+        let title: String
+        if let service, !service.isEmpty {
+            title = firstLineTitle(service)
+        } else if id.contains("@"), let domain = id.split(separator: "@").last {
+            title = joined(NSLocalizedString("로그인", comment: "Suggested title for an ID and password shortcut"), siteName(String(domain)))
+        } else {
+            title = NSLocalizedString("로그인", comment: "Suggested title for an ID and password shortcut")
+        }
+        return ShortcutSuggestion(kind: .login, title: title, value: text, category: "기본",
+                                  isSensitive: true, steps: [id, password])
+    }
 
     private static func email(_ text: String) -> ShortcutSuggestion? {
         var value = text
