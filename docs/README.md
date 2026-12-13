@@ -20,6 +20,7 @@
 | `favicon.png` · `app-icon.png` · `media/` | 위 페이지가 쓰는 자산 |
 | `<언어>/index.html` | 언어별 소개 (App Store 언어별 마케팅 URL). **만든 파일이다** (`sitegen`). `en/index.html` 만은 루트로 넘기는 페이지 |
 | `<언어>/privacy.html` · `tutorial.html` | 언어별 개인정보 처리방침 · 사용 가이드. **만든 파일이다** (`i18n/build.mjs`) |
+| `guides/` · `sitemap.xml` | 검색으로 들어오는 길: "○○ 하는 법" 글(영어 · 스페인어 · 한국어)과 사이트맵. **만든 파일이다** (원본은 `guides/build.py` 의 GUIDES, `python3 docs/guides/build.py`) |
 
 언어 폴더(`ko/` `en/` `ja/` …)는 손으로 고치지 않습니다.
 
