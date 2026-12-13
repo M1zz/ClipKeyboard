@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "commit": "b22ce3d1",
+  "verdict": "needs-human",
+  "passed": 3,
+  "failed": 1,
+  "bugs": [],
+  "suspects": [
+    {
+      "id": "inbox-external-copy",
+      "title": "다른 곳에서 복사한 글이 임시함에 들어오지 않는다 (설계인지 가려야 함)",
+      "severity": "medium",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testCopiedEmailLandsInInboxAsEmail"
+    }
+  ],
+  "notChecked": [
+    "막힘: Mac 과부하(부하 평균 약 930)로 시험 도중 멈춤",
+    "QACoreTests/testTapCopiesBody",
+    "QACoreTests/testTemplateFillsPlaceholder",
+    "QACoreTests/testTemplateValueRememberedAfterRelaunch",
+    "QACoreTests/testKeyboardPreviewInsertsShortcut",
+    "QACoreTests/testSettingToggleSurvivesRelaunch",
+    "스택 기능",
+    "다국어 ko, en-US, ar (QALocaleTests)",
+    "나머지 22개 언어 (범위 밖)",
+    "버튼 (QAButtonTests)",
+    "사람: 다른 앱 안 키보드, Face ID, 문자 인식(카메라), iCloud 백업, 결제"
+  ]
+}
