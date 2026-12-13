@@ -1438,6 +1438,18 @@ final class ClipKeyboardListViewModel: ObservableObject {
             // + 를 눌렀을 때 "이 글로 만들까요?" 를 물으려고 기억해 둔다(`clipboardCreateOffer`).
             self.lastClipboardRead = (clipboardString, changeCount)
 
+            // 다른 앱에서 복사해 온 글도 임시함(복사 기록)에 들어간다. 전에는 기록 화면을 열어야만 들어가서
+            // "복사했는데 임시함에 없다" 가 됐다(QA 2026-12-13). 이미 읽은 글이라 붙여넣기 창이 더 뜨지 않는다.
+            // 맨 위가 같은 글이면 그대로 둔다 - 앱 안에서 복사한 글은 `finalizeCopy` 가 이미 넣었다.
+            if (try? ClipboardHistoryStore.shared.load().first?.content) != clipboardString {
+                do {
+                    try ClipboardHistoryStore.shared.add(content: clipboardString)
+                    print("✅ [checkFreshClipboard] 바깥에서 복사한 글을 임시함에 넣음")
+                } catch {
+                    print("❌ [checkFreshClipboard] 임시함에 넣지 못함: \(error)")
+                }
+            }
+
             // 이미 단축어로 저장한 글이면 몇 번을 복사했든 권할 것이 없다.
             let alreadySaved = self.loadedData.contains { $0.value == clipboardString }
             let repeatInfo = RepeatCopyLedger.note(text: clipboardString, changeCount: changeCount)
