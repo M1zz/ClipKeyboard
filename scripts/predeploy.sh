@@ -52,12 +52,17 @@ echo "🧪 [4/4] 전체 테스트 실행 (ClipKeyboardTests, 시뮬레이터 $DE
 #    맥이 바쁠 때(다른 작업의 시뮬레이터 · 색인) 병렬 복제 시뮬레이터가 앱을 못 띄우거나
 #    시간을 재는 시험이 흔들려, 2026-10-07 배포가 네 번 연달아 매번 다른 시험 하나로 멈췄다.
 #    넷 다 혼자 돌리면 통과했다. 다시 돌려도 떨어지는 시험은 그대로 배포를 막는다.
+# ⚠️ ENABLE_DEBUG_DYLIB=NO: 디버그 빌드는 앱을 껍데기와 debug.dylib 둘로 나눠 링크한다(Xcode 27.2).
+#    그러면 증분 빌드에서 App Intents 추출이 "no AppIntents.framework dependency found" 로 건너뛰어
+#    앱에서 Metadata.appintents 가 빠지고, LeeoPreflight 가 shortcuts.missing 으로 시험을 떨어뜨린다
+#    (2026-12-13 배포가 이 일로 세 번 멈췄다). 스토어 빌드처럼 하나로 링크해 시험한다.
 xcodebuild test \
   -project "$PROJECT" \
   -scheme "$SCHEME" \
   -destination "platform=iOS Simulator,id=$DEST_ID" \
   -parallel-testing-enabled NO \
   -retry-tests-on-failure -test-iterations 2 \
+  ENABLE_DEBUG_DYLIB=NO \
   -quiet
 
 echo ""
