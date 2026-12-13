@@ -15,7 +15,7 @@ final class QAButtonTests: XCTestCase {
     /// 누르지 않을 것: 결제 · 지우기 · 초기화 · 바깥 링크 · 메일 · 평가 · 공유.
     static let unsafe = ["구매", "결제", "구독", "응원", "선물", "복원", "삭제", "지우기", "초기화", "모두",
                          "문의", "메일", "평가", "리뷰", "공유", "웹", "이용약관", "개인정보", "가이드", "켜기",
-                         "설정 앱", "로그아웃", "App Store", "의견 보내기", "백업", "가져오기", "내보내기"]
+                         "설정 앱", "로그아웃", "App Store", "의견 보내기", "백업", "가져오기", "내보내기", "인스타그램", "피드백"]
 
     override func setUpWithError() throws {
         continueAfterFailure = true
@@ -44,7 +44,7 @@ final class QAButtonTests: XCTestCase {
 
     /// 설정 갈래마다 들어가, 그 안의 줄(스위치 아닌 단추)을 하나씩 눌러 본다.
     func testSettingsButtons() throws {
-        let settings = app.tabBars.buttons["gearshape"].firstMatch
+        let settings = QA.settingsTab(app)
         XCTAssertTrue(settings.waitForExistence(timeout: 10))
         settings.tap(); sleep(1)
         let sections = ["키보드,", "단축어,", "화면과 표시,", "사용 기록", "내 데이터,", "사용법과 문의,"]
@@ -56,7 +56,7 @@ final class QAButtonTests: XCTestCase {
             row.tap(); sleep(2)
             let pageTitle = app.navigationBars.firstMatch.identifier
             let inner = app.buttons.allElementsBoundByIndex
-                .filter { $0.isHittable && $0.frame.minY > 120 && $0.frame.minY < 860 && $0.elementType == .button }
+                .filter { $0.isHittable && $0.frame.minY > 120 && $0.frame.minY < 830 && $0.elementType == .button }
                 .filter { isSafe($0) }
                 .map { $0.label }
             log.append("■ \(prefix) (\(pageTitle)) 단추 \(inner.count)개")
@@ -87,7 +87,7 @@ final class QAButtonTests: XCTestCase {
             _ = goBack()
         }
         let joined = log.joined(separator: "\n")
-        try? joined.write(toFile: "\(QA.outDir)/buttons-settings.txt", atomically: true, encoding: .utf8)
+        QA.note("buttons-settings", joined, in: self)
         XCTAssertFalse(joined.contains("✗"), joined)
     }
 
@@ -107,7 +107,7 @@ final class QAButtonTests: XCTestCase {
         else if app.buttons["키보드 화면"].firstMatch.exists && app.debugDescription != before { app.buttons["키보드 화면"].firstMatch.tap(); sleep(1) }
 
         // + 메뉴 항목
-        for item in ["예시에서 골라 담기", "단축어 마트에서 고르기", "한 번에 정리하기", "붙여넣기"] {
+        for item in ["단축어 마트", "한번에 많은", "빈칸 관리"] {
             let add = app.buttons["단축어 추가"].firstMatch
             guard add.waitForExistence(timeout: 5) else { log.append("✗ + 가 사라졌다"); break }
             add.tap(); sleep(1)
@@ -132,19 +132,31 @@ final class QAButtonTests: XCTestCase {
         if QA.scrollTo(card, in: app) {
             card.press(forDuration: 1.2); sleep(1)
             QA.dump(app, "btn-card-menu", in: self)
-            let items = app.collectionViews.buttons.allElementsBoundByIndex.map { $0.label }.filter { !$0.isEmpty && !$0.contains("삭제") }
+            if !app.buttons["취소"].firstMatch.exists {
+                log.append("? 카드를 1.2초 길게 눌렀는데 메뉴가 뜨지 않아 2.5초로 다시 눌렀다")
+                card.press(forDuration: 2.5); sleep(1)
+                QA.dump(app, "btn-card-menu-2", in: self)
+            }
+            let items = ["즐겨찾기 추가", "카테고리에 추가", "여러 개 고르기", "끌어서 스택 만들기", "순서 바꾸기", "QR 코드로 보여 주기", "수정", "템플릿으로 만들기"]
+                .filter { app.buttons[$0].firstMatch.exists }
             log.append("카드 메뉴: \(items.joined(separator: " / "))")
-            app.tap(); sleep(1)
+            if app.buttons["취소"].firstMatch.exists { app.buttons["취소"].firstMatch.tap() }
+            else { log.append("✗ 카드를 1.2초 길게 눌렀는데 메뉴가 뜨지 않았다") }
+            sleep(1)
             for item in items {
                 let c = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", title)).firstMatch
                 guard QA.scrollTo(c, in: app) else { log.append("✗ 카드가 사라졌다(\(item) 뒤)"); break }
                 c.press(forDuration: 1.2); sleep(1)
-                let b = app.collectionViews.buttons[item].firstMatch
-                guard b.waitForExistence(timeout: 3) else { app.tap(); continue }
+                let b = app.buttons[item].firstMatch
+                guard b.waitForExistence(timeout: 3) else { log.append("- 카드 메뉴에 '\(item)' 없음"); if app.buttons["취소"].firstMatch.exists { app.buttons["취소"].firstMatch.tap() }; continue }
                 b.tap(); sleep(2)
                 XCTAssertEqual(app.state, .runningForeground, "카드 메뉴 '\(item)' 을 누르자 앱이 꺼졌다")
                 QA.dump(app, "btn-card-\(item.filter { $0.isLetter })", in: self)
                 log.append("· 카드 '\(item)'")
+                // 하위 메뉴(작은 판)만 뜬 경우: 바깥을 눌러 닫고 메뉴의 취소로 나온다.
+                if app.buttons["취소"].firstMatch.exists && !app.buttons["취소"].firstMatch.isHittable {
+                    app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.07)).tap(); sleep(1)
+                }
                 if !app.buttons["단축어 추가"].firstMatch.isHittable { _ = goBack() }
                 if app.alerts.count > 0 { app.alerts.buttons.firstMatch.tap() }
                 if !app.buttons["단축어 추가"].firstMatch.waitForExistence(timeout: 3) || !app.buttons["단축어 추가"].firstMatch.isHittable { _ = goBack() }
@@ -156,7 +168,7 @@ final class QAButtonTests: XCTestCase {
             }
         }
         let joined = log.joined(separator: "\n")
-        try? joined.write(toFile: "\(QA.outDir)/buttons-home.txt", atomically: true, encoding: .utf8)
+        QA.note("buttons-home", joined, in: self)
         XCTAssertFalse(joined.contains("✗"), joined)
     }
 }

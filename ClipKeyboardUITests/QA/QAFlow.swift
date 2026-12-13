@@ -33,6 +33,9 @@ enum QAFlow {
         add.tap()
         let create = app.buttons["새 단축어 만들기"].firstMatch
         if create.waitForExistence(timeout: 5) { create.tap() }
+        // 방금 복사한 글이 있으면 그 글로 만들지 먼저 묻는다. 빈 단축어로 시작한다.
+        let blank = app.buttons["빈 단축어로 시작"].firstMatch
+        if blank.waitForExistence(timeout: 2) { blank.tap() }
         XCTAssertTrue(app.textFields["키보드에 표시할 이름"].waitForExistence(timeout: 15),
                       "새 단축어 화면이 열리지 않았다", file: file, line: line)
     }

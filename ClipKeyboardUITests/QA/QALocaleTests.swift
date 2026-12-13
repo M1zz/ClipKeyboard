@@ -37,7 +37,8 @@ final class QALocaleTests: XCTestCase {
         let kb = app.buttons["keyboard"].firstMatch
         if kb.waitForExistence(timeout: 5) {
             let add = app.buttons.allElementsBoundByIndex.first {
-                abs($0.frame.midY - kb.frame.midY) < 10 && $0.frame.minX > kb.frame.maxX - 1 && $0.frame.width > 30
+                abs($0.frame.midY - kb.frame.midY) < 10 && $0.frame.width > 30 && $0.identifier != "keyboard"
+                    && abs($0.frame.midX - kb.frame.midX) > 20 && abs($0.frame.midX - kb.frame.midX) < 90
             }
             if let add {
                 add.tap(); sleep(1)
@@ -73,7 +74,7 @@ final class QALocaleTests: XCTestCase {
             tabs.element(boundBy: 1).tap(); sleep(2)
             look("inbox")
         }
-        let settings = app.tabBars.buttons["gearshape"].firstMatch
+        let settings = QA.settingsTab(app)
         XCTAssertTrue(settings.waitForExistence(timeout: 5), "\(locale.code) 설정 탭이 없다")
         settings.tap(); sleep(2)
         look("settings")
@@ -99,7 +100,7 @@ final class QALocaleTests: XCTestCase {
         }
 
         let joined = hits.joined(separator: "\n")
-        try? joined.write(toFile: "\(QA.outDir)/locale-\(locale.code)-hits.txt", atomically: true, encoding: .utf8)
+        QA.note("locale-\(locale.code)-hits", joined, in: self)
         XCTAssertTrue(hits.isEmpty, "\(locale.code) 에서 번역 안 된 글 \(hits.count)건:\n\(joined)")
     }
 }
@@ -109,7 +110,11 @@ final class QALocaleTests: XCTestCase {
 enum QALocaleCheck {
     /// 사용자가 만든 데이터(시험이 남긴 한글 단축어 등)와 고유명사는 검사에서 뺀다.
     static let allowed = ["Pro", "iCloud", "Face ID", "ClipKeyboard", "CrocoClip", "PIN", "IBAN", "QR",
-                          "Apple", "iPhone", "iPad", "Mac", "URL", "Siri", "OCR", "Plus", "App Store", "Safari"]
+                          "Apple", "iPhone", "iPad", "Mac", "URL", "Siri", "OCR", "Plus", "App Store", "Safari",
+                          // 다른 앱 이름(고유명사)과, 꾸밈 아이콘에 시스템이 붙인 이름(번역 대상이 아니라 접근성 쪽 일로 따로 적는다)
+                          "Rainbow of Desire", "Rereminder", "Rainbow Craft", "Instagram", "Time Machine", "Itunes U", "Macbook", "Time", "Machine",
+                          // 시스템 자판의 키 이름(폰의 자판 언어를 따른다. 앱의 글이 아니다)
+                          "Padding-Left", "Padding-Right", "delete", "next", "numbers", "shift", "return", "space", "dictation"]
 
     static func labels(in app: XCUIApplication) -> [String] {
         let text = app.debugDescription
@@ -123,6 +128,8 @@ enum QALocaleCheck {
         // 시험이 만든 단축어는 꼬리표 숫자(5자리 이상)를 단다. 첫 실행에 한국어로 만들어진 카테고리 '업무' 도 사용자 데이터다.
         s.range(of: "[0-9]{5,}", options: .regularExpression) != nil || s.contains("업무")
             || s.contains("@example.com")
+            // 다른 QA 시험이 한국어로 넣어 둔 본문(임시함 · 미리보기에 그대로 보인다)
+            || ["안녕하세요 민수님", "단추 시험 본문", "곧바로 누른 글", "받는 분", "고칠 내용", "다시 켜도 남아야"].contains { s.contains($0) }
     }
 
     static func problems(in app: XCUIApplication, locale: QALocale) -> [String] {
@@ -140,8 +147,8 @@ enum QALocaleCheck {
             case .ar:
                 if s.range(of: "[\u{AC00}-\u{D7A3}]", options: .regularExpression) != nil { out.append("한글: \(s)"); continue }
                 var stripped = s
-                for a in allowed { stripped = stripped.replacingOccurrences(of: a, with: "") }
-                let hasArabic = stripped.range(of: "[\u{0600}-\u{06FF}]", options: .regularExpression) != nil
+                for a in allowed.sorted(by: { $0.count > $1.count }) { stripped = stripped.replacingOccurrences(of: a, with: "") }
+                let hasArabic = stripped.unicodeScalars.contains { (0x0600...0x06FF).contains($0.value) }
                 let hasLatinWord = stripped.range(of: "[A-Za-z]{4,}", options: .regularExpression) != nil
                 if hasLatinWord && !hasArabic { out.append("영어 그대로: \(s)") }
             }

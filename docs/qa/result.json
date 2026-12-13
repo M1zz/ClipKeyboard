@@ -1,30 +1,49 @@
 {
-  "date": "2026-12-13",
-  "commit": "b22ce3d1",
+  "date": "2026-12-14",
+  "commit": "57d6b987",
+  "device": "iPhone 16 Plus (실기기, iOS 27.2.1)",
   "verdict": "needs-human",
-  "passed": 3,
+  "passed": 15,
   "failed": 1,
-  "bugs": [],
-  "suspects": [
+  "skipped": 1,
+  "bugs": [
     {
-      "id": "inbox-external-copy",
-      "title": "다른 곳에서 복사한 글이 임시함에 들어오지 않는다 (설계인지 가려야 함)",
-      "severity": "medium",
+      "id": "tap-opens-menu-on-new-card",
+      "title": "방금 만든 카드를 한 번 누르면 복사 대신 메뉴가 뜬다 (설정은 꺼짐, 안내는 '탭하면 바로 복사돼요'). 앱 탓인지 자동 시험 탓인지 손으로 가려야 함",
+      "severity": "high",
       "locale": "ko",
-      "test": "ClipKeyboardUITests/QACoreTests/testCopiedEmailLandsInInboxAsEmail"
+      "test": "ClipKeyboardUITests/QACoreTests/testTapRightAfterCreateCopies"
+    },
+    {
+      "id": "decorative-icon-system-labels",
+      "title": "꾸밈 아이콘에 시스템 이름(Time Machine, Itunes U, Macbook)이 VoiceOver 로 읽힌다",
+      "severity": "low",
+      "locale": "all",
+      "test": "ClipKeyboardUITests/QALocaleTests/testArabic"
+    },
+    {
+      "id": "tiny-close-buttons",
+      "title": "첫 화면 안내 판의 닫기 단추가 10pt, 16pt 로 작다",
+      "severity": "low",
+      "locale": "all",
+      "test": ""
+    },
+    {
+      "id": "en-shortcuts-vs-snippet",
+      "title": "영어 빈 화면만 'shortcuts', 나머지는 'Snippet'",
+      "severity": "low",
+      "locale": "en-US",
+      "test": ""
     }
   ],
   "notChecked": [
-    "막힘: Mac 과부하(부하 평균 약 930)로 시험 도중 멈춤",
-    "QACoreTests/testTapCopiesBody",
-    "QACoreTests/testTemplateFillsPlaceholder",
-    "QACoreTests/testTemplateValueRememberedAfterRelaunch",
-    "QACoreTests/testKeyboardPreviewInsertsShortcut",
-    "QACoreTests/testSettingToggleSurvivesRelaunch",
-    "스택 기능",
-    "다국어 ko, en-US, ar (QALocaleTests)",
+    "QACoreTests/testTapCopiesWithoutLaunchFlags (안내 판이 카드를 가려 건너뜀)",
     "나머지 22개 언어 (범위 밖)",
-    "버튼 (QAButtonTests)",
-    "사람: 다른 앱 안 키보드, Face ID, 문자 인식(카메라), iCloud 백업, 결제"
+    "ko, en-US 의 임시함 화면과 세 언어의 키보드 미리보기 판 그림",
+    "설정 안쪽 둘째 단계의 단추, 스위치 대부분",
+    "처음 쓰는 사람 흐름(온보딩, 튜토리얼), 무료 한도 화면",
+    "스택 만들기와 넣기",
+    "위젯, 제어센터, Siri 단축어, 공유 확장, 아이패드, 맥",
+    "사람: 다른 앱 안 키보드, 바깥에서 복사한 글의 분류, Face ID, 문자 인식(카메라), iCloud 백업과 동기화, 결제"
   ]
 }
