@@ -14,6 +14,183 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.50.3
+
+### 앱스토어 (한국어)
+
+링크와 연락처를 QR 코드로 보여 줄 수 있어요
+새 단축어를 만들 때 어떻게 보일지 미리 보여요
+붙여넣은 글의 모양을 알아보고 이름을 채워 줘요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en-US, en-US)
+
+Show links and contacts as a QR code
+Preview a snippet while you create it
+Pasted text gets a fitting name for you
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Show links and contacts as a QR code
+Preview a snippet while you create it
+Pasted text gets a fitting name for you
+Smoother and more reliable overall
+
+### App Store (zh-Hans, zh-Hans)
+
+链接和联系人可以用二维码展示
+新建短语时，可以预览显示效果
+自动识别粘贴的内容并填好名称
+整体更稳定、更流畅
+
+### App Store (zh-Hant, zh-Hant)
+
+連結和聯絡人可以用 QR 碼顯示
+新增短語時，可以預覽顯示效果
+自動辨識貼上的內容並填好名稱
+整體更穩定、更流暢
+
+### App Store (Russian, ru)
+
+Покажите ссылку или контакт QR-кодом
+Предпросмотр фразы прямо при создании
+Вставленный текст сам получает название
+Работает стабильнее и плавнее
+
+### App Store (ja, ja)
+
+リンクや連絡先をQRコードで見せられます
+定型文を作りながら見え方を確認できます
+貼り付けた内容を見分けて名前を付けます
+全体の安定性と動作を改善しました
+
+### App Store (es-MX, es-MX)
+
+Muestra enlaces y contactos en código QR
+Vista previa de la frase al crearla
+El texto pegado recibe nombre solo
+Más estable y fluida en general
+
+### App Store (de-DE, de-DE)
+
+Links und Kontakte als QR-Code zeigen
+Vorschau beim Anlegen eines Bausteins
+Eingefügter Text erhält passenden Namen
+Insgesamt stabiler und flüssiger
+
+### App Store (Thai, th)
+
+แสดงลิงก์และรายชื่อติดต่อเป็น QR ได้
+ดูตัวอย่างข้อความด่วนได้ขณะสร้าง
+ข้อความที่วางจะถูกจำแนกและตั้งชื่อให้
+เสถียรและลื่นไหลยิ่งขึ้น
+
+### App Store (Vietnamese, vi)
+
+Hiển thị liên kết và liên hệ bằng mã QR
+Xem trước cụm từ ngay khi đang tạo
+Nội dung dán được nhận biết và đặt tên
+Ổn định và mượt mà hơn
+
+### App Store (fr-FR, fr-FR)
+
+Affichez liens et contacts en code QR
+Aperçu de la phrase pendant sa création
+Le texte collé est reconnu et nommé
+Plus stable et plus fluide
+
+### App Store (Italian, it)
+
+Mostra link e contatti con un codice QR
+Anteprima della frase mentre la crei
+Il testo incollato riceve subito un nome
+Più stabile e fluida in generale
+
+### App Store (pt-BR, pt-BR)
+
+Mostre links e contatos com um QR code
+Veja a prévia do snippet enquanto cria
+O texto colado é reconhecido e nomeado
+Mais estável e fluido no geral
+
+### App Store (Czech, cs)
+
+Odkazy a kontakty ukážete jako QR kód
+Náhled fráze už při jejím vytváření
+Vložený text se rozpozná a sám pojmenuje
+Celkově stabilnější a plynulejší
+
+### App Store (Danish, da)
+
+Vis links og kontakter som en QR-kode
+Se en forhåndsvisning, mens du opretter
+Indsat tekst genkendes og får et navn
+Mere stabil og flydende generelt
+
+### App Store (Greek, el)
+
+Δείξτε συνδέσμους και επαφές με QR
+Προεπισκόπηση φράσης ενώ τη δημιουργείτε
+Το επικολλημένο κείμενο παίρνει όνομα
+Πιο σταθερή και ομαλή συνολικά
+
+### App Store (Finnish, fi)
+
+Näytä linkit ja yhteystiedot QR-koodina
+Esikatsele fraasia jo luodessasi sitä
+Liitetty teksti tunnistetaan ja nimetään
+Entistä vakaampi ja sujuvampi
+
+### App Store (Indonesian, id)
+
+Tampilkan tautan dan kontak via kode QR
+Lihat pratinjau frasa saat membuatnya
+Teks tempelan dikenali dan diberi nama
+Lebih stabil dan lancar
+
+### App Store (Norwegian, nb)
+
+Vis lenker og kontakter som en QR-kode
+Se forhåndsvisning mens du lager frasen
+Innlimt tekst gjenkjennes og får navn
+Mer stabil og smidig generelt
+
+### App Store (Dutch, nl)
+
+Toon links en contacten als QR-code
+Bekijk een voorbeeld tijdens het maken
+Geplakte tekst wordt herkend en benoemd
+Over het geheel stabieler en soepeler
+
+### App Store (Polish, pl)
+
+Pokaż linki i kontakty jako kod QR
+Podgląd frazy już podczas jej tworzenia
+Wklejony tekst sam dostaje nazwę
+Stabilniej i płynniej w całej aplikacji
+
+### App Store (Swedish, sv)
+
+Visa länkar och kontakter som en QR-kod
+Förhandsvisa frasen medan du skapar den
+Inklistrad text känns igen och får namn
+Stabilare och smidigare överlag
+
+### App Store (Turkish, tr)
+
+Bağlantı ve kişileri QR kodla gösterin
+İfadeyi oluştururken önizlemesini görün
+Yapıştırılan metin tanınır, adı konur
+Genel olarak daha kararlı ve akıcı
+
+### App Store (Arabic, ar)
+
+اعرض الروابط وجهات الاتصال كرمز QR
+عاين العبارة أثناء إنشائها
+يتعرف على النص الملصق ويسميه تلقائيًا
+أكثر ثباتًا وسلاسة بشكل عام
+
 ## 2026.50.2
 
 ### 앱스토어 (한국어)
