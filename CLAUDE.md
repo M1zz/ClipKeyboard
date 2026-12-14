@@ -397,6 +397,12 @@ GlassCircleButton(AppSymbol.xmark, role: .secondary, label: NSLocalizedString("�
 - 이 표가 설정 맨 위 검색과 첫 화면 갈래 줄 아래 요약(앞의 셋)의 단일 출처다. 빠뜨리면 검색에 안 걸린다
 - 이름에 없지만 사람이 칠 말은 `keywords` 에 쉼표로 적는다(번역 파이프라인이 언어마다 옮긴다)
 
+### 13. 카탈로그에 켜지 않은 언어를 넣지 않는다
+- 어느 `.xcstrings` 든 언어가 한 줄이라도 있으면 앱에 그 `.lproj` 가 생기고, 그 언어 기기는 그 폴더를 고른다
+- 폴더에 Localizable 이 없으면 키(한국어 원문)가 그대로 나온다. 2026-12 영국 영어 기기에서 앱 전체가 한국어로 나왔다
+- 언어는 `i18n/config.json` 의 `enabled` 로만 켠다. 검사: `i18n.py check` · `LocalizationBundleTests`
+- 상세 기록: `docs/postmortem/LANGUAGE_EMPTY_LPROJ_2026_12.md`
+
 ## 앞으로 만들 것 (로드맵)
 
 **개발하다 "이건 다음에" 가 생기면 `ClipKeyboard/Service/ClipKeyboardRoadmap.swift` 에 한 줄을 더한다.**

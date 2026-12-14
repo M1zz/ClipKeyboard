@@ -44,12 +44,6 @@
             ]
           }
         },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Add a quick note to ${applicationName}"
-          }
-        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -200,12 +194,6 @@
               "Capture clipboard in ${applicationName}",
               "Save what I copied to ${applicationName}"
             ]
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capture clipboard in ${applicationName}"
           }
         },
         "es" : {
@@ -361,12 +349,6 @@
             ]
           }
         },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copy ${memo} from ${applicationName}"
-          }
-        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -508,12 +490,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Αντέγραψε ${memo} με το ${applicationName}"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copy ${memo} with ${applicationName}"
           }
         },
         "es" : {
@@ -659,12 +635,6 @@
             "value" : "Αντέγραψε μια φράση από το ${applicationName}"
           }
         },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copy a snippet from ${applicationName}"
-          }
-        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -806,12 +776,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Νέα γρήγορη σημείωση στο ${applicationName}"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "New quick note in ${applicationName}"
           }
         },
         "es" : {
@@ -965,12 +929,6 @@
             ]
           }
         },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open ${applicationName} inbox"
-          }
-        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1114,12 +1072,6 @@
             "value" : "Αποθήκευσε στα εισερχόμενα του ${applicationName}"
           }
         },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Save to ${applicationName} inbox"
-          }
-        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1261,12 +1213,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Αποθήκευσε ό,τι αντέγραψα στο ${applicationName}"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Save what I copied to ${applicationName}"
           }
         },
         "es" : {

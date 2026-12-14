@@ -173,8 +173,46 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         return "en"
     }
 
+    // MARK: - 기기 설정을 따를 때의 안전망
+
+    /// 기기 설정을 따를 때 **글자를 실제로 읽을 수 있는** 언어 폴더 이름.
+    ///
+    /// iOS 는 폴더가 있기만 하면 그 폴더를 고른다. 그 안에 앱 글자(Localizable)가 없어도.
+    /// 2026-12 에 단축어 문구 카탈로그에 en-GB 가 몇 줄 끼어 `en-GB.lproj` 가 생겼고,
+    /// 영국 영어 기기는 그 빈 폴더를 골라 키(한국어 원문)를 그대로 보았다.
+    /// 그래서 iOS 가 고른 순서대로 보되, 글자가 든 첫 폴더를 쓴다. 하나도 없으면 개발 언어(영어).
+    ///
+    /// - Returns: 앱이 원래 고르는 폴더가 멀쩡하면 nil(손대지 않는다). 빈 폴더를 골랐을 때만 대신 쓸 이름.
+    ///   자세한 것은 `docs/postmortem/LANGUAGE_EMPTY_LPROJ_2026_12.md`.
+    static func textLocalizationFallback(bundle: Bundle = .main,
+                                         preferences: [String] = Locale.preferredLanguages) -> String? {
+        let picks = Bundle.preferredLocalizations(from: bundle.localizations, forPreferences: preferences)
+        guard let first = picks.first, !hasText(first, in: bundle) else { return nil }
+        let fallback = picks.dropFirst().first { hasText($0, in: bundle) }
+            ?? bundle.developmentLocalization
+        return fallback == first ? nil : fallback
+    }
+
+    /// 그 언어 폴더에 앱 글자 표(Localizable)가 있는가.
+    static func hasText(_ localization: String, in bundle: Bundle = .main) -> Bool {
+        bundle.path(forResource: "Localizable", ofType: "strings", inDirectory: nil, forLocalization: localization) != nil
+            || bundle.path(forResource: "Localizable", ofType: "stringsdict", inDirectory: nil, forLocalization: localization) != nil
+    }
+
+    private static func lprojBundle(_ name: String) -> Bundle? {
+        Bundle.main.path(forResource: name, ofType: "lproj").flatMap(Bundle.init(path:))
+    }
+
     private static func apply(_ language: AppLanguage) {
         LocalizedBundle.install()
+        guard language != .system else {
+            // 평소에는 nil(iOS 가 고른 대로). 빈 폴더를 골랐을 때만 글자가 든 폴더를 앞에 세운다.
+            LocalizedBundle.override = textLocalizationFallback().flatMap { name in
+                print("⚠️ [AppLanguage.apply] 기기 언어 폴더에 앱 글자가 없음, '\(name)' 로 대신 읽는다")
+                return lprojBundle(name)
+            }
+            return
+        }
         LocalizedBundle.override = language.bundleCode.flatMap { code in
             // "zh-Hans" 처럼 지역이 붙은 이름이 그대로 폴더명이 되는 경우가 대부분이지만,
             // 빌드에 따라 "zh-Hans-CN" 으로 떨어지기도 한다. 앞에서부터 맞는 것을 쓴다.

@@ -1,3 +1,11 @@
+## 🇬🇧 영국 영어 기기에서 앱이 한국어로 나옴 (사용자 의견, 2026-12-14)
+- [x] 원인: `ClipKeyboard/AppShortcuts.xcstrings` 에 켜지 않은 en-GB 가 9줄(영어와 같은 글) 들어 있어 앱에 `en-GB.lproj` 가 생겼다. en-GB 기기는 그 폴더를 골랐고, 거기엔 Localizable 이 없어 키(한국어)를 그대로 보였다. LeeoKit 화면(의견 보내기 · Support the Developer)은 자기 번들이라 영어로 나왔다
+- [x] AppShortcuts.xcstrings 에서 en-GB 를 뺐다. 새 빌드엔 `en-GB.lproj` 가 없고, en-GB 기준으로 고르면 `en` 이 잡혀 "Settings" 가 나온다
+- [x] `i18n.py check`: 아이폰 카탈로그(*.xcstrings, Mac/ 빼고)에 켜지 않은 언어가 있으면 막는다
+- [x] 재발 방지: `LocalizationBundleTests`(빌드된 앱 · 확장의 모든 .lproj, 지역 변형 기기 언어), `AppLanguage.textLocalizationFallback`(빈 폴더를 고르면 글자 든 폴더로), postmortem `LANGUAGE_EMPTY_LPROJ_2026_12.md`, CLAUDE.md 실수 13번
+- [ ] 의견 보낸 사용자에게 답장 (영어 초안은 대화에)
+- [ ] 릴리즈 노트에 넣기(다음 묶음 배포 때)
+
 ## 📋 복사한 글 · 공유로 단축어 만들기, 이미지 속 날짜 알림 (앱 주인, 2026-12-04)
 - [x] '최근' 탭(맨 앞 탭)에도 "방금 복사함" 타일을 세운다. 예전에는 단축어 격자 페이지에만 섰다
 - [x] + 를 누르면 클립보드에 아직 단축어가 아닌 글이 있을 때 "복사한 글로 만들까요?" 를 묻는다. 같은 글로는 한 번만(지문은 SHA256, 원문을 남기지 않는다). 클립보드를 다시 읽지 않고 복사 번호만 본다. 펼친 듀오에서는 묻지 않는다

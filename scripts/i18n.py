@@ -884,6 +884,22 @@ def cmd_check(args):
         (coverage_fail if meta.get("mode") in ("machine", "derived") else coverage_warn).append(
             (code, len(missing), missing[:5]))
 
+    # 켜지 않은 언어가 아이폰 카탈로그에 들어 있으면 안 된다. AppShortcuts.xcstrings 에
+    # en-GB 가 9줄 들어가자 앱에 en-GB.lproj 가 생겼고, 영국 영어 기기는 그 폴더를 골라
+    # Localizable 을 못 찾아 키(한국어)를 그대로 보였다. 맥(Mac/)은 원본이 영어라 따로 둔다.
+    allowed = {c for c, m in cfg["languages"].items() if m.get("enabled")} | {cfg["source"]}
+    for path in sorted(glob.glob(os.path.join(ROOT, "*", "**", "*.xcstrings"), recursive=True)):
+        rel = os.path.relpath(path, ROOT)
+        parts = rel.split(os.sep)
+        if parts[0] in ("Mac", "build", "DerivedData") or ".build" in parts:
+            continue
+        stray = sorted({code for entry in (jload(path, {}) or {}).get("strings", {}).values()
+                        for code in entry.get("localizations", {})} - allowed)
+        for code in stray:
+            hard.append(collections.OrderedDict(
+                [("lang", code), ("key", rel),
+                 ("why", "켜지 않은 언어가 카탈로그에 있다. 그 기기는 빈 .lproj 를 골라 한국어를 본다"), ("value", "")]))
+
     prefix = "error: " if args.xcode else ""
     if hard:
         print(f"\n❌ 반드시 고쳐야 하는 것 {len(hard)}건")
