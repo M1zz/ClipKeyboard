@@ -14,6 +14,183 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.51.1
+
+### 앱스토어 (한국어)
+
+다른 앱에서 복사한 글도 임시함에 바로 들어가요
+영국 영어로 설정한 기기에서도 영어로 보여요
+베타 테스터로 새 기능을 먼저 써 볼 수 있어요
+안내 창을 더 보기 편하게 다듬었어요
+
+### App Store (en-US, en-US)
+
+Text you copy in other apps now lands in your inbox
+Fixed the app showing Korean on UK English devices
+Join the beta to try new features first
+Cleaner, easier to read notices
+
+### App Store (en-GB)
+
+Text you copy in other apps now lands in your inbox
+Fixed the app showing Korean on UK English devices
+Join the beta to try new features first
+Cleaner, easier to read notices
+
+### App Store (zh-Hans, zh-Hans)
+
+在其他应用中复制的文字也会直接进入收件箱
+修复了英式英语设备上显示韩语的问题
+加入测试版，抢先体验新功能
+提示窗口更清晰易读
+
+### App Store (zh-Hant, zh-Hant)
+
+在其他 App 中複製的文字也會直接進入收件匣
+修正了英式英文裝置上顯示韓文的問題
+加入測試版，搶先體驗新功能
+提示視窗更清楚易讀
+
+### App Store (Russian, ru)
+
+Текст, скопированный в других приложениях, теперь сразу попадает во входящие
+Исправлено: на устройствах с британским английским приложение показывалось на корейском
+Станьте бета-тестером и пробуйте новые функции первыми
+Уведомления стали аккуратнее и удобнее
+
+### App Store (ja, ja)
+
+ほかのアプリでコピーしたテキストも受信箱に入るようになりました
+イギリス英語の端末で韓国語が表示される問題を修正しました
+ベータテスターになって新機能をいち早く試せます
+お知らせの画面を見やすく整えました
+
+### App Store (es-MX, es-MX)
+
+El texto que copias en otras apps ahora llega a tu bandeja
+Corregimos que la app apareciera en coreano en dispositivos con inglés británico
+Únete a la beta y prueba primero las funciones nuevas
+Avisos más limpios y fáciles de leer
+
+### App Store (de-DE, de-DE)
+
+Text, den du in anderen Apps kopierst, landet jetzt im Eingang
+Behoben: Auf Geräten mit britischem Englisch erschien die App auf Koreanisch
+Werde Betatester und probiere neue Funktionen zuerst aus
+Übersichtlichere, leichter lesbare Hinweise
+
+### App Store (Thai, th)
+
+ข้อความที่คัดลอกจากแอปอื่นจะเข้ากล่องรับทันที
+แก้ไขปัญหาแอปแสดงภาษาเกาหลีบนอุปกรณ์ที่ตั้งภาษาอังกฤษแบบอังกฤษ
+เข้าร่วมเบต้าเพื่อลองฟีเจอร์ใหม่ก่อนใคร
+ปรับหน้าต่างแจ้งเตือนให้อ่านง่ายขึ้น
+
+### App Store (Vietnamese, vi)
+
+Văn bản sao chép từ ứng dụng khác giờ vào thẳng hộp thư đến
+Sửa lỗi ứng dụng hiện tiếng Hàn trên thiết bị dùng tiếng Anh Anh
+Tham gia thử nghiệm beta để dùng tính năng mới trước
+Thông báo gọn gàng, dễ đọc hơn
+
+### App Store (fr-FR, fr-FR)
+
+Le texte copié dans d'autres apps arrive maintenant dans votre boîte de réception
+Correction de l'app affichée en coréen sur les appareils en anglais britannique
+Rejoignez la bêta pour essayer les nouveautés en premier
+Des notifications plus claires et plus lisibles
+
+### App Store (Italian, it)
+
+Il testo copiato in altre app ora arriva nella posta in arrivo
+Risolto il problema dell'app in coreano sui dispositivi in inglese britannico
+Partecipa alla beta e prova per primo le nuove funzioni
+Avvisi più puliti e facili da leggere
+
+### App Store (pt-BR, pt-BR)
+
+O texto que você copia em outros apps agora vai para a caixa de entrada
+Corrigimos o app aparecendo em coreano em aparelhos com inglês britânico
+Entre no beta e teste os novos recursos primeiro
+Avisos mais limpos e fáceis de ler
+
+### App Store (Czech, cs)
+
+Text zkopírovaný v jiných aplikacích teď přistane ve schránce
+Opraveno zobrazení v korejštině na zařízeních s britskou angličtinou
+Přidejte se k betě a vyzkoušejte novinky jako první
+Přehlednější a čitelnější oznámení
+
+### App Store (Danish, da)
+
+Tekst, du kopierer i andre apps, lander nu i din indbakke
+Rettet: appen blev vist på koreansk på enheder med britisk engelsk
+Bliv betatester og prøv nye funktioner først
+Pænere og lettere at læse beskeder
+
+### App Store (Greek, el)
+
+Το κείμενο που αντιγράφετε σε άλλες εφαρμογές πηγαίνει πλέον στα εισερχόμενα
+Διορθώθηκε η εμφάνιση στα κορεατικά σε συσκευές με βρετανικά αγγλικά
+Γίνετε δοκιμαστής beta και δοκιμάστε πρώτοι τις νέες λειτουργίες
+Πιο καθαρές και ευανάγνωστες ειδοποιήσεις
+
+### App Store (Finnish, fi)
+
+Muissa apeissa kopioimasi teksti tulee nyt saapuneisiin
+Korjattu: sovellus näkyi koreaksi brittienglantia käyttävissä laitteissa
+Liity betaan ja kokeile uusia ominaisuuksia ensimmäisenä
+Selkeämmät ja helppolukuisemmat ilmoitukset
+
+### App Store (Indonesian, id)
+
+Teks yang kamu salin di aplikasi lain kini langsung masuk ke kotak masuk
+Memperbaiki aplikasi yang tampil dalam bahasa Korea di perangkat berbahasa Inggris Britania
+Ikut beta untuk mencoba fitur baru lebih dulu
+Pemberitahuan lebih rapi dan mudah dibaca
+
+### App Store (Norwegian, nb)
+
+Tekst du kopierer i andre apper havner nå i innboksen
+Rettet: appen ble vist på koreansk på enheter med britisk engelsk
+Bli betatester og prøv nye funksjoner først
+Ryddigere og lettere å lese varsler
+
+### App Store (Dutch, nl)
+
+Tekst die je in andere apps kopieert, komt nu in je inbox
+Opgelost: de app verscheen in het Koreaans op apparaten met Brits Engels
+Doe mee aan de bèta en probeer nieuwe functies als eerste
+Overzichtelijkere, beter leesbare meldingen
+
+### App Store (Polish, pl)
+
+Tekst skopiowany w innych aplikacjach trafia teraz do skrzynki
+Naprawiono wyświetlanie po koreańsku na urządzeniach z brytyjskim angielskim
+Dołącz do bety i testuj nowe funkcje jako pierwszy
+Czytelniejsze i bardziej przejrzyste powiadomienia
+
+### App Store (Swedish, sv)
+
+Text du kopierar i andra appar hamnar nu i inkorgen
+Åtgärdat: appen visades på koreanska på enheter med brittisk engelska
+Bli betatestare och prova nya funktioner först
+Snyggare och lättare att läsa meddelanden
+
+### App Store (Turkish, tr)
+
+Başka uygulamalarda kopyaladığınız metin artık gelen kutusuna düşüyor
+İngiliz İngilizcesi kullanan cihazlarda uygulamanın Korece görünmesi düzeltildi
+Beta testine katılın, yeni özellikleri ilk siz deneyin
+Daha sade ve kolay okunan bildirimler
+
+### App Store (Arabic, ar)
+
+النص الذي تنسخه في تطبيقات أخرى يصل الآن إلى صندوق الوارد
+إصلاح ظهور التطبيق بالكورية على الأجهزة المضبوطة على الإنجليزية البريطانية
+انضم إلى النسخة التجريبية وجرّب الميزات الجديدة أولًا
+إشعارات أوضح وأسهل في القراءة
+
 ## 2026.50.3
 
 ### 앱스토어 (한국어)
