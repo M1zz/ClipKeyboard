@@ -44,6 +44,13 @@ enum ClipKeyboardSpec: LeeoAppSpec {
         marketingURL: URL(string: Constants.supportURL)!
     )
 
+    /// 베타 테스터 모집 - LeeoKit 3.74 의 "베타 테스터 되기" 줄과 한 번뿐인 제안 창이 이 링크를 연다.
+    /// 의견을 보냈거나 10번 넘게 연 App Store 사용자에게만 보이고, TestFlight 빌드에서는 배지로 바뀐다.
+    /// 링크는 App Store Connect > TestFlight > 외부 그룹 "테스터" 의 공개 링크(최대 20명)다.
+    static let beta: LeeoBetaConfig? = LeeoBetaConfig(
+        testFlightURL: URL(string: "https://testflight.apple.com/join/KdG9u2g7")!
+    )
+
     /// 백업 금고가 함께 떠 두는 공유 저장소. 단축어 · 클립보드 기록 · 키보드 설정이 여기 있다.
     static let appGroups = [AppGroup.identifier]
 
