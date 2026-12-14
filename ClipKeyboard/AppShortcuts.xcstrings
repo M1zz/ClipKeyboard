@@ -1357,12 +1357,6 @@
             "value" : "Ποιο είναι το ${memo} μου στο ${applicationName}"
           }
         },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "What’s my ${memo} in ${applicationName}"
-          }
-        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1505,12 +1499,6 @@
             "value" : "Πες μου το ${memo} από το ${applicationName}"
           }
         },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tell me ${memo} from ${applicationName}"
-          }
-        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1651,12 +1639,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Φέρε μια φράση από το ${applicationName}"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Get a snippet from ${applicationName}"
           }
         },
         "es" : {

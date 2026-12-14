@@ -482586,12 +482586,6 @@
             "value" : "Get Snippet Value"
           }
         },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Get Snippet Value"
-          }
-        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -482730,12 +482724,6 @@
           }
         },
         "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tells you a saved snippet and passes it on as text."
-          }
-        },
-        "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tells you a saved snippet and passes it on as text."
@@ -482884,12 +482872,6 @@
             "value" : "Which snippet do you want?"
           }
         },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Which snippet do you want?"
-          }
-        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -483033,12 +483015,6 @@
             "value" : "Here’s “%1$@”: %2$@"
           }
         },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Here’s ‘%1$@’: %2$@"
-          }
-        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -483177,12 +483153,6 @@
           }
         },
         "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Get Snippet"
-          }
-        },
-        "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Get Snippet"
