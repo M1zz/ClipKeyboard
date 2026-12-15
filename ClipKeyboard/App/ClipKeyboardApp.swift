@@ -2029,7 +2029,7 @@ struct MainTabView: View {
         .onReceive(NotificationCenter.default.publisher(for: .featureSetChanged)) { _ in
             blank = FeatureSet.isBlankStartUser()
         }
-        .fullScreenCover(isPresented: Binding(get: { blankStart && !blankStartFinished }, set: { _ in })) {
+        .fullScreenCover(isPresented: Binding(get: { blankStart && !blankStartFinished && !A11yAuditMode.isOn }, set: { _ in })) {
             BlankStartView {
                 selection = .snippets
                 blankStartFinished = true

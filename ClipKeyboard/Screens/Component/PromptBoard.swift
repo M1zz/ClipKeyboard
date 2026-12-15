@@ -214,6 +214,15 @@ extension PromptBoard {
     }
 }
 
+/// 접근성 검사 크롤러(A11yAuditor)가 앱을 켰는가.
+///
+/// 크롤러는 늘 `-A11yAuditorCrawl` 을 넘긴다. 이때는 백지 첫 실행 덮개와 실행 때 뜨는 창(의견 요청 ·
+/// 리뷰 요청 · 새 소식 · 팁)을 건너뛰어, 크롤러가 곧바로 본 화면부터 검사하게 한다.
+/// 저장된 값은 건드리지 않는다 - 그 실행에서만 안 보일 뿐이다.
+enum A11yAuditMode {
+    static let isOn = ProcessInfo.processInfo.arguments.contains("-A11yAuditorCrawl")
+}
+
 /// **앱을 한 번 여는 동안 저절로 뜨는 창은 하나.** 먼저 쥔 쪽이 띄운다.
 ///
 /// 왜 필요한가: 실행 때 뜨는 창은 앱(`ClipKeyboardApp`)도, 목록(무료 사용 영수증 · 배경 제안)도,
@@ -230,6 +239,11 @@ enum LaunchSheetGate {
 
     /// 이번 실행의 자리를 쥔다. 이미 누가 쥐었으면 false.
     static func claim(_ id: String) -> Bool {
+        // 접근성 검사 크롤러가 켠 실행이면 아무 창도 띄우지 않는다(`A11yAuditMode`).
+        guard !A11yAuditMode.isOn else {
+            print("🔍 [LaunchSheetGate.claim] \(id) 비킴 (접근성 검사 모드)")
+            return false
+        }
         guard holder == nil else {
             print("⏭️ [LaunchSheetGate.claim] \(id) 비킴 (이미 \(holder ?? "") 이 떠 있음)")
             return false
