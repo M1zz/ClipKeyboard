@@ -70,6 +70,26 @@ enum ClipKeyboardSpec: LeeoAppSpec {
     /// ⚠️ 언제나 평생 패스 상품(`<번들>.forever` …)은 여기 넣지 않는다. `LeeoForeverPass` 가 따로 판정한다.
     /// ⚠️ cacheSuiteName 을 앱 그룹으로 둬야 권한 캐시(leeo.paywall.owned/grandfathered)가
     ///    공유 그룹에 저장된다. (키보드 익스텐션이 읽는 트림 · Pro 키는 StoreManager 가 따로 새긴다.)
+    /// 구독 요금제 선물(LeeoKit 3.79) - 월 · 연 구독마다 같은 값의 소모성 선물 상품을 판다.
+    /// 받는 사람은 그 구독의 무료 기간 오퍼 코드(1개월 · 1년)를 받고, 기간이 끝나면 구독이 자동 갱신된다(화면이 알린다).
+    /// 묶음 열쇠는 "<번들>#<구독 상품 ID>" - 1개월은 채택 보상 묶음과 같고, 1년은 허브의 "LeeoKit Gift 1Y" 묶음.
+    /// ⚠️ 선물 상품은 productIDs · entitlementIDs 에 넣지 않는다.
+    static let subscriptionGifts: [LeeoGiftConfig] = [
+        (AccessTier.plusMonthlyProductID, PaywallPlan.plus.name, LeeoGiftTerm.month),
+        (AccessTier.plusYearlyProductID, PaywallPlan.plus.name, .year),
+        (AccessTier.proMonthlyProductID, "Pro", .month),
+        (AccessTier.proYearlyProductID, "Pro", .year),
+    ].map { grants, tier, term in
+        LeeoGiftConfig(
+            productID: grants.replacingOccurrences(of: "com.Ysoup.TokenMemo.", with: "com.Ysoup.TokenMemo.gift."),
+            grantsProductID: grants,
+            containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+            sellsGifts: true,
+            tierName: tier,
+            term: term
+        )
+    }
+
     static let monetization = LeeoMonetization.freemiumSubscription(
         LeeoSubscriptionConfig(
             productIDs: [AccessTier.plusProductID,
@@ -108,7 +128,7 @@ enum ClipKeyboardSpec: LeeoAppSpec {
                 sellsGifts: true,
                 tierName: PaywallPlan.plus.name,
                 poolKey: StoreManager.plusGiftPoolKey
-            )],
+            )] + subscriptionGifts,
             // 팁(응원). 이미 다 가진 사람이 더 내고 싶을 때. 아무것도 열지 않는 소모성 상품이다.
             // ⚠️ 이것도 productIDs · entitlementIDs 에 넣지 않는다(사전 점검 `tip.sellsPro`).
             tipJar: LeeoTipJarConfig(productIDs: StoreManager.tipProductIDs,
