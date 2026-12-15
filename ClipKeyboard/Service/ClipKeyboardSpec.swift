@@ -47,8 +47,20 @@ enum ClipKeyboardSpec: LeeoAppSpec {
     /// 베타 테스터 모집 - LeeoKit 3.74 의 "베타 테스터 되기" 줄과 한 번뿐인 제안 창이 이 링크를 연다.
     /// 의견을 보냈거나 10번 넘게 연 App Store 사용자에게만 보이고, TestFlight 빌드에서는 배지로 바뀐다.
     /// 링크는 App Store Connect > TestFlight > 외부 그룹 "테스터" 의 공개 링크(최대 20명)다.
+    /// LeeoKit 3.84: 테스터 화면이 "이번 업데이트에서 특히" 와 "늘 써 보면 좋은 것" 을 보인다.
+    /// focus 는 적은 버전의 빌드에서만 보인다 - 다음 빌드를 낼 때 version 과 items 를 고친다.
     static let beta: LeeoBetaConfig? = LeeoBetaConfig(
-        testFlightURL: URL(string: "https://testflight.apple.com/join/KdG9u2g7")!
+        testFlightURL: URL(string: "https://testflight.apple.com/join/KdG9u2g7")!,
+        everyday: [
+            String(localized: "다른 앱에서 키보드를 바꿔 단축어를 눌러 바로 넣어 보기", comment: "Beta tester checklist: core flow, insert a snippet from the keyboard"),
+            String(localized: "다른 앱에서 복사한 글이 임시함에 들어오는지 보기", comment: "Beta tester checklist: core flow, copied text lands in the temporary box"),
+            String(localized: "새 단축어를 만들고, 고치고, 지워 보기 (카드 묶음, 연락처 같은 모양도)", comment: "Beta tester checklist: core flow, create/edit/delete snippets incl. shapes"),
+            String(localized: "아이폰과 맥에서 단축어가 똑같이 보이는지 보기", comment: "Beta tester checklist: core flow, iCloud sync between iPhone and Mac"),
+        ],
+        focus: LeeoBetaFocus(version: "2026.51.2", items: [
+            String(localized: "설정의 선물하기에서 Plus와 Pro 월 · 연 구독 선물 화면 보기 (값, 할인 표시, 자동 갱신 안내가 맞는지)", comment: "Beta tester checklist for this update: subscription gift screens"),
+            String(localized: "설정의 '새 버전이 나왔어요' 줄과 '좋아진 점' 화면 보기", comment: "Beta tester checklist for this update: new-version row and what's new screen in Settings"),
+        ])
     )
 
     /// 백업 금고가 함께 떠 두는 공유 저장소. 단축어 · 클립보드 기록 · 키보드 설정이 여기 있다.
