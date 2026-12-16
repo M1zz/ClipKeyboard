@@ -138,13 +138,44 @@ extension ClipKeyboardList {
         .transition(.scale(scale: 0.2, anchor: .center).combined(with: .opacity))
     }
 
+    /// 카드를 누르고 있는 동안의 게이지. 탭 여유(`tapGrace`)가 지나도 아직 누르고 있을 때만
+    /// 테두리를 감고 진행 햅틱을 울린다 - 짧은 탭(복사)에는 아무것도 보이지 않는다.
+    func cardPressingChanged(_ isPressing: Bool, memo: Memo, tapGrace: Double, fill: Double) {
+        pressedMemoID = isPressing ? memo.id : nil
+        guard isPressing else {
+            // 중간에 뗌 - 테두리 되감기
+            withAnimation(.easeOut(duration: 0.18)) { longPressProgress = 0 }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) {
+                if longPressActiveMemo?.id == memo.id { longPressActiveMemo = nil }
+            }
+            return
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + tapGrace) {
+            guard pressedMemoID == memo.id else { return }
+            longPressActiveMemo = memo
+            longPressProgress = 0
+            // 프로세스 진행 햅틱: 시작(light) → 중간(medium) → 완료 직전(medium)
+            HapticManager.shared.light()
+            for point in [0.45, 0.85] {
+                DispatchQueue.main.asyncAfter(deadline: .now() + fill * point) {
+                    guard longPressActiveMemo?.id == memo.id else { return }
+                    HapticManager.shared.medium()
+                }
+            }
+            withAnimation(.linear(duration: fill)) { longPressProgress = 1.0 }
+        }
+    }
+
     func memoGridCell(memo: Memo) -> some View {
         let isActive = longPressActiveMemo?.id == memo.id
         let holdDuration: Double = 0.65
         // progress fill을 trigger보다 살짝 짧게 - 시뮬 환경에서 onLongPressGesture가
         // 미세하게 일찍 fire되는 경우가 있어 "원이 아직 안 찼는데 시트 뜸" 현상을
         // 방지하기 위함. 사용자는 0.5s에 원이 가득 차는 걸 보고 0.65s까지 누르면 시트.
-        let progressFillDuration: Double = 0.5
+        // 짧게 톡 치는 동안에는 게이지를 보이지 않는다 - 탭은 복사일 뿐인데 테두리가 감기기
+        // 시작하면 거슬린다. 이만큼 누르고 있어야 "더 누르는 중" 으로 보고 그때부터 채운다.
+        let tapGrace: Double = 0.2
+        let progressFillDuration: Double = 0.5 - tapGrace
 
         // Button + onLongPressGesture 조합이 iOS 17+에서 long press를 가로채는 경우가 있어
         // 일반 View + onTapGesture + onLongPressGesture 패턴으로 분리. 시각 affordance는
@@ -223,34 +254,7 @@ extension ClipKeyboardList {
             case .menu: openMemoActions(memo)
             }
         } onPressingChanged: { isPressing in
-            pressedMemoID = isPressing ? memo.id : nil
-            if isPressing {
-                longPressActiveMemo = memo
-                longPressProgress = 0
-                // 프로세스 진행 햅틱: 시작(light) → 중간(medium) → 완료 직전(medium)
-                HapticManager.shared.light()
-                DispatchQueue.main.asyncAfter(deadline: .now() + progressFillDuration * 0.45) {
-                    guard self.longPressActiveMemo?.id == memo.id else { return }
-                    HapticManager.shared.medium()
-                }
-                DispatchQueue.main.asyncAfter(deadline: .now() + progressFillDuration * 0.85) {
-                    guard self.longPressActiveMemo?.id == memo.id else { return }
-                    HapticManager.shared.medium()
-                }
-                withAnimation(.linear(duration: progressFillDuration)) {
-                    longPressProgress = 1.0
-                }
-            } else {
-                // 중간에 뗌 - 테두리 되감기
-                withAnimation(.easeOut(duration: 0.18)) {
-                    longPressProgress = 0
-                }
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) {
-                    if self.longPressActiveMemo?.id == memo.id {
-                        self.longPressActiveMemo = nil
-                    }
-                }
-            }
+            cardPressingChanged(isPressing, memo: memo, tapGrace: tapGrace, fill: progressFillDuration)
         }
         // 누르면 말랑하게 줄었다가 떼면 튕긴다. 카드는 커서 조금만 줄인다.
         .squishPress(pressedMemoID == memo.id, scale: 0.94,
