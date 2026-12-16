@@ -3799,6 +3799,10 @@
     "v": "Sao chép nội dung ở app khác, nội dung đó sẽ hiện ở đây",
     "src": "20d42fe0e7"
   },
+  "다른 앱에서 복사한 글이 임시함에 들어오는지 보기": {
+    "v": "Kiểm tra văn bản sao chép ở app khác có vào Cần sắp xếp không",
+    "src": "f631ac9ee5"
+  },
   "다른 앱에서 붙여넣기": {
     "v": "Dán trong ứng dụng khác",
     "src": "43186426db"
@@ -3822,6 +3826,10 @@
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Đúng như bàn phím trong các ứng dụng khác. Chạm để dùng thử ngay.",
     "src": "8a71491838"
+  },
+  "다른 앱에서 키보드를 바꿔 단축어를 눌러 바로 넣어 보기": {
+    "v": "Ở app khác, chuyển sang bàn phím rồi chạm một cụm từ để chèn",
+    "src": "4558e6db86"
   },
   "다른 이름도 눌러 보세요": {
     "v": "Bạn thử nhấn tên khác nhé",
@@ -6695,6 +6703,10 @@
     "v": "Màn hình cụm từ mới không còn xem lén bảng tạm của bạn. Dán giờ là một nút riêng",
     "src": "b3759161c9"
   },
+  "새 단축어를 만들고, 고치고, 지워 보기 (카드 묶음, 연락처 같은 모양도)": {
+    "v": "Tạo, sửa, xóa cụm từ (cả các dạng như bộ thẻ, liên hệ)",
+    "src": "ad7a7d7c7b"
+  },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "v": "Hãy thử khôi phục trước khi tạo mục mới. Lưu lúc này có thể ghi đè tệp chưa đọc được.",
     "src": "3ab760f536"
@@ -6939,6 +6951,10 @@
     "v": "Gõ một phím tắt trong Cài đặt > Cài đặt chung > Bàn phím > Thay thế văn bản rồi nhấn dấu cách để đổi thành cụm từ. Nhấn xóa ngay sau đó để hoàn tác.",
     "src": "fa2ec82dee"
   },
+  "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요.": {
+    "v": "Gõ từ viết tắt đã đặt trong Cài đặt > Cài đặt chung > Bàn phím > Thay thế văn bản rồi nhấn dấu cách để đổi thành cụm từ. Nhấn xóa ngay sau đó để hoàn tác. Nếu một từ viết tắt có nhiều cụm từ, hãy chọn ở các thẻ phía trên.",
+    "src": "0b99e39c78"
+  },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
     "v": "Chọn màn hình đầu tiên (danh sách cụm từ hoặc bàn phím) trong Cài đặt > Màn hình đầu tiên, hoặc chuyển ngay từ thanh công cụ",
     "src": "97bb0d9bbe"
@@ -7087,9 +7103,17 @@
     "v": "Cài đặt được gom theo việc bạn muốn làm: từ 16 mục còn 8. Màn hình đầu thu gọn thành một dòng và hiện giá trị hiện tại",
     "src": "218adff1da"
   },
+  "설정의 '새 버전이 나왔어요' 줄과 '좋아진 점' 화면 보기": {
+    "v": "Trong Cài đặt, xem dòng \"Đã có phiên bản mới\" và màn hình \"Điểm cải thiện\"",
+    "src": "c2ceb29763"
+  },
   "설정의 단축어에서 날짜 형식과 시간 형식을 직접 고를 수 있어요. 보기마다 오늘 날짜를 그 모양으로 그려서 보여드려요": {
     "v": "Trong mục Cụm từ của Cài đặt, bạn có thể tự chọn định dạng ngày và giờ. Mỗi lựa chọn hiển thị ngày hôm nay theo dạng đó",
     "src": "64784a4b4a"
+  },
+  "설정의 선물하기에서 Plus와 Pro 월 · 연 구독 선물 화면 보기 (값, 할인 표시, 자동 갱신 안내가 맞는지)": {
+    "v": "Trong Cài đặt > Tặng quà, xem phần tặng gói Plus và Pro theo tháng, năm (giá, giảm giá, thông báo tự động gia hạn)",
+    "src": "35d8e273c0"
   },
   "설정할 값이 없습니다": {
     "v": "Không có giá trị nào để thiết lập",
@@ -7566,6 +7590,10 @@
   "아이폰 · 아이패드 · Mac 에서 같은 단축어를 써요": {
     "v": "Dùng chung cụm từ trên iPhone, iPad và Mac",
     "src": "2de72ece27"
+  },
+  "아이폰과 맥에서 단축어가 똑같이 보이는지 보기": {
+    "v": "Kiểm tra cụm từ có hiển thị giống nhau trên iPhone và Mac không",
+    "src": "bd6f3f8b98"
   },
   "아이폰과 맥에서 단축어를 함께 써요 (베타)": {
     "v": "Cụm từ đồng bộ giữa iPhone và Mac (beta)",

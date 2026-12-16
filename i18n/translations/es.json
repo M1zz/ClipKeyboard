@@ -3964,6 +3964,10 @@
     "v": "Copia algo en otra app y aparecerá aquí",
     "src": "20d42fe0e7"
   },
+  "다른 앱에서 복사한 글이 임시함에 들어오는지 보기": {
+    "v": "Revisa que el texto copiado en otras apps llegue a Por ordenar",
+    "src": "f631ac9ee5"
+  },
   "다른 앱에서 붙여넣기": {
     "v": "Pegar en otras apps",
     "src": "43186426db"
@@ -3987,6 +3991,10 @@
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Tal como aparece el teclado en otras apps. Toca para probarlo ahora.",
     "src": "8a71491838"
+  },
+  "다른 앱에서 키보드를 바꿔 단축어를 눌러 바로 넣어 보기": {
+    "v": "En otra app, cambia al teclado y toca una frase para insertarla",
+    "src": "4558e6db86"
   },
   "다른 이름도 눌러 보세요": {
     "v": "Prueba con otro nombre",
@@ -6935,6 +6943,10 @@
     "v": "La pantalla de nueva frase ya no revisa tu portapapeles. Pegar ahora es un botón",
     "src": "b3759161c9"
   },
+  "새 단축어를 만들고, 고치고, 지워 보기 (카드 묶음, 연락처 같은 모양도)": {
+    "v": "Crea, edita y elimina frases (también formatos como grupos de tarjetas y contactos)",
+    "src": "ad7a7d7c7b"
+  },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "v": "Intenta restaurar antes de crear algo nuevo. Si guardas ahora, podrías sobrescribir el archivo que no se pudo leer.",
     "src": "3ab760f536"
@@ -7185,6 +7197,10 @@
     "v": "Escribe un atajo de Ajustes > General > Teclado > Sustitución de texto y pulsa espacio para cambiarlo por la frase. Pulsa borrar justo después para deshacerlo.",
     "src": "fa2ec82dee"
   },
+  "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요.": {
+    "v": "Escribe un atajo de Configuración > General > Teclado > Reemplazo de texto y toca espacio para cambiarlo por la frase. Toca borrar enseguida para deshacer. Si un atajo tiene varias frases, elige una en las sugerencias de arriba.",
+    "src": "0b99e39c78"
+  },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
     "v": "En Configuración > Pantalla inicial puedes elegir entre la lista de frases y el teclado (cambia al instante con el botón de la barra)",
     "src": "97bb0d9bbe"
@@ -7333,9 +7349,17 @@
     "v": "Ajustes se agrupa según lo que quieres hacer: de 16 secciones pasó a 8. La primera pantalla se pliega en una fila y muestra tu valor actual",
     "src": "218adff1da"
   },
+  "설정의 '새 버전이 나왔어요' 줄과 '좋아진 점' 화면 보기": {
+    "v": "En Configuración, revisa la fila \"Hay una versión nueva\" y la pantalla \"Qué mejoró\"",
+    "src": "c2ceb29763"
+  },
   "설정의 단축어에서 날짜 형식과 시간 형식을 직접 고를 수 있어요. 보기마다 오늘 날짜를 그 모양으로 그려서 보여드려요": {
     "v": "En Frases, dentro de Ajustes, puedes elegir el formato de fecha y hora. Cada opción muestra la fecha de hoy con ese formato",
     "src": "64784a4b4a"
+  },
+  "설정의 선물하기에서 Plus와 Pro 월 · 연 구독 선물 화면 보기 (값, 할인 표시, 자동 갱신 안내가 맞는지)": {
+    "v": "En Configuración > Enviar un regalo, revisa los regalos de suscripción mensual y anual de Plus y Pro (precio, descuento, aviso de renovación automática)",
+    "src": "35d8e273c0"
   },
   "설정할 값이 없습니다": {
     "v": "No hay valores por configurar",
@@ -7824,6 +7848,10 @@
   "아이폰 · 아이패드 · Mac 에서 같은 단축어를 써요": {
     "v": "Las mismas frases en iPhone, iPad y Mac",
     "src": "2de72ece27"
+  },
+  "아이폰과 맥에서 단축어가 똑같이 보이는지 보기": {
+    "v": "Revisa que tus frases se vean igual en iPhone y Mac",
+    "src": "bd6f3f8b98"
   },
   "아이폰과 맥에서 단축어를 함께 써요 (베타)": {
     "v": "Usa tus frases en iPhone y Mac (beta)",

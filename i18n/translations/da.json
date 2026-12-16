@@ -3964,6 +3964,10 @@
     "v": "Kopiér noget i en anden app, så vises det her",
     "src": "20d42fe0e7"
   },
+  "다른 앱에서 복사한 글이 임시함에 들어오는지 보기": {
+    "v": "Tjek, at tekst kopieret i andre apps lander i Til sortering",
+    "src": "f631ac9ee5"
+  },
   "다른 앱에서 붙여넣기": {
     "v": "Indsæt i andre apps",
     "src": "43186426db"
@@ -3987,6 +3991,10 @@
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Præcis som tastaturet ser ud i andre apps. Tryk for at prøve det med det samme.",
     "src": "8a71491838"
+  },
+  "다른 앱에서 키보드를 바꿔 단축어를 눌러 바로 넣어 보기": {
+    "v": "Skift til tastaturet i en anden app, og tryk på en frase for at indsætte den",
+    "src": "4558e6db86"
   },
   "다른 이름도 눌러 보세요": {
     "v": "Prøv et andet navn",
@@ -6935,6 +6943,10 @@
     "v": "Den nye frase-skærm kigger ikke længere på din udklipsholder. Indsæt er nu en knap",
     "src": "b3759161c9"
   },
+  "새 단축어를 만들고, 고치고, 지워 보기 (카드 묶음, 연락처 같은 모양도)": {
+    "v": "Opret, rediger og slet fraser (også former som kortsæt og kontakter)",
+    "src": "ad7a7d7c7b"
+  },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "v": "Prøv at gendanne, før du opretter noget nyt. Hvis du gemmer nu, kan du overskrive filen, som ikke kunne læses.",
     "src": "3ab760f536"
@@ -7185,6 +7197,10 @@
     "v": "Skriv en genvej fra Indstillinger > Generelt > Tastatur > Teksterstatning, og tryk på mellemrum for at skifte til sætningen. Tryk på slet lige efter for at fortryde.",
     "src": "fa2ec82dee"
   },
+  "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요.": {
+    "v": "Skriv en genvej fra Indstillinger > Generelt > Tastatur > Teksterstatning, og tryk på mellemrum for at få frasen. Tryk på slet lige efter for at fortryde. Har en genvej flere fraser, kan du vælge en på knapperne ovenfor.",
+    "src": "0b99e39c78"
+  },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
     "v": "Vælg din startskærm (liste med fraser eller tastaturvisning) under Indstillinger › Startskærm, eller skift med det samme fra værktøjslinjen",
     "src": "97bb0d9bbe"
@@ -7333,9 +7349,17 @@
     "v": "Indstillinger er samlet efter det, du vil gøre: seksten afsnit blev til otte. Første skærm folder sig sammen til én række og viser dit nuværende valg.",
     "src": "218adff1da"
   },
+  "설정의 '새 버전이 나왔어요' 줄과 '좋아진 점' 화면 보기": {
+    "v": "Se rækken \"Ny version tilgængelig\" og skærmen \"Det er blevet bedre\" i Indstillinger",
+    "src": "c2ceb29763"
+  },
   "설정의 단축어에서 날짜 형식과 시간 형식을 직접 고를 수 있어요. 보기마다 오늘 날짜를 그 모양으로 그려서 보여드려요": {
     "v": "Vælg selv dato- og tidsformat under Fraser i Indstillinger. Hvert valg viser dagens dato i det format",
     "src": "64784a4b4a"
+  },
+  "설정의 선물하기에서 Plus와 Pro 월 · 연 구독 선물 화면 보기 (값, 할인 표시, 자동 갱신 안내가 맞는지)": {
+    "v": "Se gaveabonnementerne for Plus og Pro pr. måned og år i Indstillinger > Send en gave (pris, rabat, info om automatisk fornyelse)",
+    "src": "35d8e273c0"
   },
   "설정할 값이 없습니다": {
     "v": "Ingen værdier at indstille",
@@ -7824,6 +7848,10 @@
   "아이폰 · 아이패드 · Mac 에서 같은 단축어를 써요": {
     "v": "De samme fraser på iPhone, iPad og Mac",
     "src": "2de72ece27"
+  },
+  "아이폰과 맥에서 단축어가 똑같이 보이는지 보기": {
+    "v": "Tjek, at dine fraser ser ens ud på iPhone og Mac",
+    "src": "bd6f3f8b98"
   },
   "아이폰과 맥에서 단축어를 함께 써요 (베타)": {
     "v": "Fraser holdes opdateret på iPhone og Mac (beta)",

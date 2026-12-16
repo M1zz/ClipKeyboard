@@ -3803,6 +3803,10 @@
     "v": "Salin sesuatu di app lain dan akan tampil di sini",
     "src": "20d42fe0e7"
   },
+  "다른 앱에서 복사한 글이 임시함에 들어오는지 보기": {
+    "v": "Cek apakah teks yang disalin di app lain masuk ke Perlu Dipilah",
+    "src": "f631ac9ee5"
+  },
   "다른 앱에서 붙여넣기": {
     "v": "Tempel di aplikasi lain",
     "src": "43186426db"
@@ -3826,6 +3830,10 @@
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Persis seperti tampilan keyboard di aplikasi lain. Ketuk untuk langsung mencobanya.",
     "src": "8a71491838"
+  },
+  "다른 앱에서 키보드를 바꿔 단축어를 눌러 바로 넣어 보기": {
+    "v": "Di app lain, beralih ke keyboard ini dan ketuk frasa untuk memasukkannya",
+    "src": "4558e6db86"
   },
   "다른 이름도 눌러 보세요": {
     "v": "Coba ketuk nama lain",
@@ -6701,6 +6709,10 @@
     "v": "Kami menghapus intipan papan klip saat layar frasa baru muncul. Tempel kini berupa tombol",
     "src": "b3759161c9"
   },
+  "새 단축어를 만들고, 고치고, 지워 보기 (카드 묶음, 연락처 같은 모양도)": {
+    "v": "Buat, edit, dan hapus frasa (termasuk bentuk seperti set kartu dan kontak)",
+    "src": "ad7a7d7c7b"
+  },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "v": "Coba pulihkan dulu sebelum membuat yang baru. Menyimpan sekarang bisa menimpa berkas yang tidak terbaca.",
     "src": "3ab760f536"
@@ -6945,6 +6957,10 @@
     "v": "Ketik pintasan dari Pengaturan > Umum > Papan Ketik > Penggantian Teks lalu tekan spasi untuk menggantinya dengan frasa. Tekan hapus tepat setelahnya untuk membatalkan.",
     "src": "fa2ec82dee"
   },
+  "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요.": {
+    "v": "Ketik pintasan dari Pengaturan > Umum > Papan Ketik > Penggantian Teks, lalu tekan spasi untuk mengubahnya menjadi frasa. Langsung tekan hapus untuk membatalkan. Jika satu pintasan punya beberapa frasa, pilih dari chip di atas.",
+    "src": "0b99e39c78"
+  },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
     "v": "Pilih layar awal (daftar frasa atau tampilan papan ketik) di Pengaturan > Layar awal, atau beralih langsung dari bilah alat",
     "src": "97bb0d9bbe"
@@ -7093,9 +7109,17 @@
     "v": "Pengaturan dikelompokkan menurut tujuannya: dari 16 bagian menjadi 8. Layar pertama terlipat jadi satu baris dan menampilkan nilai saat ini.",
     "src": "218adff1da"
   },
+  "설정의 '새 버전이 나왔어요' 줄과 '좋아진 점' 화면 보기": {
+    "v": "Di Pengaturan, lihat baris \"Versi baru tersedia\" dan layar \"Yang lebih baik\"",
+    "src": "c2ceb29763"
+  },
   "설정의 단축어에서 날짜 형식과 시간 형식을 직접 고를 수 있어요. 보기마다 오늘 날짜를 그 모양으로 그려서 보여드려요": {
     "v": "Pilih sendiri format tanggal dan waktu di Frasa dalam Pengaturan. Setiap pilihan menampilkan tanggal hari ini dalam bentuk itu",
     "src": "64784a4b4a"
+  },
+  "설정의 선물하기에서 Plus와 Pro 월 · 연 구독 선물 화면 보기 (값, 할인 표시, 자동 갱신 안내가 맞는지)": {
+    "v": "Di Pengaturan > Kirim Hadiah, lihat hadiah langganan bulanan dan tahunan Plus dan Pro (harga, diskon, info perpanjangan otomatis)",
+    "src": "35d8e273c0"
   },
   "설정할 값이 없습니다": {
     "v": "Tidak ada nilai untuk diatur",
@@ -7572,6 +7596,10 @@
   "아이폰 · 아이패드 · Mac 에서 같은 단축어를 써요": {
     "v": "Frasa yang sama di iPhone, iPad, dan Mac",
     "src": "2de72ece27"
+  },
+  "아이폰과 맥에서 단축어가 똑같이 보이는지 보기": {
+    "v": "Cek apakah frasa Anda tampil sama di iPhone dan Mac",
+    "src": "bd6f3f8b98"
   },
   "아이폰과 맥에서 단축어를 함께 써요 (베타)": {
     "v": "Frasa tersinkron di iPhone dan Mac (beta)",

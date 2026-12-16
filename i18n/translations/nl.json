@@ -3961,6 +3961,10 @@
     "v": "Kopieer iets in een andere app, dan staat het hier",
     "src": "20d42fe0e7"
   },
+  "다른 앱에서 복사한 글이 임시함에 들어오는지 보기": {
+    "v": "Controleer of tekst die je in andere apps kopieert in Te sorteren komt",
+    "src": "f631ac9ee5"
+  },
   "다른 앱에서 붙여넣기": {
     "v": "Plakken in andere apps",
     "src": "43186426db"
@@ -3984,6 +3988,10 @@
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Precies zoals het toetsenbord eruitziet in andere apps. Tik om het meteen te proberen.",
     "src": "8a71491838"
+  },
+  "다른 앱에서 키보드를 바꿔 단축어를 눌러 바로 넣어 보기": {
+    "v": "Schakel in een andere app naar het toetsenbord en tik op een fragment om het in te voegen",
+    "src": "4558e6db86"
   },
   "다른 이름도 눌러 보세요": {
     "v": "Probeer ook een andere naam",
@@ -6932,6 +6940,10 @@
     "v": "Het scherm voor een nieuw fragment kijkt niet meer mee op je klembord. Plakken is nu een knop",
     "src": "b3759161c9"
   },
+  "새 단축어를 만들고, 고치고, 지워 보기 (카드 묶음, 연락처 같은 모양도)": {
+    "v": "Maak, wijzig en verwijder fragmenten (ook vormen zoals kaartsets en contacten)",
+    "src": "ad7a7d7c7b"
+  },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "v": "Probeer eerst te herstellen voordat je iets nieuws maakt. Als je nu bewaart, kan het bestand dat we niet konden lezen worden overschreven.",
     "src": "3ab760f536"
@@ -7182,6 +7194,10 @@
     "v": "Typ een afkorting uit Instellingen > Algemeen > Toetsenbord > Tekstvervanging en druk op spatie om de zin te krijgen. Druk direct daarna op wissen om het ongedaan te maken.",
     "src": "fa2ec82dee"
   },
+  "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요.": {
+    "v": "Typ een afkorting uit Instellingen > Algemeen > Toetsenbord > Tekstvervanging en druk op de spatiebalk om er de zin van te maken. Druk direct daarna op verwijderen om dit ongedaan te maken. Heeft een afkorting meerdere zinnen, kies er dan een uit de suggesties boven de toetsen.",
+    "src": "0b99e39c78"
+  },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
     "v": "Kies je beginscherm (fragmentenlijst of toetsenbord) bij Instellingen > Beginscherm, of schakel direct om met de knop in de werkbalk",
     "src": "97bb0d9bbe"
@@ -7330,9 +7346,17 @@
     "v": "Instellingen is gegroepeerd op wat je wilt doen: van zestien onderdelen naar acht. Het eerste scherm klapt in tot één rij en toont je huidige keuze.",
     "src": "218adff1da"
   },
+  "설정의 '새 버전이 나왔어요' 줄과 '좋아진 점' 화면 보기": {
+    "v": "Bekijk in Instellingen de regel 'Nieuwe versie beschikbaar' en het scherm 'Wat is er beter'",
+    "src": "c2ceb29763"
+  },
   "설정의 단축어에서 날짜 형식과 시간 형식을 직접 고를 수 있어요. 보기마다 오늘 날짜를 그 모양으로 그려서 보여드려요": {
     "v": "Kies zelf de datum- en tijdnotatie onder Fragmenten in Instellingen. Elke keuze toont de datum van vandaag in die vorm",
     "src": "64784a4b4a"
+  },
+  "설정의 선물하기에서 Plus와 Pro 월 · 연 구독 선물 화면 보기 (값, 할인 표시, 자동 갱신 안내가 맞는지)": {
+    "v": "Bekijk in Instellingen > Stuur een cadeau de maand- en jaarabonnementen van Plus en Pro als cadeau (prijs, korting, melding over automatisch verlengen)",
+    "src": "35d8e273c0"
   },
   "설정할 값이 없습니다": {
     "v": "Geen waarden om in te stellen",
@@ -7821,6 +7845,10 @@
   "아이폰 · 아이패드 · Mac 에서 같은 단축어를 써요": {
     "v": "Dezelfde fragmenten op iPhone, iPad en Mac",
     "src": "2de72ece27"
+  },
+  "아이폰과 맥에서 단축어가 똑같이 보이는지 보기": {
+    "v": "Controleer of je fragmenten er op iPhone en Mac hetzelfde uitzien",
+    "src": "bd6f3f8b98"
   },
   "아이폰과 맥에서 단축어를 함께 써요 (베타)": {
     "v": "Fragmenten blijven gelijk op iPhone en Mac (bèta)",

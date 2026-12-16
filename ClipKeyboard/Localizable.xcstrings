@@ -271579,145 +271579,145 @@
         }
       }
     },
-    "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요." : {
-      "comment" : "Footer for the text replacement toggle",
+    "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요." : {
+      "comment" : "Footer for the text replacement toggle. The chips are the suggestion buttons shown above the keys.",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "اكتب اختصارًا من الإعدادات > عام > لوحة المفاتيح > استبدال النص، ثم اضغط مسافة ليتحول إلى النص الكامل. اضغط حذف بعدها مباشرة للتراجع."
+            "value" : "اكتب اختصارًا من الإعدادات > عام > لوحة المفاتيح > استبدال النص، ثم اضغط مسافة لتحويله إلى العبارة. اضغط حذف بعدها مباشرة للتراجع. إذا كان للاختصار عدة عبارات، فاختر من الاقتراحات في الأعلى."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Napište zkratku z Nastavení > Obecné > Klávesnice > Nahrazování textu a stiskněte mezerník, změní se na frázi. Hned potom stiskněte Smazat a vrátíte to zpět."
+            "value" : "Napište zkratku z Nastavení > Obecné > Klávesnice > Náhrada textu a stiskněte mezerník, zkratka se změní na text. Hned poté to vrátíte klávesou Delete. Má-li zkratka více textů, vyberte si z návrhů nahoře."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skriv en genvej fra Indstillinger > Generelt > Tastatur > Teksterstatning, og tryk på mellemrum for at skifte til sætningen. Tryk på slet lige efter for at fortryde."
+            "value" : "Skriv en genvej fra Indstillinger > Generelt > Tastatur > Teksterstatning, og tryk på mellemrum for at få frasen. Tryk på slet lige efter for at fortryde. Har en genvej flere fraser, kan du vælge en på knapperne ovenfor."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tippe ein Kürzel aus Einstellungen > Allgemein > Tastatur > Textersetzung und drück die Leertaste, um es durch den Text zu ersetzen. Drück direkt danach Löschen, um es rückgängig zu machen."
+            "value" : "Tippe ein Kürzel aus Einstellungen > Allgemein > Tastatur > Textersetzung und dann die Leertaste, um es in den Text zu verwandeln. Mit der Löschtaste direkt danach machst du es rückgängig. Hat ein Kürzel mehrere Texte, wähle oben einen Chip aus."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πληκτρολογήστε μια συντόμευση από Ρυθμίσεις > Γενικά > Πληκτρολόγιο > Αντικατάσταση κειμένου και πατήστε διάστημα για να γίνει η φράση. Πατήστε διαγραφή αμέσως μετά για αναίρεση."
+            "value" : "Πληκτρολογήστε μια συντόμευση από τις Ρυθμίσεις > Γενικά > Πληκτρολόγιο > Αντικατάσταση κειμένου και πατήστε το διάστημα για να γίνει το κείμενό της. Για αναίρεση, πατήστε αμέσως διαγραφή. Αν μια συντόμευση έχει πολλά κείμενα, επιλέξτε ένα από τα κουμπιά πάνω από τα πλήκτρα."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Type a shortcut from Settings > General > Keyboard > Text Replacement and press space to turn it into the phrase. Press delete right after to undo."
+            "value" : "Type a shortcut from Settings > General > Keyboard > Text Replacement and press space to turn it into the phrase. Press delete right after to undo. If a shortcut has several phrases, pick one from the chips above."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escribe un atajo de Ajustes > General > Teclado > Sustitución de texto y pulsa espacio para cambiarlo por la frase. Pulsa borrar justo después para deshacerlo."
+            "value" : "Escribe un atajo de Configuración > General > Teclado > Reemplazo de texto y toca espacio para cambiarlo por la frase. Toca borrar enseguida para deshacer. Si un atajo tiene varias frases, elige una en las sugerencias de arriba."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kirjoita oikotie kohdasta Asetukset > Yleiset > Näppäimistö > Tekstinkorvaus ja paina välilyöntiä, niin se vaihtuu fraasiksi. Peru painamalla poistoa heti perään."
+            "value" : "Kirjoita oikotie kohdasta Asetukset > Yleiset > Näppäimistö > Tekstin korvaus ja paina välilyöntiä, niin se vaihtuu lauseeksi. Kumoa painamalla heti poistonäppäintä. Jos oikotiellä on useita lauseita, valitse yksi yllä olevista ehdotuksista."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tapez un raccourci de Réglages > Général > Clavier > Remplacement de texte puis espace pour le changer en expression. Touchez Effacer juste après pour annuler."
+            "value" : "Saisissez un raccourci de Réglages > Général > Clavier > Remplacement de texte, puis espace pour obtenir la phrase. Touchez Supprimer juste après pour annuler. Si un raccourci a plusieurs phrases, choisissez-en une dans les suggestions au-dessus."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ketik pintasan dari Pengaturan > Umum > Papan Ketik > Penggantian Teks lalu tekan spasi untuk menggantinya dengan frasa. Tekan hapus tepat setelahnya untuk membatalkan."
+            "value" : "Ketik pintasan dari Pengaturan > Umum > Papan Ketik > Penggantian Teks, lalu tekan spasi untuk mengubahnya menjadi frasa. Langsung tekan hapus untuk membatalkan. Jika satu pintasan punya beberapa frasa, pilih dari chip di atas."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Digita un'abbreviazione di Impostazioni > Generali > Tastiera > Sostituzione testo e premi spazio per trasformarla nella frase. Premi Elimina subito dopo per annullare."
+            "value" : "Digita un'abbreviazione di Impostazioni > Generali > Tastiera > Sostituzione testo e premi spazio per trasformarla nella frase. Premi subito cancella per annullare. Se ha più frasi, scegline una dai suggerimenti sopra i tasti."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "「設定 > 一般 > キーボード > ユーザ辞書」の読みを入力してスペースを押すと、単語に置き換わります。すぐに削除キーを押すと元に戻ります。"
+            "value" : "設定 > 一般 > キーボード > ユーザ辞書の「よみ」を入力してスペースを押すと、語句に変わります。直後に削除を押すと元に戻ります。語句が複数ある場合は、上の候補から選べます。"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skriv en snarvei fra Innstillinger > Generelt > Tastatur > Teksterstatning og trykk på mellomrom for å bytte til frasen. Trykk på slett rett etterpå for å angre."
+            "value" : "Skriv en snarvei fra Innstillinger > Generelt > Tastatur > Teksterstatning og trykk mellomrom for å få frasen. Trykk slett rett etterpå for å angre. Har en snarvei flere fraser, velger du fra forslagene over tastene."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Typ een afkorting uit Instellingen > Algemeen > Toetsenbord > Tekstvervanging en druk op spatie om de zin te krijgen. Druk direct daarna op wissen om het ongedaan te maken."
+            "value" : "Typ een afkorting uit Instellingen > Algemeen > Toetsenbord > Tekstvervanging en druk op de spatiebalk om er de zin van te maken. Druk direct daarna op verwijderen om dit ongedaan te maken. Heeft een afkorting meerdere zinnen, kies er dan een uit de suggesties boven de toetsen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wpisz skrót z Ustawienia > Ogólne > Klawiatura > Zastępowanie tekstu i naciśnij spację, aby zamienić go na frazę. Naciśnij usuń zaraz potem, aby cofnąć."
+            "value" : "Wpisz skrót z Ustawienia > Ogólne > Klawiatura > Zastępowanie tekstu i naciśnij spację, aby zamienić go na zwrot. Usuń od razu, aby cofnąć. Gdy skrót ma kilka zwrotów, wybierz jeden z etykiet powyżej."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Digite um atalho de Ajustes > Geral > Teclado > Substituição de Texto e toque em espaço para trocar pela frase. Toque em apagar logo depois para desfazer."
+            "value" : "Digite um atalho de Ajustes > Geral > Teclado > Substituição de Texto e toque em espaço para virar a frase. Toque em apagar logo depois para desfazer. Se o atalho tiver várias frases, escolha nas sugestões acima."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Наберите сокращение из «Настройки > Основные > Клавиатура > Замена текста» и нажмите пробел, чтобы получить фразу. Сразу нажмите «Удалить», чтобы отменить."
+            "value" : "Введите сокращение из «Настройки > Основные > Клавиатура > Замена текста» и нажмите пробел: появится фраза. Сразу нажмите удаление, чтобы отменить. Если фраз у сокращения несколько, выберите нужную в подсказках сверху."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skriv en kortkod från Inställningar > Allmänt > Tangentbord > Textersättning och tryck på mellanslag för att byta till frasen. Tryck på radera direkt efteråt för att ångra."
+            "value" : "Skriv ett kortkommando från Inställningar > Allmänt > Tangentbord > Textersättning och tryck på mellanslag för att byta det mot frasen. Tryck på radera direkt efteråt för att ångra. Har ett kortkommando flera fraser väljer du en bland förslagen ovanför."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "พิมพ์คำย่อจาก การตั้งค่า > ทั่วไป > แป้นพิมพ์ > การแทนที่ข้อความ แล้วกดเว้นวรรคเพื่อเปลี่ยนเป็นวลี กดลบทันทีเพื่อเลิกทำ"
+            "value" : "พิมพ์คำย่อจาก การตั้งค่า > ทั่วไป > แป้นพิมพ์ > การแทนที่ข้อความ แล้วกดเว้นวรรคเพื่อเปลี่ยนเป็นวลี กดลบทันทีเพื่อเลิกทำ หากคำย่อมีหลายวลี ให้เลือกจากตัวเลือกด้านบน"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayarlar > Genel > Klavye > Metin Değiştirme'deki bir kısayolu yazıp boşluğa basın, ifadeye dönüşsün. Hemen ardından silmeye basarak geri alabilirsiniz."
+            "value" : "Ayarlar > Genel > Klavye > Metin Değiştirme'deki bir kısaltmayı yazıp boşluğa basınca metne dönüşür. Hemen ardından silme tuşuna basınca geri alınır. Bir kısaltmanın birden çok metni varsa üstteki çiplerden seçin."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gõ một phím tắt trong Cài đặt > Cài đặt chung > Bàn phím > Thay thế văn bản rồi nhấn dấu cách để đổi thành cụm từ. Nhấn xóa ngay sau đó để hoàn tác."
+            "value" : "Gõ từ viết tắt đã đặt trong Cài đặt > Cài đặt chung > Bàn phím > Thay thế văn bản rồi nhấn dấu cách để đổi thành cụm từ. Nhấn xóa ngay sau đó để hoàn tác. Nếu một từ viết tắt có nhiều cụm từ, hãy chọn ở các thẻ phía trên."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "输入“设置 > 通用 > 键盘 > 文本替换”里的输入码并按空格，即可换成对应短语。紧接着按删除键可撤销。"
+            "value" : "输入“设置 > 通用 > 键盘 > 文本替换”里的输入码并按空格，即可换成对应短语。紧接着按删除键可撤销。一个输入码对应多个短语时，请在上方的提示条中选择。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "輸入「設定 > 一般 > 鍵盤 > 文字替換」裡的輸入碼並按空格，即可換成對應短語。緊接著按刪除鍵可復原。"
+            "value" : "輸入「設定 > 一般 > 鍵盤 > 文字替換」裡的輸入碼並按空格，即可換成對應短語。緊接著按刪除鍵可復原。一個輸入碼對應多個短語時，請在上方的提示列中選擇。"
           }
         }
       }
@@ -486336,13 +486336,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "في تطبيق آخر، بدّل إلى لوحة المفاتيح واضغط عبارة لإدراجها"
+            "value" : "في تطبيق آخر، بدّل إلى لوحة المفاتيح واضغط على عبارة لإدراجها"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "V jiné aplikaci přepněte na klávesnici a klepnutím vložte frázi"
+            "value" : "V jiné aplikaci přepněte klávesnici a klepnutím na frázi ji vložte"
           }
         },
         "da" : {
@@ -486360,7 +486360,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σε άλλη εφαρμογή, αλλάξτε στο πληκτρολόγιο και πατήστε μια φράση για να την εισαγάγετε"
+            "value" : "Σε άλλη εφαρμογή, αλλάξτε πληκτρολόγιο και πατήστε μια φράση για να την εισαγάγετε"
           }
         },
         "en" : {
@@ -486378,37 +486378,37 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vaihda toisessa sovelluksessa näppäimistöön ja lisää fraasi napauttamalla"
+            "value" : "Vaihda toisessa apissa näppäimistöön ja lisää fraasi napauttamalla"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dans une autre app, passez au clavier et touchez une phrase pour l’insérer"
+            "value" : "Dans une autre app, passer au clavier et toucher une phrase pour l’insérer"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Di aplikasi lain, ganti ke papan ketik dan ketuk frasa untuk menyisipkannya"
+            "value" : "Di app lain, beralih ke keyboard ini dan ketuk frasa untuk memasukkannya"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In un’altra app, passa alla tastiera e tocca una frase per inserirla"
+            "value" : "In un'altra app, passa alla tastiera e tocca una frase per inserirla"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "別のアプリでキーボードを切り替え、定型文をタップしてそのまま入力してみる"
+            "value" : "他のアプリでキーボードを切り替え、定型文をタップして入力してみる"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bytt til tastaturet i en annen app, og trykk på en frase for å sette den inn"
+            "value" : "I en annen app, bytt til tastaturet og trykk på en frase for å sette den inn"
           }
         },
         "nl" : {
@@ -486420,19 +486420,19 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "W innej aplikacji przełącz na klawiaturę i stuknij frazę, aby ją wstawić"
+            "value" : "W innej aplikacji przełącz klawiaturę i stuknij frazę, aby ją wstawić"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em outro app, troque para o teclado e toque em uma frase para inseri-la"
+            "value" : "Em outro app, mudar para o teclado e tocar em uma frase para inseri-la"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В другом приложении переключитесь на клавиатуру и нажмите фразу, чтобы вставить её"
+            "value" : "В другом приложении переключиться на клавиатуру и нажать фразу, чтобы вставить ее"
           }
         },
         "sv" : {
@@ -486444,7 +486444,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ในแอปอื่น สลับไปที่แป้นพิมพ์แล้วแตะข้อความด่วนเพื่อใส่ทันที"
+            "value" : "ในแอปอื่น สลับแป้นพิมพ์แล้วแตะข้อความด่วนเพื่อแทรก"
           }
         },
         "tr" : {
@@ -486456,7 +486456,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ở ứng dụng khác, chuyển sang bàn phím và chạm một cụm từ để chèn ngay"
+            "value" : "Ở app khác, chuyển sang bàn phím rồi chạm một cụm từ để chèn"
           }
         },
         "zh-Hans" : {
@@ -486479,31 +486479,31 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تحقق من أن النص المنسوخ في التطبيقات الأخرى يصل إلى «للترتيب»"
+            "value" : "تحقق من وصول النص المنسوخ في التطبيقات الأخرى إلى «للترتيب»"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ověřte, že text zkopírovaný v jiných aplikacích se objeví v sekci K roztřídění"
+            "value" : "Zkontrolujte, že se text zkopírovaný v jiných aplikacích objeví v K roztřídění"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tjek, at tekst kopieret i andre apps havner i Til sortering"
+            "value" : "Tjek, at tekst kopieret i andre apps lander i Til sortering"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prüfen, ob in anderen Apps kopierter Text unter „Zu sortieren“ landet"
+            "value" : "Prüfen, ob in anderen Apps kopierter Text in Zu sortieren landet"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ελέγξτε ότι το κείμενο που αντιγράφετε σε άλλες εφαρμογές φτάνει στο «Προς ταξινόμηση»"
+            "value" : "Δείτε αν το κείμενο που αντιγράφετε σε άλλες εφαρμογές φτάνει στο «Προς ταξινόμηση»"
           }
         },
         "en" : {
@@ -486515,67 +486515,67 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Comprueba que el texto copiado en otras apps llega a Por ordenar"
+            "value" : "Revisa que el texto copiado en otras apps llegue a Por ordenar"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarkista, että muissa sovelluksissa kopioitu teksti päätyy Lajiteltaviin"
+            "value" : "Tarkista, että muissa apeissa kopioitu teksti tulee Lajiteltavat-välilehdelle"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vérifiez que le texte copié dans d’autres apps arrive dans « À trier »"
+            "value" : "Vérifier que le texte copié dans d’autres apps arrive dans À trier"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Periksa apakah teks yang disalin di aplikasi lain masuk ke Perlu Dipilah"
+            "value" : "Cek apakah teks yang disalin di app lain masuk ke Perlu Dipilah"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Controlla che il testo copiato in altre app arrivi in «Da riordinare»"
+            "value" : "Controlla che il testo copiato in altre app arrivi in Da riordinare"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "別のアプリでコピーした文章が「仕分け待ち」に入るか確かめる"
+            "value" : "他のアプリでコピーした文章が仕分け待ちに入るか確認する"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sjekk at tekst kopiert i andre apper havner i Til sortering"
+            "value" : "Se at tekst kopiert i andre apper havner i Til sortering"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Controleer of tekst die je in andere apps kopieert in ‘Te sorteren’ komt"
+            "value" : "Controleer of tekst die je in andere apps kopieert in Te sorteren komt"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sprawdź, czy tekst skopiowany w innych aplikacjach trafia do sekcji Do uporządkowania"
+            "value" : "Sprawdź, czy tekst skopiowany w innych aplikacjach trafia do Do uporządkowania"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Veja se o texto copiado em outros apps chega em Para organizar"
+            "value" : "Ver se o texto copiado em outros apps chega em Para organizar"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Проверьте, попадает ли текст, скопированный в других приложениях, в «К разбору»"
+            "value" : "Проверить, что текст из других приложений попадает в «К разбору»"
           }
         },
         "sv" : {
@@ -486587,19 +486587,19 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ดูว่าข้อความที่คัดลอกในแอปอื่นเข้ามาใน \"รอจัดการ\" หรือไม่"
+            "value" : "ดูว่าข้อความที่คัดลอกจากแอปอื่นเข้ามาใน รอจัดการ ไหม"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Başka uygulamalarda kopyalanan metnin Ayıklanacaklar'a düşüp düşmediğine bakın"
+            "value" : "Diğer uygulamalarda kopyalanan metnin Ayıklanacaklar'a geldiğini kontrol edin"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Xem văn bản sao chép ở ứng dụng khác có vào Cần sắp xếp không"
+            "value" : "Kiểm tra văn bản sao chép ở app khác có vào Cần sắp xếp không"
           }
         },
         "zh-Hans" : {
@@ -486622,19 +486622,19 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "أنشئ العبارات وعدّلها واحذفها (بما في ذلك أشكال مثل مجموعات البطاقات وجهات الاتصال)"
+            "value" : "أنشئ عبارات وعدّلها واحذفها (بما فيها أشكال مثل مجموعات البطاقات وجهات الاتصال)"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vytvořte, upravte a smažte fráze (včetně tvarů jako sady karet a kontakty)"
+            "value" : "Vytvořte, upravte a smažte fráze (i tvary jako sady karet a kontakty)"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opret, redigér og slet fraser (også former som kortsæt og kontakter)"
+            "value" : "Opret, rediger og slet fraser (også former som kortsæt og kontakter)"
           }
         },
         "de" : {
@@ -486646,7 +486646,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δημιουργήστε, επεξεργαστείτε και διαγράψτε φράσεις (και σχήματα όπως σετ καρτών και επαφές)"
+            "value" : "Δημιουργήστε, αλλάξτε και διαγράψτε φράσεις (και μορφές όπως σετ καρτών και επαφές)"
           }
         },
         "en" : {
@@ -486658,91 +486658,91 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Crea, edita y borra frases (incluidas formas como juegos de tarjetas y contactos)"
+            "value" : "Crea, edita y elimina frases (también formatos como grupos de tarjetas y contactos)"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Luo, muokkaa ja poista fraaseja (myös muotoja kuten korttisarjat ja yhteystiedot)"
+            "value" : "Luo, muokkaa ja poista fraaseja (myös korttisarjat, yhteystiedot ja muut muodot)"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Créez, modifiez et supprimez des phrases (y compris des formes comme les jeux de cartes et les contacts)"
+            "value" : "Créer, modifier et supprimer des phrases (y compris les lots de cartes et les contacts)"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buat, ubah, dan hapus frasa (termasuk bentuk seperti set kartu dan kontak)"
+            "value" : "Buat, edit, dan hapus frasa (termasuk bentuk seperti set kartu dan kontak)"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Crea, modifica ed elimina frasi (anche forme come set di schede e contatti)"
+            "value" : "Crea, modifica ed elimina delle frasi (anche forme come gruppi di schede e contatti)"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "定型文を作って、直して、消してみる（カードセットや連絡先などの形も）"
+            "value" : "定型文を作成、編集、削除してみる（カードのセットや連絡先などの形式も）"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lag, rediger og slett fraser (også former som kortsett og kontakter)"
+            "value" : "Opprette, endre og slette fraser (også oppsett som kortsett og kontakter)"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Maak, bewerk en verwijder fragmenten (ook vormen zoals kaartensets en contacten)"
+            "value" : "Maak, wijzig en verwijder fragmenten (ook vormen zoals kaartsets en contacten)"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Twórz, edytuj i usuwaj frazy (także kształty jak zestawy kart i kontakty)"
+            "value" : "Twórz, edytuj i usuwaj frazy (także w formach takich jak zestawy kart i kontakty)"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Crie, edite e apague frases (incluindo formatos como conjuntos de cartões e contatos)"
+            "value" : "Criar, editar e apagar frases (também formatos como grupos de cartões e contatos)"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Создайте, измените и удалите фразы (включая формы вроде наборов карточек и контактов)"
+            "value" : "Создать, изменить и удалить фразы (в том числе наборы карт, контакты и т. п.)"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skapa, redigera och radera fraser (även former som kortset och kontakter)"
+            "value" : "Skapa, redigera och radera fraser (även typer som kortuppsättningar och kontakter)"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สร้าง แก้ไข และลบข้อความด่วน (รวมถึงรูปแบบอย่างชุดการ์ดและรายชื่อติดต่อ)"
+            "value" : "ลองสร้าง แก้ไข และลบข้อความด่วน (รวมถึงแบบชุดการ์ดและรายชื่อติดต่อ)"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "İfade oluşturun, düzenleyin ve silin (kart setleri ve kişiler gibi biçimler dahil)"
+            "value" : "İfade oluşturun, düzenleyin ve silin (kart setleri ve kişiler gibi biçimler de)"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tạo, sửa và xoá cụm từ (cả các kiểu như bộ thẻ và danh bạ)"
+            "value" : "Tạo, sửa, xóa cụm từ (cả các dạng như bộ thẻ, liên hệ)"
           }
         },
         "zh-Hans" : {
@@ -486765,13 +486765,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تحقق من أن العبارات تبدو نفسها على iPhone وMac"
+            "value" : "تأكد من ظهور عباراتك بالشكل نفسه على iPhone وMac"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ověřte, že fráze vypadají stejně na iPhonu i Macu"
+            "value" : "Zkontrolujte, že fráze vypadají na iPhonu i Macu stejně"
           }
         },
         "da" : {
@@ -486789,7 +486789,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ελέγξτε ότι οι φράσεις σας φαίνονται ίδιες σε iPhone και Mac"
+            "value" : "Δείτε αν οι φράσεις σας εμφανίζονται ίδιες σε iPhone και Mac"
           }
         },
         "en" : {
@@ -486801,43 +486801,43 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Comprueba que tus frases se ven igual en iPhone y Mac"
+            "value" : "Revisa que tus frases se vean igual en iPhone y Mac"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarkista, että fraasisi näyttävät samalta iPhonessa ja Macissa"
+            "value" : "Tarkista, että fraasit näyttävät samoilta iPhonessa ja Macissa"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vérifiez que vos phrases s’affichent de la même façon sur iPhone et Mac"
+            "value" : "Vérifier que vos phrases sont identiques sur iPhone et Mac"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Periksa apakah frasa Anda terlihat sama di iPhone dan Mac"
+            "value" : "Cek apakah frasa Anda tampil sama di iPhone dan Mac"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Controlla che le tue frasi appaiano uguali su iPhone e Mac"
+            "value" : "Controlla che le frasi appaiano uguali su iPhone e Mac"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iPhoneとMacで定型文が同じに見えるか確かめる"
+            "value" : "iPhoneとMacで定型文が同じように表示されるか確認する"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sjekk at frasene dine ser like ut på iPhone og Mac"
+            "value" : "Se at frasene ser like ut på iPhone og Mac"
           }
         },
         "nl" : {
@@ -486849,19 +486849,19 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sprawdź, czy Twoje frazy wyglądają tak samo na iPhonie i Macu"
+            "value" : "Sprawdź, czy frazy wyglądają tak samo na iPhone i Mac"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Veja se suas frases aparecem iguais no iPhone e no Mac"
+            "value" : "Ver se as frases aparecem iguais no iPhone e no Mac"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Проверьте, одинаково ли выглядят ваши фразы на iPhone и Mac"
+            "value" : "Проверить, что фразы выглядят одинаково на iPhone и Mac"
           }
         },
         "sv" : {
@@ -486873,19 +486873,19 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ดูว่าข้อความด่วนบน iPhone และ Mac แสดงเหมือนกันหรือไม่"
+            "value" : "ดูว่าข้อความด่วนแสดงเหมือนกันบน iPhone และ Mac ไหม"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "İfadelerinizin iPhone ve Mac'te aynı göründüğüne bakın"
+            "value" : "İfadelerinizin iPhone ve Mac'te aynı göründüğünü kontrol edin"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Xem cụm từ trên iPhone và Mac có giống nhau không"
+            "value" : "Kiểm tra cụm từ có hiển thị giống nhau trên iPhone và Mac không"
           }
         },
         "zh-Hans" : {
@@ -486908,31 +486908,31 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "في الإعدادات > إرسال هدية، اطّلع على هدايا اشتراك Plus وPro الشهرية والسنوية (السعر والخصم وتنبيه التجديد التلقائي)"
+            "value" : "في الإعدادات > إرسال هدية، اطّلع على هدايا اشتراك Plus وPro الشهري والسنوي (السعر، الخصم، تنبيه التجديد التلقائي)"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "V Nastavení > Darovat se podívejte na dárky předplatného Plus a Pro měsíční i roční (cena, sleva, upozornění na automatické obnovení)"
+            "value" : "V Nastavení > Poslat dárek si prohlédněte dárkové měsíční a roční předplatné Plus a Pro (cena, sleva, informace o automatickém obnovení)"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Under Indstillinger > Send en gave: se Plus- og Pro-abonnementsgaver, månedlige og årlige (pris, rabat, besked om automatisk fornyelse)"
+            "value" : "Se gaveabonnementerne for Plus og Pro pr. måned og år i Indstillinger > Send en gave (pris, rabat, info om automatisk fornyelse)"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Unter Einstellungen > Verschenken die Plus- und Pro-Abo-Geschenke für Monat und Jahr ansehen (Preis, Rabatt, Hinweis zur automatischen Verlängerung)"
+            "value" : "Unter Einstellungen > Geschenk senden die Geschenkabos für Plus und Pro (monatlich, jährlich) ansehen (Preis, Rabatt, Hinweis zur Verlängerung)"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Στις Ρυθμίσεις > Κάντε δώρο, δείτε τα δώρα συνδρομής Plus και Pro, μηνιαία και ετήσια (τιμή, έκπτωση, ειδοποίηση αυτόματης ανανέωσης)"
+            "value" : "Στις Ρυθμίσεις > Αποστολή δώρου, δείτε τα δώρα μηνιαίας και ετήσιας συνδρομής Plus και Pro (τιμή, έκπτωση, ειδοποίηση αυτόματης ανανέωσης)"
           }
         },
         "en" : {
@@ -486944,91 +486944,91 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En Ajustes > Enviar un regalo, revisa los regalos de suscripción Plus y Pro mensuales y anuales (precio, descuento, aviso de renovación automática)"
+            "value" : "En Configuración > Enviar un regalo, revisa los regalos de suscripción mensual y anual de Plus y Pro (precio, descuento, aviso de renovación automática)"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Katso Asetukset > Lähetä lahjaksi -kohdasta Plus- ja Pro-tilauslahjat kuukaudeksi ja vuodeksi (hinta, alennus, automaattisen uusinnan ilmoitus)"
+            "value" : "Katso kohdasta Asetukset > Lähetä lahja Plus- ja Pro-lahjatilaukset kuukaudeksi ja vuodeksi (hinta, alennus, ilmoitus automaattisesta uusimisesta)"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dans Réglages > Offrir, regardez les cadeaux d’abonnement Plus et Pro mensuels et annuels (prix, remise, mention du renouvellement automatique)"
+            "value" : "Dans Réglages > Offrir un cadeau, regarder les abonnements Plus et Pro, mensuels et annuels, à offrir (prix, remise, avis de renouvellement automatique)"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Di Pengaturan > Kirim Hadiah, lihat hadiah langganan Plus dan Pro bulanan serta tahunan (harga, diskon, pemberitahuan perpanjangan otomatis)"
+            "value" : "Di Pengaturan > Kirim Hadiah, lihat hadiah langganan bulanan dan tahunan Plus dan Pro (harga, diskon, info perpanjangan otomatis)"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In Impostazioni > Regala, guarda i regali di abbonamento Plus e Pro mensili e annuali (prezzo, sconto, avviso di rinnovo automatico)"
+            "value" : "In Impostazioni > Invia un regalo, guarda i regali degli abbonamenti mensili e annuali Plus e Pro (prezzo, sconto, avviso di rinnovo automatico)"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "設定の「ギフトを贈る」で、PlusとProの月・年サブスクリプションのギフト画面を見る（価格、割引表示、自動更新の案内）"
+            "value" : "設定の「ギフトを贈る」で、PlusとProの月額・年額サブスクのギフト画面を見る（価格、割引表示、自動更新の案内が正しいか）"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Under Innstillinger > Send en gave: se Plus- og Pro-abonnementsgaver, månedlige og årlige (pris, rabatt, varsel om automatisk fornyelse)"
+            "value" : "I Innstillinger > Send en gave, se på Plus- og Pro-abonnementene (måned og år) som gave (pris, rabatt, info om automatisk fornyelse)"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bekijk in Instellingen > Geef cadeau de Plus- en Pro-abonnementscadeaus per maand en per jaar (prijs, korting, melding over automatische verlenging)"
+            "value" : "Bekijk in Instellingen > Stuur een cadeau de maand- en jaarabonnementen van Plus en Pro als cadeau (prijs, korting, melding over automatisch verlengen)"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "W Ustawienia > Podaruj obejrzyj prezenty subskrypcji Plus i Pro miesięczne i roczne (cena, rabat, informacja o automatycznym odnowieniu)"
+            "value" : "W Ustawienia > Wyślij prezent zobacz prezenty: miesięczne i roczne subskrypcje Plus i Pro (cena, zniżka, informacja o autoodnawianiu)"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em Ajustes > Presentear, veja os presentes de assinatura Plus e Pro mensais e anuais (preço, desconto, aviso de renovação automática)"
+            "value" : "Em Ajustes > Enviar um presente, ver as assinaturas mensais e anuais Plus e Pro para presente (preço, desconto, aviso de renovação automática)"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В Настройки > Подарить посмотрите подарки подписки Plus и Pro на месяц и на год (цена, скидка, уведомление об автопродлении)"
+            "value" : "В «Настройки > Отправить подарок» посмотреть подарочные подписки Plus и Pro на месяц и год (цена, скидка, сообщение об автопродлении)"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Under Inställningar > Ge som present: titta på Plus- och Pro-prenumerationsgåvor, månad och år (pris, rabatt, meddelande om automatisk förnyelse)"
+            "value" : "Titta på Plus- och Pro-prenumerationerna per månad och år under Inställningar > Skicka en gåva (pris, rabatt, info om automatisk förnyelse)"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ในการตั้งค่า > ส่งของขวัญ ดูหน้าของขวัญการสมัคร Plus และ Pro รายเดือนและรายปี (ราคา ส่วนลด และคำแจ้งการต่ออายุอัตโนมัติ)"
+            "value" : "ใน การตั้งค่า > ส่งของขวัญ ดูของขวัญการสมัครรับ Plus และ Pro รายเดือนและรายปี (ราคา ส่วนลด ข้อความแจ้งต่ออายุอัตโนมัติ)"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayarlar > Hediye Et'te Plus ve Pro aylık ve yıllık abonelik hediyelerine bakın (fiyat, indirim, otomatik yenileme uyarısı)"
+            "value" : "Ayarlar > Hediye Gönder'de Plus ve Pro aylık ve yıllık abonelik hediyelerine bakın (fiyat, indirim, otomatik yenileme bilgisi)"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trong Cài đặt > Tặng quà, xem quà tặng gói Plus và Pro theo tháng và năm (giá, giảm giá, thông báo tự gia hạn)"
+            "value" : "Trong Cài đặt > Tặng quà, xem phần tặng gói Plus và Pro theo tháng, năm (giá, giảm giá, thông báo tự động gia hạn)"
           }
         },
         "zh-Hans" : {
@@ -487051,31 +487051,31 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "في الإعدادات، اطّلع على سطر \"يتوفر إصدار جديد\" وشاشة \"ما الذي تحسّن\""
+            "value" : "في الإعدادات، اطّلع على سطر «يتوفر إصدار جديد» وشاشة «ما الذي تحسّن»"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "V Nastavení se podívejte na řádek „Je k dispozici nová verze“ a obrazovku „Co je lepší“"
+            "value" : "V Nastavení si prohlédněte řádek „Je k dispozici nová verze“ a obrazovku „Co je lepší“"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se rækken \"Ny version tilgængelig\" og skærmen \"Hvad er blevet bedre\" i Indstillinger"
+            "value" : "Se rækken \"Ny version tilgængelig\" og skærmen \"Det er blevet bedre\" i Indstillinger"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In den Einstellungen die Zeile „Neue Version verfügbar“ und den Bildschirm „Was besser ist“ ansehen"
+            "value" : "In den Einstellungen die Zeile „Neue Version verfügbar“ und die Ansicht „Was besser ist“ ansehen"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Στις Ρυθμίσεις, δείτε τη γραμμή «Διατίθεται νέα έκδοση» και την οθόνη «Τι βελτιώθηκε»"
+            "value" : "Στις Ρυθμίσεις, δείτε τη γραμμή «Διαθέσιμη νέα έκδοση» και την οθόνη «Τι βελτιώθηκε»"
           }
         },
         "en" : {
@@ -487087,73 +487087,73 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En Ajustes, revisa la fila «Hay una nueva versión» y la pantalla «Qué ha mejorado»"
+            "value" : "En Configuración, revisa la fila \"Hay una versión nueva\" y la pantalla \"Qué mejoró\""
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Katso Asetuksista rivi ”Uusi versio saatavilla” ja näkymä ”Mikä parani”"
+            "value" : "Katso Asetuksista rivi ”Uusi versio saatavilla” ja näkymä ”Mikä on parantunut”"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dans Réglages, regardez la ligne « Nouvelle version disponible » et l’écran « Ce qui s’est amélioré »"
+            "value" : "Dans Réglages, regarder la ligne « Nouvelle version disponible » et l’écran « Les améliorations »"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Di Pengaturan, lihat baris \"Versi baru tersedia\" dan layar \"Yang jadi lebih baik\""
+            "value" : "Di Pengaturan, lihat baris \"Versi baru tersedia\" dan layar \"Yang lebih baik\""
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In Impostazioni, guarda la riga «Nuova versione disponibile» e la schermata «Cosa è migliorato»"
+            "value" : "In Impostazioni, guarda la riga \"Nuova versione disponibile\" e la schermata \"Cosa è migliorato\""
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "設定の「新しいバージョンがあります」の行と「よくなった点」の画面を見る"
+            "value" : "設定で「新しいバージョンがあります」の行と「改善点」の画面を見る"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se raden «Ny versjon tilgjengelig» og skjermen «Hva som ble bedre» i Innstillinger"
+            "value" : "I Innstillinger, se på raden «Ny versjon tilgjengelig» og skjermen «Hva er bedre»"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bekijk in Instellingen de regel ‘Nieuwe versie beschikbaar’ en het scherm ‘Wat er beter is’"
+            "value" : "Bekijk in Instellingen de regel 'Nieuwe versie beschikbaar' en het scherm 'Wat is er beter'"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "W Ustawieniach obejrzyj wiersz „Dostępna nowa wersja” i ekran „Co się poprawiło”"
+            "value" : "W Ustawieniach zobacz wiersz „Dostępna nowa wersja” i ekran „Co ulepszono”"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em Ajustes, veja a linha \"Nova versão disponível\" e a tela \"O que melhorou\""
+            "value" : "Em Ajustes, ver a linha \"Nova versão disponível\" e a tela \"O que melhorou\""
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В Настройках посмотрите строку «Доступна новая версия» и экран «Что стало лучше»"
+            "value" : "В Настройках посмотреть строку «Доступна новая версия» и экран «Что стало лучше»"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Titta på raden ”Ny version finns” och skärmen ”Vad som blev bättre” i Inställningar"
+            "value" : "Titta på raden ”Ny version tillgänglig” och skärmen ”Vad som är bättre” i Inställningar"
           }
         },
         "th" : {
@@ -487165,13 +487165,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayarlar'da \"Yeni sürüm var\" satırına ve \"Neler iyileşti\" ekranına bakın"
+            "value" : "Ayarlar'da \"Yeni sürüm çıktı\" satırına ve \"Neler iyileşti\" ekranına bakın"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trong Cài đặt, xem dòng \"Có phiên bản mới\" và màn hình \"Điều gì đã tốt hơn\""
+            "value" : "Trong Cài đặt, xem dòng \"Đã có phiên bản mới\" và màn hình \"Điểm cải thiện\""
           }
         },
         "zh-Hans" : {

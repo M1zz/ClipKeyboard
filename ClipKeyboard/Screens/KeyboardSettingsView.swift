@@ -204,7 +204,7 @@ struct KeyboardSettingsView: View {
                 Label {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(NSLocalizedString("텍스트 대치", comment: "Toggle: apply the iPhone's Text Replacement while typing on this keyboard"))
-                        Text(NSLocalizedString("설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요.", comment: "Footer for the text replacement toggle"))
+                        Text(NSLocalizedString("설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요.", comment: "Footer for the text replacement toggle. The chips are the suggestion buttons shown above the keys."))
                             .font(.caption)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)

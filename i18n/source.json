@@ -5687,6 +5687,12 @@
     "comment": "Fold result pane: hint when nothing has been copied from outside",
     "h": "20d42fe0e7"
   },
+  "다른 앱에서 복사한 글이 임시함에 들어오는지 보기": {
+    "ko": "다른 앱에서 복사한 글이 임시함에 들어오는지 보기",
+    "en": "Check that text copied in other apps lands in To Sort",
+    "comment": "Beta tester checklist: core flow, copied text lands in the temporary box",
+    "h": "f631ac9ee5"
+  },
   "다른 앱에서 붙여넣기": {
     "ko": "다른 앱에서 붙여넣기",
     "en": "Paste in other apps",
@@ -5722,6 +5728,12 @@
     "en": "Exactly how the keyboard looks in other apps. Tap to try it right away.",
     "comment": "Snippets tab style description: keyboard stage",
     "h": "8a71491838"
+  },
+  "다른 앱에서 키보드를 바꿔 단축어를 눌러 바로 넣어 보기": {
+    "ko": "다른 앱에서 키보드를 바꿔 단축어를 눌러 바로 넣어 보기",
+    "en": "In another app, switch to the keyboard and tap a snippet to insert it",
+    "comment": "Beta tester checklist: core flow, insert a snippet from the keyboard",
+    "h": "4558e6db86"
   },
   "다른 이름도 눌러 보세요": {
     "ko": "다른 이름도 눌러 보세요",
@@ -10031,6 +10043,12 @@
     "comment": "Changelog 5.0.6 no clipboard peek",
     "h": "b3759161c9"
   },
+  "새 단축어를 만들고, 고치고, 지워 보기 (카드 묶음, 연락처 같은 모양도)": {
+    "ko": "새 단축어를 만들고, 고치고, 지워 보기 (카드 묶음, 연락처 같은 모양도)",
+    "en": "Create, edit and delete snippets (including shapes like card sets and contacts)",
+    "comment": "Beta tester checklist: core flow, create/edit/delete snippets incl. shapes",
+    "h": "ad7a7d7c7b"
+  },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "ko": "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.",
     "en": "Please try restoring before creating anything new, saving now may overwrite the file we couldn't read.",
@@ -10391,11 +10409,11 @@
     "comment": "iCloud login instruction",
     "h": "cafc41d516"
   },
-  "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요.": {
-    "ko": "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요.",
-    "en": "Type a shortcut from Settings > General > Keyboard > Text Replacement and press space to turn it into the phrase. Press delete right after to undo.",
-    "comment": "Footer for the text replacement toggle",
-    "h": "fa2ec82dee"
+  "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요.": {
+    "ko": "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요.",
+    "en": "Type a shortcut from Settings > General > Keyboard > Text Replacement and press space to turn it into the phrase. Press delete right after to undo. If a shortcut has several phrases, pick one from the chips above.",
+    "comment": "Footer for the text replacement toggle. The chips are the suggestion buttons shown above the keys.",
+    "h": "0b99e39c78"
   },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
     "ko": "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)",
@@ -10619,11 +10637,23 @@
     "comment": "Changelog 4.4.6 item 1",
     "h": "218adff1da"
   },
+  "설정의 '새 버전이 나왔어요' 줄과 '좋아진 점' 화면 보기": {
+    "ko": "설정의 '새 버전이 나왔어요' 줄과 '좋아진 점' 화면 보기",
+    "en": "In Settings, look at the \"New version available\" row and the \"What's better\" screen",
+    "comment": "Beta tester checklist for this update: new-version row and what's new screen in Settings",
+    "h": "c2ceb29763"
+  },
   "설정의 단축어에서 날짜 형식과 시간 형식을 직접 고를 수 있어요. 보기마다 오늘 날짜를 그 모양으로 그려서 보여드려요": {
     "ko": "설정의 단축어에서 날짜 형식과 시간 형식을 직접 고를 수 있어요. 보기마다 오늘 날짜를 그 모양으로 그려서 보여드려요",
     "en": "Pick the date and time format yourself under Snippets in Settings. Every choice draws today's date in that shape",
     "comment": "Changelog 5.0.6 date picker",
     "h": "64784a4b4a"
+  },
+  "설정의 선물하기에서 Plus와 Pro 월 · 연 구독 선물 화면 보기 (값, 할인 표시, 자동 갱신 안내가 맞는지)": {
+    "ko": "설정의 선물하기에서 Plus와 Pro 월 · 연 구독 선물 화면 보기 (값, 할인 표시, 자동 갱신 안내가 맞는지)",
+    "en": "In Settings > Send a Gift, look at the Plus and Pro monthly and yearly subscription gifts (price, discount, auto-renew notice)",
+    "comment": "Beta tester checklist for this update: subscription gift screens",
+    "h": "35d8e273c0"
   },
   "설정할 값이 없습니다": {
     "ko": "설정할 값이 없습니다",
@@ -11338,6 +11368,12 @@
     "en": "The same snippets on iPhone, iPad and Mac",
     "comment": "Paywall showcase detail: cross-device sync",
     "h": "2de72ece27"
+  },
+  "아이폰과 맥에서 단축어가 똑같이 보이는지 보기": {
+    "ko": "아이폰과 맥에서 단축어가 똑같이 보이는지 보기",
+    "en": "Check that your snippets look the same on iPhone and Mac",
+    "comment": "Beta tester checklist: core flow, iCloud sync between iPhone and Mac",
+    "h": "bd6f3f8b98"
   },
   "아이폰과 맥에서 단축어를 함께 써요 (베타)": {
     "ko": "아이폰과 맥에서 단축어를 함께 써요 (베타)",

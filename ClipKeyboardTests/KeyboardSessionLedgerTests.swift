@@ -202,6 +202,19 @@ struct TypedShortcutTests {
         #expect(TypedShortcut.replacement(for: "", in: all) == nil)
     }
 
+    @Test("한 단축에 문구가 여럿이면 스페이스에서 바꾸지 않고, 칩에 모두 세운다")
+    func textReplacementWithSeveralPhrases() {
+        let home = TypedShortcut.Replacement(shortcut: "ㅈㅅ", phrase: "서울시 강남구 1")
+        let office = TypedShortcut.Replacement(shortcut: "ㅈㅅ", phrase: "서울시 중구 2")
+        let twice = TypedShortcut.Replacement(shortcut: "omw", phrase: "On my way!")
+
+        #expect(TypedShortcut.replacement(for: "ㅈㅅ", in: [home, office]) == nil)
+        #expect(TypedShortcut.picks(for: "ㅈㅅ", memos: [], replacements: [home, office]).map(\.text)
+                == ["서울시 강남구 1", "서울시 중구 2"])
+        // 같은 줄이 두 번 들어온 사전은 문구가 하나다.
+        #expect(TypedShortcut.replacement(for: "omw", in: [twice, twice]) == twice)
+    }
+
     @Test("한 글자로는 앞부분을 맞추지 않고, 잠근 · 템플릿 단축어는 세우지 않는다")
     func quietWhenUnsure() {
         let home = Memo(title: "주소", value: "서울시 중구")

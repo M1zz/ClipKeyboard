@@ -317,11 +317,15 @@ enum TypedShortcut {
 
     /// 스페이스에서 바꿀 텍스트 대치. 단축과 **똑같이** 친 낱말만(대소문자 · 전각 반각은 가리지 않는다).
     /// 단축과 문구가 같은 줄(연락처 이름)은 바꿀 것이 없어 고르지 않는다.
+    /// 한 단축에 문구가 여럿이면 바꾸지 않는다. 띠의 칩에서 사람이 고른다(사용자 피드백 2026-12:
+    /// 여러 문구를 건 단축이 스페이스마다 엉뚱한 문구로 바뀌었다).
     static func replacement(for word: String, in replacements: [Replacement]) -> Replacement? {
         guard !word.isEmpty else { return nil }
-        return replacements.first {
+        let matches = replacements.filter {
             $0.phrase != word && $0.shortcut.compare(word, options: [.caseInsensitive, .widthInsensitive]) == .orderedSame
         }
+        guard Set(matches.map(\.phrase)).count == 1 else { return nil }
+        return matches.first
     }
 
     /// 배운 단축어들을 칩으로(`ShortcutLearning`). 칩을 눌러도 지울 낱말이 없으면 `typed` 는 빈 글이다.

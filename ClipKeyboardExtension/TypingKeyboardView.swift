@@ -248,6 +248,8 @@ struct TypingKeyboardPanel: View {
     @State private var showsShortcutChips = false
     /// 바로 전 스페이스에서 텍스트 대치로 바꾼 것. 곧바로 지우기를 누르면 친 낱말로 되돌린다(기본 키보드와 같다).
     @State private var lastReplacement: (typed: String, phrase: String)?
+    /// 방금 지우기로 되돌린 낱말. 다음 스페이스는 이 낱말을 다시 바꾸지 않는다(기본 키보드와 같다).
+    @State private var declinedWord: String?
 
     enum Layer { case letters, numbers, symbols }
     enum ShiftState { case off, once, locked }
@@ -1100,7 +1102,9 @@ struct TypingKeyboardPanel: View {
     private func replaceTypedWord() {
         lastReplacement = nil
         let word = TypedShortcut.lastWord(in: proxy.typingContextBefore)
-        guard let phrase = textReplacement(word) else { return }
+        let declined = declinedWord
+        declinedWord = nil
+        guard word != declined, let phrase = textReplacement(word) else { return }
         for _ in 0..<word.count { proxy.deleteBackward() }
         proxy.insertText(phrase)
         lastReplacement = (word, phrase)
@@ -1115,6 +1119,7 @@ struct TypingKeyboardPanel: View {
         guard proxy.typingContextBefore?.hasSuffix(last.phrase + " ") == true else { return false }
         for _ in 0..<(last.phrase.count + 1) { proxy.deleteBackward() }
         proxy.insertText(last.typed)
+        declinedWord = last.typed
         session.refresh()
         return true
     }
