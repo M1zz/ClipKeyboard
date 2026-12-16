@@ -14,6 +14,183 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.51.2
+
+### 앱스토어 (한국어)
+
+카드를 짧게 누르면 바로 복사돼요
+텍스트 대치 문구가 여럿이면 키보드 위에서 골라요
+되돌린 낱말은 다시 바뀌지 않아요
+Plus와 Pro 구독을 선물할 수 있어요
+
+### App Store (en-US, en-US)
+
+A quick tap on a card now copies it right away
+Pick from several text replacements above the keys
+Words you undo stay the way you typed them
+You can now gift Plus and Pro subscriptions
+
+### App Store (en-GB)
+
+A quick tap on a card now copies it straight away
+Choose between text replacements above the keys
+Words you undo stay as you typed them
+You can now gift Plus and Pro subscriptions
+
+### App Store (zh-Hans, zh-Hans)
+
+轻点卡片即可立即复制
+同一缩写有多个替换词时可在键盘上方选择
+撤销过的词不会再次被替换
+现在可以赠送 Plus 和 Pro 订阅
+
+### App Store (zh-Hant, zh-Hant)
+
+輕點卡片即可立即拷貝
+同一縮寫有多個替代字詞時可在鍵盤上方選擇
+已還原的字詞不會再被替換
+現在可以贈送 Plus 與 Pro 訂閱
+
+### App Store (Russian, ru)
+
+Короткое нажатие на карточку сразу копирует её
+Несколько вариантов замены текста можно выбрать над клавишами
+Отменённая замена больше не повторяется
+Теперь можно дарить подписки Plus и Pro
+
+### App Store (ja, ja)
+
+カードを軽くタップするだけですぐコピーできます
+ユーザ辞書の候補が複数あるときはキーの上で選べます
+取り消した単語は再び変換されません
+Plus と Pro のサブスクリプションを贈れるようになりました
+
+### App Store (es-MX, es-MX)
+
+Toca una tarjeta y se copia al instante
+Elige entre varios reemplazos de texto sobre el teclado
+Las palabras que deshaces ya no se vuelven a cambiar
+Ahora puedes regalar suscripciones Plus y Pro
+
+### App Store (de-DE, de-DE)
+
+Kurz auf eine Karte tippen kopiert sie sofort
+Mehrere Textersetzungen über den Tasten auswählen
+Rückgängig gemachte Wörter bleiben, wie du sie getippt hast
+Plus und Pro Abos lassen sich jetzt verschenken
+
+### App Store (Thai, th)
+
+แตะการ์ดสั้นๆ ก็คัดลอกได้ทันที
+เลือกคำแทนที่ได้จากแถบเหนือแป้นเมื่อมีหลายคำ
+คำที่คุณย้อนกลับแล้วจะไม่ถูกแทนที่อีก
+ตอนนี้ส่งสมาชิก Plus และ Pro เป็นของขวัญได้แล้ว
+
+### App Store (Vietnamese, vi)
+
+Chạm nhanh vào thẻ là sao chép ngay
+Chọn giữa nhiều cụm thay thế văn bản ngay trên phím
+Từ bạn đã hoàn tác sẽ không bị thay lại
+Giờ bạn có thể tặng gói Plus và Pro
+
+### App Store (fr-FR, fr-FR)
+
+Un simple toucher sur une carte la copie aussitôt
+Choisissez parmi plusieurs remplacements au-dessus des touches
+Les mots annulés ne sont plus remplacés à nouveau
+Vous pouvez désormais offrir un abonnement Plus ou Pro
+
+### App Store (Italian, it)
+
+Basta un tocco su una scheda per copiarla subito
+Scegli tra più sostituzioni testo sopra i tasti
+Le parole annullate non vengono più sostituite
+Ora puoi regalare gli abbonamenti Plus e Pro
+
+### App Store (pt-BR, pt-BR)
+
+Um toque rápido no cartão já copia o texto
+Escolha entre várias substituições de texto acima das teclas
+Palavras desfeitas não são trocadas de novo
+Agora você pode presentear assinaturas Plus e Pro
+
+### App Store (Czech, cs)
+
+Krátké klepnutí na kartu ji hned zkopíruje
+Více nahrazení textu vyberete nad klávesami
+Vrácená slova se už znovu nenahrazují
+Předplatné Plus a Pro teď můžete darovat
+
+### App Store (Danish, da)
+
+Et kort tryk på et kort kopierer det med det samme
+Vælg mellem flere teksterstatninger over tasterne
+Ord, du fortryder, bliver ikke erstattet igen
+Nu kan du give Plus og Pro i gave
+
+### App Store (Greek, el)
+
+Ένα σύντομο πάτημα σε κάρτα την αντιγράφει αμέσως
+Επιλέξτε ανάμεσα σε πολλές αντικαταστάσεις πάνω από τα πλήκτρα
+Οι λέξεις που αναιρείτε δεν αλλάζουν ξανά
+Τώρα μπορείτε να χαρίσετε συνδρομή Plus και Pro
+
+### App Store (Finnish, fi)
+
+Lyhyt napautus kopioi kortin heti
+Valitse useasta tekstikorvauksesta näppäinten yläpuolelta
+Perutut sanat eivät enää vaihdu uudelleen
+Voit nyt antaa Plus- ja Pro-tilauksen lahjaksi
+
+### App Store (Indonesian, id)
+
+Ketuk kartu sebentar untuk langsung menyalinnya
+Pilih dari beberapa pengganti teks di atas tombol
+Kata yang Anda batalkan tidak diganti lagi
+Kini Anda bisa menghadiahkan langganan Plus dan Pro
+
+### App Store (Norwegian, nb)
+
+Et kort trykk på et kort kopierer det med en gang
+Velg blant flere teksterstatninger over tastene
+Ord du angrer, blir ikke byttet ut igjen
+Nå kan du gi Plus og Pro i gave
+
+### App Store (Dutch, nl)
+
+Even op een kaart tikken kopieert hem meteen
+Kies uit meerdere tekstvervangingen boven de toetsen
+Woorden die je ongedaan maakt, worden niet opnieuw vervangen
+Je kunt nu Plus en Pro cadeau doen
+
+### App Store (Polish, pl)
+
+Krótkie dotknięcie karty od razu ją kopiuje
+Wybieraj spośród kilku zastąpień tekstu nad klawiszami
+Cofnięte słowa nie są już ponownie zamieniane
+Teraz możesz podarować subskrypcję Plus i Pro
+
+### App Store (Swedish, sv)
+
+Ett kort tryck på ett kort kopierar det direkt
+Välj bland flera textersättningar ovanför tangenterna
+Ord du ångrar ersätts inte igen
+Nu kan du ge bort Plus och Pro i present
+
+### App Store (Turkish, tr)
+
+Karta kısaca dokunmak onu hemen kopyalar
+Birden çok metin değiştirme arasında tuşların üstünden seçin
+Geri aldığınız sözcükler yeniden değiştirilmez
+Artık Plus ve Pro aboneliğini hediye edebilirsiniz
+
+### App Store (Arabic, ar)
+
+نقرة قصيرة على البطاقة تنسخها فورًا
+اختر من بين عدة بدائل للنص فوق المفاتيح
+الكلمات التي تتراجع عنها لا تُستبدل مرة أخرى
+يمكنك الآن إهداء اشتراك Plus أو Pro
+
 ## 2026.51.1
 
 ### 앱스토어 (한국어)
