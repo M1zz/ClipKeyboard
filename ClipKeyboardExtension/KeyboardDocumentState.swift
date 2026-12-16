@@ -10,7 +10,7 @@
 
 import Foundation
 import Combine
-import LeeoKit
+import LeeoCore
 #if canImport(UIKit)
 import UIKit
 #endif

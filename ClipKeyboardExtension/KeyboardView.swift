@@ -8,7 +8,7 @@
 import SwiftUI
 import UIKit
 import CryptoKit
-import LeeoKit
+import LeeoCore
 
 /// 지구본 키의 **손잡이**. 그림은 SwiftUI 가 그리고, 손가락은 이 투명 버튼이 받는다.
 ///

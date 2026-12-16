@@ -28,7 +28,7 @@
 //
 
 import SwiftUI
-import LeeoKit
+import LeeoCore
 #if canImport(UIKit)
 // 기본 키컬러(`AppAccent.system`)를 **애플이 정한 값 그대로** 받아 오기 위해서만 쓴다.
 // 직접 #007AFF 를 적어 두면 iOS 가 그 색을 손볼 때 우리만 옛 파랑으로 남는다.
@@ -491,7 +491,7 @@ private struct ClipRoundedField: ViewModifier {
 }
 
 // MARK: - File-scope helper
-// LeeoKit 정의의 `Color.init?(hex:)`는 Optional을 반환.
+// LeeoCore 정의의 `Color.init?(hex:)`는 Optional을 반환.
 // AppTheme static 상수에서는 항상 유효한 hex를 전달하므로 non-optional이 필요.
 // 파일 스코프에서 강제 unwrap으로 감싸 간결하게 사용.
 private func hx(_ hex: String) -> Color {
