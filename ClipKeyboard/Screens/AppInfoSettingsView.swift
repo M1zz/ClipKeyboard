@@ -61,6 +61,7 @@ struct AppInfoSettingsView: View {
             // 앱을 새로 내도 여기 코드는 그대로다(LeeoFamilyCatalog).
             LeeoFamilySettingsRow<ClipKeyboardSpec>()
                 .leeoStyle(theme.leeoStyle)
+            LeeoShareAppLink<ClipKeyboardSpec>()
         }
     }
 }
