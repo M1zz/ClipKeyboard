@@ -10,6 +10,7 @@
   "email": "leeo@kakao.com",
   "copyright": "Leeo",
   "year": 2026,
+  "thanks": {"app": "clip-keyboard", "name": "Clip Keyboard"},
   "color": {
     "light": "#007AFF",
     "dark": "#0A84FF",
