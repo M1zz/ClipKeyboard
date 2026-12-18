@@ -4,7 +4,9 @@
 - [x] `i18n.py check`: 아이폰 카탈로그(*.xcstrings, Mac/ 빼고)에 켜지 않은 언어가 있으면 막는다
 - [x] 재발 방지: `LocalizationBundleTests`(빌드된 앱 · 확장의 모든 .lproj, 지역 변형 기기 언어), `AppLanguage.textLocalizationFallback`(빈 폴더를 고르면 글자 든 폴더로), postmortem `LANGUAGE_EMPTY_LPROJ_2026_12.md`, CLAUDE.md 실수 13번
 - [ ] 의견 보낸 사용자에게 답장 (영어 초안은 대화에)
-- [ ] 릴리즈 노트에 넣기(다음 묶음 배포 때)
+- [x] 릴리즈 노트에 넣기: 2026.51.1 절에 들어가 나감 (의견은 2026.50.3 에서 옴)
+- [x] 2026-12-18 보고서 결정("다음 배포에 고치기")으로 다시 봄: 고침이 그대로 있다. 아이폰 카탈로그에 en-GB 없음, 키보드 익스텐션도 뜰 때 `AppLanguage.applyStored()` 로 같은 안전망, `LocalizationBundleTests` 통과(앱 · 모든 확장, en-GB · en-AU · en-IN · en-CA 등 9개 지역 언어). 더 고칠 것 없음
+- [ ] 실기기: 기기 언어 English (UK) 로 앱 · 키보드 · 위젯이 영어인지
 
 ## 📋 복사한 글 · 공유로 단축어 만들기, 이미지 속 날짜 알림 (앱 주인, 2026-12-04)
 - [x] '최근' 탭(맨 앞 탭)에도 "방금 복사함" 타일을 세운다. 예전에는 단축어 격자 페이지에만 섰다
