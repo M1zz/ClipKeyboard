@@ -14,6 +14,158 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.51.3
+
+### 앱스토어 (한국어)
+
+설정에서 친구에게 앱을 소개할 수 있어요
+개발자가 만든 다른 앱을 설정에서 모두 볼 수 있어요
+앱이 더 안정적으로 열려요
+
+### App Store (en-US, en-US)
+
+Share the app with a friend from Settings
+See all of the developer's other apps in Settings
+The app now opens more reliably
+
+### App Store (en-GB)
+
+Share the app with a friend from Settings
+See all of the developer's other apps in Settings
+The app now opens more reliably
+
+### App Store (zh-Hans, zh-Hans)
+
+可在设置中把这款 App 推荐给朋友
+可在设置中查看开发者的全部其他 App
+App 打开更稳定
+
+### App Store (zh-Hant, zh-Hant)
+
+可在設定中把這款 App 推薦給朋友
+可在設定中查看開發者的所有其他 App
+App 開啟更穩定
+
+### App Store (Russian, ru)
+
+В настройках можно рассказать о приложении другу
+В настройках видны все другие приложения разработчика
+Приложение открывается стабильнее
+
+### App Store (ja, ja)
+
+設定から友だちにアプリを紹介できます
+開発者のほかのアプリを設定ですべて見られます
+アプリがより安定して開きます
+
+### App Store (es-MX, es-MX)
+
+Recomienda la app a un amigo desde Configuración
+Ve todas las otras apps del desarrollador en Configuración
+La app ahora se abre con más estabilidad
+
+### App Store (de-DE, de-DE)
+
+Empfiehl die App in den Einstellungen weiter
+Alle anderen Apps des Entwicklers in den Einstellungen
+Die App startet jetzt zuverlässiger
+
+### App Store (Thai, th)
+
+แนะนำแอปให้เพื่อนได้จากการตั้งค่า
+ดูแอปอื่นทั้งหมดของนักพัฒนาได้ในการตั้งค่า
+แอปเปิดได้เสถียรขึ้น
+
+### App Store (Vietnamese, vi)
+
+Giới thiệu ứng dụng cho bạn bè từ Cài đặt
+Xem mọi ứng dụng khác của nhà phát triển trong Cài đặt
+Ứng dụng mở ổn định hơn
+
+### App Store (fr-FR, fr-FR)
+
+Recommandez l’app à un ami depuis les Réglages
+Toutes les autres apps du développeur dans les Réglages
+L’app s’ouvre de façon plus fiable
+
+### App Store (Italian, it)
+
+Consiglia l’app a un amico dalle Impostazioni
+Tutte le altre app dello sviluppatore nelle Impostazioni
+L’app ora si apre in modo più affidabile
+
+### App Store (pt-BR, pt-BR)
+
+Indique o app a um amigo pelos Ajustes
+Veja todos os outros apps do desenvolvedor nos Ajustes
+O app agora abre com mais estabilidade
+
+### App Store (Czech, cs)
+
+V Nastavení můžete aplikaci doporučit příteli
+V Nastavení najdete všechny další aplikace vývojáře
+Aplikace se nyní otevírá spolehlivěji
+
+### App Store (Danish, da)
+
+Anbefal appen til en ven fra Indstillinger
+Se alle udviklerens andre apps i Indstillinger
+Appen åbner nu mere stabilt
+
+### App Store (Greek, el)
+
+Προτείνετε την εφαρμογή σε φίλο από τις Ρυθμίσεις
+Όλες οι άλλες εφαρμογές του δημιουργού στις Ρυθμίσεις
+Η εφαρμογή ανοίγει πλέον πιο σταθερά
+
+### App Store (Finnish, fi)
+
+Suosittele sovellusta ystävälle Asetuksista
+Näe kehittäjän kaikki muut sovellukset Asetuksissa
+Sovellus avautuu nyt vakaammin
+
+### App Store (Indonesian, id)
+
+Rekomendasikan app ke teman dari Pengaturan
+Lihat semua app lain dari pengembang di Pengaturan
+App kini terbuka lebih stabil
+
+### App Store (Norwegian, nb)
+
+Anbefal appen til en venn fra Innstillinger
+Se alle utviklerens andre apper i Innstillinger
+Appen åpnes nå mer stabilt
+
+### App Store (Dutch, nl)
+
+Raad de app aan een vriend aan via Instellingen
+Bekijk alle andere apps van de ontwikkelaar in Instellingen
+De app opent nu betrouwbaarder
+
+### App Store (Polish, pl)
+
+Poleć aplikację znajomemu w Ustawieniach
+Wszystkie inne aplikacje twórcy znajdziesz w Ustawieniach
+Aplikacja otwiera się teraz stabilniej
+
+### App Store (Swedish, sv)
+
+Tipsa en vän om appen från Inställningar
+Se utvecklarens alla andra appar i Inställningar
+Appen öppnas nu stabilare
+
+### App Store (Turkish, tr)
+
+Uygulamayı Ayarlar’dan bir arkadaşınıza önerin
+Geliştiricinin diğer tüm uygulamalarını Ayarlar’da görün
+Uygulama artık daha kararlı açılıyor
+
+### App Store (Arabic, ar)
+
+يمكنك التوصية بالتطبيق لصديق من الإعدادات
+شاهد جميع تطبيقات المطوّر الأخرى في الإعدادات
+يفتح التطبيق الآن بثبات أكبر
+
 ## 2026.51.2
 
 ### 앱스토어 (한국어)
