@@ -559,7 +559,9 @@ struct RefundReceiptSheet: View {
             }
             .sheet(isPresented: $isSharing) {
                 if let baked {
-                    ActivityShareSheet(items: [baked])
+                    // 그림과 함께 꼬리표 붙은 App Store 주소가 든 글이 간다. 그림만 남아도 QR 로 돌아온다.
+                    ActivityShareSheet(items: [baked, LeeoShareCardText.shareMessage(
+                        appName: ClipKeyboardSpec.displayName, appStoreID: ClipKeyboardSpec.appStoreID)])
                 }
             }
         }
@@ -588,13 +590,19 @@ struct RefundReceiptSheet: View {
 extension RefundReceiptView {
     /// 영수증을 이미지로 굽는다. 공유 시트에서 저장·인쇄·전송이 전부 여기서 갈린다.
     ///
+    /// 공유 카드 틀(LeeoShareCard)에 놓는다. 영수증 아래 띠에 앱 아이콘 · 이름 · App Store에서 받기 · QR.
+    /// 종이 모양(톱니 끝)이 보이게 바탕 위에 올린다. 어두운 종이는 어두운 바탕 · 어두운 띠 그대로.
+    ///
     /// ⚠️ `@MainActor` - ImageRenderer 는 뷰를 실제로 그린다.
     @MainActor
     static func render(_ receipt: RefundReceipt, isDark: Bool = false, scale: CGFloat = 3) -> UIImage? {
-        let renderer = ImageRenderer(content: RefundReceiptView(receipt: receipt, isDark: isDark))
-        renderer.scale = scale
-        renderer.isOpaque = false
-        return renderer.uiImage
+        LeeoShareCard(spec: ClipKeyboardSpec.self, shape: .fit, colorScheme: isDark ? .dark : .light) {
+            RefundReceiptView(receipt: receipt, isDark: isDark)
+                .padding(.vertical, 28)
+                .frame(maxWidth: .infinity)
+                .background(isDark ? Color.black : Color(red: 0xF2/255, green: 0xF2/255, blue: 0xF4/255))
+        }
+        .uiImage(scale: scale)
     }
 }
 #endif

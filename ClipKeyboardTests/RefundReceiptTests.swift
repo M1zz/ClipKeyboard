@@ -271,23 +271,20 @@ struct RefundReceiptImageTests {
                                   coverageStartedAt: nil)
     }
 
-    @Test("영수증 그림은 종이 폭 그대로 굽는다. 기기마다 다른 종이가 나오면 안 된다")
-    func receiptImageKeepsPaperWidth() throws {
+    /// 영수증은 공유 카드 틀(LeeoShareCard, 360pt 폭)에 놓여 굽힌다. 종이 폭도 그림 폭도 기기와 무관하게 고정이다.
+    @Test("영수증 그림은 늘 같은 폭(1080px)으로 굽는다. 기기마다 다른 그림이 나오면 안 된다")
+    func receiptImageKeepsFixedWidth() throws {
         let image = try #require(RefundReceiptView.render(sampleReceipt(), scale: 3))
-        #expect(image.size.width * image.scale == RefundReceiptView.paperWidth * 3)
+        #expect(image.size.width * image.scale == 1080)
     }
 
-    /// ⚠️ 높이까지 똑같기를 바라면 안 된다. 배율이 다르면 줄 높이가 픽셀에 맞춰 반올림되어
-    ///    포인트 높이가 한두 점 달라진다. 여기서 지킬 것은 **폭이 고정**이라는 것뿐이다.
-    @Test("배율은 해상도만 바꾼다. 종이 폭은 배율과 무관하게 고정이다")
-    func scaleOnlyChangesResolution() throws {
+    @Test("배율을 낮춰도 공유 그림은 1080px 아래로 내려가지 않는다")
+    func lowScaleStillSharp() throws {
         let small = try #require(RefundReceiptView.render(sampleReceipt(), scale: 1))
         let large = try #require(RefundReceiptView.render(sampleReceipt(), scale: 3))
 
-        #expect(small.size.width == RefundReceiptView.paperWidth)
-        #expect(large.size.width == RefundReceiptView.paperWidth)
-        #expect(large.size.width * large.scale == small.size.width * small.scale * 3,
-                "배율을 세 배로 올리면 픽셀도 세 배여야 한다")
+        #expect(small.size.width * small.scale == 1080)
+        #expect(large.size.width * large.scale == 1080)
     }
 }
 
