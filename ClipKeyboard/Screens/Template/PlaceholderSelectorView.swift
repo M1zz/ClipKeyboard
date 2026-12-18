@@ -802,7 +802,7 @@ struct PlaceholderDetailView: View {
                 Text(NSLocalizedString("이 빈칸을 쓰는 단축어가 없어요. 값만 남아 있습니다.",
                                        comment: "Orphan placeholder detail"))
                     .font(.body)
-                    .foregroundColor(.orange)
+                    .foregroundColor(Color("OrangeText"))
             } else {
                 ForEach(summary.memos) { reference in
                     if let memo = allMemos.first(where: { $0.id == reference.id }) {

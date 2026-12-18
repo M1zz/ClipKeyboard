@@ -320,7 +320,7 @@ struct TemplatePlaceholderRow: View {
         if values.isEmpty {
             Text(NSLocalizedString("값이 없습니다.\n템플릿 사용 시 값을 추가하세요.", comment: "No values hint"))
                 .font(.body)
-                .foregroundColor(.orange)
+                .foregroundColor(Color("OrangeText"))
                 .padding(16)
                 .frame(maxWidth: .infinity, alignment: .center)
                 .background(Color.orange.opacity(0.1))

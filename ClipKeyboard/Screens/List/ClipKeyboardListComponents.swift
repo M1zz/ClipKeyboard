@@ -36,7 +36,7 @@ struct ProValueNudgeBanner: View {
                         .fixedSize(horizontal: false, vertical: true)
                     Text(NSLocalizedString("Pro 보기", comment: "Pro nudge CTA"))
                         .font(.caption.weight(.semibold))
-                        .foregroundColor(.orange)
+                        .foregroundColor(Color("OrangeText"))
                 }
                 Spacer(minLength: 8)
                 Button(action: onDismiss) {
@@ -122,7 +122,7 @@ struct AccessEndingBanner: View {
                         .fixedSize(horizontal: false, vertical: true)
                     Text(NSLocalizedString("Pro 보기", comment: "Pro nudge CTA"))
                         .font(.caption.weight(.semibold))
-                        .foregroundColor(.orange)
+                        .foregroundColor(Color("OrangeText"))
                         .padding(.top, 2)
                 }
                 Spacer(minLength: 8)

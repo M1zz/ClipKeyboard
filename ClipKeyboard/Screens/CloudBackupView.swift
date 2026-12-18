@@ -79,7 +79,7 @@ struct CloudBackupView: View {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(NSLocalizedString("iCloud에 로그인하세요", comment: "iCloud login prompt"))
                             .font(.body)
-                            .foregroundColor(.orange)
+                            .foregroundColor(Color("OrangeText"))
 
                         Text(NSLocalizedString("설정 > [사용자 이름] > iCloud에서 로그인할 수 있습니다.", comment: "iCloud login instruction"))
                             .font(.body)

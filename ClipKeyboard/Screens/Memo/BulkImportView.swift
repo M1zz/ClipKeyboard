@@ -510,7 +510,7 @@ struct BulkImportView: View {
                     if d.isStack {
                         Text(NSLocalizedString("Combo", comment: "Tag: combo"))
                             .font(.caption2.weight(.semibold))
-                            .foregroundColor(.orange)
+                            .foregroundColor(Color("OrangeText"))
                             .padding(.horizontal, 6)
                             .padding(.vertical, 2)
                             .background(Color.orange.opacity(0.15))
@@ -626,7 +626,7 @@ struct BulkImportView: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
             .buttonStyle(.squish)
-            .foregroundStyle(.orange)
+            .foregroundStyle(Color("OrangeText"))
         }
     }
 

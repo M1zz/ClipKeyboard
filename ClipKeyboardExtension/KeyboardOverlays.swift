@@ -833,7 +833,7 @@ struct PlaceholderInputView: View {
                 Text(NSLocalizedString("No saved values", comment: "Placeholder values empty title"))
                     .font(.caption)
                     .fontWeight(.semibold)
-                    .foregroundColor(.orange)
+                    .foregroundColor(Color("OrangeText"))
             }
 
             if hostKind.showsOneOffValueHint {

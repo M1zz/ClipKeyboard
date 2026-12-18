@@ -130,7 +130,7 @@ struct BulkImportKeyPreview: View {
                     if d.isStack {
                         Text("\(d.values.count)")
                             .font(.system(size: buttonFontSize * 0.72, weight: .bold))
-                            .foregroundColor(.orange)
+                            .foregroundColor(Color("OrangeText"))
                             .padding(.horizontal, 5)
                             .padding(.vertical, 1)
                             .background(Color.orange.opacity(0.18), in: Capsule())

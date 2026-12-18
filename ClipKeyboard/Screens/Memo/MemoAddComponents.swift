@@ -570,14 +570,14 @@ struct ContentInputSection: View {
                         Text(NSLocalizedString("샘플: 수정해서 사용하세요", comment: "Sample value hint"))
                             .font(.body)
                             .fontWeight(.semibold)
-                            .foregroundColor(.orange)
+                            .foregroundColor(Color("OrangeText"))
                         Spacer()
                         Button {
                             value = ""
                         } label: {
                             Text(NSLocalizedString("지우기", comment: "Clear sample"))
                                 .font(.caption2)
-                                .foregroundColor(.orange)
+                                .foregroundColor(Color("OrangeText"))
                                 .padding(.horizontal, 8)
                                 .padding(.vertical, 4)
                                 .background(Color.orange.opacity(0.15))
