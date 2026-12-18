@@ -150,6 +150,12 @@
             "state" : "translated",
             "value" : "自 %1$@ 起，你已貼上 %2$lld 次"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لقد لصقت %2$lld مرة منذ %1$@"
+          }
         }
       }
     },
@@ -298,6 +304,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ / 月"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ / شهر"
           }
         }
       }
@@ -448,6 +460,12 @@
             "state" : "translated",
             "value" : "%@ / 週"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ / أسبوع"
+          }
         }
       }
     },
@@ -596,6 +614,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "選擇 %@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اختر %@"
           }
         }
       }
@@ -746,6 +770,12 @@
             "state" : "translated",
             "value" : "已訂閱 %@"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اشتراك %@"
+          }
         }
       }
     },
@@ -894,6 +924,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ 永久版"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ مدى الحياة"
           }
         }
       }
@@ -1044,6 +1080,12 @@
             "state" : "translated",
             "value" : "沒有與「%@」相符的項目"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد عناصر تطابق '%@'"
+          }
         }
       }
     },
@@ -1192,6 +1234,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「%@」將從這台 Mac 和所有已同步的裝置中移除。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ستتم إزالة '%@' من هذا الـMac ومن كل جهاز متزامن."
           }
         }
       }
@@ -1342,6 +1390,12 @@
             "state" : "translated",
             "value" : "（%d 條短語）"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(%d عبارة)"
+          }
         }
       }
     },
@@ -1490,6 +1544,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "你已擁有 Plus 永久版，升級只需 %@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لديك Plus مدى الحياة، لذا تكلفة الترقية %@"
           }
         }
       }
@@ -1640,6 +1700,12 @@
             "state" : "translated",
             "value" : "Pro 永久版 · 感謝你購買本 App"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro مدى الحياة · شكرًا لشرائك التطبيق"
+          }
         }
       }
     },
@@ -1788,6 +1854,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已複製 [%@] 到剪貼板"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم نسخ [%@] إلى الحافظة"
           }
         }
       }
@@ -1938,6 +2010,12 @@
             "state" : "translated",
             "value" : "iCloud 備份 · 還原點"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "النسخ الاحتياطي على iCloud ونقاط الاستعادة"
+          }
         }
       }
     },
@@ -2086,6 +2164,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "iCloud 備份和還原點屬於 Pro 功能"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "النسخ الاحتياطي على iCloud ونقاط الاستعادة جزء من Pro"
           }
         }
       }
@@ -2236,6 +2320,12 @@
             "state" : "translated",
             "value" : "用 { } 包起來，輸入時就會變成填空欄"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ضع النص بين { } لإنشاء حقل للتعبئة"
+          }
         }
       }
     },
@@ -2382,6 +2472,12 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ (⌘%2$@)"
+          }
+        },
+        "ar" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@ (⌘%2$@)"
@@ -2535,6 +2631,12 @@
             "state" : "translated",
             "value" : "已還原到 %@ 的版本。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمت الاستعادة إلى النسخة من %@."
+          }
         }
       }
     },
@@ -2680,6 +2782,12 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@ (⌃⇧V)"
+          }
+        },
+        "ar" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@: %2$@ (⌃⇧V)"
@@ -2833,6 +2941,12 @@
             "state" : "translated",
             "value" : "將還原 %1$@ 的版本（%2$d 條短語）。目前資料會被該版本取代。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يستعيد النسخة من %1$@ (%2$d اختصار). ستُستبدل بياناتك الحالية بتلك النسخة."
+          }
         }
       }
     },
@@ -2978,6 +3092,12 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d"
+          }
+        },
+        "ar" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%d"
@@ -3131,6 +3251,12 @@
             "state" : "translated",
             "value" : "刪除 %d 項"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف %d"
+          }
         }
       }
     },
@@ -3279,6 +3405,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%d 個項目"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d عنصر"
           }
         }
       }
@@ -3429,6 +3561,12 @@
             "state" : "translated",
             "value" : "第 %d 步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الخطوة %d"
+          }
         }
       }
     },
@@ -3575,6 +3713,12 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ar" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld"
@@ -3729,6 +3873,12 @@
             "state" : "translated",
             "value" : "+%lld"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld"
+          }
         }
       }
     },
@@ -3875,6 +4025,12 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘%lld"
+          }
+        },
+        "ar" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "⌘%lld"
@@ -4028,6 +4184,12 @@
             "state" : "translated",
             "value" : "⚠️ 還原會用該版本取代目前資料。最多保留最近 15 個版本。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ الاستعادة تستبدل بياناتك الحالية بتلك النسخة. يُحتفظ بأحدث 15 نسخة."
+          }
         }
       }
     },
@@ -4176,6 +4338,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "⚠️ 回復會用備份資料取代目前的資料"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ الاستعادة تستبدل بياناتك الحالية بالنسخة الاحتياطية"
           }
         }
       }
@@ -4326,6 +4494,12 @@
             "state" : "translated",
             "value" : "隱私權政策"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سياسة الخصوصية"
+          }
         }
       }
     },
@@ -4474,6 +4648,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "除非在目前週期結束前至少 24 小時取消，訂閱將以相同價格自動續訂。費用將從你的 Apple 帳號扣款，你可以隨時在 App Store 帳號設定中管理或取消。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تتجدد الاشتراكات تلقائيًا بالسعر نفسه ما لم تُلغَ قبل 24 ساعة على الأقل من نهاية الفترة. يُخصم المبلغ من حساب Apple الخاص بك، ويمكنك إدارة الاشتراك أو إلغاؤه في أي وقت من إعدادات حسابك في App Store."
           }
         }
       }
@@ -4624,6 +4804,12 @@
             "state" : "translated",
             "value" : "回復購買"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استعادة المشتريات"
+          }
         }
       }
     },
@@ -4772,6 +4958,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重試"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة المحاولة"
           }
         }
       }
@@ -4922,6 +5114,12 @@
             "state" : "translated",
             "value" : "貼上滿 100 次之前，所有功能都能用"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كل الميزات حتى اللصقة رقم 100"
+          }
         }
       }
     },
@@ -5070,6 +5268,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "想存多少就存多少"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "احفظ بلا حدود"
           }
         }
       }
@@ -5220,6 +5424,12 @@
             "state" : "translated",
             "value" : "可新增的短語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العبارات التي يمكنك إنشاؤها"
+          }
         }
       }
     },
@@ -5368,6 +5578,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "可新增的圖片短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عبارات الصور التي يمكنك إنشاؤها"
           }
         }
       }
@@ -5518,6 +5734,12 @@
             "state" : "translated",
             "value" : "可新增的範本"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "القوالب التي يمكنك إنشاؤها"
+          }
         }
       }
     },
@@ -5666,6 +5888,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "這就是你不必重新輸入郵件簽名、帳號的次數。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هذا عدد المرات التي لم تعد فيها كتابة توقيع أو رقم حساب."
           }
         }
       }
@@ -5816,6 +6044,12 @@
             "state" : "translated",
             "value" : "免費"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مجاني"
+          }
         }
       }
     },
@@ -5964,6 +6198,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "免費 · 正在體驗全部功能（貼上 %1$lld/%2$lld）"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مجاني · تجربة كل الميزات (%1$lld/%2$lld لصقة)"
           }
         }
       }
@@ -6114,6 +6354,12 @@
             "state" : "translated",
             "value" : "免費版最多可新增 %lld 個短語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تتيح لك الخطة المجانية إنشاء ما يصل إلى %lld عبارة جديدة"
+          }
         }
       }
     },
@@ -6262,6 +6508,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "免費版最多可新增 %lld 個圖片短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تتيح لك الخطة المجانية إنشاء ما يصل إلى %lld عبارة صورة جديدة"
           }
         }
       }
@@ -6412,6 +6664,12 @@
             "state" : "translated",
             "value" : "免費版最多可新增 %lld 個範本"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تتيح لك الخطة المجانية إنشاء ما يصل إلى %lld قالب جديد"
+          }
         }
       }
     },
@@ -6560,6 +6818,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無限制"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "غير محدود"
           }
         }
       }
@@ -6710,6 +6974,12 @@
             "state" : "translated",
             "value" : "快速貼上面板 · 選單列"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لوحة اللصق السريع وشريط القوائم"
+          }
         }
       }
     },
@@ -6858,6 +7128,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "短語堆 · 安全短語（Touch ID）"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحزم والعبارات الآمنة (Touch ID)"
           }
         }
       }
@@ -7008,6 +7284,12 @@
             "state" : "translated",
             "value" : "守護你的累積，並與 iPhone 保持同步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "احمِ ما بنيته وأبقِه متوافقًا مع iPhone"
+          }
         }
       }
     },
@@ -7156,6 +7438,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "與 iPhone 即時同步"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مزامنة فورية مع iPhone"
           }
         }
       }
@@ -7306,6 +7594,12 @@
             "state" : "translated",
             "value" : "與 iPhone 即時同步屬於 Pro 功能"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزامنة الفورية مع iPhone جزء من Pro"
+          }
         }
       }
     },
@@ -7454,6 +7748,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在 iPhone 上建立的短語堆和安全短語屬於 Pro 功能"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحزم والعبارات الآمنة من iPhone جزء من Pro"
           }
         }
       }
@@ -7604,6 +7904,12 @@
             "state" : "translated",
             "value" : "按年訂閱輕鬆開始，或一次買斷永久使用"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ابدأ بخطة سنوية، أو احتفظ به مدى الحياة"
+          }
         }
       }
     },
@@ -7752,6 +8058,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "查看方案"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض الخطط"
           }
         }
       }
@@ -7902,6 +8214,12 @@
             "state" : "translated",
             "value" : "無法載入方案"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر تحميل الخطط"
+          }
         }
       }
     },
@@ -8050,6 +8368,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "月訂閱"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شهري"
           }
         }
       }
@@ -8356,6 +8680,48 @@
             "state" : "translated",
             "value" : "Bạn đã dùng ClipKeyboard %lld lần trên máy Mac này"
           }
+        },
+        "ar" : {
+          "variations" : {
+            "plural" : {
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "استخدمت ClipKeyboard %lld مرة على هذا الـMac"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "استخدمت ClipKeyboard %lld مرة على هذا الـMac"
+                }
+              },
+              "two" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "استخدمت ClipKeyboard %lld مرة على هذا الـMac"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "استخدمت ClipKeyboard %lld مرات على هذا الـMac"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "استخدمت ClipKeyboard %lld مرة على هذا الـMac"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "استخدمت ClipKeyboard %lld مرة على هذا الـMac"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -8504,6 +8870,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已有的短語可以照常使用，也隨時可以刪除。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العبارات التي أنشأتها تبقى تعمل، ويمكنك حذفها في أي وقت."
           }
         }
       }
@@ -8654,6 +9026,12 @@
             "state" : "translated",
             "value" : "使用條款"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شروط الاستخدام"
+          }
         }
       }
     },
@@ -8802,6 +9180,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "週訂閱和月訂閱"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطط أسبوعية وشهرية"
           }
         }
       }
@@ -8952,6 +9336,12 @@
             "state" : "translated",
             "value" : "週訂閱"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أسبوعي"
+          }
         }
       }
     },
@@ -9100,6 +9490,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "目前方案"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطتك"
           }
         }
       }
@@ -9250,6 +9646,12 @@
             "state" : "translated",
             "value" : "分類 · 收藏 · 拖移排序"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الفئات والمفضلة والسحب لإعادة الترتيب"
+          }
         }
       }
     },
@@ -9398,6 +9800,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "剪貼板歷史（7 天）"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سجل الحافظة (7 أيام)"
           }
         }
       }
@@ -9548,6 +9956,12 @@
             "state" : "translated",
             "value" : "剪貼鍵盤 Plus · Pro"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ClipKeyboard Plus وPro"
+          }
         }
       }
     },
@@ -9696,6 +10110,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "匯出 · 匯入檔案"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تصدير ملف واستيراده"
           }
         }
       }
@@ -9846,6 +10266,12 @@
             "state" : "translated",
             "value" : "包含"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مضمَّن"
+          }
         }
       }
     },
@@ -9994,6 +10420,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "不包含"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "غير مشمول"
           }
         }
       }
@@ -10144,6 +10576,12 @@
             "state" : "translated",
             "value" : "📁 檔案備份是把資料獨立於 iCloud 另存為檔案的最可靠方式。匯入時會與現有資料合併，不會清除。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "📁 النسخ الاحتياطي إلى ملف هو أضمن طريقة للاحتفاظ ببياناتك في ملف، بشكل منفصل عن iCloud. الاستيراد يدمج البيانات مع بياناتك الحالية دون حذفها."
+          }
         }
       }
     },
@@ -10292,6 +10730,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "關於"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حول"
           }
         }
       }
@@ -10442,6 +10886,12 @@
             "state" : "translated",
             "value" : "分類"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الفئات"
+          }
         }
       }
     },
@@ -10590,6 +11040,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "分類"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الفئة:"
           }
         }
       }
@@ -10741,6 +11197,12 @@
             "state" : "translated",
             "value" : "點按即可複製"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انقر للنسخ"
+          }
         }
       }
     },
@@ -10889,6 +11351,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "剪貼板歷史"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سجل الحافظة"
           }
         }
       }
@@ -11039,6 +11507,12 @@
             "state" : "translated",
             "value" : "剪貼板歷史"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سجل الحافظة"
+          }
         }
       }
     },
@@ -11187,6 +11661,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "剪貼鍵盤"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ClipKeyboard"
           }
         }
       }
@@ -11337,6 +11817,12 @@
             "state" : "translated",
             "value" : "剪貼鍵盤輔助說明"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مساعدة ClipKeyboard"
+          }
         }
       }
     },
@@ -11485,6 +11971,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已拷貝 · 按 ⌘V 貼上"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم النسخ: اضغط ⌘V للصق"
           }
         }
       }
@@ -11635,6 +12127,12 @@
             "state" : "translated",
             "value" : "複製"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ"
+          }
         }
       }
     },
@@ -11783,6 +12281,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "加密錢包"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "محفظة عملات مشفرة"
           }
         }
       }
@@ -11933,6 +12437,12 @@
             "state" : "translated",
             "value" : "意見回饋與評分"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الملاحظات والتقييم"
+          }
         }
       }
     },
@@ -12081,6 +12591,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一般"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عام"
           }
         }
       }
@@ -12231,6 +12747,12 @@
             "state" : "translated",
             "value" : "全域快速鍵"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الاختصارات العامة"
+          }
         }
       }
     },
@@ -12379,6 +12901,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "午安"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحبًا"
           }
         }
       }
@@ -12529,6 +13057,12 @@
             "state" : "translated",
             "value" : "晚安"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مساء الخير"
+          }
         }
       }
     },
@@ -12678,6 +13212,12 @@
             "state" : "translated",
             "value" : "早安"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "صباح الخير"
+          }
         }
       }
     },
@@ -12823,6 +13363,12 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IBAN"
+          }
+        },
+        "ar" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "IBAN"
@@ -12976,6 +13522,12 @@
             "state" : "translated",
             "value" : "iCloud 備份"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ iCloud الاحتياطي"
+          }
         }
       }
     },
@@ -13124,6 +13676,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "請確認已啟用 iCloud 雲碟。前往「設定 >「你的名稱」> iCloud > iCloud 雲碟」並打開它。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تأكد من تفعيل iCloud Drive. انتقل إلى الإعدادات > [اسمك] > iCloud > وشغّل iCloud Drive."
           }
         }
       }
@@ -13274,6 +13832,12 @@
             "state" : "translated",
             "value" : "無法檢查 iCloud 帳戶：%@"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر التحقق من حساب iCloud: %@"
+          }
         }
       }
     },
@@ -13422,6 +13986,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "iCloud 帳戶：%@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حساب iCloud: %@"
           }
         }
       }
@@ -13572,6 +14142,12 @@
             "state" : "translated",
             "value" : "無法讀取 iCloud：%@"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّرت قراءة iCloud: %@"
+          }
         }
       }
     },
@@ -13720,6 +14296,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "iCloud 備份與回復"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ iCloud الاحتياطي والاستعادة"
           }
         }
       }
@@ -13870,6 +14452,12 @@
             "state" : "translated",
             "value" : "iCloud 狀態："
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حالة iCloud:"
+          }
         }
       }
     },
@@ -14018,6 +14606,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "iCloud 暫時發生問題，請稍後再試。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هناك مشكلة مؤقتة في خادم iCloud. حاول مرة أخرى لاحقًا."
           }
         }
       }
@@ -14168,6 +14762,12 @@
             "state" : "translated",
             "value" : "查看 iCloud 內容"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فحص iCloud"
+          }
         }
       }
     },
@@ -14316,6 +14916,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "iCloud 中的短語：%1$d 條（刪除標記 %2$d 條）"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العبارات في iCloud: %1$d (%2$d علامة حذف)"
           }
         }
       }
@@ -14466,6 +15072,12 @@
             "state" : "translated",
             "value" : "iCloud 中沒有可取得的短語，因此沒有清空這台 Mac 的資料。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد عبارات في iCloud لسحبها، لذا لم يُمسح شيء على هذا الـMac."
+          }
         }
       }
     },
@@ -14614,6 +15226,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "iCloud 儲存空間已滿。請前往「設定 >「你的名稱」> iCloud > 管理儲存空間」查看。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مساحة iCloud ممتلئة. تحقق منها في الإعدادات > [اسمك] > iCloud > إدارة التخزين."
           }
         }
       }
@@ -14764,6 +15382,12 @@
             "state" : "translated",
             "value" : "你尚未登入 iCloud。請在「設定 >「你的名稱」> iCloud」中登入。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم تسجّل الدخول إلى iCloud. سجّل الدخول من الإعدادات > [اسمك] > iCloud."
+          }
         }
       }
     },
@@ -14912,6 +15536,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Instagram DM (@lee25_ios)"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رسالة Instagram (@lee25_ios)"
           }
         }
       }
@@ -15062,6 +15692,12 @@
             "state" : "translated",
             "value" : "IP 位址"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عنوان IP"
+          }
         }
       }
     },
@@ -15210,6 +15846,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "登入時啟動"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التشغيل عند تسجيل الدخول"
           }
         }
       }
@@ -15360,6 +16002,12 @@
             "state" : "translated",
             "value" : "專為 macOS 打造的短語 App"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تطبيق عبارات لـ macOS"
+          }
         }
       }
     },
@@ -15508,6 +16156,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "macOS 上最快、最順手的\n短語與剪貼板管理 App"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أسرع وأسهل أداة لإدارة\nالعبارات والحافظة على macOS"
           }
         }
       }
@@ -15658,6 +16312,12 @@
             "state" : "translated",
             "value" : "短語列表"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قائمة العبارات"
+          }
         }
       }
     },
@@ -15806,6 +16466,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在背景監視剪貼板"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مراقبة الحافظة في الخلفية"
           }
         }
       }
@@ -15956,6 +16622,12 @@
             "state" : "translated",
             "value" : "下移"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نقل للأسفل"
+          }
         }
       }
     },
@@ -16104,6 +16776,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "上移"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نقل للأعلى"
           }
         }
       }
@@ -16254,6 +16932,12 @@
             "state" : "translated",
             "value" : "新增短語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عبارة جديدة"
+          }
         }
       }
     },
@@ -16402,6 +17086,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新增短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عبارة جديدة"
           }
         }
       }
@@ -16552,6 +17242,12 @@
             "state" : "translated",
             "value" : "沒有相符項目"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا نتائج"
+          }
         }
       }
     },
@@ -16700,6 +17396,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "還沒有短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد عبارات بعد"
           }
         }
       }
@@ -16850,6 +17552,12 @@
             "state" : "translated",
             "value" : "打開短語列表"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح قائمة العبارات"
+          }
         }
       }
     },
@@ -16998,6 +17706,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "排序"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الترتيب"
           }
         }
       }
@@ -17148,6 +17862,12 @@
             "state" : "translated",
             "value" : "PayPal 連結"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رابط PayPal"
+          }
         }
       }
     },
@@ -17296,6 +18016,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "設定"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التفضيلات"
           }
         }
       }
@@ -17446,6 +18172,12 @@
             "state" : "translated",
             "value" : "設定…"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإعدادات…"
+          }
         }
       }
     },
@@ -17594,6 +18326,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "快速貼上面板"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لوحة اللصق السريع"
           }
         }
       }
@@ -17744,6 +18482,12 @@
             "state" : "translated",
             "value" : "結束剪貼鍵盤"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إنهاء ClipKeyboard"
+          }
         }
       }
     },
@@ -17892,6 +18636,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "搜尋短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ابحث في العبارات"
           }
         }
       }
@@ -18042,6 +18792,12 @@
             "state" : "translated",
             "value" : "傳送意見回饋"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أرسل رأيك"
+          }
         }
       }
     },
@@ -18190,6 +18946,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "快速鍵"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الاختصارات"
           }
         }
       }
@@ -18340,6 +19102,12 @@
             "state" : "translated",
             "value" : "顯示入門導覽"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض شاشات الترحيب"
+          }
         }
       }
     },
@@ -18488,6 +19256,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "透過 Siri 快速叫出"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الاستخدام مع Siri"
           }
         }
       }
@@ -18638,6 +19412,12 @@
             "state" : "translated",
             "value" : "跟 Siri 說一聲，或使用「捷徑」App，立即叫出儲存的文字。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اطلب من Siri أو استخدم تطبيق الاختصارات لاستدعاء نصوصك المحفوظة فورًا."
+          }
         }
       }
     },
@@ -18786,6 +19566,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "短語順序"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ترتيب العبارات"
           }
         }
       }
@@ -18936,6 +19722,12 @@
             "state" : "translated",
             "value" : "啟動"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شركة ناشئة"
+          }
         }
       }
     },
@@ -19081,6 +19873,12 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SWIFT/BIC"
+          }
+        },
+        "ar" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "SWIFT/BIC"
@@ -19234,6 +20032,12 @@
             "state" : "translated",
             "value" : "同步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزامنة"
+          }
         }
       }
     },
@@ -19382,6 +20186,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "快速貼上面板（⌃⇧V）會浮在目前 App 之上且不會搶走焦點，點按某條短語即可複製，然後在原本的游標位置直接按 ⌘V 貼上。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تبقى لوحة اللصق السريع (⌃⇧V) فوق تطبيقك الحالي دون أن تأخذ التركيز: انقر على عبارة لنسخها، ثم اضغط ⌘V في مكان المؤشر."
           }
         }
       }
@@ -19532,6 +20342,12 @@
             "state" : "translated",
             "value" : "網址"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL"
+          }
         }
       }
     },
@@ -19680,6 +20496,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "加值稅號"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم VAT"
           }
         }
       }
@@ -19830,6 +20652,12 @@
             "state" : "translated",
             "value" : "版本 %@"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإصدار %@"
+          }
         }
       }
     },
@@ -19978,6 +20806,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "檢視使用指南"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض دليل المستخدم"
           }
         }
       }
@@ -20128,6 +20962,12 @@
             "state" : "translated",
             "value" : "VoiceOver 會依正確順序完整朗讀所有按鈕與短語。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يقرأ VoiceOver كل زر وكل عبارة بالترتيب الصحيح."
+          }
         }
       }
     },
@@ -20276,6 +21116,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更完善的 VoiceOver 支援"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دعم أفضل لـ VoiceOver"
           }
         }
       }
@@ -20426,6 +21272,12 @@
             "state" : "translated",
             "value" : "歡迎使用剪貼鍵盤"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحبًا بك في ClipKeyboard"
+          }
         }
       }
     },
@@ -20574,6 +21426,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最近一次上傳：%@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "آخر رفع: %@"
           }
         }
       }
@@ -20724,6 +21582,12 @@
             "state" : "translated",
             "value" : "匯入失敗"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فشل الاستيراد"
+          }
         }
       }
     },
@@ -20872,6 +21736,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "匯入完成"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اكتمل الاستيراد"
           }
         }
       }
@@ -21022,6 +21892,12 @@
             "state" : "translated",
             "value" : "填寫內容"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعبئة القيم"
+          }
         }
       }
     },
@@ -21170,6 +22046,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "點按值即可複製"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط قيمة لنسخها"
           }
         }
       }
@@ -21320,6 +22202,12 @@
             "state" : "translated",
             "value" : "搜尋"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بحث"
+          }
         }
       }
     },
@@ -21468,6 +22356,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "沒有搜尋結果"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد نتائج"
           }
         }
       }
@@ -21618,6 +22512,12 @@
             "state" : "translated",
             "value" : "搜尋…"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بحث..."
+          }
         }
       }
     },
@@ -21766,6 +22666,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已驗證"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم التحقق"
           }
         }
       }
@@ -21916,6 +22822,12 @@
             "state" : "translated",
             "value" : "繼續"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متابعة"
+          }
         }
       }
     },
@@ -22064,6 +22976,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "銀行帳號"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم الحساب"
           }
         }
       }
@@ -22214,6 +23132,12 @@
             "state" : "translated",
             "value" : "無法讀取儲存區：%@"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّرت قراءة المنطقة: %@"
+          }
         }
       }
     },
@@ -22362,6 +23286,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "請從國家代碼開始完整輸入"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخله كاملًا بدءًا برمز الدولة"
           }
         }
       }
@@ -22512,6 +23442,12 @@
             "state" : "translated",
             "value" : "放大文字"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نص أكبر"
+          }
         }
       }
     },
@@ -22660,6 +23596,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "跨裝置同步已關閉或尚未啟動。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزامنة بين الأجهزة متوقفة أو لم تبدأ بعد."
           }
         }
       }
@@ -22810,6 +23752,12 @@
             "state" : "translated",
             "value" : "基本"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أساسي"
+          }
         }
       }
     },
@@ -22958,6 +23906,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「基本」「收藏」等標籤頁會和 iPhone 上完全一致。你的短語不會有任何變動。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ستبدو علامات التبويب مثل «عام» و«المفضلة» تمامًا كما على iPhone. تبقى عباراتك في مكانها."
           }
         }
       }
@@ -23108,6 +24062,12 @@
             "state" : "translated",
             "value" : "這會用 %2$d 條覆蓋含 %1$d 條短語的現有備份。減少的資料將從備份中消失。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ستستبدل النسخة الاحتياطية الحالية (%1$d عبارة) بـ %2$d. ستُفقد البيانات المحذوفة من النسخة الاحتياطية."
+          }
         }
       }
     },
@@ -23256,6 +24216,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已保留現有備份"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الإبقاء على النسخة الاحتياطية الحالية"
           }
         }
       }
@@ -23406,6 +24372,12 @@
             "state" : "translated",
             "value" : "備份將會減少"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ستصبح نسختك الاحتياطية أصغر"
+          }
         }
       }
     },
@@ -23554,6 +24526,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "稍後"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لاحقًا"
           }
         }
       }
@@ -23704,6 +24682,12 @@
             "state" : "translated",
             "value" : "日期"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التاريخ"
+          }
         }
       }
     },
@@ -23852,6 +24836,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "匯出失敗"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر التصدير"
           }
         }
       }
@@ -24002,6 +24992,12 @@
             "state" : "translated",
             "value" : "匯出完成"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اكتمل التصدير"
+          }
         }
       }
     },
@@ -24150,6 +25146,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "內容"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المحتوى"
           }
         }
       }
@@ -24300,6 +25302,12 @@
             "state" : "translated",
             "value" : "請檢查網路連線後再試一次。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحقق من اتصالك بالشبكة وحاول مرة أخرى."
+          }
         }
       }
     },
@@ -24448,6 +25456,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "將指標在瀏海或選單列中央稍作停留，快速貼上面板就會降下。移開指標即可關閉。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ضع المؤشر على النتوء أو وسط شريط القوائم لتنزل لوحة اللصق السريع. أبعده فتُغلق."
           }
         }
       }
@@ -24599,6 +25613,12 @@
             "state" : "translated",
             "value" : "已清空，App 將重新開啟。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم المسح. سيُعاد فتح التطبيق."
+          }
         }
       }
     },
@@ -24747,6 +25767,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重新取得失敗"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر السحب مرة أخرى"
           }
         }
       }
@@ -24897,6 +25923,12 @@
             "state" : "translated",
             "value" : "重新開啟"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة الفتح"
+          }
         }
       }
     },
@@ -25045,6 +26077,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重新開啟的瞬間會清空這台 Mac，並從 iCloud 重新取得 %d 條短語。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فور إعادة الفتح، يُفرَّغ هذا الـMac ويُسحب %d عبارة من iCloud من البداية."
           }
         }
       }
@@ -25195,6 +26233,12 @@
             "state" : "translated",
             "value" : "短語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عبارة"
+          }
         }
       }
     },
@@ -25343,6 +26387,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已新增 %1$d 條短語，更新 %2$d 條（共 %3$d 條）。\n已匯入 %4$d 個短語堆和 %5$d 張圖片。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أُضيفت %1$d عبارة، وحُدّثت %2$d (المجموع %3$d).\nتم استيراد %4$d حزمة و%5$d صورة."
           }
         }
       }
@@ -25493,6 +26543,12 @@
             "state" : "translated",
             "value" : "%d 條短語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d اختصار"
+          }
         }
       }
     },
@@ -25641,6 +26697,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已將 %d 條短語備份到 iCloud。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم نسخ %d عبارة احتياطيًا إلى iCloud."
           }
         }
       }
@@ -25791,6 +26853,12 @@
             "state" : "translated",
             "value" : "顯示短語列表"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض قائمة العبارات"
+          }
         }
       }
     },
@@ -25939,6 +27007,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "編輯短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعديل العبارة"
           }
         }
       }
@@ -26089,6 +27163,12 @@
             "state" : "translated",
             "value" : "沒有短語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد عبارات"
+          }
         }
       }
     },
@@ -26237,6 +27317,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一次刪除所有短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف كل العبارات دفعة واحدة"
           }
         }
       }
@@ -26387,6 +27473,12 @@
             "state" : "translated",
             "value" : "短語＋範本"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العبارات + القوالب"
+          }
         }
       }
     },
@@ -26535,6 +27627,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "短語已儲存"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم حفظ العبارة"
           }
         }
       }
@@ -26685,6 +27783,12 @@
             "state" : "translated",
             "value" : "儲存為短語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حفظ كعبارة"
+          }
         }
       }
     },
@@ -26833,6 +27937,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已儲存為短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الحفظ كعبارة"
           }
         }
       }
@@ -26983,6 +28093,12 @@
             "state" : "translated",
             "value" : "輸入要顯示在短語中的內容"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل المحتوى الذي سيظهر في العبارة"
+          }
         }
       }
     },
@@ -27131,6 +28247,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "關閉"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إغلاق"
           }
         }
       }
@@ -27281,6 +28403,12 @@
             "state" : "translated",
             "value" : "無論是否增加對比、是否難以分辨顏色，內容都清楚易讀。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يبقى كل شيء واضحًا مع زيادة التباين، أو إن صعب عليك التمييز بين الألوان."
+          }
         }
       }
     },
@@ -27429,6 +28557,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "桌面小工具"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدوات سطح المكتب"
           }
         }
       }
@@ -27579,6 +28713,12 @@
             "state" : "translated",
             "value" : "把資料安全地備份到 iCloud"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انسخ بياناتك احتياطيًا إلى iCloud بأمان"
+          }
         }
       }
     },
@@ -27727,6 +28867,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "準備資料時發生錯誤。請重新啟動 App 後再試。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حدث خطأ أثناء تجهيز البيانات. أعد تشغيل التطبيق وحاول مرة أخرى."
           }
         }
       }
@@ -27877,6 +29023,12 @@
             "state" : "translated",
             "value" : "資料已儲存為檔案，請妥善保管。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم حفظ بياناتك في ملف. احتفظ به في مكان آمن."
+          }
         }
       }
     },
@@ -28025,6 +29177,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "城市"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المدينة"
           }
         }
       }
@@ -28175,6 +29333,12 @@
             "state" : "translated",
             "value" : "同步儲存區還不存在，表示沒有任何裝置上傳過。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "منطقة المزامنة غير موجودة بعد، أي أن أي جهاز لم يرفع شيئًا من قبل."
+          }
         }
       }
     },
@@ -28323,6 +29487,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "同步發生錯誤：%@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطأ في المزامنة: %@"
           }
         }
       }
@@ -28473,6 +29643,12 @@
             "state" : "translated",
             "value" : "開啟同步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تشغيل المزامنة"
+          }
         }
       }
     },
@@ -28621,6 +29797,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "還原"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استعادة"
           }
         }
       }
@@ -28771,6 +29953,12 @@
             "state" : "translated",
             "value" : "還原失敗"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فشلت الاستعادة"
+          }
         }
       }
     },
@@ -28919,6 +30107,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "還原完成"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اكتملت الاستعادة"
           }
         }
       }
@@ -29069,6 +30263,12 @@
             "state" : "translated",
             "value" : "拖曳即可調整順序"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اسحب لإعادة الترتيب"
+          }
         }
       }
     },
@@ -29217,6 +30417,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "相同的短語只保留一條"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإبقاء على نسخة واحدة فقط من كل عبارة متطابقة"
           }
         }
       }
@@ -29367,6 +30573,12 @@
             "state" : "translated",
             "value" : "未登入"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يتم تسجيل الدخول"
+          }
         }
       }
     },
@@ -29515,6 +30727,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "上次備份："
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "آخر نسخة احتياطية:"
           }
         }
       }
@@ -29665,6 +30883,12 @@
             "state" : "translated",
             "value" : "最後一位對不上。請再和統一編號核對一下。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الرقم الأخير غير مطابق. قارنه بشهادة التسجيل."
+          }
         }
       }
     },
@@ -29813,6 +31037,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "上次檢查：%@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "آخر فحص: %@"
           }
         }
       }
@@ -29963,6 +31193,12 @@
             "state" : "translated",
             "value" : "保持一致"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مطابقة"
+          }
         }
       }
     },
@@ -30111,6 +31347,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "選單列圖像：🛶"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أيقونة شريط القائمة: 🛶"
           }
         }
       }
@@ -30261,6 +31503,12 @@
             "state" : "translated",
             "value" : "全部功能"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كل الميزات متاحة"
+          }
         }
       }
     },
@@ -30409,6 +31657,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "發生問題。請檢查網路連線和 iCloud 狀態後再試一次。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حدث خطأ. تحقق من اتصال الشبكة وحالة iCloud، ثم أعد المحاولة."
           }
         }
       }
@@ -30559,6 +31813,12 @@
             "state" : "translated",
             "value" : "預覽"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "معاينة"
+          }
         }
       }
     },
@@ -30707,6 +31967,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "沒有可取得的內容"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا شيء لسحبه"
           }
         }
       }
@@ -30857,6 +32123,12 @@
             "state" : "translated",
             "value" : "備份資料已刪除。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حُذفت بيانات النسخة الاحتياطية."
+          }
         }
       }
     },
@@ -31005,6 +32277,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "備份資料已成功回復。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمت استعادة النسخة الاحتياطية بنجاح."
           }
         }
       }
@@ -31155,6 +32433,12 @@
             "state" : "translated",
             "value" : "找不到備份。請先建立備份。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد نسخة احتياطية. أنشئ نسخة احتياطية أولًا."
+          }
         }
       }
     },
@@ -31303,6 +32587,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法讀取備份資料。請確認你使用的是最新版本的 App。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّرت قراءة النسخة الاحتياطية. تأكد من استخدام أحدث إصدار من التطبيق."
           }
         }
       }
@@ -31453,6 +32743,12 @@
             "state" : "translated",
             "value" : "刪除備份"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف النسخة الاحتياطية"
+          }
         }
       }
     },
@@ -31601,6 +32897,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "備份失敗"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فشل النسخ الاحتياطي"
           }
         }
       }
@@ -31751,6 +33053,12 @@
             "state" : "translated",
             "value" : "備份完成"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اكتمل النسخ الاحتياطي"
+          }
         }
       }
     },
@@ -31899,6 +33207,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在備份…"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ النسخ الاحتياطي..."
           }
         }
       }
@@ -32049,6 +33363,12 @@
             "state" : "translated",
             "value" : "備份"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ احتياطي"
+          }
         }
       }
     },
@@ -32197,6 +33517,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "沒有可備份的內容"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا شيء لنسخه احتياطيًا"
           }
         }
       }
@@ -32347,6 +33673,12 @@
             "state" : "translated",
             "value" : "還沒有儲存的版本。備份一次後就會開始累積。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد نسخ محفوظة بعد. تبدأ بالتراكم بعد أول نسخة احتياطية."
+          }
         }
       }
     },
@@ -32495,6 +33827,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更易辨識的顏色與對比"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ألوان وتباين أوضح"
           }
         }
       }
@@ -32645,6 +33983,12 @@
             "state" : "translated",
             "value" : "安全短語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عبارة آمنة"
+          }
         }
       }
     },
@@ -32793,6 +34137,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "存取安全短語需要驗證身分"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يلزم التحقق للوصول إلى العبارات الآمنة"
           }
         }
       }
@@ -32943,6 +34293,12 @@
             "state" : "translated",
             "value" : "安全短語的內容只能在 iPhone 上修改。在這裡只能編輯標題和分類。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يمكن تغيير محتوى العبارة الآمنة إلا على iPhone. هنا يمكنك تعديل العنوان والفئة."
+          }
         }
       }
     },
@@ -33091,6 +34447,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "保險號碼"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم التأمين"
           }
         }
       }
@@ -33241,6 +34603,12 @@
             "state" : "translated",
             "value" : "回復"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استعادة"
+          }
         }
       }
     },
@@ -33389,6 +34757,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "回復失敗"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فشلت الاستعادة"
           }
         }
       }
@@ -33539,6 +34913,12 @@
             "state" : "translated",
             "value" : "回復完成"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اكتملت الاستعادة"
+          }
         }
       }
     },
@@ -33687,6 +35067,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在回復…"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ الاستعادة..."
           }
         }
       }
@@ -33837,6 +35223,12 @@
             "state" : "translated",
             "value" : "回復"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استعادة"
+          }
         }
       }
     },
@@ -33985,6 +35377,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "複製"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ"
           }
         }
       }
@@ -34135,6 +35533,12 @@
             "state" : "translated",
             "value" : "你複製的內容會自動儲存在這裡\n（最多 100 條，保留 7 天）"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ما تنسخه يُحفظ هنا تلقائيًا\n(حتى 100 عنصر، لمدة 7 أيام)"
+          }
         }
       }
     },
@@ -34283,6 +35687,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在載入…"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ التحميل…"
           }
         }
       }
@@ -34433,6 +35843,12 @@
             "state" : "translated",
             "value" : "員工編號／學號"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم الموظف/الطالب"
+          }
         }
       }
     },
@@ -34581,6 +35997,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "統一編號"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم السجل التجاري"
           }
         }
       }
@@ -34731,6 +36153,12 @@
             "state" : "translated",
             "value" : "可用"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متاح"
+          }
         }
       }
     },
@@ -34879,6 +36307,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "刪除"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف"
           }
         }
       }
@@ -35029,6 +36463,12 @@
             "state" : "translated",
             "value" : "刪除失敗"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر الحذف"
+          }
         }
       }
     },
@@ -35177,6 +36617,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已刪除"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الحذف"
           }
         }
       }
@@ -35327,6 +36773,12 @@
             "state" : "translated",
             "value" : "刪除…"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف…"
+          }
         }
       }
     },
@@ -35475,6 +36927,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在查看…"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ الفحص…"
           }
         }
       }
@@ -35625,6 +37083,12 @@
             "state" : "translated",
             "value" : "檢查狀態"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التحقق من الحالة"
+          }
         }
       }
     },
@@ -35773,6 +37237,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新增短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عبارة جديدة"
           }
         }
       }
@@ -35923,6 +37393,12 @@
             "state" : "translated",
             "value" : "新增短語畫面"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شاشة العبارة الجديدة"
+          }
         }
       }
     },
@@ -36071,6 +37547,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "寫新短語時即使關閉視窗，已寫的內容也會保留。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أغلق النافذة أثناء كتابة عبارة وسيبقى نصك كما هو."
           }
         }
       }
@@ -36221,6 +37703,12 @@
             "state" : "translated",
             "value" : "新增分類"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فئة جديدة"
+          }
         }
       }
     },
@@ -36369,6 +37857,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新增分類…"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فئة جديدة…"
           }
         }
       }
@@ -36519,6 +38013,12 @@
             "state" : "translated",
             "value" : "重新整理"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحديث"
+          }
         }
       }
     },
@@ -36667,6 +38167,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "出生日期"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تاريخ الميلاد"
           }
         }
       }
@@ -36817,6 +38323,12 @@
             "state" : "translated",
             "value" : "請輸入 8 位出生日期（例如 19900101）"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل تاريخ ميلادك في 8 أرقام (مثال: 19900101)"
+          }
         }
       }
     },
@@ -36965,6 +38477,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "設定畫面"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شاشة الإعدادات"
           }
         }
       }
@@ -37115,6 +38633,12 @@
             "state" : "translated",
             "value" : "稅籍編號"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الرقم الضريبي"
+          }
         }
       }
     },
@@ -37263,6 +38787,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "貨運追蹤號碼"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم التتبع"
           }
         }
       }
@@ -37413,6 +38943,12 @@
             "state" : "translated",
             "value" : "編輯…"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعديل…"
+          }
         }
       }
     },
@@ -37561,6 +39097,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "有一位數字對不上。請再和卡上的號碼核對一下。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أحد الأرقام غير صحيح. قارنه بالرقم المكتوب على بطاقتك."
           }
         }
       }
@@ -37711,6 +39253,12 @@
             "state" : "translated",
             "value" : "短語堆"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حزمة"
+          }
         }
       }
     },
@@ -37859,6 +39407,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "時間"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الوقت"
           }
         }
       }
@@ -38009,6 +39563,12 @@
             "state" : "translated",
             "value" : "使用小技巧"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نصائح مفيدة"
+          }
         }
       }
     },
@@ -38157,6 +39717,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "接著寫未完成的短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تابع من حيث توقفت"
           }
         }
       }
@@ -38307,6 +39873,12 @@
             "state" : "translated",
             "value" : "正在與 iPhone 同步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزامنة مع iPhone"
+          }
         }
       }
     },
@@ -38455,6 +40027,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "與 iPhone 的同步已關閉"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزامنة مع iPhone متوقفة"
           }
         }
       }
@@ -38605,6 +40183,12 @@
             "state" : "translated",
             "value" : "與 iPhone 即時同步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزامنة مع iPhone فوريًا"
+          }
         }
       }
     },
@@ -38753,6 +40337,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "跟隨 iPhone 的分類設定"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اتباع إعداد الفئات على iPhone"
           }
         }
       }
@@ -38903,6 +40493,12 @@
             "state" : "translated",
             "value" : "要和 iPhone 上的分類保持一致嗎？"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مطابقة الفئات التي أعددتها على iPhone؟"
+          }
         }
       }
     },
@@ -39051,6 +40647,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "套用 iPhone 上的刪除"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تطبيق عمليات الحذف من iPhone"
           }
         }
       }
@@ -39201,6 +40803,12 @@
             "state" : "translated",
             "value" : "沒有在 iPhone 上刪除卻仍留在這台 Mac 上的短語。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد على هذا الـMac عبارات حُذفت على iPhone."
+          }
         }
       }
     },
@@ -39349,6 +40957,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已在這台 Mac 上刪除 %d 條在 iPhone 上刪除的短語。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم حذف %d عبارة على هذا الـMac كانت قد حُذفت على iPhone."
           }
         }
       }
@@ -39499,6 +41113,12 @@
             "state" : "translated",
             "value" : "在 iPhone 上已刪除但這台 Mac 上仍有：%d 條"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حُذفت على iPhone لكنها ما زالت هنا: %d"
+          }
         }
       }
     },
@@ -39647,6 +41267,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "還沒有存入任何內容"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يُحفظ شيء بعد"
           }
         }
       }
@@ -39797,6 +41423,12 @@
             "state" : "translated",
             "value" : "還沒有收到任何內容。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يصل أي شيء بعد."
+          }
         }
       }
     },
@@ -39945,6 +41577,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未知"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "غير معروف"
           }
         }
       }
@@ -40095,6 +41733,12 @@
             "state" : "translated",
             "value" : "在適當的時候，輕輕提示實用的小功能。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تُعرض الميزات المفيدة بلطف، في اللحظة التي تحتاجها فيها."
+          }
         }
       }
     },
@@ -40243,6 +41887,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "輸入密碼"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل كلمة السر"
           }
         }
       }
@@ -40393,6 +42043,12 @@
             "state" : "translated",
             "value" : "請再確認一下前 4 位（國家代碼 + 檢查碼）。其餘部分格式是對的。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحقق من أول 4 أحرف (رمز الدولة + أرقام التحقق). الباقي صحيح."
+          }
         }
       }
     },
@@ -40541,6 +42197,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "找不到 App 的共用儲存空間。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر العثور على التخزين المشترك للتطبيق."
           }
         }
       }
@@ -40691,6 +42353,12 @@
             "state" : "translated",
             "value" : "App 選單：剪貼鍵盤"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قائمة التطبيق: ClipKeyboard"
+          }
         }
       }
     },
@@ -40839,6 +42507,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "可以把 App 裡的文字調得更大。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كبّر النص في التطبيق متى شئت."
           }
         }
       }
@@ -40989,6 +42663,12 @@
             "state" : "translated",
             "value" : "App 將重新開啟。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سيُعاد فتح التطبيق."
+          }
         }
       }
     },
@@ -41137,6 +42817,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "不必打開 App，直接在桌面上取用短語。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "احصل على عباراتك من سطح المكتب مباشرة دون فتح التطبيق."
           }
         }
       }
@@ -41288,6 +42974,12 @@
             "state" : "translated",
             "value" : "App 重新開啟後，將從 iCloud 取得 %d 條短語。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند إعادة فتح التطبيق، سيسحب %d عبارة من iCloud."
+          }
         }
       }
     },
@@ -41436,6 +43128,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "隨時都能用"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متاح دائمًا"
           }
         }
       }
@@ -41586,6 +43284,12 @@
             "state" : "translated",
             "value" : "這個日期不存在，請再確認一下"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هذا التاريخ غير موجود. تحقق منه مجددًا"
+          }
         }
       }
     },
@@ -41734,6 +43438,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "護照號碼"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم جواز السفر"
           }
         }
       }
@@ -41884,6 +43594,12 @@
             "state" : "translated",
             "value" : "護照號碼由 6 到 9 位字母和數字組成"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم الجواز من 6 إلى 9 أحرف وأرقام"
+          }
         }
       }
     },
@@ -42032,6 +43748,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在這裡設定的順序會同步到 iPhone 和鍵盤。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الترتيب الذي تضعه هنا يتزامن مع iPhone ولوحة المفاتيح."
           }
         }
       }
@@ -42182,6 +43904,12 @@
             "state" : "translated",
             "value" : "這是包含多個值的短語。值列表可以在 iPhone 上修改。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحتوي هذه العبارة على عدة قيم. يمكن تعديل قائمة القيم على iPhone."
+          }
         }
       }
     },
@@ -42330,6 +44058,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未連接"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "غير متصل"
           }
         }
       }
@@ -42480,6 +44214,12 @@
             "state" : "translated",
             "value" : "已連接"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متصل"
+          }
         }
       }
     },
@@ -42628,6 +44368,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "例如：%@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مثال: %@"
           }
         }
       }
@@ -42778,6 +44524,12 @@
             "state" : "translated",
             "value" : "預訂編號"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رمز التأكيد"
+          }
         }
       }
     },
@@ -42926,6 +44678,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "請求過於頻繁。請稍後再試。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "طلبات كثيرة جدًا. حاول مرة أخرى بعد قليل."
           }
         }
       }
@@ -43076,6 +44834,12 @@
             "state" : "translated",
             "value" : "郵遞區號"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الرمز البريدي"
+          }
         }
       }
     },
@@ -43224,6 +44988,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "減少動態效果"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تقليل الحركة"
           }
         }
       }
@@ -43374,6 +45144,12 @@
             "state" : "translated",
             "value" : "開啟「減少動態效果」後，畫面動畫會更柔和。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند تشغيل «تقليل الحركة» تصبح الرسوم المتحركة أهدأ."
+          }
         }
       }
     },
@@ -43522,6 +45298,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "隨時可以清空這台 Mac 上儲存的全部短語。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "امسح كل العبارات المحفوظة على هذا الـMac متى شئت."
           }
         }
       }
@@ -43672,6 +45454,12 @@
             "state" : "translated",
             "value" : "此裝置上有 %d 個快捷詞。回復後，目前的快捷詞將全部取代為備份時的內容。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يحتوي هذا الـMac على %d اختصار. الاستعادة تستبدلها كلها بما في النسخة الاحتياطية."
+          }
         }
       }
     },
@@ -43820,6 +45608,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "本裝置只有 %2$d 條短語，因此沒有覆蓋含 %1$d 條的現有備份。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يحتوي هذا الجهاز على %2$d اختصار فقط، لذا بقيت النسخة الاحتياطية الحالية (%1$d) كما هي."
           }
         }
       }
@@ -43970,6 +45764,12 @@
             "state" : "translated",
             "value" : "要刪除這條短語嗎？"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف هذه العبارة؟"
+          }
         }
       }
     },
@@ -44118,6 +45918,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "清空這台 Mac 並從 iPhone 重新取得"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "امسح هذا الـMac واسحب من iPhone"
           }
         }
       }
@@ -44268,6 +46074,12 @@
             "state" : "translated",
             "value" : "這台 Mac 上的 %1$d 條短語將被清空，並從 iCloud 重新取得 %2$d 條。清空前會先把目前資料存成檔案。iCloud 和 iPhone 不會受影響。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سيُمسح %1$d عبارة على هذا الـMac، ويُسحب %2$d من iCloud من البداية. تُحفظ نسخة من البيانات الحالية في ملف أولًا. لا يتغير شيء في iCloud ولا في iPhone."
+          }
         }
       }
     },
@@ -44416,6 +46228,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "這台 Mac 上的短語：%d 條"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العبارات على هذا الـMac: %d"
           }
         }
       }
@@ -44566,6 +46384,12 @@
             "state" : "translated",
             "value" : "要清空這台 Mac 的短語並重新取得嗎？"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح عبارات هذا الـMac والسحب من جديد؟"
+          }
         }
       }
     },
@@ -44714,6 +46538,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法清空這台 Mac 的資料：%@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر مسح بيانات هذا الـMac: %@"
           }
         }
       }
@@ -44864,6 +46694,12 @@
             "state" : "translated",
             "value" : "要還原到這個版本嗎？"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العودة إلى هذه النقطة؟"
+          }
         }
       }
     },
@@ -45012,6 +46848,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "這個檔案不是剪貼鍵盤的備份檔，或者已損毀。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هذا ليس ملف نسخة احتياطية من ClipKeyboard، أو أنه تالف."
           }
         }
       }
@@ -45162,6 +47004,12 @@
             "state" : "translated",
             "value" : "姓名"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الاسم"
+          }
         }
       }
     },
@@ -45310,6 +47158,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電子郵件"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البريد الإلكتروني"
           }
         }
       }
@@ -45460,6 +47314,12 @@
             "state" : "translated",
             "value" : "圖片"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "صورة"
+          }
         }
       }
     },
@@ -45608,6 +47468,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "圖片短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عبارة صورة"
           }
         }
       }
@@ -45758,6 +47624,12 @@
             "state" : "translated",
             "value" : "附加圖片"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إرفاق صورة"
+          }
         }
       }
     },
@@ -45906,6 +47778,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法將圖片轉換為 PNG。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر تحويل الصورة إلى PNG."
           }
         }
       }
@@ -46056,6 +47934,12 @@
             "state" : "translated",
             "value" : "無法載入圖片"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر تحميل الصورة"
+          }
         }
       }
     },
@@ -46204,6 +48088,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "選擇圖片"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اختر صورة"
           }
         }
       }
@@ -46354,6 +48244,12 @@
             "state" : "translated",
             "value" : "試著加入一張圖片"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أضف صورة"
+          }
         }
       }
     },
@@ -46502,6 +48398,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "還原到較早的版本"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استعادة نسخة سابقة"
           }
         }
       }
@@ -46652,6 +48554,12 @@
             "state" : "translated",
             "value" : "問候語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحية"
+          }
         }
       }
     },
@@ -46800,6 +48708,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "暫時"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مؤقت"
           }
         }
       }
@@ -46950,6 +48864,12 @@
             "state" : "translated",
             "value" : "自動填入的值"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يُملأ تلقائيًا"
+          }
         }
       }
     },
@@ -47098,6 +49018,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "暫時無法使用"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "غير متاح مؤقتًا"
           }
         }
       }
@@ -47248,6 +49174,12 @@
             "state" : "translated",
             "value" : "找不到儲存空間。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر العثور على مساحة التخزين."
+          }
         }
       }
     },
@@ -47396,6 +49328,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "前"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "منذ"
           }
         }
       }
@@ -47546,6 +49484,12 @@
             "state" : "translated",
             "value" : "儲存"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حفظ"
+          }
         }
       }
     },
@@ -47694,6 +49638,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法檢查儲存區：%@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر فحص المناطق: %@"
           }
         }
       }
@@ -47844,6 +49794,12 @@
             "state" : "translated",
             "value" : "儲存區：%@"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المناطق: %@"
+          }
         }
       }
     },
@@ -47992,6 +49948,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "儲存失敗：%@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فشل الحفظ: %@"
           }
         }
       }
@@ -48142,6 +50104,12 @@
             "state" : "translated",
             "value" : "儲存失敗: 找不到該短語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر الحفظ: العبارة غير موجودة"
+          }
         }
       }
     },
@@ -48290,6 +50258,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "沒有已儲存的短語，因此未進行備份。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد اختصارات محفوظة، لذا لم يُنسخ شيء احتياطيًا."
           }
         }
       }
@@ -48440,6 +50414,12 @@
             "state" : "translated",
             "value" : "全域快速鍵：⌃⇧V"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الاختصار العام: ⌃⇧V"
+          }
         }
       }
     },
@@ -48588,6 +50568,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "全部"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الكل"
           }
         }
       }
@@ -48738,6 +50724,12 @@
             "state" : "translated",
             "value" : "全部清除"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إزالة الكل"
+          }
         }
       }
     },
@@ -48886,6 +50878,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電話號碼"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم الهاتف"
           }
         }
       }
@@ -49036,6 +51034,12 @@
             "state" : "translated",
             "value" : "電話號碼為 7 到 15 位數字"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم الهاتف من 7 إلى 15 رقمًا"
+          }
         }
       }
     },
@@ -49184,6 +51188,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "整理失敗"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فشل التنظيف"
           }
         }
       }
@@ -49334,6 +51344,12 @@
             "state" : "translated",
             "value" : "已整理"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم التنظيف"
+          }
         }
       }
     },
@@ -49482,6 +51498,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "標題"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العنوان"
           }
         }
       }
@@ -49632,6 +51654,12 @@
             "state" : "translated",
             "value" : "標題和內容完全相同的短語只保留一條，收藏和常用的會被保留。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يحتفظ بنسخة واحدة من كل عبارة لها العنوان والمحتوى نفسهما، مع إبقاء المفضلة والأكثر استخدامًا."
+          }
         }
       }
     },
@@ -49780,6 +51808,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "受限"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مقيّد"
           }
         }
       }
@@ -49930,6 +51964,12 @@
             "state" : "translated",
             "value" : "地址"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العنوان"
+          }
         }
       }
     },
@@ -50078,6 +52118,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%d 條重複"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%d مكررة"
           }
         }
       }
@@ -50228,6 +52274,12 @@
             "state" : "translated",
             "value" : "要清理重複的短語嗎？"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تنظيف العبارات المكررة؟"
+          }
         }
       }
     },
@@ -50376,6 +52428,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "收藏"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المفضلة"
           }
         }
       }
@@ -50526,6 +52584,12 @@
             "state" : "translated",
             "value" : "取消收藏"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إزالة من المفضلة"
+          }
         }
       }
     },
@@ -50674,6 +52738,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "立即同步"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مزامنة الآن"
           }
         }
       }
@@ -50824,6 +52894,12 @@
             "state" : "translated",
             "value" : "維持現狀"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إبقاء كما هي"
+          }
         }
       }
     },
@@ -50972,6 +53048,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "要取代目前的快捷詞嗎？"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استبدال اختصاراتك الحالية؟"
           }
         }
       }
@@ -51122,6 +53204,12 @@
             "state" : "translated",
             "value" : "清空並重新取得"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح وسحب"
+          }
         }
       }
     },
@@ -51270,6 +53358,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "清空前的副本：%@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخة محفوظة قبل المسح: %@"
           }
         }
       }
@@ -51420,6 +53514,12 @@
             "state" : "translated",
             "value" : "沒有需要刪除的內容"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا شيء لحذفه"
+          }
         }
       }
     },
@@ -51568,6 +53668,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "病歷號碼"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم السجل الطبي"
           }
         }
       }
@@ -51718,6 +53824,12 @@
             "state" : "translated",
             "value" : "車牌號碼"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم لوحة السيارة"
+          }
         }
       }
     },
@@ -51866,6 +53978,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "即使關閉視窗，App 仍會在背景繼續執行"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إغلاق النافذة يُبقي التطبيق يعمل في الخلفية"
           }
         }
       }
@@ -52016,6 +54134,12 @@
             "state" : "translated",
             "value" : "檢查碼透過了。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم التحقق من المجموع الاختباري."
+          }
         }
       }
     },
@@ -52164,6 +54288,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最近"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الأخيرة"
           }
         }
       }
@@ -52314,6 +54444,12 @@
             "state" : "translated",
             "value" : "新增"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إضافة"
+          }
         }
       }
     },
@@ -52462,6 +54598,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "取消"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إلغاء"
           }
         }
       }
@@ -52612,6 +54754,12 @@
             "state" : "translated",
             "value" : "信用卡號"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم البطاقة"
+          }
         }
       }
     },
@@ -52760,6 +54908,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "請輸入卡面上的全部數字"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل كل أرقام البطاقة"
           }
         }
       }
@@ -52911,6 +55065,12 @@
             "state" : "translated",
             "value" : "分類"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الفئة"
+          }
         }
       }
     },
@@ -53059,6 +55219,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "分類設定：無"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعدادات الفئات: لا توجد"
           }
         }
       }
@@ -53209,6 +55375,12 @@
             "state" : "translated",
             "value" : "分類設定：有"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعدادات الفئات: موجودة"
+          }
         }
       }
     },
@@ -53357,6 +55529,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "分類名稱"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اسم الفئة"
           }
         }
       }
@@ -53507,6 +55685,12 @@
             "state" : "translated",
             "value" : "開啟後，「基本」「收藏」等標籤頁會和 iPhone 完全一致。關閉時，只會顯示已有短語的分類，外加一個「全部」標籤頁。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند التشغيل، تطابق علامات التبويب مثل «عام» و«المفضلة» ما على iPhone تمامًا. عند الإيقاف، ترى فقط الفئات التي فيها عبارات، مع تبويب «الكل»."
+          }
         }
       }
     },
@@ -53655,6 +55839,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開啟後，在 iPhone 上新增或刪除的短語會立即出現在這台 Mac 上。關閉後，這台 Mac 的短語只留在本機。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند التشغيل، تظهر العبارات التي تضيفها أو تحذفها على iPhone على هذا الـMac فورًا. عند الإيقاف، يحتفظ هذا الـMac بعباراته لنفسه."
           }
         }
       }
@@ -53805,6 +55995,12 @@
             "state" : "translated",
             "value" : "開啟後，這台 Mac 會收到你在 iPhone 上新增或刪除的短語。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شغّلها وسيستقبل هذا الـMac العبارات التي تضيفها أو تحذفها على iPhone."
+          }
         }
       }
     },
@@ -53953,6 +56149,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "剪貼板"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحافظة"
           }
         }
       }
@@ -54103,6 +56305,12 @@
             "state" : "translated",
             "value" : "沒有剪貼板歷史"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يوجد سجل للحافظة"
+          }
         }
       }
     },
@@ -54251,6 +56459,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "複製到剪貼板"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ إلى الحافظة"
           }
         }
       }
@@ -54401,6 +56615,12 @@
             "state" : "translated",
             "value" : "剪貼板中沒有圖片"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد صورة في الحافظة"
+          }
         }
       }
     },
@@ -54549,6 +56769,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "從剪貼板貼上"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لصق من الحافظة"
           }
         }
       }
@@ -54699,6 +56925,12 @@
             "state" : "translated",
             "value" : "已從剪貼板加入圖片"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمت إضافة صورة من الحافظة"
+          }
         }
       }
     },
@@ -54847,6 +57079,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "剪貼鍵盤"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ClipKeyboard"
           }
         }
       }
@@ -54997,6 +57235,12 @@
             "state" : "translated",
             "value" : "時區"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المنطقة الزمنية"
+          }
         }
       }
     },
@@ -55145,6 +57389,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "點按即可複製"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط للنسخ"
           }
         }
       }
@@ -55295,6 +57545,12 @@
             "state" : "translated",
             "value" : "文字"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نص"
+          }
         }
       }
     },
@@ -55443,6 +57699,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "範本"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قالب"
           }
         }
       }
@@ -55593,6 +57855,12 @@
             "state" : "translated",
             "value" : "報關編號"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم التصريح الجمركي"
+          }
         }
       }
     },
@@ -55741,6 +58009,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "貨幣"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العملة"
           }
         }
       }
@@ -55891,6 +58165,12 @@
             "state" : "translated",
             "value" : "匯出到檔案"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تصدير إلى ملف"
+          }
         }
       }
     },
@@ -56039,6 +58319,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "從檔案匯入"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استيراد من ملف"
           }
         }
       }
@@ -56189,6 +58475,12 @@
             "state" : "translated",
             "value" : "從檔案選擇"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اختيار من الملفات"
+          }
         }
       }
     },
@@ -56337,6 +58629,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "格式正確"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التنسيق صحيح"
           }
         }
       }
@@ -56487,6 +58785,12 @@
             "state" : "translated",
             "value" : "將指標移到螢幕頂部中央時打開"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتحه بالإشارة إلى أعلى منتصف الشاشة"
+          }
         }
       }
     },
@@ -56635,6 +58939,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "確定"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حسنًا"
           }
         }
       }
@@ -56785,6 +59095,12 @@
             "state" : "translated",
             "value" : "需要確認"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يحتاج إلى تحقق"
+          }
         }
       }
     },
@@ -56933,6 +59249,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "會員編號"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رقم العضوية"
           }
         }
       }
@@ -57083,6 +59405,12 @@
             "state" : "translated",
             "value" : "清除搜尋"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح البحث"
+          }
         }
       }
     },
@@ -57231,6 +59559,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已拷貝"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم النسخ"
           }
         }
       }
@@ -57381,6 +59715,12 @@
             "state" : "translated",
             "value" : "同步"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزامنة"
+          }
         }
       }
     },
@@ -57522,6 +59862,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عبارة"
           }
         }
       }
@@ -57665,6 +60011,12 @@
             "state" : "translated",
             "value" : "拷貝短語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ العبارة"
+          }
         }
       }
     },
@@ -57806,6 +60158,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "將已儲存的短語拷貝到剪貼簿。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ينسخ عبارة محفوظة إلى الحافظة."
           }
         }
       }
@@ -57949,6 +60307,12 @@
             "state" : "translated",
             "value" : "要拷貝哪條短語？"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أي عبارة أنسخ؟"
+          }
         }
       }
     },
@@ -58090,6 +60454,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "找不到這條短語。"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر العثور على هذه العبارة."
           }
         }
       }
@@ -58233,6 +60603,12 @@
             "state" : "translated",
             "value" : "已拷貝「%@」。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم نسخ «%@»."
+          }
         }
       }
     },
@@ -58374,6 +60750,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開啟短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح العبارة"
           }
         }
       }
@@ -58524,6 +60906,12 @@
             "state" : "translated",
             "value" : "要拷貝其內容的短語"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العبارة التي تريد نسخ قيمتها"
+          }
         }
       }
     },
@@ -58672,6 +61060,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "不說 App 名稱也能用 Siri"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اطلب من Siri دون ذكر اسم التطبيق"
           }
         }
       }
@@ -58822,6 +61216,12 @@
             "state" : "translated",
             "value" : "即使不說 App 名稱，Siri 也能找到並拷貝你的短語。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اعثر على عباراتك وانسخها عبر Siri، دون ذكر اسم التطبيق."
+          }
         }
       }
     },
@@ -58970,6 +61370,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Simpan sesuatu yang sering Anda ketik"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "احفظ شيئًا تكتبه كثيرًا"
           }
         }
       }
@@ -59120,6 +61526,12 @@
             "state" : "translated",
             "value" : "Alamat email, alamat rumah, balasan yang Anda kirim setiap hari. Ketik sekali, lalu pakai lagi di mana saja."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بريد إلكتروني، عنوان منزلك، رد ترسله كل يوم. اكتبه مرة واحدة واستخدمه في أي مكان."
+          }
         }
       }
     },
@@ -59268,6 +61680,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "mis. halo@contoh.com"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مثال: hello@example.com"
           }
         }
       }
@@ -59418,6 +61836,12 @@
             "state" : "translated",
             "value" : "Sekarang tempel dengan ⌃⇧V"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الآن الصقه بـ⌃⇧V"
+          }
         }
       }
     },
@@ -59566,6 +61990,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Klik kotak di bawah lalu tekan ⌃⇧V. Pilih yang baru saja Anda simpan, lalu tekan ⌘V."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انقر على المربع أدناه واضغط ⌃⇧V. اختر ما حفظته للتو، ثم اضغط ⌘V."
           }
         }
       }
@@ -59716,6 +62146,12 @@
             "state" : "translated",
             "value" : "Tempel di sini"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الصق هنا"
+          }
         }
       }
     },
@@ -59864,6 +62300,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Selesai. Caranya sama di aplikasi mana pun."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هذا كل شيء. يعمل بالطريقة نفسها في أي تطبيق."
           }
         }
       }
@@ -60014,6 +62456,12 @@
             "state" : "translated",
             "value" : "Anda juga bisa membukanya dari ikon ClipKeyboard di bar menu."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يمكنك أيضًا فتحه من أيقونة ClipKeyboard في شريط القوائم."
+          }
         }
       }
     },
@@ -60162,6 +62610,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Semua siap"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كل شيء جاهز"
           }
         }
       }
@@ -60312,6 +62766,12 @@
             "state" : "translated",
             "value" : "ClipKeyboard ada di bar menu. Tekan ⌃⇧V di aplikasi apa pun untuk menempel, atau ⌃⇧N untuk menyimpan yang baru."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يعيش ClipKeyboard في شريط القوائم. اضغط ⌃⇧V في أي تطبيق للصق، أو ⌃⇧N لحفظ شيء جديد."
+          }
         }
       }
     },
@@ -60460,6 +62920,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Langkah %d dari %d"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الخطوة %d من %d"
           }
         }
       }
@@ -60610,6 +63076,12 @@
             "state" : "translated",
             "value" : "Lewati"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تخطٍّ"
+          }
         }
       }
     },
@@ -60758,6 +63230,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Berikutnya"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التالي"
           }
         }
       }
@@ -60908,6 +63386,12 @@
             "state" : "translated",
             "value" : "Buka Cuplikan Saya"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح عباراتي"
+          }
         }
       }
     },
@@ -61056,6 +63540,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Coba bersama di awal"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لنجرّبه معًا أول مرة"
           }
         }
       }
@@ -61206,6 +63696,12 @@
             "state" : "translated",
             "value" : "Saat pertama membuka aplikasi, Anda akan menyimpan teks yang sering diketik lalu menempelnya dengan ⌃⇧V, langkah demi langkah."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "في أول مرة تفتح فيها التطبيق، احفظ شيئًا تكتبه كثيرًا والصقه بـ⌃⇧V، خطوة بخطوة."
+          }
         }
       }
     },
@@ -61347,6 +63843,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "取得短語內容"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحصول على قيمة العبارة"
           }
         }
       }
@@ -61490,6 +63992,12 @@
             "state" : "translated",
             "value" : "告訴你已儲存短語的內容，並以文字傳給下一步。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يخبرك بعبارة محفوظة ويمررها كنص."
+          }
         }
       }
     },
@@ -61631,6 +64139,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "要哪條短語？"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أي عبارة تريد؟"
           }
         }
       }
@@ -61774,6 +64288,12 @@
             "state" : "translated",
             "value" : "這是「%1$@」：%2$@"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إليك «%@»: %@"
+          }
         }
       }
     },
@@ -61915,6 +64435,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "取得短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحصول على العبارة"
           }
         }
       }
@@ -62065,6 +64591,12 @@
             "state" : "translated",
             "value" : "顯示為二維碼"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض كرمز QR"
+          }
         }
       }
     },
@@ -62213,6 +64745,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "二維碼"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رمز QR"
           }
         }
       }
@@ -62363,6 +64901,12 @@
             "state" : "translated",
             "value" : "用對方手機的相機掃一掃，就能直接開啟。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "امسحه بكاميرا الهاتف الآخر ليُفتح مباشرة."
+          }
         }
       }
     },
@@ -62511,6 +65055,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "發送二維碼圖片"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مشاركة صورة QR"
           }
         }
       }
@@ -62661,6 +65211,12 @@
             "state" : "translated",
             "value" : "Pro 版可以把連結和聯繫方式顯示為二維碼。"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض الروابط وجهات الاتصال كرمز QR متاح في Pro."
+          }
         }
       }
     },
@@ -62810,6 +65366,12 @@
             "state" : "translated",
             "value" : "{日期}"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{التاريخ}"
+          }
         }
       }
     },
@@ -62952,6 +65514,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "我的 %@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ خاصتي"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내 %@"
           }
         }
       }
@@ -63101,6 +65675,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "登入"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تسجيل الدخول"
           }
         }
       }

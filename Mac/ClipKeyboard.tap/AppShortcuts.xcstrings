@@ -140,6 +140,12 @@
             "state" : "translated",
             "value" : "用${applicationName}拷貝${memo}"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انسخ ${memo} باستخدام ${applicationName}"
+          }
         }
       }
     },
@@ -281,6 +287,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "從${applicationName}拷貝短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انسخ عبارة من ${applicationName}"
           }
         }
       }
@@ -424,6 +436,12 @@
             "state" : "translated",
             "value" : "我在${applicationName}裡的${memo}是什麼"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ما ${memo} في ${applicationName}"
+          }
         }
       }
     },
@@ -566,6 +584,12 @@
             "state" : "translated",
             "value" : "告訴我${applicationName}裡的${memo}"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أخبرني بـ ${memo} من ${applicationName}"
+          }
         }
       }
     },
@@ -707,6 +731,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "從${applicationName}取得一條短語"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أحضر عبارة من ${applicationName}"
           }
         }
       }

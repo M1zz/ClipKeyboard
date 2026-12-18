@@ -389,6 +389,7 @@
 				th,
 				tr,
 				vi,
+				ar,
 			);
 			mainGroup = B22CD1D09E8092BFABB6702E;
 			packageReferences = (
