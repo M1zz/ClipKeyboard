@@ -147,6 +147,9 @@ final class KeyboardDocumentState: ObservableObject {
     /// 빠른 줄이 이 값을 보고 맞는 단축어를 맨 앞에 세운다(`FieldFit`). 앱 안 무대에서는 늘 nil 이다.
     @Published var fieldKind: FieldFit.Kind?
 
+    /// 이 칸의 자리표(`FieldFit.signature`). 넣던 자리를 배우고 꺼낼 때 쓴다. 평범한 칸이면 nil.
+    @Published var fieldSignature: String?
+
     /// 아이폰 설정 ▸ 키보드 ▸ 텍스트 대치에 사람이 넣어 둔 것. 자판 위 칩이 단축어와 함께 본다(`TypedShortcut`).
     /// 키보드가 뜰 때 한 번 받는다. 앱 안 무대에서는 비어 있다.
     @Published var textReplacements: [TypedShortcut.Replacement] = []

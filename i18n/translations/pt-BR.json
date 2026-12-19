@@ -8252,6 +8252,10 @@
     "v": "Conta, só neste aparelho, qual atalho você insere depois de uma palavra e o mostra ao lado do botão de atalhos quando você digita essa palavra de novo. O que você digita não é guardado. Ao desativar, o que foi aprendido é apagado.",
     "src": "aa1f5813cb"
   },
+  "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.": {
+    "v": "Conta, só neste aparelho, qual frase você insere após cada palavra, após outra frase e em cada tipo de campo, e a sugere primeiro. O que você digita e o conteúdo das frases nunca são registrados. Ao desativar, o aprendizado é apagado.",
+    "src": "de85f4e957"
+  },
   "어떤 상황인가요?": {
     "v": "Qual é a situação?",
     "src": "a26f1a2ba4"

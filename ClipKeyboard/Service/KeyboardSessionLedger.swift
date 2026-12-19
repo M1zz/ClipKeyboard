@@ -224,6 +224,8 @@ enum FieldFit {
 
     enum Kind: String, Equatable {
         case creditCard, email, phone, address, postalCode, url, name
+        /// 카드 유효기간 칸. 단축어 종류가 아니라 카드 단축어의 이어지는 단계가 맞는다(`CardDetails`).
+        case cardExpiry
 
         /// 이 칸에 넣을 만한 단축어 종류.
         var itemTypes: Set<ClipboardItemType> {
@@ -235,6 +237,7 @@ enum FieldFit {
             case .postalCode: return [.postalCode]
             case .url: return [.url]
             case .name: return [.name]
+            case .cardExpiry: return []
             }
         }
     }
@@ -248,6 +251,7 @@ enum FieldFit {
         if let contentType {
             switch contentType {
             case .creditCardNumber: return .creditCard
+            case .creditCardExpiration: return .cardExpiry
             case .emailAddress: return .email
             case .telephoneNumber: return .phone
             case .fullStreetAddress, .streetAddressLine1: return .address
@@ -263,7 +267,48 @@ enum FieldFit {
         default: return nil
         }
     }
+
+    /// 이 칸의 **자리표.** 넣던 자리를 배울 때 쓰는 열쇠다(`ContextSuggest`).
+    ///
+    /// 키보드는 어느 앱 위에 떠 있는지 알 길이 없다(iOS 가 알려 주지 않는다). 알 수 있는 것은 칸이
+    /// 스스로 말한 것뿐이다: 꼬리표 · 자판 종류 · 리턴 키 이름. 셋 다 말이 없는 평범한 칸은 nil 이다
+    /// (거기서 배우면 "늘 많이 쓰는 것" 과 다를 바 없다). 암호 · 인증번호 칸에서는 배우지 않는다.
+    static func signature(contentType: UITextContentType?, keyboardType: UIKeyboardType?,
+                          returnKeyType: UIReturnKeyType?) -> String? {
+        if let contentType, [.password, .newPassword, .oneTimeCode].contains(contentType) { return nil }
+        let tag = contentType?.rawValue ?? ""
+        let keys = keyboardType ?? .default
+        let enter = returnKeyType ?? .default
+        guard !tag.isEmpty || keys != .default || enter != .default else { return nil }
+        return "\(tag)|\(keys.rawValue)|\(enter.rawValue)"
+    }
     #endif
+
+    /// 이 칸에 맞는 것들. 단축어 통째(`matchingIDs`)가 먼저, 그다음 스택에서 이 칸에 맞는 **한 단계.**
+    ///
+    /// 카드번호에 유효기간을 딸려 둔 단축어는 스택이다. 카드번호 칸에서는 번호 단계가, 유효기간 칸에서는
+    /// 유효기간 단계가 선다. 주소를 우편번호 · 기본 · 상세로 쌓아 둔 것도 같은 길로 칸마다 맞는 단계가 선다.
+    /// 잠근 스택은 값을 볼 수 없어 세우지 않는다.
+    /// - Parameter typeOfText: 스택 단계의 글을 분류하는 길. 키보드가 결과를 들고 있게 밖에서 준다.
+    static func picks(memos: [Memo], kind: Kind,
+                      typeOf: (Memo) -> ClipboardItemType? = { $0.autoDetectedType },
+                      typeOfText: (String) -> ClipboardItemType?) -> [ContextSuggest.Pick] {
+        let whole = matchingIDs(memos: memos, kind: kind, typeOf: typeOf)
+            .map { ContextSuggest.Pick(memoID: $0, step: nil, reason: .fits) }
+        let steps: [ContextSuggest.Pick] = memos
+            .filter { $0.isStack && !$0.isSecure && !$0.isTemplate && $0.contentType == .text }
+            .sorted { $0.clipCount != $1.clipCount ? $0.clipCount > $1.clipCount : $0.title < $1.title }
+            .compactMap { memo in
+                let index = memo.stackValues.firstIndex { raw in
+                    let text = raw.trimmingCharacters(in: .whitespacesAndNewlines)
+                    guard !text.isEmpty, !SecureMemoCrypto.isEncrypted(text) else { return false }
+                    if kind == .cardExpiry { return CardDetails.isExpiry(text) }
+                    return typeOfText(text).map(kind.itemTypes.contains) ?? false
+                }
+                return index.map { ContextSuggest.Pick(memoID: memo.id, step: $0, reason: .fits) }
+            }
+        return whole + steps
+    }
 
     /// 이 칸에 맞는 단축어의 id. 많이 쓴 것이 앞이다.
     ///
@@ -306,6 +351,8 @@ enum TypedShortcut {
         let text: String
         /// 단축어면 그 id(사용 횟수를 센다), 텍스트 대치면 nil.
         let memoID: UUID?
+        /// 스택의 한 단계만 넣을 때 그 자리(`ContextSuggest`). 보통은 nil 이다.
+        var step: Int? = nil
     }
 
     /// 커서 바로 앞의 낱말. 띄어쓰기 · 줄바꿈 뒤면 빈 문자열이다.
@@ -515,5 +562,172 @@ enum ShortcutLearning {
 
     static func forgetAll() {
         defaults?.removeObject(forKey: DefaultsKey.keyboardLearnedPicks)
+        ContextSuggest.forgetAll()
+    }
+}
+
+// MARK: - 떠올리기 전에 내밀기
+
+/// 지금 이 자리에 넣을 법한 것을 **사람이 찾기 전에** 고른다. 네 가지 근거를 확실한 순서로 본다.
+///
+/// | 순서 | 근거 | 예 |
+/// | --- | --- | --- |
+/// | 1 | 방금 넣은 스택의 다음 단계 | 카드번호를 넣었으면 유효기간, 그다음 비밀번호 앞 2자리 |
+/// | 2 | 넣던 순서 (배운 것) | 이름 다음에 늘 전화번호를 넣었다 |
+/// | 3 | 넣던 자리 (배운 것) | 이런 칸에서는 늘 이것을 넣었다 |
+/// | 4 | 칸이 말한 종류 (`FieldFit`) | 이메일 칸이면 이메일 |
+///
+/// ⚠️ 친 글도, 넣은 값도 남기지 않는다. 세는 것은 단축어 id(와 단계 번호) · 칸의 자리표뿐이다.
+/// ⚠️ 한 번은 우연이다. 배운 것은 같은 짝이 두 번 나와야 꺼낸다(`minimumCount`).
+/// ⚠️ 순서는 `followWindow` 안에 이어 넣은 것만 센다. 한참 뒤에 넣은 것은 이어 넣은 것이 아니다.
+enum ContextSuggest {
+
+    enum Reason: Equatable { case next, follows, place, fits }
+
+    /// 내밀 것 하나. 단축어 통째거나(`step == nil`) 스택의 한 단계다.
+    struct Pick: Equatable {
+        let memoID: UUID
+        let step: Int?
+        let reason: Reason
+
+        var token: String { ContextSuggest.token(memoID: memoID, step: step) }
+    }
+
+    /// 방금 넣은 것.
+    struct Last: Equatable {
+        let token: String
+        let at: Date
+    }
+
+    typealias Table = [String: [String: Int]]
+
+    static let minimumCount = 2
+    static let maxKeys = 300
+    static let followWindow: TimeInterval = 180
+    static let limit = 3
+
+    // MARK: 이름표
+
+    static func token(memoID: UUID, step: Int?) -> String {
+        step.map { "\(memoID.uuidString)#\($0)" } ?? memoID.uuidString
+    }
+
+    static func parse(_ token: String) -> (memoID: UUID, step: Int?)? {
+        let parts = token.split(separator: "#", maxSplits: 1)
+        guard let first = parts.first, let id = UUID(uuidString: String(first)) else { return nil }
+        return (id, parts.count > 1 ? Int(parts[1]) : nil)
+    }
+
+    // MARK: 세기 (순수 함수)
+
+    static func noting(_ table: Table, key: String, token: String) -> Table {
+        var next = table
+        next[key, default: [:]][token, default: 0] += 1
+        if next.count > maxKeys,
+           let weakest = next.min(by: { $0.value.values.reduce(0, +) < $1.value.values.reduce(0, +) })?.key,
+           weakest != key {
+            next[weakest] = nil
+        }
+        return next
+    }
+
+    static func tokens(for key: String, in table: Table) -> [String] {
+        (table[key] ?? [:])
+            .filter { $0.value >= minimumCount }
+            .sorted { $0.value != $1.value ? $0.value > $1.value : $0.key < $1.key }
+            .map(\.key)
+    }
+
+    /// 방금 넣은 것 뒤에 이것을 넣었다. 창 안에 이어 넣은 다른 것만 센다.
+    static func notingFollow(_ table: Table, last: Last?, token: String, now: Date) -> Table {
+        guard let last, last.token != token, now.timeIntervalSince(last.at) <= followWindow else { return table }
+        return noting(table, key: last.token, token: token)
+    }
+
+    // MARK: 고르기 (순수 함수)
+
+    /// - Parameters:
+    ///   - memos: 키보드에 실제로 보이는 단축어.
+    ///   - last: 방금 넣은 것. 창이 지났으면 보지 않는다.
+    ///   - signature: 이 칸의 자리표(`FieldFit.signature`). 평범한 칸이면 nil.
+    ///   - fits: 칸 종류로 맞는 것(`FieldFit.picks`).
+    static func plan(memos: [Memo], last: Last?, signature: String?,
+                     follows: Table, places: Table, fits: [Pick], now: Date) -> [Pick] {
+        let byID = Dictionary(memos.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        var seen = Set<UUID>()
+        var picks: [Pick] = []
+
+        func push(memoID: UUID, step: Int?, _ reason: Reason) {
+            guard picks.count < limit, let memo = byID[memoID], !seen.contains(memoID) else { return }
+            guard !memo.isTemplate, !memo.isUsedUp, memo.contentType == .text else { return }
+            if let step {
+                guard memo.isStack, memo.stackValues.indices.contains(step) else { return }
+            }
+            seen.insert(memoID)
+            picks.append(Pick(memoID: memoID, step: step, reason: reason))
+        }
+        func push(token: String, _ reason: Reason) {
+            guard let parsed = parse(token) else { return }
+            push(memoID: parsed.memoID, step: parsed.step, reason)
+        }
+
+        if let last, now.timeIntervalSince(last.at) <= followWindow {
+            // 1. 방금 넣은 스택의 다음 단계. 배우지 않아도 안다.
+            if let parsed = parse(last.token), let step = parsed.step {
+                push(memoID: parsed.memoID, step: step + 1, .next)
+            }
+            // 2. 이것 다음에 늘 넣던 것.
+            tokens(for: last.token, in: follows).forEach { push(token: $0, .follows) }
+        }
+        // 3. 이런 칸에서 늘 넣던 것.
+        if let signature { tokens(for: signature, in: places).forEach { push(token: $0, .place) } }
+        // 4. 칸이 말한 종류.
+        fits.forEach { push(memoID: $0.memoID, step: $0.step, .fits) }
+        return picks
+    }
+
+    /// 자판 위 칩으로. 잠근 것은 세우지 않는다(PIN 창을 거친다). 스택 단계는 그 단계의 글만 넣는다.
+    ///
+    /// 단계 칩의 이름: 첫 단계는 단축어 이름, 그 뒤는 단계에 붙인 이름, 없으면 "이름 2/3".
+    /// 값을 칩에 적지 않는다(비밀번호 앞 2자리가 띠에 보이면 안 된다).
+    static func typedPicks(_ picks: [Pick], memos: [Memo], limit: Int = 2) -> [TypedShortcut.Pick] {
+        let byID = Dictionary(memos.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        return picks.compactMap { pick -> TypedShortcut.Pick? in
+            guard let memo = byID[pick.memoID], !memo.isSecure else { return nil }
+            guard let step = pick.step else {
+                guard !memo.isStack else { return nil }
+                return TypedShortcut.Pick(typed: "", title: memo.title.isEmpty ? memo.value : memo.title,
+                                          text: memo.value, memoID: memo.id)
+            }
+            let text = memo.stackValues[step]
+            guard !SecureMemoCrypto.isEncrypted(text) else { return nil }
+            let key = memo.stackItems[step].key.trimmingCharacters(in: .whitespacesAndNewlines)
+            let title = step == 0 ? memo.title
+                : !key.isEmpty ? key
+                : "\(memo.title) \(step + 1)/\(memo.stackValues.count)"
+            return TypedShortcut.Pick(typed: "", title: title, text: text, memoID: memo.id, step: step)
+        }
+        .prefix(limit).map { $0 }
+    }
+
+    // MARK: 저장 (App Group)
+
+    private static var defaults: UserDefaults? { AppGroup.defaults }
+
+    static var follows: Table { defaults?.dictionary(forKey: DefaultsKey.keyboardLearnedFollows) as? Table ?? [:] }
+    static var places: Table { defaults?.dictionary(forKey: DefaultsKey.keyboardLearnedPlaces) as? Table ?? [:] }
+
+    /// 넣은 것을 센다. 켜 둔 사람만(`KeyboardPrefs.learnsPicks`, 낱말 뒤 배우기와 같은 스위치다).
+    static func note(token: String, last: Last?, signature: String?, now: Date = Date()) {
+        guard KeyboardPrefs.learnsPicks.value() else { return }
+        defaults?.set(notingFollow(follows, last: last, token: token, now: now), forKey: DefaultsKey.keyboardLearnedFollows)
+        if let signature {
+            defaults?.set(noting(places, key: signature, token: token), forKey: DefaultsKey.keyboardLearnedPlaces)
+        }
+    }
+
+    static func forgetAll() {
+        defaults?.removeObject(forKey: DefaultsKey.keyboardLearnedFollows)
+        defaults?.removeObject(forKey: DefaultsKey.keyboardLearnedPlaces)
     }
 }

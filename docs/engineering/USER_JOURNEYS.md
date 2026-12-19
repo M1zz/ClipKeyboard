@@ -94,6 +94,9 @@
 | 사용법 페이지 언어 | 앱을 다른 언어로 쓰는데 사용법이 기기 언어(한국어)로 열린다 · 어떤 언어는 페이지가 없다 (2026-11 사용자 피드백) | `GuideLanguageTests/test_사용법_페이지는_앱_언어로_열리고_모든_언어에_있다` |
 | 한국 흔적 없음 | 한국어를 모르는 사람에게 한글, 010 번호, 서울 주소, 한글 수정 소식이 보이고 언어 목록 맨 앞이 한국어다 (2026-11) | `ForeignerTraceTests/test_다른_언어_사용자에게_한국_흔적이_보이지_않는다` |
 | 칸에 맞는 단축어 먼저 | 카드번호 칸에서 카드 단축어를 목록에서 찾아 넘겨야 한다 · 아무 칸에서나 엉뚱한 단축어가 앞에 선다 (2026-10 사용자 요청) | `KeyboardSessionLedgerTests/fitsComeFirstInQuickRow` |
+| 카드번호 다음에는 유효기간이 먼저 선다 | 카드번호를 넣고 다음 칸에서 같은 카드를 다시 찾아 단계를 넘겨야 한다 · 통째로 누르면 모든 단계가 한 칸에 들어간다 · 비밀번호 앞 2자리가 칩에 보인다 (2026-12 사용자 요청 "딱 맞아서 감동이 오는 순간이 잘 안 온다") | `KeyboardSessionLedgerTests/nextStepOfTheStackComesFirst` |
+| 유효기간 칸에는 유효기간이 선다 | 카드에 딸려 둔 유효기간이 스택 안에 있어 칸에 맞는 것으로 서지 않는다 · 잠근 카드의 값을 들여다본다 (2026-12) | `KeyboardSessionLedgerTests/stackStepsFitTheirOwnFields` |
+| 넣던 순서와 넣던 자리를 배워 먼저 내민다 | 가입할 때마다 이름 다음 전화번호를 목록에서 찾는다 · 한 번 넣은 것이 계속 뜬다 · 평범한 칸마다 같은 것이 뜬다 · 암호 칸에서 배운다 (2026-12, Pro) | `KeyboardSessionLedgerTests/learnedOrderAndPlaceNeedRepeats` |
 | 빈 띠는 접는다 | 자판 위에 아무것도 없는 빈칸이 늘 남는다 · 칩이 서는 동안 키 크기가 출렁인다 (2026-11 사용자 요청) | `KeyboardHeightBookTests/testEmptyStripFoldsKeyboardWithoutResizingKeys` |
 | 치면 떠오르는 단축어 | 자판으로 치다가 단축어를 쓰려면 판을 바꿔 찾아야 한다 · 아이폰에 넣어 둔 텍스트 대치가 우리 자판에서는 안 된다 (2026-10 사용자 요청) | `KeyboardSessionLedgerTests/typedNameSuggestsShortcut` |
 | 내용 앞부분을 치면 떠오르는 단축어 | 이름만 맞춰서 "leeo@" 까지 쳐도 이메일 단축어가 안 선다 · 잠근 단축어 내용이 띠에 보인다 (2026-11 사용자 요청) | `KeyboardSessionLedgerTests/typedValuePrefixSuggestsShortcut` |

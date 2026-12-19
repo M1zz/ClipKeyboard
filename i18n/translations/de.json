@@ -8252,6 +8252,10 @@
     "v": "Zählt nur auf diesem Gerät, welchen Textbaustein du nach einem Wort einfügst, und zeigt ihn neben der Bausteintaste, wenn du das Wort wieder tippst. Getippter Text wird nicht gespeichert. Beim Ausschalten wird das Gelernte gelöscht.",
     "src": "aa1f5813cb"
   },
+  "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.": {
+    "v": "Zählt nur auf diesem Gerät, welchen Textbaustein du nach welchem Wort, nach welchem anderen Baustein und in welcher Art von Feld einfügst, und bietet ihn dann zuerst an. Getipptes und Inhalte werden nie gespeichert. Ausschalten löscht das Gelernte.",
+    "src": "de85f4e957"
+  },
   "어떤 상황인가요?": {
     "v": "Um welche Situation geht es?",
     "src": "a26f1a2ba4"

@@ -122,6 +122,9 @@ struct ProFeatureManager {
 
     /// 카드번호에 유효기간 · 비밀번호 앞 2자리를 함께 두기(`CardDetails`) - 프로 이상.
     static var isCardDetailsAvailable: Bool { hasProTier }
+    /// 넣던 순서 · 넣던 자리를 배워 먼저 내밀기(`ContextSuggest` 의 배운 것). 칸 종류로 맞추기와
+    /// 스택의 다음 단계는 요금제를 가리지 않는다(전부터 있던 기능의 연장이다).
+    static var isContextLearningAvailable: Bool { hasProTier }
 
     /// iCloud 백업 사용 가능 여부 - 프로 이상.
     static var isCloudBackupAvailable: Bool { hasProTier }

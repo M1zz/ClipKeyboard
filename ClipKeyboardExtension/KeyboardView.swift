@@ -687,6 +687,7 @@ struct KeyboardView: View {
         renderCache.quickRowKey = nil
         renderCache.hints.removeAll(keepingCapacity: true)
         renderCache.fieldTypes.removeAll(keepingCapacity: true)
+        renderCache.textTypes.removeAll(keepingCapacity: true)
     }
 
     private func computeCategoryPages() -> [String] {
@@ -738,13 +739,17 @@ struct KeyboardView: View {
     private var quickRowItems: [(memo: Memo, reason: QuickRowPlanner.Reason)] {
         refreshRenderCacheIfNeeded()
         let now = Date()
-        let fieldKind = suggestForField ? documentState.fieldKind : nil
-        let key = "\(rhythmDueIDs)\(anchorIDs)\(searchStruggling)\(fieldKind?.rawValue ?? "")\(Int(now.timeIntervalSince1970 / 60))"
+        // 내밀 것은 칸 · 방금 넣은 것이 바뀔 때만 다시 고른다(배운 표를 그릴 때마다 읽지 않게).
+        let place = suggestForField ? "\(documentState.fieldKind?.rawValue ?? "")\(documentState.fieldSignature ?? "")\(lastInserted?.token ?? "")" : "off"
+        let key = "\(rhythmDueIDs)\(anchorIDs)\(searchStruggling)\(place)\(Int(now.timeIntervalSince1970 / 60))"
         if renderCache.quickRowKey == key { return renderCache.quickRow }
+        let context = contextPicks
+        renderCache.contextSteps = Dictionary(context.compactMap { pick in pick.step.map { (pick.memoID, $0) } },
+                                              uniquingKeysWith: { first, _ in first })
         let plan = QuickRowPlanner.plan(memos: allMemos,
                                         dueIDs: rhythmDueIDs,
                                         anchorIDs: anchorIDs,
-                                        fitIDs: fieldKind.map(fieldFitIDs) ?? [],
+                                        fitIDs: context.map(\.memoID),
                                         struggling: searchStruggling,
                                         now: now)
         let byID = Dictionary(allMemos.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
@@ -754,16 +759,57 @@ struct KeyboardView: View {
         return items
     }
 
-    /// 이 칸에 맞는 단축어. 종류가 비어 있는 옛 단축어는 여기서 한 번 분류하고 기억한다
+    /// 지금 이 자리에 내밀 것(`ContextSuggest`): 방금 넣은 스택의 다음 단계 → 넣던 순서 → 넣던 자리 → 칸 종류.
+    /// 빠른 줄 맨 앞과 자판 위 칩이 같은 것을 본다. 설정 ▸ 표시 옵션의 "칸에 맞는 단축어" 를 끄면 서지 않는다.
+    private var contextPicks: [ContextSuggest.Pick] {
+        guard suggestForField else { return [] }
+        let learns = ProFeatureManager.isContextLearningAvailable && KeyboardPrefs.learnsPicks.value()
+        return ContextSuggest.plan(memos: allMemos,
+                                   last: lastInserted,
+                                   signature: learns ? documentState.fieldSignature : nil,
+                                   follows: learns ? ContextSuggest.follows : [:],
+                                   places: learns ? ContextSuggest.places : [:],
+                                   fits: documentState.fieldKind.map(fieldFitPicks) ?? [],
+                                   now: Date())
+    }
+
+    /// 이 칸에 맞는 것. 종류가 비어 있는 옛 단축어와 스택 단계의 글은 여기서 한 번 분류하고 기억한다
     /// (목록이 바뀌면 `refreshRenderCacheIfNeeded` 가 비운다). 잠근 단축어는 본문을 분류하지 않는다.
-    private func fieldFitIDs(_ kind: FieldFit.Kind) -> [UUID] {
-        FieldFit.matchingIDs(memos: allMemos, kind: kind) { memo in
+    private func fieldFitPicks(_ kind: FieldFit.Kind) -> [ContextSuggest.Pick] {
+        FieldFit.picks(memos: allMemos, kind: kind, typeOf: { memo in
             if let type = memo.autoDetectedType { return type }
             guard !memo.isSecure else { return nil }
             if let known = renderCache.fieldTypes[memo.id] { return known }
             let type = ClipboardClassificationService.shared.classify(content: memo.value).type
             renderCache.fieldTypes[memo.id] = type
             return type
+        }, typeOfText: { text in
+            if let known = renderCache.textTypes[text] { return known }
+            let type = ClipboardClassificationService.shared.classify(content: text).type
+            renderCache.textTypes[text] = type
+            return type
+        })
+    }
+
+    /// 넣은 것을 기억하고(다음 단계 · 넣던 순서의 출발점) 켜 둔 사람에게는 배운다. 잠근 단축어는 배우지 않는다.
+    private func noteInserted(_ memo: Memo, step: Int?) {
+        let token = ContextSuggest.token(memoID: memo.id, step: step)
+        let now = Date()
+        if !memo.isSecure, ProFeatureManager.isContextLearningAvailable {
+            ContextSuggest.note(token: token, last: lastInserted, signature: documentState.fieldSignature, now: now)
+        }
+        lastInserted = ContextSuggest.Last(token: token, at: now)
+        renderCache.quickRowKey = nil
+    }
+
+    /// 스택의 한 단계만 넣는다(내민 칩에서). 판의 스택 키도 그 단계를 가리키게 맞춘다.
+    private func insertStackStep(_ memo: Memo, step: Int) {
+        guard memo.stackValues.indices.contains(step) else { return }
+        stackValueIndex[memo.id] = step
+        if memo.isSecure {
+            authenticateAndInsert(memo: memo, stackIndex: step)
+        } else {
+            insertStackValue(memo: memo, value: memo.stackValues[step], step: step)
         }
     }
 
@@ -2247,7 +2293,15 @@ struct KeyboardView: View {
                     return (learned + named).filter { seen.insert($0.text).inserted }.prefix(3).map { $0 }
                 },
                 onPickShortcut: pickTypedShortcut,
-                learnedPicks: { TypedShortcut.learnedPicks(ids: ShortcutLearning.memoIDs(for: $0), typed: "", memos: allMemos) },
+                learnedPicks: { previous in
+                    // 낱말 뒤에 배운 것이 먼저. 칸이 비어 있을 때는 이 자리에 내밀 것도 선다(`ContextSuggest`).
+                    // 글을 쓰는 중에는 세우지 않는다. 띄어 쓸 때마다 칩이 서면 방해만 된다.
+                    let learned = previous.isEmpty ? []
+                        : TypedShortcut.learnedPicks(ids: ShortcutLearning.memoIDs(for: previous), typed: "", memos: allMemos)
+                    let offered = documentState.hasText ? [] : ContextSuggest.typedPicks(contextPicks, memos: allMemos)
+                    var seen = Set<String>()
+                    return (learned + offered).filter { seen.insert($0.text).inserted }.prefix(3).map { $0 }
+                },
                 textReplacement: { word in
                     guard KeyboardPrefs.autoTextReplacement.value() else { return nil }
                     return TypedShortcut.replacement(for: word, in: documentState.textReplacements)?.phrase
@@ -2270,6 +2324,7 @@ struct KeyboardView: View {
     private func pickTypedShortcut(_ pick: TypedShortcut.Pick) {
         if let id = pick.memoID, let memo = allMemos.first(where: { $0.id == id }) {
             // 친 낱말은 이미 지웠다. 그 낱말로 배운다(지운 뒤의 앞 글로 배우지 않게).
+            if let step = pick.step { insertStackStep(memo, step: step); return }
             if !pick.typed.isEmpty { ShortcutLearning.note(pick.typed.lowercased(), memoID: memo.id) }
             insertMemo(memo, learns: pick.typed.isEmpty)
         } else {
@@ -2768,7 +2823,12 @@ struct KeyboardView: View {
 
     private func recentChip(_ memo: Memo, reason: QuickRowPlanner.Reason = .recent) -> some View {
         Button {
-            memoButtonAction(for: memo)
+            // 이 칸에 맞는 것이 스택의 한 단계면 그 단계만 넣는다(통째로 누르면 모든 단계가 한 칸에 들어간다).
+            if reason == .fits, let step = renderCache.contextSteps[memo.id] {
+                insertStackStep(memo, step: step)
+            } else {
+                memoButtonAction(for: memo)
+            }
         } label: {
             HStack(spacing: 5) {
                 // 지금 쓸 차례·많이 쓴 것은 **왜 여기 섰는지**를 아이콘이 말한다.
@@ -2908,6 +2968,8 @@ struct KeyboardView: View {
 
     /// 콤보(여러 값) 메모의 현재 선택 값 인덱스 - 메모별로 기억.
     @State private var stackValueIndex: [UUID: Int] = [:]
+    /// 방금 넣은 것. 다음 단계 · 넣던 순서를 여기서 잇는다(`ContextSuggest`).
+    @State private var lastInserted: ContextSuggest.Last?
     /// → 누를 때마다 증가 - 값을 잠깐 보여줬다 사라지는 디졸브를 트리거한다.
     @State private var stackFlash: [UUID: Int] = [:]
     /// 지금 눌려 있는 콤보 키. 좌·우 어느 쪽을 눌러도 **키캡 하나**가 통째로 내려앉는다.
@@ -3061,7 +3123,8 @@ struct KeyboardView: View {
         max(46, buttonHeight)
     }
 
-    private func insertStackValue(memo: Memo, value: String) {
+    private func insertStackValue(memo: Memo, value: String, step: Int? = nil) {
+        noteInserted(memo, step: step ?? stackValueIndex[memo.id] ?? 0)
         if isSearching {
             withAnimation(.easeOut(duration: 0.18)) {
                 hangul.reset()
@@ -3174,6 +3237,7 @@ struct KeyboardView: View {
         if learns, !memo.isSecure, let key = ShortcutLearning.key(before: typingProxy?.typingContextBefore) {
             ShortcutLearning.note(key, memoID: memo.id)
         }
+        noteInserted(memo, step: nil)
         // 보안 메모면 복호화한 값을 넣는다(PIN 인증 후 호출됨). 키 미동기화로 복호화 불가면 중단.
         let valueToInsert: String
         if SecureMemoCrypto.isEncrypted(memo.value) {
@@ -3228,7 +3292,7 @@ struct KeyboardView: View {
         } else {
             value = raw
         }
-        insertStackValue(memo: memo, value: value)
+        insertStackValue(memo: memo, value: value, step: index)
     }
 
     private func verifyPIN() {
@@ -4543,6 +4607,10 @@ final class KeyboardRenderCache {
     var hints: [UUID: String?] = [:]
     /// 종류가 비어 있던 단축어를 키보드가 분류한 결과(`FieldFit`).
     var fieldTypes: [UUID: ClipboardItemType] = [:]
+    /// 스택 단계의 글을 분류한 결과(`FieldFit.picks`).
+    var textTypes: [String: ClipboardItemType] = [:]
+    /// 빠른 줄 맨 앞에 선 것 중 스택의 한 단계만 넣을 것(`ContextSuggest`). 단축어 id → 단계.
+    var contextSteps: [UUID: Int] = [:]
 }
 
 // MARK: - 아이폰 듀오: 접힌 선

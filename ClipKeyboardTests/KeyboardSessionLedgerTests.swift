@@ -334,3 +334,115 @@ struct ShortcutLearningTests {
         #expect(picks.first?.typed == "")
     }
 }
+
+// MARK: - 떠올리기 전에 내밀기
+
+struct ContextSuggestTests {
+
+    private let now = Date(timeIntervalSince1970: 1_790_000_000)
+    private let classify: (String) -> ClipboardItemType? = {
+        ClipboardClassificationService.shared.classify(content: $0).type
+    }
+
+    private func cardStack() -> Memo {
+        Memo(title: "신한카드", value: "", stackValues: ["4242-4242-4242-4242", "12/27", "12"])
+    }
+
+    @Test("카드번호 칸에는 카드 스택의 번호 단계가, 유효기간 칸에는 유효기간 단계가 선다")
+    func stackStepsFitTheirOwnFields() {
+        let card = cardStack()
+        let mail = Memo(title: "메일", value: "me@example.com", autoDetectedType: .email)
+        var locked = cardStack()
+        locked.isSecure = true
+
+        #expect(FieldFit.kind(contentType: .creditCardExpiration, keyboardType: .numberPad) == .cardExpiry)
+        let number = FieldFit.picks(memos: [mail, card, locked], kind: .creditCard, typeOfText: classify)
+        #expect(number == [.init(memoID: card.id, step: 0, reason: .fits)])
+        let expiry = FieldFit.picks(memos: [mail, card, locked], kind: .cardExpiry, typeOfText: classify)
+        #expect(expiry == [.init(memoID: card.id, step: 1, reason: .fits)])
+    }
+
+    @Test("카드번호를 넣으면 다음 자리에는 유효기간이, 그다음에는 앞 2자리가 맨 앞에 선다")
+    func nextStepOfTheStackComesFirst() {
+        let card = cardStack()
+        let mail = Memo(title: "메일", value: "me@example.com", autoDetectedType: .email)
+        func plan(after step: Int, seconds: TimeInterval = 10) -> [ContextSuggest.Pick] {
+            ContextSuggest.plan(memos: [card, mail],
+                                last: .init(token: ContextSuggest.token(memoID: card.id, step: step),
+                                            at: now.addingTimeInterval(-seconds)),
+                                signature: nil, follows: [:], places: [:],
+                                fits: [.init(memoID: mail.id, step: nil, reason: .fits)], now: now)
+        }
+        #expect(plan(after: 0).first == .init(memoID: card.id, step: 1, reason: .next))
+        #expect(plan(after: 1).first == .init(memoID: card.id, step: 2, reason: .next))
+        // 마지막 단계 뒤에는 이을 것이 없다. 한참 지난 뒤에도 잇지 않는다
+        #expect(plan(after: 2).map(\.memoID) == [mail.id])
+        #expect(plan(after: 0, seconds: 600).map(\.memoID) == [mail.id])
+
+        // 자판 위 칩은 그 단계의 글만 넣고, 값을 이름에 적지 않는다
+        let chips = ContextSuggest.typedPicks(plan(after: 1), memos: [card, mail])
+        #expect(chips.first?.text == "12")
+        #expect(chips.first?.step == 2)
+        #expect(chips.first?.title == "신한카드 3/3")
+    }
+
+    @Test("이어 넣던 순서와 넣던 자리는 두 번 나와야 꺼낸다")
+    func learnedOrderAndPlaceNeedRepeats() {
+        let name = Memo(title: "이름", value: "홍길동")
+        let phone = Memo(title: "전화", value: "010-1234-5678")
+        let greeting = Memo(title: "인사", value: "안녕하세요")
+        let nameToken = ContextSuggest.token(memoID: name.id, step: nil)
+        let phoneToken = ContextSuggest.token(memoID: phone.id, step: nil)
+        let last = ContextSuggest.Last(token: nameToken, at: now.addingTimeInterval(-20))
+
+        // 순서: 이름 다음에 전화. 한 번은 우연이다
+        var follows = ContextSuggest.notingFollow([:], last: last, token: phoneToken, now: now)
+        func afterName() -> [UUID] {
+            ContextSuggest.plan(memos: [name, phone, greeting], last: last, signature: nil,
+                                follows: follows, places: [:], fits: [], now: now).map(\.memoID)
+        }
+        #expect(afterName().isEmpty)
+        follows = ContextSuggest.notingFollow(follows, last: last, token: phoneToken, now: now)
+        #expect(afterName() == [phone.id])
+        // 같은 것을 또 넣은 것, 한참 뒤에 넣은 것은 순서로 세지 않는다
+        #expect(ContextSuggest.notingFollow([:], last: last, token: nameToken, now: now).isEmpty)
+        #expect(ContextSuggest.notingFollow([:], last: last, token: phoneToken, now: now.addingTimeInterval(900)).isEmpty)
+
+        // 자리: 이런 칸에서 늘 인사를 넣었다
+        let greetingToken = ContextSuggest.token(memoID: greeting.id, step: nil)
+        var places = ContextSuggest.noting([:], key: "|0|4", token: greetingToken)
+        func inPlace(_ signature: String?) -> [UUID] {
+            ContextSuggest.plan(memos: [name, phone, greeting], last: nil, signature: signature,
+                                follows: [:], places: places, fits: [], now: now).map(\.memoID)
+        }
+        #expect(inPlace("|0|4").isEmpty)
+        places = ContextSuggest.noting(places, key: "|0|4", token: greetingToken)
+        #expect(inPlace("|0|4") == [greeting.id])
+        #expect(inPlace("|0|6").isEmpty)
+        #expect(inPlace(nil).isEmpty)
+    }
+
+    @Test("평범한 칸과 암호 칸에는 자리표가 없다")
+    func plainAndSecretFieldsHaveNoSignature() {
+        #expect(FieldFit.signature(contentType: nil, keyboardType: .default, returnKeyType: .default) == nil)
+        #expect(FieldFit.signature(contentType: nil, keyboardType: nil, returnKeyType: nil) == nil)
+        #expect(FieldFit.signature(contentType: .password, keyboardType: .default, returnKeyType: .go) == nil)
+        #expect(FieldFit.signature(contentType: .oneTimeCode, keyboardType: .numberPad, returnKeyType: nil) == nil)
+        #expect(FieldFit.signature(contentType: nil, keyboardType: .default, returnKeyType: .send) != nil)
+        #expect(FieldFit.signature(contentType: nil, keyboardType: .numberPad, returnKeyType: nil)
+                != FieldFit.signature(contentType: nil, keyboardType: .default, returnKeyType: .search))
+    }
+
+    @Test("잠근 단축어와 지워진 단축어는 내밀지 않는다")
+    func lockedAndMissingAreNotOffered() {
+        var locked = Memo(title: "비밀", value: "x")
+        locked.isSecure = true
+        let gone = UUID()
+        let picks: [ContextSuggest.Pick] = [.init(memoID: gone, step: nil, reason: .fits),
+                                            .init(memoID: locked.id, step: nil, reason: .fits)]
+        let planned = ContextSuggest.plan(memos: [locked], last: nil, signature: nil,
+                                          follows: [:], places: [:], fits: picks, now: now)
+        #expect(planned.map(\.memoID) == [locked.id])   // 빠른 줄에는 선다(누르면 PIN)
+        #expect(ContextSuggest.typedPicks(planned, memos: [locked]).isEmpty)   // 자판 위 칩에는 서지 않는다
+    }
+}

@@ -489189,6 +489189,149 @@
           }
         }
       }
+    },
+    "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요." : {
+      "comment" : "Footer for the learned snippet suggestions toggle: the keyboard counts, on this device only, which snippet is inserted after which word, after which other snippet, and in which kind of text field, then offers it first. Typed text and snippet contents are never recorded",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يحصي على هذا الجهاز فقط العبارة التي تدرجها بعد كل كلمة، وبعد أي عبارة أخرى، وفي أي نوع من الخانات، ثم يقترحها أولًا. لا يُسجَّل ما تكتبه ولا محتوى عباراتك. إيقاف هذا الخيار يمحو ما تعلّمه."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jen v tomto zařízení se počítá, po kterém slově, po které frázi a v jakém druhu pole kterou frázi vkládáte, a ta se pak nabídne jako první. Napsaný text ani obsah frází se nezaznamenávají. Vypnutím se naučené údaje smažou."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tæller kun på denne enhed, hvilken frase du indsætter efter hvilket ord, efter hvilken anden frase og i hvilken slags felt, og viser den så først. Det, du skriver, og indholdet af dine fraser registreres aldrig. Slår du det fra, slettes det lærte."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählt nur auf diesem Gerät, welchen Textbaustein du nach welchem Wort, nach welchem anderen Baustein und in welcher Art von Feld einfügst, und bietet ihn dann zuerst an. Getipptes und Inhalte werden nie gespeichert. Ausschalten löscht das Gelernte."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μετρά, μόνο σε αυτήν τη συσκευή, ποια φράση εισάγετε μετά από ποια λέξη, μετά από ποια άλλη φράση και σε τι είδους πεδίο, και την προτείνει πρώτη. Όσα πληκτρολογείτε και το περιεχόμενο των φράσεων δεν καταγράφονται ποτέ. Η απενεργοποίηση διαγράφει όσα έχουν μαθευτεί."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Counts, on this device only, which snippet you insert after which word, after which other snippet, and in which kind of field, then offers it first. What you type and what your snippets contain are never recorded. Turning this off erases what was learned."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuenta, solo en este dispositivo, qué frase insertas tras qué palabra, tras qué otra frase y en qué tipo de campo, y la ofrece primero. Nunca se guarda lo que escribes ni el contenido de tus frases. Al desactivarlo se borra lo aprendido."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laskee vain tällä laitteella, minkä fraasin lisäät minkä sanan tai toisen fraasin jälkeen ja millaiseen kenttään, ja ehdottaa sitä sitten ensin. Kirjoittamaasi tekstiä ja fraasien sisältöä ei tallenneta. Kun poistat tämän käytöstä, myös opitut tiedot poistetaan."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compte, uniquement sur cet appareil, quelle phrase vous insérez après quel mot, après quelle autre phrase et dans quel type de champ, puis la propose en premier. Ni votre saisie ni le contenu de vos phrases ne sont enregistrés. Désactiver efface l’apprentissage."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menghitung, hanya di perangkat ini, Frasa yang Anda masukkan setelah kata apa, Frasa lain mana, dan di jenis kolom apa, lalu menawarkannya lebih dulu. Ketikan dan isi Frasa tidak pernah direkam. Jika dimatikan, hasil belajar dihapus."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conta, solo su questo dispositivo, quale frase inserisci dopo quale parola o frase e in che tipo di campo, poi la propone per prima. Il testo digitato e il contenuto delle frasi non vengono mai registrati. Se disattivi l'opzione, i dati appresi vengono cancellati."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "どの言葉や定型文の後に、どんな欄でどの定型文を入れたかをこの端末内だけで数え、先に表示します。入力した文章や定型文の中身は記録しません。オフにすると学習内容も消えます。"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teller kun på enheten hvilken frase du setter inn etter hvilket ord, etter hvilken annen frase og i hva slags felt, og foreslår den først. Det du skriver og innholdet i frasene lagres aldri. Slår du av, slettes det som er lært."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Telt alleen op dit apparaat welk fragment je invoegt na welk woord, na welk ander fragment en in wat voor veld, en toont dat dan als eerste. Wat je typt en de inhoud van je fragmenten worden nooit vastgelegd. Als je dit uitzet, wordt het geleerde gewist."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liczy tylko na tym urządzeniu, jaką frazę wstawiasz po jakim słowie, po jakiej innej frazie i w jakim polu, a potem proponuje ją jako pierwszą. Nie zapisuje tego, co piszesz, ani treści fraz. Wyłączenie usuwa to, co zapamiętano."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conta, só neste aparelho, qual frase você insere após cada palavra, após outra frase e em cada tipo de campo, e a sugere primeiro. O que você digita e o conteúdo das frases nunca são registrados. Ao desativar, o aprendizado é apagado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Считает только на этом устройстве, какую фразу вы вставляете после какого слова, после какой другой фразы и в поле какого типа, и предлагает её первой. Набранный текст и содержимое фраз не записываются. Если выключить, изученное удаляется."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Räknar, bara på den här enheten, vilken fras du infogar efter vilket ord, efter vilken annan fras och i vilken typ av fält, och föreslår den först. Det du skriver och det fraserna innehåller sparas aldrig. Om du stänger av detta raderas det inlärda."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นับเฉพาะในเครื่องนี้ว่าคุณแทรกข้อความด่วนใดหลังคำใด ต่อจากข้อความด่วนใด และในช่องแบบใด แล้วแนะนำอันนั้นก่อน ไม่บันทึกสิ่งที่พิมพ์หรือเนื้อหาข้อความด่วน เมื่อปิด สิ่งที่เรียนรู้จะถูกลบ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hangi sözcükten ve hangi ifadeden sonra, hangi tür alanda hangi ifadeyi eklediğinizi yalnızca bu cihazda sayar, sonra onu önce önerir. Yazdıklarınız ve ifadelerinizin içeriği kaydedilmez. Kapatırsanız öğrenilenler de silinir."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chỉ đếm trên thiết bị này xem bạn chèn cụm từ nào sau từ nào, sau cụm từ nào khác và ở loại ô nào, rồi gợi ý nó trước. Nội dung bạn gõ và nội dung cụm từ không bao giờ được ghi lại. Khi tắt, dữ liệu đã học sẽ bị xóa."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅在本机统计你在哪个词之后、哪条短语之后、哪类输入框里插入了哪条短语，并优先显示。不会记录你输入的文字和短语内容。关闭后会清除已学习的内容。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "僅在本機統計你在哪個詞之後、哪條短語之後、哪類輸入框裡插入了哪條短語，並優先顯示。不會記錄你輸入的文字和短語內容。關閉後會清除已學習的內容。"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

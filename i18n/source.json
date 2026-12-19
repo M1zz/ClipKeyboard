@@ -11969,6 +11969,12 @@
     "comment": "Footer for the learned snippet suggestions toggle",
     "h": "aa1f5813cb"
   },
+  "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.": {
+    "ko": "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.",
+    "en": "Counts, on this device only, which snippet you insert after which word, after which other snippet, and in which kind of field, then offers it first. What you type and what your snippets contain are never recorded. Turning this off erases what was learned.",
+    "comment": "Footer for the learned snippet suggestions toggle: the keyboard counts, on this device only, which snippet is inserted after which word, after which other snippet, and in which kind of text field, then offers it first. Typed text and snippet contents are never recorded",
+    "h": "de85f4e957"
+  },
   "어떤 상황인가요?": {
     "ko": "어떤 상황인가요?",
     "en": "What's the situation?",

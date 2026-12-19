@@ -8255,6 +8255,10 @@
     "v": "Cuenta, solo en este dispositivo, qué atajo insertas después de una palabra y lo muestra junto al botón de atajos cuando vuelves a escribirla. No guarda lo que escribes. Si lo desactivas, se borra lo aprendido.",
     "src": "aa1f5813cb"
   },
+  "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.": {
+    "v": "Cuenta, solo en este dispositivo, qué frase insertas tras qué palabra, tras qué otra frase y en qué tipo de campo, y la ofrece primero. Nunca se guarda lo que escribes ni el contenido de tus frases. Al desactivarlo se borra lo aprendido.",
+    "src": "de85f4e957"
+  },
   "어떤 상황인가요?": {
     "v": "¿Cuál es la situación?",
     "src": "a26f1a2ba4"

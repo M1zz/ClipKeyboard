@@ -207,7 +207,8 @@ struct TypingKeyboardPanel: View {
     var shortcutPicks: (String) -> [TypedShortcut.Pick] = { _ in [] }
     /// 칩을 눌렀다. 친 낱말은 여기서 지웠고, 넣는 일만 남았다.
     var onPickShortcut: (TypedShortcut.Pick) -> Void = { _ in }
-    /// 띄어 쓴 뒤의 낱말에 배운 단축어들(`ShortcutLearning`). 칩은 지울 낱말이 없다.
+    /// 치는 낱말이 없을 때 세울 단축어들: 띄어 쓴 뒤의 낱말에 배운 것(`ShortcutLearning`)과
+    /// 이 자리에 내밀 것(`ContextSuggest`). 앞 낱말이 없으면 빈 글이 온다. 칩은 지울 낱말이 없다.
     var learnedPicks: (String) -> [TypedShortcut.Pick] = { _ in [] }
     /// 스페이스를 누를 때 커서 앞 낱말을 바꿀 문구(아이폰 텍스트 대치). 바꾸지 않으면 nil.
     var textReplacement: (String) -> String? = { _ in nil }
@@ -1260,8 +1261,8 @@ private struct TypedShortcutRow<Chips: View, Fallback: View>: View {
     @ViewBuilder let fallback: () -> Fallback
 
     var body: some View {
-        let found = !word.value.isEmpty ? picks(word.value)
-            : (word.previous.isEmpty ? [] : learned(word.previous))
+        // 치는 낱말이 없으면 배운 것과 이 자리에 내밀 것을 묻는다(앞 낱말이 없어도 묻는다: 빈 칸에 막 들어왔을 때).
+        let found = !word.value.isEmpty ? picks(word.value) : learned(word.previous)
         Group {
             if found.isEmpty { fallback() } else { chips(found) }
         }

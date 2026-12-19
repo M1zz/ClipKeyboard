@@ -397,6 +397,10 @@ enum DefaultsKey {
     /// 사용자 요청에서 왔다: "자주 쓰는 키값을 키보드에서 학습해서 적절하게 단축어를 꺼내 주고 싶다."
     /// ⚠️ 친 글은 남기지 않는다. 단축어를 넣은 바로 그 자리의 **낱말 하나**와 단축어 id 만 센다.
     static let keyboardLearnedPicks = "keyboardLearnedPicks.v1"
+    /// App Group. 이것 다음에 무엇을 넣었는지(`ContextSuggest`). 단축어 id 짝과 횟수뿐이다.
+    static let keyboardLearnedFollows = "keyboardLearnedFollows.v1"
+    /// App Group. 어떤 칸(자리표)에서 무엇을 넣었는지(`ContextSuggest`). 자리표와 단축어 id 횟수뿐이다.
+    static let keyboardLearnedPlaces = "keyboardLearnedPlaces.v1"
     /// 키보드가 배워서 띠에 꺼내 줄지. App Group. **기본 켬**. 끄면 배운 것도 지운다.
     static let keyboardLearnsPicks = "keyboardLearnsPicks.v1"
     /// 자판으로 같은 말을 몇 번 쳤는가(`TypedPhrases.Ledger`, JSON). App Group, **이 기기에만.**

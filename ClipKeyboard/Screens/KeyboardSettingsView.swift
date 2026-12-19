@@ -219,7 +219,7 @@ struct KeyboardSettingsView: View {
                 Label {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(NSLocalizedString("자주 넣는 단축어 꺼내 주기", comment: "Toggle: the keyboard learns which snippet you insert after a word and suggests it"))
-                        Text(NSLocalizedString("어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.", comment: "Footer for the learned snippet suggestions toggle"))
+                        Text(NSLocalizedString("어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.", comment: "Footer for the learned snippet suggestions toggle: the keyboard counts, on this device only, which snippet is inserted after which word, after which other snippet, and in which kind of text field, then offers it first. Typed text and snippet contents are never recorded"))
                             .font(.caption)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)

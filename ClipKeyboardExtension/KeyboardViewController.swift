@@ -899,6 +899,8 @@ class KeyboardViewController: UIInputViewController {
             rule: proxy.autocapitalizationType ?? .sentences)
         // 무엇을 받는 칸인지. 칸이 바뀔 때마다 여기서 다시 읽는다(빠른 줄의 '이 칸에 맞음').
         let fieldKind = FieldFit.kind(contentType: proxy.textContentType ?? nil, keyboardType: proxy.keyboardType)
+        let fieldSignature = FieldFit.signature(contentType: proxy.textContentType ?? nil,
+                                                keyboardType: proxy.keyboardType, returnKeyType: proxy.returnKeyType)
         // @Published 갱신은 메인 스레드에서
         let apply = { [weak self] in
             guard let self else { return }
@@ -907,6 +909,7 @@ class KeyboardViewController: UIInputViewController {
             if self.documentState.returnNeedsText != needsText { self.documentState.returnNeedsText = needsText }
             if self.documentState.startsSentence != startsSentence { self.documentState.startsSentence = startsSentence }
             if self.documentState.fieldKind != fieldKind { self.documentState.fieldKind = fieldKind }
+            if self.documentState.fieldSignature != fieldSignature { self.documentState.fieldSignature = fieldSignature }
         }
         if Thread.isMainThread {
             apply()

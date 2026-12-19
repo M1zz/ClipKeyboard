@@ -41,7 +41,7 @@ extension ClipKeyboardSpec {
         .init(id: "snippet.video.sync", status: .planned,
               title: NSLocalizedString("다른 기기에서도 동영상 단축어", comment: "Roadmap item: sync video shortcuts' video files through iCloud"),
               detail: NSLocalizedString("지금은 동영상이 만든 기기에만 있어요. iCloud로 다른 기기에도 옮겨요.", comment: "Roadmap item detail: video files currently stay on the device that made them")),
-        .init(id: "keyboard.fieldfit.typing", status: .planned,
+        .init(id: "keyboard.fieldfit.typing", status: .building,
               title: NSLocalizedString("글자를 칠 때도 맞는 단축어", comment: "Roadmap item: field-aware suggestions also while typing on the letter keys"),
               detail: NSLocalizedString("자판으로 치는 중에도 카드번호 칸이면 카드 단축어를 위에 띄워요.", comment: "Roadmap item detail: field-aware suggestions above the letter keys")),
         .init(id: "keyboard.autocorrect", status: .planned,
