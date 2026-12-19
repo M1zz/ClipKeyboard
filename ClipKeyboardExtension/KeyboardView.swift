@@ -402,8 +402,6 @@ struct KeyboardView: View {
     /// (사용자 요청: "카테고리 오른쪽 버튼들은 기본적으로 X 만 보여주고 눌렀을 때 늘어나게")
     @State private var controlKeysExpanded = false
     @State private var clipboardPickerText: String?
-    /// 자판 위에서 만들고 있는 단축어(`KeyboardSnippetSavePanel`). 있으면 저장 판이 키보드를 덮는다.
-    @State private var snippetDraft: KeyboardSnippetDraft?
     /// 길게 눌러 복사한 직후의 키 - 이어서 들어오는 탭을 한 번 무시한다.
     /// (길게 눌렀는데 글까지 입력되면 "복사만 하려 했는데"가 된다)
     @State private var suppressTapAfterLongPress: UUID?
@@ -820,20 +818,6 @@ struct KeyboardView: View {
                         clipboardPickerText = nil
                     },
                     onClose: { clipboardPickerText = nil }
-                )
-                .transition(.opacity)
-            }
-
-            // 고른 글 · 복사한 글을 자판 위에서 바로 단축어로 저장하는 판.
-            if snippetDraft != nil {
-                KeyboardSnippetSavePanel(
-                    draft: Binding(get: { snippetDraft ?? KeyboardSnippetDraft(text: "", cardDetailsAvailable: false) },
-                                   set: { snippetDraft = $0 }),
-                    theme: theme,
-                    keyHeight: buttonHeight,
-                    keycapShape: keycapShape,
-                    onSave: saveSnippetDraft,
-                    onClose: { withAnimation(.easeOut(duration: 0.18)) { snippetDraft = nil } }
                 )
                 .transition(.opacity)
             }
@@ -2566,52 +2550,19 @@ struct KeyboardView: View {
         withAnimation(.easeOut(duration: 0.18)) { copiedOffer = nil }
     }
 
-    /// 이 글을 단축어로 저장한다. **키보드 안에서** 저장 판을 연다(`KeyboardSnippetSavePanel`).
+    /// 이 글을 단축어로 남긴다. 키보드에서는 **한 번 누르는 것이 전부다**: 임시 저장에 담고 끝낸다.
     ///
-    /// 칸이 가득 찼으면 예전 길로 앱을 연다. 요금제 안내는 앱만 띄울 수 있다.
+    /// 앱으로 건너가지 않는다(하던 결제 · 가입이 끊긴다). 담은 것은 '임시 저장' 탭에서 바로 넣어 쓸 수 있고,
+    /// 다음에 앱을 열면 그것을 이어 만드는 화면이 선다(`pendingDraftResume`). 이름 · 카드 칸 · 잠금은 거기서 한다.
     private func saveTextAsSnippet(_ text: String) {
         guard requireFullAccess() else { return }
-        let memos = (try? MemoStore.shared.load(type: .memo)) ?? []
-        guard ProFeatureManager.canAddMemo(currentCount: ProFeatureManager.ownMemoCount(memos)) else {
-            saveTextInApp(text)
-            return
-        }
-        withAnimation(.easeOut(duration: 0.18)) {
-            snippetDraft = KeyboardSnippetDraft(text: text,
-                                                cardDetailsAvailable: ProFeatureManager.isCardDetailsAvailable)
-        }
-    }
-
-    /// 저장 판의 저장. 단축어 파일에 바로 적는다. 못 읽은 파일 위에는 적지 않는다(읽기가 던지면 멈춘다).
-    private func saveSnippetDraft() {
-        guard let draft = snippetDraft, !draft.text.isEmpty else { return }
-        do {
-            var memos = try MemoStore.shared.load(type: .memo)
-            if memos.isEmpty, MemoStore.storedFileHasContent(type: .memo) { throw CocoaError(.fileReadCorruptFile) }
-            let memo = draft.makeMemo()
-            memos.append(memo)
-            try MemoStore.shared.save(memos: memos, type: .memo)
-            MemoStore.markExternalChangeIfExtension()
-            KeyboardHaptics.notify(.success)
-            // 새 키가 그 자리에서 판에 선다.
-            clipMemos = KeyboardMemoFeed.sorted(clipMemos + [memo])
-            loadAllMemos()
-            withAnimation(.easeOut(duration: 0.18)) { snippetDraft = nil }
-        } catch {
-            print("❌ [KeyboardView.saveSnippetDraft] 저장 실패: \(error.localizedDescription)")
-            KeyboardHaptics.notify(.error)
-        }
-    }
-
-    /// 앱의 저장 시트로 보낸다: '최근' 에 담고 그 줄의 + 와 같은 길로(`saveRecentClipAsSnippet`).
-    private func saveTextInApp(_ text: String) {
-        do {
-            try ClipboardHistoryStore.shared.add(content: text)
-            guard let clip = try ClipboardHistoryStore.shared.load().first(where: { $0.content == text }) else { return }
-            saveRecentClipAsSnippet(clip.id)
-        } catch {
-            print("❌ [KeyboardView.saveTextInApp] 최근에 담지 못함: \(error.localizedDescription)")
-            KeyboardHaptics.notify(.error)
+        guard let draft = SavedDraft.fromKeyboard(text, existing: DraftStore.loadFromDisk()) else { return }
+        DraftStore.shared.save(draft)
+        AppGroup.defaults?.set(draft.id.uuidString, forKey: DefaultsKey.pendingDraftResume)
+        KeyboardHaptics.notify(.success)
+        withAnimation(.easeOut(duration: 0.2)) {
+            drafts.removeAll { $0.id == draft.id }
+            drafts.insert(draft, at: 0)
         }
     }
 
@@ -2628,15 +2579,6 @@ struct KeyboardView: View {
         withAnimation(.easeOut(duration: 0.2)) {
             recentClips.removeAll { $0.id == clip.id }
         }
-    }
-
-    /// '최근' 의 + : 그 글을 단축어로 저장한다.
-    ///
-    /// 키보드는 제 안에 이름을 적을 자판을 부를 수 없어서 저장 시트는 앱이 띄운다.
-    /// 앱 안 미리보기면 앱 루트가 이 알림을 바로 받고, 진짜 키보드면 키보드가 앱을 연다
-    /// (`KeyboardViewController` · `clipkeyboard://saveclip?id=`).
-    private func saveRecentClipAsSnippet(_ id: UUID) {
-        NotificationCenter.postOnMain(name: .saveRecentClipAsSnippet, object: id.uuidString)
     }
 
     /// '최근' 의 한 줄을 길게 눌러 클립보드로.

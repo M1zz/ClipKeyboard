@@ -60,4 +60,18 @@ struct SavedDraft: Codable, Identifiable, Equatable {
     static func keyboardShelf(_ drafts: [SavedDraft]) -> [SavedDraft] {
         drafts.filter { !$0.isSecure && !$0.value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
     }
+
+    /// 키보드에서 "단축어로 저장" 을 눌렀을 때 담을 임시 저장. 담을 글이 없으면 nil.
+    ///
+    /// 키보드에서는 한 번 누르는 것이 전부라 이름도 종류도 묻지 않는다. 나머지는 앱에서 이어 만든다.
+    /// 같은 글을 이미 담아 두었으면 새로 만들지 않고 그것을 맨 위로 올린다(두 번 눌러도 하나다).
+    static func fromKeyboard(_ text: String, existing: [SavedDraft], now: Date = Date()) -> SavedDraft? {
+        let value = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !value.isEmpty else { return nil }
+        if var same = existing.first(where: { $0.value == value && !$0.isSecure }) {
+            same.savedAt = now
+            return same
+        }
+        return SavedDraft(keyword: "", value: value, savedAt: now)
+    }
 }
