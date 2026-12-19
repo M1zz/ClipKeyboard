@@ -32,6 +32,93 @@ final class TypingEnginesTests: XCTestCase {
     // MARK: - 언어표
 
     /// 24개 언어 모두 판이 있고, 한 줄이 12칸을 넘지 않는다(그보다 많으면 키가 손가락보다 좁다).
+// MARK: - 손자리 배우기 (2026-12 사용자: "두벌식에서 옆 키가 자꾸 눌려")
+
+    /// 배운 것이 없으면 닿은 키 그대로다. 키 끝에 닿아도 옆 키로 넘어가지 않는다.
+    func testTouchModelStartsAsPlainRectangles() {
+        let model = KeyTouchModel()
+        for shift in [-0.49, -0.2, 0, 0.2, 0.49] {
+            XCTAssertEqual(model.resolve(row: 1, column: 6, shift: shift, columns: 9), 6)
+        }
+    }
+
+    /// ㅏ 를 치고, 바로 지우고, 왼쪽 옆 ㅓ 를 치기를 되풀이하면 그 손자리는 ㅓ 로 들어간다.
+    func testTypeBackspaceNeighborMovesTheBoundary() {
+        var model = KeyTouchModel()
+        // 둘째 줄: ㅁㄴㅇㄹㅎㅗㅓㅏㅣ. ㅓ 는 6째 칸, ㅏ 는 7째 칸. ㅏ 의 왼쪽 끝(-0.35)에 닿는다.
+        XCTAssertEqual(model.resolve(row: 1, column: 7, shift: -0.35, columns: 9), 7)
+        var learned = false
+        for _ in 0..<3 {
+            model.typed(row: 1, column: 7, position: 7 - 0.35)
+            model.backspaced()
+            learned = model.typed(row: 1, column: 6, position: 6) || learned
+            model.interrupted()
+        }
+        XCTAssertTrue(learned, "고쳐 친 것을 배웠다고 알려야 저장된다")
+        XCTAssertEqual(model.resolve(row: 1, column: 7, shift: -0.35, columns: 9), 6, "같은 손자리가 아직 ㅏ 로 들어간다")
+        // ㅏ 한가운데는 여전히 ㅏ 다.
+        XCTAssertEqual(model.resolve(row: 1, column: 7, shift: 0, columns: 9), 7)
+        // 다른 줄은 그대로다.
+        XCTAssertEqual(model.resolve(row: 0, column: 7, shift: -0.35, columns: 10), 7)
+    }
+
+    /// 옆 키가 아닌 키를 다시 쳤거나, 여러 번 지웠거나, 사이에 스페이스가 끼면 배우지 않는다.
+    func testOnlyAnImmediateNeighborRetypeTeaches() {
+        var model = KeyTouchModel()
+        model.typed(row: 1, column: 7, position: 6.65)
+        model.backspaced()
+        XCTAssertFalse(model.typed(row: 1, column: 2, position: 2), "두 칸 넘게 떨어진 키")
+        model.backspaced()
+        XCTAssertFalse(model.typed(row: 0, column: 6, position: 6), "다른 줄")
+        model.backspaced()
+        model.backspaced()
+        XCTAssertFalse(model.typed(row: 1, column: 5, position: 5), "두 번 지움")
+        model.typed(row: 1, column: 7, position: 6.65)
+        model.backspaced()
+        model.interrupted()
+        XCTAssertFalse(model.typed(row: 1, column: 6, position: 6), "사이에 스페이스")
+    }
+
+    /// 아무리 배워도 경계는 키 폭의 30% 넘게 가지 않는다. 키 한가운데는 늘 그 키다.
+    func testLearningNeverSwallowsAKey() {
+        var model = KeyTouchModel()
+        for _ in 0..<200 {
+            model.typed(row: 1, column: 7, position: 7.3)
+            model.backspaced()
+            model.typed(row: 1, column: 6, position: 6)
+            model.interrupted()
+            model.typed(row: 1, column: 7, position: 6.7)
+            model.backspaced()
+            model.typed(row: 1, column: 8, position: 8)
+            model.interrupted()
+        }
+        XCTAssertLessThanOrEqual(model.shifts.values.map { abs($0) }.max() ?? 0, KeyTouchModel.maxShift)
+        XCTAssertEqual(model.resolve(row: 1, column: 7, shift: 0, columns: 9), 7)
+        XCTAssertEqual(KeyTouchModel(shifts: ["1:6": 3]).shifts["1:6"], KeyTouchModel.maxShift, "저장된 값이 깨졌어도 한도를 넘지 않는다")
+    }
+
+    /// 옮긴 경계가 지나쳤으면 반대로 고쳐 칠 때 되돌아온다.
+    func testOvershotBoundaryComesBack() {
+        var model = KeyTouchModel(shifts: ["1:6": 0.3])
+        // 6.7 에 닿으면 지금은 ㅓ(6)로 들어간다. 지우고 ㅏ(7)를 치기를 되풀이한다.
+        XCTAssertEqual(model.resolve(row: 1, column: 7, shift: -0.3, columns: 9), 6)
+        for _ in 0..<3 {
+            model.typed(row: 1, column: 6, position: 6.7)
+            model.backspaced()
+            model.typed(row: 1, column: 7, position: 7)
+            model.interrupted()
+        }
+        XCTAssertEqual(model.resolve(row: 1, column: 7, shift: -0.3, columns: 9), 7)
+    }
+
+    /// 입력칸에서 고른 글은 자판 위 "단축어로 저장" 칩이 된다. 한 글자나 빈칸만 고른 것은 칩을 세우지 않는다.
+    func testSelectedTextBecomesASaveChipOnlyWhenWorthSaving() {
+        XCTAssertEqual(KeyboardDocumentState.savableSelection("  서울 마포구 월드컵북로 396\n"), "서울 마포구 월드컵북로 396")
+        XCTAssertNil(KeyboardDocumentState.savableSelection(nil))
+        XCTAssertNil(KeyboardDocumentState.savableSelection("  \n"))
+        XCTAssertNil(KeyboardDocumentState.savableSelection("가"))
+    }
+
     func testEveryLanguageHasAUsableLayout() {
         XCTAssertEqual(TypingLanguage.allCases.count, 24)
         for lang in TypingLanguage.allCases {

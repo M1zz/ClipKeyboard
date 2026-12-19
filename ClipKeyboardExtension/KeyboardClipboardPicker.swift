@@ -65,6 +65,52 @@ enum CopiedPasteOffer {
     }
 }
 
+/// 입력칸에서 골라 둔 글을 단축어로 저장하는 칩. 붙여넣기 칩과 같은 자리에 선다.
+///
+/// 친 글 가운데 남기고 싶은 곳을 고르면(길게 눌러 선택) 선다. 글자를 치는 동안에는 서지 않아
+/// 키보드 높이가 오르내리지 않는다(2026-12 사용자 요청: "친 값을 상단에서 단축어로 만들기").
+struct SaveSelectionChipView: View {
+    let text: String
+    let fill: Color
+    let label: Color
+    let muted: Color
+    let height: CGFloat
+    let action: () -> Void
+
+    var body: some View {
+        Button {
+            KeyboardHaptics.tap()
+            action()
+        } label: {
+            HStack(spacing: 6) {
+                Image(systemName: AppSymbol.plus)
+                    .font(.body.weight(.semibold))
+                    .foregroundColor(label)
+                    .accessibilityHidden(true)
+                Text(NSLocalizedString("단축어로 저장", comment: "Save to memo sheet title"))
+                    .font(.body.weight(.medium))
+                    .foregroundColor(label)
+                    .lineLimit(1)
+                    .layoutPriority(1)
+                Text(text.replacingOccurrences(of: "\n", with: " "))
+                    .font(.body)
+                    .foregroundColor(muted)
+                    .lineLimit(1)
+                    .truncationMode(.tail)
+            }
+            .frame(maxWidth: 300, alignment: .leading)
+            .padding(.horizontal, 12)
+            .frame(height: height)
+            .background(fill)
+            .clipShape(Capsule())
+            .frame(minHeight: 44)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.squish)
+        .transition(.opacity.combined(with: .scale(scale: 0.9, anchor: .leading)))
+    }
+}
+
 /// 띠에 선 칩 하나의 값.
 struct CopiedPasteChip: Equatable {
     let text: String
@@ -82,6 +128,8 @@ struct CopiedPasteChipView: View {
     let action: () -> Void
     /// 길게 누르면 필요한 부분만 고른다(붙여넣기 키와 같은 손짓). 없으면 길게 눌러도 그대로 넣는다.
     var onPickPart: (() -> Void)? = nil
+    /// + 를 눌렀다. 이 글을 단축어로 저장한다.
+    var onSave: (() -> Void)? = nil
     /// X 를 눌렀다. 이 복사는 다시 세우지 않는다.
     var onClose: (() -> Void)? = nil
 
@@ -91,6 +139,7 @@ struct CopiedPasteChipView: View {
     var body: some View {
         HStack(spacing: 2) {
             chipButton
+            if let onSave { saveButton(onSave) }
             if let onClose { closeButton(onClose) }
         }
         .transition(.opacity.combined(with: .scale(scale: 0.9, anchor: .leading)))
@@ -133,6 +182,23 @@ struct CopiedPasteChipView: View {
         .accessibilityAction(named: Text(NSLocalizedString("부분만 고르기", comment: "Accessibility action: pick part of clipboard"))) {
             onPickPart?()
         }
+    }
+
+    /// 복사한 글을 넣지 않고 단축어로 남긴다('최근' 줄의 + 와 같은 일).
+    private func saveButton(_ onSave: @escaping () -> Void) -> some View {
+        Button {
+            KeyboardHaptics.softTap()
+            onSave()
+        } label: {
+            Image(systemName: AppSymbol.plus)
+                .font(.footnote.weight(.bold))
+                .foregroundColor(label)
+                .frame(width: 36, height: height)
+                .frame(minHeight: 44)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.squish)
+        .accessibilityLabel(NSLocalizedString("단축어로 저장", comment: "Save to memo sheet title"))
     }
 
     private func closeButton(_ onClose: @escaping () -> Void) -> some View {

@@ -219,6 +219,11 @@ struct TypingKeyboardPanel: View {
     var onPickCopiedPart: () -> Void = {}
     /// 칩의 X 를 눌렀다.
     var onCloseCopied: () -> Void = {}
+    /// 칩의 + 를 눌렀다. 복사한 글을 단축어로 저장한다.
+    var onSaveCopied: () -> Void = {}
+    /// 입력칸에서 골라 둔 글. 있으면 띠에 "단축어로 저장" 칩이 선다(`SaveSelectionChipView`).
+    var selectedText: String? = nil
+    var onSaveSelection: (String) -> Void = { _ in }
     /// 띠가 비면 키보드를 낮춘다(`KeyboardStripFold`).
     @ObservedObject var stripFold: KeyboardStripFold = .inert
 
@@ -317,6 +322,7 @@ struct TypingKeyboardPanel: View {
         // 단축어 판으로 넘어가면 그 판은 제 높이를 다 쓴다.
         .onDisappear {
             stripFold.request(0)
+            session.saveTouch()
             session.forgetConversion()
         }
         .onAppear {
@@ -346,6 +352,7 @@ struct TypingKeyboardPanel: View {
             && session.candidates.isEmpty
             && !showsShortcutChips
             && copiedOffer == nil
+            && selectedText == nil
             && !(language.needsConversionDictionary && (session.dictionaryMissing || session.conversionStarted))
     }
 
@@ -380,7 +387,15 @@ struct TypingKeyboardPanel: View {
                                                 onPickCopiedPart()
                                                 session.refresh()
                                             },
+                                            onSave: onSaveCopied,
                                             onClose: onCloseCopied)
+                    } else if let selectedText {
+                        SaveSelectionChipView(text: selectedText,
+                                              fill: style.fill(.letter, pressed: false),
+                                              label: style.label,
+                                              muted: theme.textMuted,
+                                              height: min(32, metrics.stripHeight - 10),
+                                              action: { onSaveSelection(selectedText) })
                     }
                     Spacer(minLength: 0)
                     if language.needsConversionDictionary && session.dictionaryMissing {
@@ -523,7 +538,7 @@ struct TypingKeyboardPanel: View {
         let side = max(0, (metrics.usableWidth - pitch * CGFloat(row.count)) / 2)
         return HStack(spacing: 0) {
             ForEach(Array(row.enumerated()), id: \.offset) { i, key in
-                letterKey(key, metrics: metrics, rowIndex: rowIndex, width: pitch,
+                letterKey(key, in: row, at: i, metrics: metrics, rowIndex: rowIndex, width: pitch,
                           leadExtra: i == 0 ? side : 0,
                           trailExtra: i == row.count - 1 ? side : 0)
             }
@@ -553,7 +568,7 @@ struct TypingKeyboardPanel: View {
                 }
             }
             ForEach(Array(row.enumerated()), id: \.offset) { i, key in
-                letterKey(key, metrics: metrics, rowIndex: rowIndex, width: pitch,
+                letterKey(key, in: row, at: i, metrics: metrics, rowIndex: rowIndex, width: pitch,
                           leadExtra: i == 0 ? side : 0,
                           trailExtra: i == row.count - 1 ? side : 0)
             }
@@ -634,9 +649,17 @@ struct TypingKeyboardPanel: View {
 
     // MARK: - 키
 
-    private func letterKey(_ key: String, metrics: NativeKeyMetrics, rowIndex: Int, width: CGFloat,
+    private func letterKey(_ key: String, in row: [String], at column: Int,
+                           metrics: NativeKeyMetrics, rowIndex: Int, width: CGFloat,
                            leadExtra: CGFloat = 0, trailExtra: CGFloat = 0) -> some View {
-        TypingLetterKey(
+        // 손자리 배우기는 글자 층에서만. 숫자 · 기호는 닿은 키 그대로다.
+        let learns = layer == .letters
+        var neighbors: [Int: String] = [:]
+        if learns {
+            if column > 0 { neighbors[-1] = row[column - 1] }
+            if column < row.count - 1 { neighbors[1] = row[column + 1] }
+        }
+        return TypingLetterKey(
             key: key,
             alternates: layer == .letters ? language.alternates(for: key) : [],
             cellWidth: width,
@@ -647,7 +670,17 @@ struct TypingKeyboardPanel: View {
             // 맨 윗줄 풍선은 띠 안에서 끝나야 한다(키보드 확장은 제 영역 밖에 못 그린다).
             maxRise: rowIndex == 0 ? metrics.visibleStripHeight + metrics.gapY / 2 - 2 : metrics.rowPitch * 1.4,
             panelWidth: panelWidth,
-            onTap: { type(key) },
+            neighbors: neighbors,
+            resolve: { shift in
+                session.touch.resolve(row: rowIndex, column: column, shift: shift, columns: row.count) - column
+            },
+            onTap: { delta, shift in
+                let target = column + delta
+                type(row.indices.contains(target) ? row[target] : key)
+                if learns, session.touch.typed(row: rowIndex, column: target, position: Double(column) + shift) {
+                    session.saveTouch()
+                }
+            },
             onAlternatesBegan: { options, alignLeading in
                 alternates = AlternatePick(options: options, highlighted: 0, alignLeading: alignLeading)
             },
@@ -655,6 +688,7 @@ struct TypingKeyboardPanel: View {
             onAlternatesEnded: { index in
                 if let options = alternates?.options, options.indices.contains(index) { type(options[index]) }
                 alternates = nil
+                session.touch.interrupted()
             }
         )
         .accessibilityLabel(key)
@@ -684,6 +718,8 @@ struct TypingKeyboardPanel: View {
 
     private func backspaceKey(metrics: NativeKeyMetrics, width: CGFloat, height: CGFloat? = nil) -> some View {
         PressableKey(firesOnTouchDown: true, repeats: true, action: {
+            // 글자 바로 뒤의 지우기는 "방금 것은 오타" 라는 신호다(`KeyTouchModel`).
+            session.touch.backspaced()
             if undoReplacement() { return }
             session.engine?.backspace()
             session.refresh()
@@ -793,6 +829,7 @@ struct TypingKeyboardPanel: View {
     /// 스페이스. 기본 키보드(iOS 26)는 이름을 적지 않는다. 천지인 판만 "스페이스" 라고 적는다.
     private func spaceKey(metrics: NativeKeyMetrics, width: CGFloat, height: CGFloat? = nil, label: String?) -> some View {
         PressableKey(action: {
+            session.touch.interrupted()
             if let engine = session.engine, engine.isComposing {
                 engine.commit()
                 // 가나 · 병음은 스페이스가 조합만 끝낸다(일본 · 중국 입력기와 같다).
@@ -816,6 +853,7 @@ struct TypingKeyboardPanel: View {
     private func returnKey(metrics: NativeKeyMetrics, width: CGFloat, height: CGFloat) -> some View {
         let glyph = NativeReturnGlyph(returnKeyType)
         return PressableKey(action: {
+            session.touch.interrupted()
             session.engine?.commit()
             session.refresh()
             proxy.insertNewline()
@@ -1245,12 +1283,26 @@ final class TypingSession: ObservableObject {
     @Published private(set) var dictionaryMissing = false
     /// 자판이 뜬 뒤로 한자 후보가 선 적이 있는가. 있으면 맨 위 띠를 접지 않는다(`stripIsEmpty`).
     @Published private(set) var conversionStarted = false
+    /// 키마다 배운 손자리. 옆 키가 눌리는 일을 줄인다(`KeyTouchModel`).
+    /// ⚠️ `@Published` 가 아니다. 글자마다 바뀌는 값이라 자판을 다시 그리게 두면 안 된다.
+    var touch = KeyTouchModel()
+    private var savedTouch: [String: Double] = [:]
+
+    /// 배운 손자리를 적는다. 고쳐 친 것을 배웠을 때와 자판이 내려갈 때.
+    func saveTouch() {
+        guard !key.isEmpty, touch.shifts != savedTouch else { return }
+        savedTouch = touch.shifts
+        AppGroup.defaults?.set(savedTouch, forKey: DefaultsKey.typingTouchOffsets(key))
+    }
 
     func prepare(language: TypingLanguage, proxy: TypingInputProxy, koreanLayout: KoreanTypingLayout) {
         let next = "\(language.rawValue)|\(koreanLayout.rawValue)"
         self.proxy = proxy
         guard next != key || engine == nil else { return }
+        saveTouch()
         key = next
+        savedTouch = (AppGroup.defaults?.dictionary(forKey: DefaultsKey.typingTouchOffsets(next)) as? [String: Double]) ?? [:]
+        touch = KeyTouchModel(shifts: savedTouch)
         let dictionary = ConversionDictionaryStore.dictionary(for: language)
         dictionaryMissing = language.needsConversionDictionary && dictionary == nil
         conversionStarted = false
@@ -1618,6 +1670,8 @@ private struct CheonjiinFlickKey<Face: View>: View {
 struct KeyTouchSurface: UIViewRepresentable {
     /// 손가락이 닿는 순간의 소리 · 진동(`KeyboardHaptics.press`). 키의 일보다 먼저 울린다.
     var feel: KeyboardHaptics.Feel
+    /// 손가락이 닿은 자리(이 키 안의 좌표). `onBegan` 보다 먼저 온다. 손자리로 옆 키를 가릴 때 쓴다.
+    var onTouchDown: (CGPoint) -> Void = { _ in }
     var onBegan: () -> Void
     /// 누른 자리에서 손가락이 얼마나 갔는가(길게 눌러 고르는 글자).
     var onMoved: (CGSize) -> Void = { _ in }
@@ -1660,6 +1714,7 @@ final class KeyTouchView: UIView {
             start = next.location(in: self)
             Self.live = self
             if let surface { KeyboardHaptics.press(surface.feel) }
+            surface?.onTouchDown(start)
             surface?.onBegan()
         }
     }
@@ -1722,12 +1777,20 @@ private struct TypingLetterKey: View {
     /// 풍선이 키 위로 솟을 수 있는 높이. 맨 윗줄은 띠 안에서 끝나야 한다.
     let maxRise: CGFloat
     let panelWidth: CGFloat
-    let onTap: () -> Void
+    /// 같은 줄의 양옆 키 글자(-1 · +1). 손자리가 옆 키의 것이면 그 글자를 띄우고 넣는다.
+    var neighbors: [Int: String] = [:]
+    /// 손이 키 가운데에서 이만큼(키 폭 단위) 벗어난 곳에 닿았다. 몇 칸 옆 키로 볼까(`KeyTouchModel.resolve`).
+    var resolve: (Double) -> Int = { _ in 0 }
+    /// - Parameters: 몇 칸 옆 키로 넣는가(-1 · 0 · +1), 손이 닿은 자리.
+    let onTap: (_ delta: Int, _ shift: Double) -> Void
     let onAlternatesBegan: (_ options: [String], _ alignLeading: Bool) -> Void
     let onAlternatesMoved: (Int) -> Void
     let onAlternatesEnded: (Int) -> Void
 
     @State private var pressStarted: Date?
+    /// 이번 누름을 몇 칸 옆 키로 보는가, 손이 닿은 자리.
+    @State private var delta = 0
+    @State private var touchShift = 0.0
     @State private var showingAlternates = false
     @State private var highlighted = 0
     @State private var longPressWork: DispatchWorkItem?
@@ -1742,7 +1805,7 @@ private struct TypingLetterKey: View {
         let visualWidth = cellWidth - metrics.gapX
         ZStack {
             RoundedRectangle(cornerRadius: style.cornerRadius, style: .continuous)
-                .fill(style.fill(.letter, pressed: pressStarted != nil))
+                .fill(style.fill(.letter, pressed: pressStarted != nil && delta == 0))
                 .shadow(color: style.shadow, radius: 0, x: 0, y: 1)
             Text(key)
                 .font(.system(size: metrics.letterFontSize))
@@ -1764,13 +1827,20 @@ private struct TypingLetterKey: View {
         .frame(width: cellWidth + leadExtra + trailExtra, height: metrics.rowPitch)
         .contentShape(Rectangle())
         .zIndex(showsPopup ? 1 : 0)
-        .overlay(KeyTouchSurface(feel: .key, onBegan: { if pressStarted == nil { began(alignLeading: isLeadingHalf) } },
+        .overlay(KeyTouchSurface(feel: .key,
+                                 onTouchDown: { point in
+                                     guard pressStarted == nil else { return }
+                                     touchShift = Double((point.x - leadExtra) / max(cellWidth, 1)) - 0.5
+                                     let wanted = resolve(touchShift)
+                                     delta = neighbors[wanted] == nil ? 0 : wanted
+                                 },
+                                 onBegan: { if pressStarted == nil { began(alignLeading: isLeadingHalf) } },
                                  onMoved: moved,
                                  onEnded: ended,
                                  onCancelled: cancelled))
         .accessibilityElement(children: .ignore)
         .accessibilityAddTraits(.isKeyboardKey)
-        .accessibilityAction { onTap() }
+        .accessibilityAction { onTap(0, 0) }
     }
 
     /// 미리보기 풍선. iOS 26 기본 키보드처럼 키에서 떨어진 둥근 판이 키 위에 뜨고, 키는 눌린 색이 된다.
@@ -1782,14 +1852,15 @@ private struct TypingLetterKey: View {
         let width = visualWidth * 1.72
         let height = max(metrics.keyHeight, min(metrics.keyHeight * 1.53, maxRise - lift))
         // 가장자리 키는 풍선을 안쪽으로 민다.
-        var dx: CGFloat = 0
+        // 손자리가 옆 키의 것이면 풍선도 그 키 위에 그 글자로 뜬다.
+        var dx = CGFloat(delta) * cellWidth
         if panelWidth > 0 {
             let half = width / 2
-            let leftOver = (keyFrame.midX - half) - 1
-            let rightOver = panelWidth - 1 - (keyFrame.midX + half)
-            if leftOver < 0 { dx = -leftOver } else if rightOver < 0 { dx = rightOver }
+            let leftOver = (keyFrame.midX + dx - half) - 1
+            let rightOver = panelWidth - 1 - (keyFrame.midX + dx + half)
+            if leftOver < 0 { dx -= leftOver } else if rightOver < 0 { dx += rightOver }
         }
-        return Text(key)
+        return Text(neighbors[delta] ?? key)
             .font(.system(size: min(metrics.letterFontSize * 1.75, height * 0.62)))
             .foregroundColor(style.label)
             .frame(width: width, height: height)
@@ -1813,6 +1884,8 @@ private struct TypingLetterKey: View {
         highlighted = 0
         guard !alternates.isEmpty else { return }
         let work = DispatchWorkItem {
+            // 길게 눌러 고르는 글자는 손이 닿은 이 키의 것이다.
+            delta = 0
             showingAlternates = true
             KeyboardHaptics.softTap()
             onAlternatesBegan(options, alignLeading)
@@ -1846,7 +1919,7 @@ private struct TypingLetterKey: View {
         if showingAlternates {
             onAlternatesEnded(highlighted)
         } else if pressStarted != nil {
-            onTap()
+            onTap(delta, touchShift)
         }
         showingAlternates = false
         pressStarted = nil

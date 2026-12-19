@@ -846,3 +846,93 @@ extension ConversionDictionary {
         candidates(for: reading, limit: limit).map { ConversionMatch(text: $0, consumed: reading.count) }
     }
 }
+
+// MARK: - 손자리 배우기
+
+/// 그 사람 손에 맞게 키 사이 경계를 옮겨, 옆 키가 눌리는 일을 줄인다.
+///
+/// 왜: 자판은 키를 네모로 나눠 받는다. 손이 늘 한쪽으로 쏠리는 사람은 같은 옆 키를 자꾸 누른다
+/// (2026-12 사용자: "두벌식에서 옆 키가 자꾸 눌려"). iOS 의 한국어 맞춤법 사전은 오타를 하나도
+/// 못 잡아서(기기에서 재 봄) 낱말로 고치는 길은 없다. 대신 **지우기를 신호로 쓴다**
+/// (사용자: "백스페이스를 눌렀다는 건 오타가 있었다는 것").
+/// 글자를 치고, 바로 지우고, 바로 옆 키를 누르면 처음 손자리는 옆 키를 노린 것이다.
+/// 그 손자리가 옆 키에 들어가도록 두 키 사이 경계를 그쪽으로 조금 옮긴다.
+///
+/// 배운 것이 없으면 닿은 키 그대로다(네모와 같다). 옮긴 경계가 지나쳤으면 반대로 고쳐 칠 때 되돌아온다.
+///
+/// ⚠️ 같은 줄의 양옆만 본다. 줄 사이는 키가 엇갈려 있어 어느 키를 노렸는지 가를 수 없다.
+/// ⚠️ 적는 것은 숫자뿐이다. 무엇을 쳤는지는 남지 않는다.
+struct KeyTouchModel: Equatable {
+    /// "줄:칸" → 그 칸과 오른쪽 칸 사이 경계를 옮긴 만큼(키 폭 단위, 오른쪽이 +).
+    private(set) var shifts: [String: Double] = [:]
+    /// 방금 친 글자. 바로 지우면 오타였다는 신호다.
+    private var pending: Tap?
+    /// 방금 지운 글자. 다음에 옆 키를 누르면 그 손자리는 옆 키의 것이다.
+    private var retracted: Tap?
+
+    struct Tap: Equatable {
+        let row: Int
+        let column: Int
+        /// 줄 안에서 손이 닿은 자리. 닿은 칸 번호 + 키 가운데에서 벗어난 만큼.
+        let position: Double
+    }
+
+    /// 경계는 키 폭의 30% 넘게는 옮기지 않는다. 양쪽에서 다 밀려도 키 가운데 40% 는 늘 그 키다.
+    static let maxShift = 0.3
+    /// 고쳐 칠 때마다 경계가 그 손자리 쪽으로 절반씩 다가간다. 두세 번이면 넘어간다.
+    static let rate = 0.5
+    /// 경계는 손자리를 이만큼 지나서 선다. 꼭 그 자리에 서면 같은 손자리가 반반으로 갈린다.
+    static let margin = 0.05
+
+    init(shifts: [String: Double] = [:]) {
+        self.shifts = shifts.mapValues { min(max($0, -Self.maxShift), Self.maxShift) }
+    }
+
+    private static func id(_ row: Int, _ column: Int) -> String { "\(row):\(column)" }
+
+    /// `column` 칸과 그 오른쪽 칸 사이 경계의 자리.
+    private func boundary(_ row: Int, _ column: Int) -> Double {
+        Double(column) + 0.5 + (shifts[Self.id(row, column)] ?? 0)
+    }
+
+    /// 손이 `column` 칸의 가운데에서 `shift`(키 폭 단위)만큼 벗어난 곳에 닿았다. 어느 칸으로 볼까.
+    func resolve(row: Int, column: Int, shift: Double, columns: Int) -> Int {
+        let position = Double(column) + shift
+        if column > 0, position < boundary(row, column - 1) { return column - 1 }
+        if column < columns - 1, position >= boundary(row, column) { return column + 1 }
+        return column
+    }
+
+    /// 글자를 쳤다. `column` 은 들어간 글자의 칸, `position` 은 손이 닿은 자리.
+    /// - Returns: 고쳐 친 것에서 배웠으면 true(부르는 쪽이 저장한다).
+    @discardableResult
+    mutating func typed(row: Int, column: Int, position: Double) -> Bool {
+        var learned = false
+        // 지운 바로 그 줄의 바로 옆 키를 눌렀다: 처음 손자리는 이 키를 노린 것이다.
+        if let wrong = retracted, wrong.row == row, abs(wrong.column - column) == 1 {
+            let left = min(wrong.column, column)
+            let nominal = Double(left) + 0.5
+            // 노린 키가 왼쪽이면 경계가 손자리의 오른쪽에, 오른쪽이면 왼쪽에 서야 한다.
+            let wanted = wrong.position - nominal + (column == left ? Self.margin : -Self.margin)
+            let bounded = min(max(wanted, -Self.maxShift), Self.maxShift)
+            let now = shifts[Self.id(row, left)] ?? 0
+            shifts[Self.id(row, left)] = now + Self.rate * (bounded - now)
+            learned = true
+        }
+        retracted = nil
+        pending = Tap(row: row, column: column, position: position)
+        return learned
+    }
+
+    /// 지우기를 눌렀다. 글자 바로 뒤의 한 번만 신호다. 이어서 지우면 무엇을 고치는지 알 수 없다.
+    mutating func backspaced() {
+        retracted = pending
+        pending = nil
+    }
+
+    /// 글자도 지우기도 아닌 키(스페이스 · 리턴). 방금 것은 고쳐 치는 흐름이 아니다.
+    mutating func interrupted() {
+        pending = nil
+        retracted = nil
+    }
+}

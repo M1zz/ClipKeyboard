@@ -151,6 +151,16 @@ final class KeyboardDocumentState: ObservableObject {
     /// 키보드가 뜰 때 한 번 받는다. 앱 안 무대에서는 비어 있다.
     @Published var textReplacements: [TypedShortcut.Replacement] = []
 
+    /// 입력칸에서 지금 골라 둔 글(친 글이든 붙여넣은 글이든). 자판 위에 "단축어로 저장" 칩이 선다.
+    /// 고른 글이 바뀔 때만 알린다. 앱 안 무대에서는 늘 nil 이다.
+    @Published var selectedText: String?
+
+    /// 골라 둔 글이 저장할 만한가. 앞뒤 빈칸을 걷고 두 글자는 돼야 한다(한 글자 · 빈칸만 고른 것은 칩을 세우지 않는다).
+    static func savableSelection(_ raw: String?) -> String? {
+        let picked = raw?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+        return picked.count >= 2 ? picked : nil
+    }
+
     /// 사람이 캐럿을 옮겨 짓던 낱말이 입력칸에서 확정됐다. 오를 때마다 자판이 조합을 새로 시작한다.
     /// 낱말을 짓는 중에 캐럿을 옮길 때만 오르므로 글자마다 판을 다시 그리지 않는다.
     @Published var composingInterrupted = 0

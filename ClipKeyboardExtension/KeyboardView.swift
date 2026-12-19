@@ -1292,6 +1292,8 @@ struct KeyboardView: View {
             // 최근 목록이 서 있으면 세우지 않는다. 같은 글이 그 목록 첫 줄에 이미 있다.
             if let offer = copiedOffer, !isReorderMode, !isSearching, !isRecentsListOnScreen {
                 copiedOfferRow(offer)
+            } else if let selected = documentState.selectedText, !isReorderMode, !isSearching, !isRecentsListOnScreen {
+                saveSelectionRow(selected)
             }
 
             // '최근' 에서 같은 글을 여러 번 넣었으면 단축어로 옮길지 한 번 묻는다(`FrequentClips`).
@@ -2238,6 +2240,9 @@ struct KeyboardView: View {
                 onPasteCopied: pasteCopiedText,
                 onPickCopiedPart: { if let offer = copiedOffer { pickPartOfCopied(offer) } },
                 onCloseCopied: closeCopiedOffer,
+                onSaveCopied: saveCopiedOffer,
+                selectedText: documentState.selectedText,
+                onSaveSelection: saveTextAsSnippet,
                 stripFold: stripFold
             )
         } else {
@@ -2519,10 +2524,44 @@ struct KeyboardView: View {
             CopiedPasteChipView(chip: offer, fill: theme.keycap, label: theme.text,
                                 muted: theme.textMuted, height: 32, action: pasteCopiedText,
                                 onPickPart: { pickPartOfCopied(offer) },
+                                onSave: saveCopiedOffer,
                                 onClose: closeCopiedOffer)
             Spacer(minLength: 0)
         }
         .padding(.horizontal, 12)
+    }
+
+    /// 입력칸에서 골라 둔 글을 단축어로 저장하는 칩(단축어 판). 자판의 띠에 서는 것과 같다.
+    private func saveSelectionRow(_ text: String) -> some View {
+        HStack {
+            SaveSelectionChipView(text: text, fill: theme.keycap, label: theme.text,
+                                  muted: theme.textMuted, height: 32,
+                                  action: { saveTextAsSnippet(text) })
+            Spacer(minLength: 0)
+        }
+        .padding(.horizontal, 12)
+    }
+
+    /// 칩의 + 를 눌렀다. 복사한 글을 넣지 않고 단축어로 저장한다. 이 복사는 다시 세우지 않는다.
+    private func saveCopiedOffer() {
+        guard let offer = copiedOffer else { return }
+        saveTextAsSnippet(offer.text)
+        CopiedPasteOffer.markConsumed(offer.changeCount)
+        withAnimation(.easeOut(duration: 0.18)) { copiedOffer = nil }
+    }
+
+    /// 이 글을 단축어로 저장한다: '최근' 에 담고, 그 줄의 + 와 같은 길로 앱의 저장 시트를 연다
+    /// (키보드는 제 안에 이름을 적을 자판을 부를 수 없다 - `saveRecentClipAsSnippet`).
+    private func saveTextAsSnippet(_ text: String) {
+        guard requireFullAccess() else { return }
+        do {
+            try ClipboardHistoryStore.shared.add(content: text)
+            guard let clip = try ClipboardHistoryStore.shared.load().first(where: { $0.content == text }) else { return }
+            saveRecentClipAsSnippet(clip.id)
+        } catch {
+            print("❌ [KeyboardView.saveTextAsSnippet] 최근에 담지 못함: \(error.localizedDescription)")
+            KeyboardHaptics.notify(.error)
+        }
     }
 
     /// '최근' 의 한 줄을 지운다(왼쪽으로 밀어서).

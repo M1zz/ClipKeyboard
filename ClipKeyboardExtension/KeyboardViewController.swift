@@ -804,6 +804,7 @@ class KeyboardViewController: UIInputViewController {
         self.nextKeyboardButton?.setTitleColor(textColor, for: [])
         // SwiftUI 관찰 가능한 hasText 상태 갱신 - clearAll(X) 버튼 표시 여부에 사용
         updateHasTextState()
+        updateSelectedText()
         // 앞으로 옮겨 간 자리에서 글이 바뀌었으면 그 자리를 배운다.
         commitCaretWatchIfTyped()
         // 손이 멎으면 넣은 글이 어떤 모양이 됐는지 본다.
@@ -824,6 +825,7 @@ class KeyboardViewController: UIInputViewController {
         scheduleCaretCheck()
         // 커서 이동 시에도 텍스트 존재 여부가 바뀔 수 있어 다시 확인
         updateHasTextState()
+        updateSelectedText()
         // 넣은 글 안쪽으로 캐럿이 갔는지 적어 둔다(아직 배우지는 않는다).
         noteCaretMove()
     }
@@ -871,6 +873,12 @@ class KeyboardViewController: UIInputViewController {
         textDocumentProxy.unmarkText()
         composingShown = ""
         documentState.composingInterrupted &+= 1
+    }
+
+    /// 입력칸에서 골라 둔 글을 자판에 알린다("단축어로 저장" 칩). 두 글자는 돼야 저장할 만한 글이다.
+    private func updateSelectedText() {
+        let next = KeyboardDocumentState.savableSelection(textDocumentProxy.selectedText)
+        if documentState.selectedText != next { documentState.selectedText = next }
     }
 
     private func updateHasTextState() {
