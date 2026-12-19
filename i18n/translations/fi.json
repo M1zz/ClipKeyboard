@@ -6795,6 +6795,10 @@
     "v": "Vain kuvan teksti luetaan. Kuvaa ei tallenneta",
     "src": "b083f97f3b"
   },
+  "사진 찍어서 만들기": {
+    "v": "Uusi fraasi kuvasta",
+    "src": "7336ea90a4"
+  },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Tuo teksti kuvista tai kamerasta. Korttikuvista haetaan vain numero ja voimassaoloaika",
     "src": "1aaeaf6685"

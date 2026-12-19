@@ -6555,6 +6555,10 @@
     "v": "Chỉ lấy chữ từ ảnh. Ảnh sẽ không được lưu",
     "src": "b083f97f3b"
   },
+  "사진 찍어서 만들기": {
+    "v": "Cụm từ mới từ ảnh",
+    "src": "7336ea90a4"
+  },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Nhận dạng văn bản từ ảnh hoặc camera, với ảnh thẻ chỉ lấy số thẻ và ngày hết hạn",
     "src": "1aaeaf6685"

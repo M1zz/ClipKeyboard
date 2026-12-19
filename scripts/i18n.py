@@ -283,6 +283,10 @@ def _add_from_source(catalog):
         #    아직 들어오지 않은 브랜치의 키가 이 카탈로그에 섞인다(2026-10-20 실제로 두 개가 섞였다).
         if any(p in base for p in (os.sep + "build", os.sep + ".git", "DerivedData", os.sep + ".claude")):
             continue
+        # ⚠️ 맥 앱(`Mac/`)은 제 카탈로그가 따로 있다. 거기 문구를 걷으면 아이폰 카탈로그에
+        #    맥에서만 쓰는 키가 백몇십 개 섞인다(2026-12 실제로 177개가 걸렸다).
+        if os.path.relpath(base, ROOT).split(os.sep)[0] == "Mac":
+            continue
         for f in files:
             if not f.endswith(".swift"):
                 continue

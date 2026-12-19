@@ -1488,4 +1488,39 @@ final class BasicScenarioTests: XCTestCase {
         await Task.yield()
         try? await Task.sleep(for: .milliseconds(80))
     }
+
+    // MARK: - 사진 찍어서 단축어 만들기 (2026-12 사용자 요청)
+
+    /// 보고 옮겨 적던 것을 찍어서 바로 단축어로 만든다. 사진에서 고른 글이 새 단축어의 내용이 된다.
+    /// 문질러 담거나 줄 하나를 고르면 그 글, 여러 줄을 이어 담았으면 줄 목록이 닫힐 때 줄바꿈으로 이은 글.
+    /// 아무것도 안 담고 닫으면 빈 단축어가 열리지 않는다.
+    func test_사진에서_고른_글이_새_단축어의_내용이_되고_안_고르면_열리지_않는다() {
+        #if os(iOS)
+        var draft = PhotoSnippetDraft()
+
+        // 1. 문질러 담은 글은 그대로 내용이다(앞뒤 빈칸만 걷는다)
+        XCTAssertEqual(draft.pick("  110-123-456789 \n"), "110-123-456789")
+
+        // 2. 줄을 이어 담으면 닫힐 때 줄바꿈으로 이어진다. 한 번 쓰면 비워진다
+        draft.append("서울 마포구 월드컵북로 396")
+        draft.append("  누리꿈스퀘어 12층 ")
+        draft.append("   ")
+        XCTAssertEqual(draft.finish(), "서울 마포구 월드컵북로 396\n누리꿈스퀘어 12층")
+        XCTAssertNil(draft.finish(), "같은 글로 단축어가 두 번 열린다")
+
+        // 3. 이어 담다가 줄 하나를 고르면 고른 줄이 내용이고, 닫힐 때 또 열리지 않는다
+        draft.append("신한은행")
+        XCTAssertEqual(draft.pick("110-123-456789"), "110-123-456789")
+        XCTAssertNil(draft.finish())
+
+        // 4. 아무것도 안 담고 닫으면 열리지 않는다
+        XCTAssertNil(draft.finish())
+        XCTAssertNil(draft.pick("  \n"))
+
+        // 5. 카메라가 없는 기기에서는 사진 보관함으로 연다
+        XCTAssertEqual(PhotoTextSource.preferred,
+                       UIImagePickerController.isSourceTypeAvailable(.camera) ? .camera : .library)
+        #endif
+    }
+
 }

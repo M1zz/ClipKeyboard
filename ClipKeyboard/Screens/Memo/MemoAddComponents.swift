@@ -352,15 +352,9 @@ struct ContentInputSection: View {
 
     // 사진 속 글자로 값 채우기 - 사진을 **붙이는** 것(attachedImages)과 다른 일이다.
     // 저쪽은 그림을 값으로 삼고, 이쪽은 그림에서 글자만 꺼내 텍스트 값으로 넣는다.
-    @State private var showTextPhotoLibrary = false
-    @State private var showTextCamera = false
+    /// 값이 서면 그 길(카메라 · 보관함)로 사진을 골라 글자를 읽는다(`PhotoTextPicker`).
+    @State private var photoTextSource: PhotoTextSource?
     @State private var isRecognizingText = false
-    /// 읽어낸 줄들 - 값이 있으면 **줄 목록에서** 고르는 시트가 뜬다.
-    /// (문지르기가 어려운 사람을 위한 길. 평소엔 아래 `smearSource` 쪽으로 간다.)
-    @State private var recognizedLines: [String]?
-    /// 읽어낸 사진과 글자 자리 - 값이 있으면 **문질러 담는** 화면이 뜬다.
-    @State private var smearSource: SmearSource?
-    @State private var showNoTextFound = false
     /// 치는 동안 미뤄 둔 자동 분류. 손을 멈추면 한 번 돈다(`scheduleClassify`).
     @State private var classifyTask: Task<Void, Never>?
 
@@ -657,57 +651,16 @@ struct ContentInputSection: View {
             importVideo(item)
         }
         // 사진 속 글자 읽기 - 고른 사진은 **첨부하지 않는다.** 글자만 꺼내 쓰고 사진은 버린다.
-        .sheet(isPresented: $showTextPhotoLibrary) {
-            ImagePickerView { image in recognizeText(in: image) }
-        }
-        .sheet(isPresented: $showTextCamera) {
-            ImagePickerView(sourceType: .camera) { image in recognizeText(in: image) }
-        }
-        // 문질러 담기 - 사진에서 **필요한 곳만** 손가락으로 쓸어 담는 기본 길.
-        .sheet(item: $smearSource) { source in
-            SmearTextPickerView(
-                image: source.image,
-                layout: source.layout,
-                onPick: { picked in
-                    value = picked
-                    onValueFromPhoto?(picked)
-                },
-                onSwitchToLineList: {
-                    // 문지르기 어려운 사람(VoiceOver·손 떨림)을 위한 다른 길.
-                    // ⚠️ 시트가 닫히는 중에 다음 시트를 띄우면 삼켜진다 - 닫힘을 기다렸다 연다.
-                    let lines = source.layout.plainLines
-                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
-                        recognizedLines = lines
-                    }
-                }
-            )
-        }
-        .sheet(isPresented: Binding(
-            get: { recognizedLines != nil },
-            set: { if !$0 { recognizedLines = nil } }
-        )) {
-            if let lines = recognizedLines {
-                PhotoValuePicker(
-                    lines: lines,
-                    onPick: { picked in
-                        value = picked
-                        onValueFromPhoto?(picked)
-                    },
-                    onAppend: { line in
-                        // 두 줄짜리 주소처럼 여러 줄이 한 값일 때 - 줄바꿈으로 잇는다.
-                        value = value.isEmpty ? line : value + "\n" + line
-                        onValueFromPhoto?(value)
-                    }
-                )
-            }
-        }
-        .alert(NSLocalizedString("글자를 찾지 못했어요", comment: "No text found in photo alert title"),
-               isPresented: $showNoTextFound) {
-            Button(NSLocalizedString("확인", comment: "Confirm")) {}
-        } message: {
-            Text(NSLocalizedString("사진에서 읽을 수 있는 글자가 없었어요. 글자가 크고 또렷하게 나온 사진으로 다시 해보세요.",
-                                   comment: "No text found in photo alert message"))
-        }
+        .photoTextPicker(source: $photoTextSource, isRecognizing: $isRecognizingText,
+                         onPick: { picked in
+                             value = picked
+                             onValueFromPhoto?(picked)
+                         },
+                         onAppend: { line in
+                             // 두 줄짜리 주소처럼 여러 줄이 한 값일 때 - 줄바꿈으로 잇는다.
+                             value = value.isEmpty ? line : value + "\n" + line
+                             onValueFromPhoto?(value)
+                         })
         .overlay(
             // Toast 메시지
             VStack {
@@ -741,14 +694,14 @@ struct ContentInputSection: View {
             Menu {
                 Section {
                     Button {
-                        showTextPhotoLibrary = true
+                        photoTextSource = .library
                     } label: {
                         Label(NSLocalizedString("사진 보관함에서", comment: "Read text from photo library"),
                               systemImage: AppSymbol.photo)
                     }
                     if UIImagePickerController.isSourceTypeAvailable(.camera) {
                         Button {
-                            showTextCamera = true
+                            photoTextSource = .camera
                         } label: {
                             Label(NSLocalizedString("카메라로 찍어서", comment: "Read text using the camera"),
                                   systemImage: AppSymbol.cameraViewfinder)
@@ -794,29 +747,6 @@ struct ContentInputSection: View {
         .accessibilityLabel(NSLocalizedString("사진에서 가져오기", comment: "Bulk import: OCR section header"))
         // 안 골라도 되는 자리다. 직접 칠 사람은 안내 띠를 눌러 지나간다.
         .memoAddCoachRipple(coachStep == .inputMethod, radius: 15)
-    }
-
-    /// 고른 사진에서 글자를 읽어 **문질러 담는 화면**으로 넘긴다.
-    ///
-    /// ⚠️ 읽은 것을 값에 곧바로 쏟아붓지 않는다. 카드 한 장에서도 카드사 이름·영문 이름·
-    ///    유효기간이 함께 읽히는데, 전부 넣으면 사용자가 지우는 일을 하게 된다
-    ///    손으로 치는 것보다 나을 게 없다. 필요한 곳만 **손가락으로 쓸어 담게** 해야
-    ///    사진이 입력을 대신한다.
-    ///
-    /// ⚠️ 사진 자체는 첨부하지 않는다. 여기서 사진은 글자를 담아 온 그릇일 뿐이고,
-    ///    첨부는 옆의 '이미지' 버튼이 하는 다른 일이다.
-    private func recognizeText(in image: UIImage?) {
-        guard let image else { return }
-        isRecognizingText = true
-        // 글자만이 아니라 **글자가 어디에 있는지**까지 읽는다 - 손가락으로 고르려면 자리가 필요하다.
-        OCRService.shared.recognizeLayout(from: image) { layout in
-            isRecognizingText = false
-            guard !layout.isEmpty else {
-                showNoTextFound = true
-                return
-            }
-            smearSource = SmearSource(image: image, layout: layout)
-        }
     }
 
     // Toast 메시지 표시

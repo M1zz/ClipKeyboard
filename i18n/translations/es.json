@@ -6795,6 +6795,10 @@
     "v": "Solo toma el texto de la foto. La foto no se guarda",
     "src": "b083f97f3b"
   },
+  "사진 찍어서 만들기": {
+    "v": "Nueva frase desde foto",
+    "src": "7336ea90a4"
+  },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Importa texto desde fotos o la cámara. De las fotos de tarjetas solo toma el número y la vigencia",
     "src": "1aaeaf6685"

@@ -381,12 +381,26 @@ extension ClipKeyboardList {
         openAddMemoWithSlot(prefill: useClipboard ? offer : nil)
     }
 
-    func openAddMemoWithSlot(prefill: ClipKeyboardListViewModel.ClipboardCreateOffer? = nil) {
+    /// 사진에서 고른 글로 새 단축어를 연다. 글이 없으면(취소 · 아무 줄도 안 담음) 아무 일도 없다.
+    ///
+    /// ⚠️ 고르는 시트가 닫히는 중에 다음 시트를 띄우면 삼켜진다. 닫힘을 기다렸다 연다.
+    func openAddMemo(fromPhotoText text: String?) {
+        guard let text else { return }
+        addMemoSheetCategory = viewModel.newSnippetCategory
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) {
+            openAddMemoWithSlot(photoText: text)
+        }
+    }
+
+    func openAddMemoWithSlot(prefill: ClipKeyboardListViewModel.ClipboardCreateOffer? = nil,
+                             photoText: String? = nil) {
         memoIDsBeforeAdd = Set(viewModel.memos.map(\.id))
         resumingDraft = nil
         clipboardPrefill = prefill
+        photoPrefill = photoText
         // 펼친 듀오: 시트 대신 결과 쪽 판에 연다. 시트는 27.1 에서 접힌 선 한가운데에 선다
-        if foldLayout.isUnfolded {
+        // (그 판은 채울 글을 못 받는다. 사진에서 고른 글이 있으면 시트로 연다)
+        if foldLayout.isUnfolded && photoText == nil {
             FoldComposeRouter.shared.open(category: addMemoSheetCategory)
             return
         }
@@ -417,6 +431,7 @@ extension ClipKeyboardList {
         memoIDsBeforeAdd = []
         resumingDraft = nil
         clipboardPrefill = nil
+        photoPrefill = nil
         guard let born else { clearPendingSlot(); return }
         var still = Transaction()
         still.disablesAnimations = true

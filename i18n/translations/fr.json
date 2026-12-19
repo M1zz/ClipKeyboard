@@ -6795,6 +6795,10 @@
     "v": "Lit uniquement le texte d'une photo. La photo n'est pas enregistrée",
     "src": "b083f97f3b"
   },
+  "사진 찍어서 만들기": {
+    "v": "Créer à partir d’une photo",
+    "src": "7336ea90a4"
+  },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Importez du texte depuis des photos ou l'appareil photo. Pour une carte, seuls le numéro et la date de validité sont extraits",
     "src": "1aaeaf6685"

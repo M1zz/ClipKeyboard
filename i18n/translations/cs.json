@@ -6955,6 +6955,10 @@
     "v": "Z fotky se načte jen text. Fotka se neuloží",
     "src": "b083f97f3b"
   },
+  "사진 찍어서 만들기": {
+    "v": "Nová fráze z fotky",
+    "src": "7336ea90a4"
+  },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Import textu z fotek nebo fotoaparátu, u karet se načte jen číslo a platnost",
     "src": "1aaeaf6685"

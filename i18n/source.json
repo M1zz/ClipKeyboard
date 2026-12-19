@@ -9821,6 +9821,12 @@
     "comment": "Scan text into the value row caption",
     "h": "b083f97f3b"
   },
+  "사진 찍어서 만들기": {
+    "ko": "사진 찍어서 만들기",
+    "en": "New Snippet from Photo",
+    "comment": "Add menu: take a photo of some text (an account number, an address) and make a new shortcut from the text in it",
+    "h": "7336ea90a4"
+  },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "ko": "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만",
     "en": "Import text from photos or the camera, card photos extract just the number and expiry date",

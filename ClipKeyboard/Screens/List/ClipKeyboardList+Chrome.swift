@@ -306,6 +306,12 @@ extension ClipKeyboardList {
             } message: { offer in
                 Text(offer.preview)
             }
+            #if os(iOS)
+            .photoTextPicker(source: $photoTextSource,
+                             onPick: { openAddMemo(fromPhotoText: photoSnippetDraft.pick($0)) },
+                             onAppend: { photoSnippetDraft.append($0) },
+                             onLineListClosed: { openAddMemo(fromPhotoText: photoSnippetDraft.finish()) })
+            #endif
             .sheet(isPresented: $showAddTemplateSheet, onDismiss: { viewModel.loadMemos() }) {
                 NavigationStack {
                     MemoAdd(insertedIsTemplate: true)
@@ -345,6 +351,10 @@ extension ClipKeyboardList {
             // + 에서 "복사한 글로 만들기" 를 골랐다. 이름과 다듬은 값을 채워서 연다.
             MemoAdd(insertedKeyword: prefill.title,
                     insertedValue: prefill.suggestion.value,
+                    insertedCategory: addMemoSheetCategory.isEmpty ? "텍스트" : addMemoSheetCategory)
+        } else if let text = photoPrefill {
+            // + 에서 "사진 찍어서 만들기" 로 고른 글. 이름만 적으면 된다.
+            MemoAdd(insertedValue: text,
                     insertedCategory: addMemoSheetCategory.isEmpty ? "텍스트" : addMemoSheetCategory)
         } else {
             MemoAdd(insertedCategory: addMemoSheetCategory.isEmpty ? "텍스트" : addMemoSheetCategory)
@@ -386,6 +396,17 @@ extension ClipKeyboardList {
             } label: {
                 Label(NSLocalizedString("새 단축어 만들기", comment: "Menu: new memo"), systemImage: AppSymbol.squareAndPencil)
             }
+            #if os(iOS)
+            // 보고 옮겨 적던 것(계좌번호 · 주소 · 와이파이 비밀번호)을 찍어서 바로 단축어로.
+            // 사진은 남지 않고, 필요한 글자만 골라 담는다(2026-12 사용자 요청).
+            Button {
+                HapticManager.shared.light()
+                photoTextSource = .preferred
+            } label: {
+                Label(NSLocalizedString("사진 찍어서 만들기", comment: "Add menu: take a photo of some text (an account number, an address) and make a new shortcut from the text in it"),
+                      systemImage: AppSymbol.cameraViewfinder)
+            }
+            #endif
             Divider()
             // 빈 화면 앞에서 "뭘 만들지"부터 떠올리지 않아도 되게 - 차려 둔 것에서 골라 온다.
             Button {
