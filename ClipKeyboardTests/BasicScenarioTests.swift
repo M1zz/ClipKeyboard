@@ -1557,6 +1557,51 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertNil(CardDetails.split(["123", "2028/12"]).pinPrefix)
     }
 
+    /// 사람이 실제로 쓰는 곳은 키보드다. 고른 글 · 복사한 글은 앱으로 건너가지 않고 자판 위에서 단축어가 된다.
+    /// 카드번호면 숫자 판으로 유효기간 · 앞 2자리를 적고, "이 기기에만 두기" 가 켜진 채 시작한다.
+    func test_키보드_안에서_카드번호를_단축어로_저장한다() {
+        var draft = KeyboardSnippetDraft(text: " 4242-4242-4242-4242\n", cardDetailsAvailable: true)
+        XCTAssertEqual(draft.kind, .creditCard)
+        XCTAssertTrue(draft.showsCardFields)
+        XCTAssertTrue(draft.deviceOnly, "카드번호는 이 기기에만 두기가 켜진 채 시작한다")
+        XCTAssertFalse(draft.title.contains("4242"), "카드번호가 키 이름으로 적힌다")
+
+        // 1. 숫자 판으로 적는다. 유효기간을 다 적으면 앞 2자리로 넘어간다
+        for key in ["1", "2", "-", "2", "8"] { draft.type(key) }
+        XCTAssertEqual(draft.expiry, "12/28")
+        XCTAssertEqual(draft.field, .pinPrefix)
+        for key in ["3", "4", "5"] { draft.type(key) }
+        XCTAssertEqual(draft.pinPrefix, "34", "비밀번호 전체가 받아진다")
+
+        // 2. 지우면 앞 2자리부터, 비면 유효기간으로 돌아가 지운다
+        draft.backspace(); draft.backspace(); draft.backspace()
+        XCTAssertEqual(draft.pinPrefix, "")
+        XCTAssertEqual(draft.field, .expiry)
+        XCTAssertEqual(draft.expiry, "12/2")
+        draft.type("8"); draft.type("3"); draft.type("4")
+
+        // 3. 저장하면 한 키가 차례로 넣는 잠긴 단축어다. 이 기기에만 둔다
+        let memo = draft.makeMemo(encrypt: { "잠금:" + $0 })
+        XCTAssertTrue(memo.isSecure)
+        XCTAssertTrue(memo.deviceOnly)
+        XCTAssertEqual(memo.value, "잠금:4242-4242-4242-4242")
+        XCTAssertEqual(memo.stackItems.map(\.value), ["잠금:4242-4242-4242-4242", "잠금:12/28", "잠금:34"])
+
+        // 4. 카드 칸을 못 쓰는 요금제에서는 칸이 서지 않고 카드번호만 저장된다
+        let free = KeyboardSnippetDraft(text: "4242-4242-4242-4242", cardDetailsAvailable: false)
+        XCTAssertFalse(free.showsCardFields)
+        XCTAssertFalse(free.makeMemo(encrypt: { $0 }).isStack)
+
+        // 5. 평범한 글은 첫 줄이 이름이고, 잠그지 않으며, 평소대로 싣는다
+        let plain = KeyboardSnippetDraft(text: "내일 3시에 봬요\n감사합니다", cardDetailsAvailable: true)
+        XCTAssertEqual(plain.title, "내일 3시에 봬요")
+        XCTAssertFalse(plain.deviceOnly)
+        let saved = plain.makeMemo()
+        XCTAssertFalse(saved.isSecure)
+        XCTAssertEqual(saved.value, "내일 3시에 봬요\n감사합니다")
+        XCTAssertFalse(saved.isStack)
+    }
+
     /// "이 기기에만 두기" 를 켠 단축어는 iCloud 백업 · 동기화에 실리지 않고, 이미 올라간 사본은 지워진다.
     /// 그 삭제가 되돌아오거나 백업에서 되살려도 이 기기의 단축어는 그대로 있다.
     func test_이_기기에만_두는_단축어는_iCloud에_실리지_않고_이_기기에는_남는다() throws {
