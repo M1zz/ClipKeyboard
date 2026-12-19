@@ -13877,6 +13877,12 @@
     "comment": "Drafts empty state title",
     "h": "d15cae856c"
   },
+  "임시 저장에 담았어요. 앱에서 이어 만들 수 있어요.": {
+    "ko": "임시 저장에 담았어요. 앱에서 이어 만들 수 있어요.",
+    "en": "Saved to Drafts. Finish it in the app.",
+    "comment": "Keyboard toast after tapping Save as snippet: the text was put into Drafts, and the user can finish making the snippet in the app later",
+    "h": "fbadc38f97"
+  },
   "임시 항목": {
     "ko": "임시 항목",
     "en": "Temporary item",

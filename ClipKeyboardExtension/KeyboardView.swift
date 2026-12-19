@@ -386,6 +386,8 @@ struct KeyboardView: View {
     @State private var showEditAppliedToast = false
     /// 앱 안에서 길게 눌러 복사했다는 확인. (익스텐션에서는 뜰 일이 없다)
     @State private var showCopiedToast = false
+    /// "단축어로 저장" 을 눌러 임시 저장에 담은 직후. 진동만으로는 글자를 치는 중에 담겼는지 알기 어렵다.
+    @State private var showDraftSavedToast = false
     /// 길게 눌러 판을 연 시각. 바로 뒤에 따라오는 탭 한 번을 삼키는 데 쓴다.
     ///
     /// ⚠️ 참·거짓 깃발로 두지 않는다. 길게 누른 뒤 탭이 **안 올 수도 있어서**(SwiftUI 가
@@ -1479,6 +1481,20 @@ struct KeyboardView: View {
                     .padding(.bottom, 8)
                     .transition(.opacity.combined(with: .move(edge: .bottom)))
             }
+            if showDraftSavedToast {
+                Text(NSLocalizedString("임시 저장에 담았어요. 앱에서 이어 만들 수 있어요.",
+                                       comment: "Keyboard toast after tapping Save as snippet: the text was put into Drafts, and the user can finish making the snippet in the app later"))
+                    .font(.footnote.weight(.medium))
+                    .foregroundColor(.white)
+                    .multilineTextAlignment(.center)
+                    .padding(.horizontal, 16)
+                    .padding(.vertical, 8)
+                    .background(Color.black.opacity(0.75))
+                    .clipShape(Capsule())
+                    .padding(.horizontal, 12)
+                    .padding(.bottom, 8)
+                    .transition(.opacity.combined(with: .move(edge: .bottom)))
+            }
             if showCopiedToast {
                 Text(NSLocalizedString("복사됨 · 다른 앱에 붙여넣기 하세요", comment: "Copied to clipboard toast (in-app keyboard)"))
                     .font(.footnote.weight(.medium))
@@ -2563,6 +2579,10 @@ struct KeyboardView: View {
         withAnimation(.easeOut(duration: 0.2)) {
             drafts.removeAll { $0.id == draft.id }
             drafts.insert(draft, at: 0)
+            showDraftSavedToast = true
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2) {
+            withAnimation { showDraftSavedToast = false }
         }
     }
 
