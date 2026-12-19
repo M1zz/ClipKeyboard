@@ -541,6 +541,11 @@ struct Memo: Identifiable, Codable {
     /// 카드에 보일 아이콘. `SnippetIcon(raw:)` 로 읽는다(심볼 이름 · `emoji:` · `image:`).
     /// 파일에 없으면 nil (하위 호환). 키보드는 아직 그리지 않는다.
     var icon: String?
+    /// **이 기기에만 두기.** 켜 두면 iCloud 백업과 다른 기기 동기화에 싣지 않는다
+    /// (`MemoSyncCore.uploadable` · `CloudKitBackupService`). 이미 올라가 있던 사본은 지워진다.
+    /// 카드번호처럼 새면 곤란한 것을 위한 것이다(2026-12 사용자 요청).
+    /// ⚠️ 켰을 때만 파일에 적는다. 늘 적으면 모든 단축어의 동기화 지문이 바뀌어 전부 다시 올라간다.
+    var deviceOnly: Bool = false
 
     init(id: UUID = UUID(), title: String, value: String, isChecked: Bool = false, lastEdited: Date = Date(), isFavorite: Bool = false, category: String = "기본", isSecure: Bool = false, templateVariables: [String] = [], placeholderValues: [String: [String]] = [:], stackValues: [String] = [], stackInterval: TimeInterval = 2.0, autoDetectedType: ClipboardItemType? = nil, imageFileName: String? = nil, imageFileNames: [String] = [], contentType: ClipboardContentType = .text, lastUsedAt: Date? = nil, hint: String? = nil, hintShownOnKeyboard: Bool = true, consumesOnUse: Bool = false) {
         self.id = id
@@ -622,6 +627,7 @@ struct Memo: Identifiable, Codable {
         self.icon = try c.decodeIfPresent(String.self, forKey: .icon)
         self.usedLines = try c.decodeIfPresent(String.self, forKey: .usedLines)
         self.videoFileName = try? c.decodeIfPresent(String.self, forKey: .videoFileName)
+        self.deviceOnly = (try? c.decodeIfPresent(Bool.self, forKey: .deviceOnly)) ?? false
     }
 
     enum CodingKeys: String, CodingKey {
@@ -654,6 +660,7 @@ struct Memo: Identifiable, Codable {
         case icon
         case usedLines
         case videoFileName
+        case deviceOnly
     }
 
     /// ⚠️ 하위호환(다운그레이드 안전): 구버전(4.3.0 이하)의 **합성** Codable 디코더는
@@ -698,6 +705,7 @@ struct Memo: Identifiable, Codable {
         try c.encodeIfPresent(icon, forKey: .icon)
         try c.encodeIfPresent(usedLines, forKey: .usedLines)
         try c.encodeIfPresent(videoFileName, forKey: .videoFileName)
+        if deviceOnly { try c.encode(true, forKey: .deviceOnly) }
 
         // 레거시 키도 함께 기록 - 구버전 디코더가 필수로 요구하는 키.
         var legacy = encoder.container(keyedBy: LegacyCompatKeys.self)

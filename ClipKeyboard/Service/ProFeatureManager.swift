@@ -120,6 +120,9 @@ struct ProFeatureManager {
         purchasedTier >= .plus || isGrandfathered
     }
 
+    /// 카드번호에 유효기간 · 비밀번호 앞 2자리를 함께 두기(`CardDetails`) - 프로 이상.
+    static var isCardDetailsAvailable: Bool { hasProTier }
+
     /// iCloud 백업 사용 가능 여부 - 프로 이상.
     static var isCloudBackupAvailable: Bool { hasProTier }
 
@@ -653,6 +656,7 @@ struct ProFeatureManager {
         /// 두 번째 기기가 나타났다 - 파는 것은 Pro 가 아니라 **두 대째**다.
         case deviceSync
         case qrShare
+        case cardDetails
 
         /// Analytics 슬라이싱용 안정된 영문 키 (locale 무관)
         var analyticsKey: String {
@@ -667,6 +671,7 @@ struct ProFeatureManager {
             case .imageMemo: return "image_memo"
             case .deviceSync: return "device_sync"
             case .qrShare: return "qr_share"
+            case .cardDetails: return "card_details"
             }
         }
 
@@ -692,6 +697,8 @@ struct ProFeatureManager {
                 return NSLocalizedString("기기 사이 동기화", comment: "Device sync")
             case .qrShare:
                 return NSLocalizedString("QR 코드로 보여 주기", comment: "Action: show the memo value as a QR code")
+            case .cardDetails:
+                return NSLocalizedString("카드 정보 함께 넣기", comment: "Paywall title: keep a card's expiry date and first two PIN digits with the card number so one key enters them in turn")
             }
         }
 
@@ -718,6 +725,8 @@ struct ProFeatureManager {
                 return NSLocalizedString("같은 iCloud 계정의 다른 기기에서도 같은 단축어를 쓸 수 있습니다.", comment: "Device sync desc")
             case .qrShare:
                 return NSLocalizedString("Pro 버전에서 링크 · 연락처를 QR 코드로 보여 줄 수 있습니다.", comment: "QR share paywall desc")
+            case .cardDetails:
+                return NSLocalizedString("Pro 버전에서 카드번호와 유효기간, 비밀번호 앞 2자리를 한 키로 넣을 수 있습니다.", comment: "Paywall description for card details: one key enters the card number, the expiry date and the first two PIN digits in turn")
             }
         }
     }

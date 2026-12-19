@@ -607,8 +607,13 @@ class CloudKitBackupService: ObservableObject {
     }
 
     private func loadDataForBackup() throws -> (memos: [Memo], smartClipboard: [SmartClipboardHistory], combos: [Combo]) {
-        let memos = try MemoStore.shared.load(type: .memo)
-        let smartClipboard = try ClipboardHistoryStore.shared.load()
+        let all = try MemoStore.shared.load(type: .memo)
+        // "이 기기에만 두기" 를 켠 단축어는 백업에 싣지 않는다. 그 값이 복사 기록에 남아 있으면 그 줄도 뺀다.
+        let memos = MemoSyncCore.uploadable(all)
+        let pinnedValues = Set(all.filter(\.deviceOnly).map { memo in
+            SecureMemoCrypto.isEncrypted(memo.value) ? (SecureMemoCrypto.decrypt(memo.value) ?? memo.value) : memo.value
+        }.filter { !$0.isEmpty })
+        let smartClipboard = try ClipboardHistoryStore.shared.load().filter { !pinnedValues.contains($0.content) }
         let combos = try MemoStore.shared.loadCombos()
         AppLog.info(.backup, "📦 [CloudKit] 백업할 메모: \(memos.count)개")
         AppLog.info(.backup, "📦 [CloudKit] 백업할 스마트 클립보드: \(smartClipboard.count)개")
@@ -844,7 +849,9 @@ class CloudKitBackupService: ObservableObject {
                 AppLog.info(.backup, "📦 [CloudKit] 백업 버전: \(version)")
             }
 
-            let memos = try fetchMemos(from: record)
+            // 되살리기는 목록을 통째로 바꾼다. 백업에 실린 적 없는 "이 기기에만 두기" 단축어는 그대로 남긴다.
+            let memos = MemoSyncCore.restoring(try fetchMemos(from: record),
+                                               keepingDeviceOnlyFrom: (try? MemoStore.shared.load(type: .memo)) ?? [])
             let smartClipboard = fetchSmartClipboardHistory(from: record)
             let combos = fetchStacks(from: record)
 

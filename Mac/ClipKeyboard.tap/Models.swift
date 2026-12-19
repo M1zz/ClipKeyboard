@@ -253,6 +253,10 @@ struct Memo: Identifiable, Codable {
     ///    맥은 값을 읽지도 쓰지도 않고 **그대로 실어 나르기만** 한다.
     var hintShownOnKeyboard: Bool = true
 
+    /// 아이폰의 "이 기기에만 두기". 그런 단축어는 iCloud 에 오르지 않아 맥에는 오지 않는다.
+    /// 함께 쓰는 동기화 코드(`MemoSyncCore.uploadable`)가 읽는 칸이라 자리만 둔다. 파일에는 적지 않는다.
+    var deviceOnly: Bool = false
+
     init(id: UUID = UUID(), title: String, value: String, isChecked: Bool = false, lastEdited: Date = Date(), isFavorite: Bool = false, category: String = "기본", isSecure: Bool = false, isTemplate: Bool = false, templateVariables: [String] = [], shortcut: String? = nil, placeholderValues: [String: [String]] = [:], imageFileName: String? = nil, imageFileNames: [String] = [], contentType: ClipboardContentType = .text, hint: String? = nil, hintShownOnKeyboard: Bool = true) {
         self.id = id
         self.title = title

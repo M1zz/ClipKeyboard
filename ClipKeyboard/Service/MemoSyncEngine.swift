@@ -277,9 +277,11 @@ final class MemoSyncEngine: NSObject, CKSyncEngineDelegate {
     ///    모든 단축어의 삭제가 iCloud 로 올라가고, 다른 기기에서도 지워진다. nil 이면 이번 차례는 건너뛴다.
     private func syncableMemos() -> [Memo]? {
         guard let all = allLocalMemos() else { return nil }
+        // "이 기기에만 두기" 를 켠 단축어도 올리지 않는다(`MemoSyncCore.uploadable`).
+        let uploadable = MemoSyncCore.uploadable(all)
         let sampleIDs = SampleMemoStorage.load()
-        guard !sampleIDs.isEmpty else { return all }
-        return all.filter { !sampleIDs.contains($0.id) }
+        guard !sampleIDs.isEmpty else { return uploadable }
+        return uploadable.filter { !sampleIDs.contains($0.id) }
     }
 
     /// 이 기기의 단축어 전부(샘플 포함). 읽지 못하면 nil.
@@ -318,7 +320,9 @@ final class MemoSyncEngine: NSObject, CKSyncEngineDelegate {
         for (id, at) in changes.newTombstones { tombstones[id] = at }
         // 살아있는 단축어의 툼스톤은 남아 있으면 안 된다 - 남으면 그 id 로 오는 원격 메모를
         // "이미 지운 것"으로 보고 계속 무시한다(되살린 단축어가 다른 기기에서 안 보이는 원인).
-        let aliveIDs = Set(all.map(\.id))
+        // ⚠️ "이 기기에만 두기" 단축어는 여기서 살아 있는 것으로 치지 않는다. iCloud 에서는 지워진 것이라
+        //    툼스톤이 남아야 삭제가 올라간다(빼면 아래 배치에서 "보낼 게 없다" 며 큐에서 빠진다).
+        let aliveIDs = Set(MemoSyncCore.uploadable(all).map(\.id))
         tombstones = tombstones.filter { !aliveIDs.contains($0.key) }
         saveTombstones(tombstones)
 
@@ -501,8 +505,8 @@ final class MemoSyncEngine: NSObject, CKSyncEngineDelegate {
 
         // 못 읽은 채로 병합하면 받은 것만 남은 목록이 저장된다. 저장소도 거절하지만 여기서 먼저 멈춘다.
         guard let local = allLocalMemos() else { return }
-        let result = MemoSyncCore.merge(local: local, localTombstones: loadTombstones(), remote: remotes,
-                                        heldBack: MemoStore.SalvageHold.heldIDs(in: local))
+        let result = MemoSyncCore.mergeKeepingDeviceOnly(local: local, localTombstones: loadTombstones(), remote: remotes,
+                                                         heldBack: MemoStore.SalvageHold.heldIDs(in: local), now: Date())
 
         isApplyingRemoteChanges = true
         // ⚠️ 저장이 보내는 .memoDataChanged 는 **메인 큐에 예약**돼 이 함수가 끝난 뒤 도착한다.
@@ -524,7 +528,7 @@ final class MemoSyncEngine: NSObject, CKSyncEngineDelegate {
         // ⚠️ 섀도는 **올릴 대상과 같은 목록**(시드 샘플 제외)으로 만들어야 한다.
         //    전체로 만들면 다음 비교에서 샘플이 "사라진 단축어"로 잡혀 엉뚱한 툼스톤이 올라간다.
         let sampleIDs = SampleMemoStorage.load()
-        let syncable = sampleIDs.isEmpty ? result.memos : result.memos.filter { !sampleIDs.contains($0.id) }
+        let syncable = MemoSyncCore.uploadable(result.memos).filter { !sampleIDs.contains($0.id) }
         saveShadow(MemoSyncCore.buildShadow(syncable))
 
         // 로컬이 이긴 항목은 다시 올린다 - 편집이든 삭제든. 안 올리면 상대 기기는 제 사본을 계속 든다.
@@ -806,7 +810,7 @@ final class MemoSyncEngine: NSObject, CKSyncEngineDelegate {
               defaults?.string(forKey: Self.tombstonesAnnouncedKey) != epoch else { return }
         // 못 읽으면 살아 있는 단축어의 옛 툼스톤까지 "지움" 으로 알리게 된다. 다음 차례로 미룬다.
         guard let all = allLocalMemos() else { return }
-        let aliveIDs = Set(all.map(\.id))
+        let aliveIDs = Set(MemoSyncCore.uploadable(all).map(\.id))
         let ids = loadTombstones().keys.filter { !aliveIDs.contains($0) }
         if !ids.isEmpty {
             engine.state.add(pendingRecordZoneChanges: ids.map { .saveRecord(recordID($0)) })
@@ -916,7 +920,8 @@ final class MemoSyncEngine: NSObject, CKSyncEngineDelegate {
         // 못 읽은 채로 계획을 세우면 iCloud 의 단축어 전부가 "지울 것" 이 된다. 계획을 세우지 않는다.
         guard let all = allLocalMemos(), let local = syncableMemos() else { throw AuthorityError.localUnreadable }
         // 지울 것은 **샘플까지 포함한** 이 기기 목록으로 가른다 - 샘플은 올리지 않을 뿐 여기 있다.
-        let localIDs = Set(all.map(\.id))
+        // "이 기기에만 두기" 단축어는 이 기기에 있어도 iCloud 에서는 지울 것이다.
+        let localIDs = Set(MemoSyncCore.uploadable(all).map(\.id))
         // 건진 사본은 "이 기기를 정본으로" 에서도 올리지 않는다. 지금 시각을 붙이면 붙잡은 것이 풀린다.
         let held = MemoStore.SalvageHold.heldIDs(in: local)
         let updates = local.filter { memo in

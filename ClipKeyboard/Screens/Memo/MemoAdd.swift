@@ -236,6 +236,7 @@ struct MemoAdd: View {
         }
         .onChange(of: viewModel.value) { oldValue, newValue in
             viewModel.onValueChanged()
+            viewModel.noteValueShape()
             offerSplitIfPastedList(from: oldValue, to: newValue)
         }
         // 붙여넣은 것이 목록처럼 생겼다. **이미 그 일을 하고 있는 중**이라 지금이 묻기 좋은 때다.
@@ -484,6 +485,7 @@ struct MemoAdd: View {
                             // 이름으로 짐작한 최근 복사 글(이메일 · 계좌 …). 내용이 비어 있을 때만.
                             ContentPredictionRow(title: viewModel.keyword, value: $viewModel.value)
                                 .padding(.top, -16)
+                            sensitiveValueSection
                             // 기능을 켰거나, **이 단축어가 이미 그 기능을 쓰고 있으면** 그 칸을 보인다.
                             // 껐다고 숨기면 스택 값 · 보안 · 빈칸이 있는지조차 모른 채 고치게 된다(값은 저장 때 남는다)
                             if FeatureSet.isOn(.stack) || !viewModel.continuations.isEmpty { continuationsSection }
@@ -523,6 +525,8 @@ struct MemoAdd: View {
                             // 확실할 때만 뜬다(형식이 모호하면 nil) - ChecksumVerifier 주석 참고.
                             VerificationSealView(result: verification)
                         }
+
+                        sensitiveValueSection
 
                         // 붙여넣을 내용이 여러 개면 바로 아래에서 추가 - 더하면 콤보
                         continuationsSection
@@ -844,6 +848,26 @@ struct MemoAdd: View {
         .padding(.vertical, 12)
         .background(theme.surfaceAlt)
         .cornerRadius(theme.radiusMd)
+    }
+
+    /// 새면 곤란한 값(카드번호 · 계좌 · 여권 …)일 때만 서는 칸. 어디에 저장되는지 말하고,
+    /// 카드번호면 유효기간 · 비밀번호 앞 2자리를 더 받는다(`SensitiveValueSection`).
+    @ViewBuilder
+    private var sensitiveValueSection: some View {
+        if viewModel.valueKind?.isSensitive == true || viewModel.deviceOnly {
+            SensitiveValueSection(
+                isCard: viewModel.valueKind == .creditCard,
+                expiry: $viewModel.cardExpiry,
+                pinPrefix: $viewModel.cardPinPrefix,
+                deviceOnly: Binding(get: { viewModel.deviceOnly }, set: { viewModel.setDeviceOnly($0) }),
+                detailsLocked: !ProFeatureManager.isCardDetailsAvailable,
+                onLockedTap: {
+                    viewModel.paywallTrigger = .cardDetails
+                    viewModel.showPaywall = true
+                }
+            )
+            .transition(.opacity)
+        }
     }
 
     private var additionalOptionsSection: some View {

@@ -96,12 +96,81 @@ final class MemoAddViewModel: ObservableObject {
     /// "이어지는 메모" 단계들(본문 value=1단계, 이 배열=2..N단계). 비어있으면 일반 메모.
     @Published var continuations: [ContinuationStep] = []
 
-    /// 저장용 콤보 단계 = [본문] + 비어있지 않은 이어지는 단계들. 이어지는 단계가 없으면 빈 배열(=일반 메모).
+    /// 저장용 콤보 단계 = [본문] + 카드에 딸린 것 + 비어있지 않은 이어지는 단계들. 이어지는 단계가 없으면 빈 배열(=일반 메모).
     private var resolvedStackValues: [String] {
-        let extra = continuations
+        let extra = CardDetails.steps(expiry: cardExpiry, pinPrefix: cardPinPrefix) + continuations
             .map { $0.text.trimmingCharacters(in: .whitespacesAndNewlines) }
             .filter { !$0.isEmpty }
         return extra.isEmpty ? [] : ([value] + extra)
+    }
+
+    // MARK: - 새면 곤란한 값 (2026-12 사용자 요청)
+    //
+    // 내용이 카드번호 같은 모양이면 그 종류에 맞는 것을 더 받고, 어디에 저장되는지를 그 자리에서 말한다.
+    // - 카드번호: 유효기간 · 비밀번호 앞 2자리(`CardDetails`). 이어지는 단계로 저장된다
+    // - 이 기기에만 두기(`Memo.deviceOnly`): iCloud 백업 · 동기화에 싣지 않는다
+
+    /// 지금 내용의 모양. 화면이 이 값을 보고 그 종류의 칸을 세운다.
+    @Published private(set) var valueKind: ClipboardItemType?
+    @Published var cardExpiry = ""
+    @Published var cardPinPrefix = ""
+    @Published var deviceOnly = false
+    /// 사람이 스위치를 직접 만졌는가. 만졌으면 앱이 대신 켜고 끄지 않는다.
+    private var deviceOnlyTouched = false
+    /// 앱이 켜 둔 것인가. 내용이 카드번호가 아니게 되면 도로 끈다.
+    private var deviceOnlyAuto = false
+
+    /// 스위치를 사람이 바꿨다.
+    func setDeviceOnly(_ on: Bool) {
+        deviceOnly = on
+        deviceOnlyTouched = true
+        deviceOnlyAuto = false
+    }
+
+    /// 내용이 바뀌었다. 모양을 다시 보고 그 종류에 맞게 맞춘다.
+    ///
+    /// ⚠️ 새로 만드는 카드번호는 "이 기기에만 두기" 를 켠 채로 시작한다. 가장 새면 안 되는 값이라
+    ///    싣는 쪽이 고르는 일이어야 한다. 이미 있던 단축어의 값은 건드리지 않는다.
+    func noteValueShape() {
+        let text = value.trimmingCharacters(in: .whitespacesAndNewlines)
+        var kind: ClipboardItemType?
+        if !text.isEmpty, text.count < 200 {
+            let guess = ClipboardClassificationService.shared.classify(content: text)
+            if guess.type != .text, guess.confidence >= 0.7 { kind = guess.type }
+        }
+        if kind != valueKind { valueKind = kind }
+
+        if kind == .creditCard {
+            absorbCardDetails()
+            if editingMemo == nil, !deviceOnlyTouched, !deviceOnly {
+                deviceOnly = true
+                deviceOnlyAuto = true
+            }
+        } else if deviceOnlyAuto {
+            deviceOnly = false
+            deviceOnlyAuto = false
+        }
+    }
+
+    /// 이어지는 단계에 유효기간 · 앞 2자리 모양이 있으면 카드 칸으로 옮긴다(고칠 때, 붙여넣은 묶음을 나눴을 때).
+    ///
+    /// ⚠️ 카드 칸을 못 쓰는 요금제에서는 옮기지 않는다. 옮기면 직접 만들어 쓰던 단계를 못 고치게 된다.
+    private func absorbCardDetails() {
+        guard ProFeatureManager.isCardDetailsAvailable, !continuations.isEmpty else { return }
+        let found = CardDetails.split(continuations.map(\.text))
+        guard found.expiry != nil || found.pinPrefix != nil else { return }
+        var kept = continuations
+        if cardExpiry.isEmpty, let expiry = found.expiry,
+           let index = kept.firstIndex(where: { $0.text.trimmingCharacters(in: .whitespacesAndNewlines) == expiry }) {
+            cardExpiry = expiry
+            kept.remove(at: index)
+        }
+        if cardPinPrefix.isEmpty, let pin = found.pinPrefix,
+           let index = kept.firstIndex(where: { $0.text.trimmingCharacters(in: .whitespacesAndNewlines) == pin }) {
+            cardPinPrefix = pin
+            kept.remove(at: index)
+        }
+        if kept != continuations { continuations = kept }
     }
 
     // MARK: - 글 모양 알아보기 (2026-12 사용자 요청)
@@ -159,6 +228,8 @@ final class MemoAddViewModel: ObservableObject {
         keyword = before.keyword
         value = before.value
         continuations = before.continuations
+        cardExpiry = ""
+        cardPinPrefix = ""
         isSecure = before.isSecure
         recognitionUndo = nil
         recognizedKind = nil
@@ -389,6 +460,7 @@ final class MemoAddViewModel: ObservableObject {
         if let existing = editingMemo {
             hint = existing.hint ?? ""
             hintShownOnKeyboard = existing.hintShownOnKeyboard
+            deviceOnly = existing.deviceOnly
             consumesOnUse = existing.consumesOnUse
             let usedPlain = existing.usedLines.flatMap { SecureMemoCrypto.isEncrypted($0) ? SecureMemoCrypto.decrypt($0) : $0 }
             usedLines = ConsumableLines.lines(in: usedPlain ?? "")
@@ -424,6 +496,8 @@ final class MemoAddViewModel: ObservableObject {
         // 초기 플레이스홀더 감지 및 로드
         detectPlaceholders()
         loadPlaceholderValues()
+        // 값을 다 푼 뒤에 모양을 본다(잠근 단축어는 위에서 평문이 됐다).
+        noteValueShape()
 
         // 최근 사용 카테고리 로드
         recentlyUsedCategories = UserDefaults.standard.stringArray(forKey: DefaultsKey.recentlyUsedCategories) ?? []
@@ -477,6 +551,11 @@ final class MemoAddViewModel: ObservableObject {
         icon = nil
         isTemplate = false
         continuations = []
+        cardExpiry = ""
+        cardPinPrefix = ""
+        deviceOnly = false
+        deviceOnlyTouched = false
+        deviceOnlyAuto = false
         attachedVideoURL = nil
         print("🔄 [MemoAddViewModel] 폼 초기화 완료")
     }
@@ -858,6 +937,7 @@ final class MemoAddViewModel: ObservableObject {
             updatedMemo.lastEdited = Date()
             updatedMemo.category = finalCategory
             updatedMemo.isSecure = isSecure
+            updatedMemo.deviceOnly = deviceOnly
             updatedMemo.templateVariables = variables   // isTemplate은 계산형(변수 있으면 자동)
             updatedMemo.setStackValues(storedStackValues)   // isCombo는 계산형(이어지는 단계 있으면 자동)
             updatedMemo.placeholderValues = placeholderValues
@@ -893,6 +973,7 @@ final class MemoAddViewModel: ObservableObject {
                 consumesOnUse: consumesOnUse
             )
             newMemo.icon = icon?.raw
+            newMemo.deviceOnly = deviceOnly
             newMemo.videoFileName = videoFileName
             loadedMemos.append(newMemo)
             ReviewManager.shared.incrementMemoCreatedCount()

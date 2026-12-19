@@ -175,6 +175,62 @@ enum MemoSyncCore {
                            tombstonesToReupload: tombstonesToReupload)
     }
 
+    // MARK: - 이 기기에만 두는 단축어
+
+    /// iCloud 에 실어도 되는 단축어. "이 기기에만 두기" 를 켠 것은 뺀다.
+    ///
+    /// 올릴 목록에서 빠지면 동기화는 그 단축어를 "지워진 것" 으로 본다. 그래서 켜는 순간
+    /// 이미 올라가 있던 사본의 삭제가 올라가고, 다른 기기에서도 사라진다. 그것이 이 스위치의 뜻이다.
+    static func uploadable(_ memos: [Memo]) -> [Memo] {
+        memos.filter { !$0.deviceOnly }
+    }
+
+    /// 원격 변경을 병합하되 "이 기기에만 두기" 단축어는 건드리지 않는다.
+    ///
+    /// ⚠️ 그냥 `merge` 에 통째로 넣으면 두 가지로 깨진다.
+    ///    - 켜면서 올라간 삭제가 되돌아오면, 그 삭제가 이 기기의 단축어를 지운다.
+    ///    - 다른 기기가 제 사본을 고쳐 다시 올리면 같은 id 의 사본이 이 기기에 하나 더 생긴다.
+    ///    그래서 병합 앞에서 떼어 두었다가 뒤에 제자리에 되돌린다. 다시 올라온 사본에는
+    ///    `now` 시각의 삭제를 돌려보낸다(그 사본의 고친 시각보다 늦어야 상대 기기가 받아들인다).
+    static func mergeKeepingDeviceOnly(local: [Memo],
+                                       localTombstones: [UUID: Date],
+                                       remote: [RemoteMemo],
+                                       heldBack: Set<UUID> = [],
+                                       now: Date) -> MergeResult {
+        let pinned = Set(local.filter(\.deviceOnly).map(\.id))
+        guard !pinned.isEmpty else {
+            return merge(local: local, localTombstones: localTombstones, remote: remote, heldBack: heldBack)
+        }
+        var result = merge(local: uploadable(local),
+                           localTombstones: localTombstones,
+                           remote: remote.filter { !pinned.contains($0.id) },
+                           heldBack: heldBack)
+        for r in remote where pinned.contains(r.id) && !r.isTombstone {
+            result.tombstones[r.id] = now
+            result.tombstonesToReupload[r.id] = now
+        }
+        // 제자리에 되돌린다: 원래 순서대로 걷고, 새로 온 것은 뒤에.
+        let merged = Dictionary(result.memos.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+        let localIDs = Set(local.map(\.id))
+        var memos: [Memo] = []
+        memos.reserveCapacity(result.memos.count + pinned.count)
+        for memo in local {
+            if memo.deviceOnly { memos.append(memo) } else if let kept = merged[memo.id] { memos.append(kept) }
+        }
+        memos.append(contentsOf: result.memos.filter { !localIDs.contains($0.id) })
+        result.memos = memos
+        return result
+    }
+
+    /// 백업에서 되살린 목록에 이 기기에만 두던 단축어를 그대로 얹는다.
+    /// 되살리기는 목록을 통째로 바꾸는데, 백업에 실린 적 없는 단축어가 그때 사라지면 안 된다.
+    static func restoring(_ restored: [Memo], keepingDeviceOnlyFrom local: [Memo]) -> [Memo] {
+        let pinned = local.filter(\.deviceOnly)
+        guard !pinned.isEmpty else { return restored }
+        let pinnedIDs = Set(pinned.map(\.id))
+        return restored.filter { !pinnedIDs.contains($0.id) } + pinned
+    }
+
     /// 병합 결과를 **결정적인 순서**로 편다.
     ///
     /// ⚠️ 예전엔 `Array(alive.values)` 를 그대로 돌려줬다. 딕셔너리 순서는 실행마다 달라서

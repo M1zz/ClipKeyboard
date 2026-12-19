@@ -310,6 +310,137 @@ struct PlaceholderValueEditor: View {
     }
 }
 
+// MARK: - 새면 곤란한 값
+
+/// 카드번호처럼 새면 곤란한 값을 저장할 때 서는 칸.
+///
+/// 하는 일은 셋이다. 이 값이 어디에 있는지 말하고(약속), 카드번호면 함께 넣을 것을 더 받고
+/// (유효기간 · 비밀번호 앞 2자리), 이 기기 밖으로 내보내지 않게 하는 스위치를 둔다.
+///
+/// ⚠️ 약속 문구는 스위치 상태를 그대로 따른다. 켜져 있지 않은데 "이 기기에만" 이라고 말하지 않는다.
+///    켜지 않아도 참인 것은 "저희에게는 오지 않는다" 까지다(백업 · 동기화는 그 사람의 iCloud 로 간다).
+/// ⚠️ CVC 와 비밀번호 전체는 받지 않는다. 받지 않는다는 것도 같이 말한다.
+struct SensitiveValueSection: View {
+    let isCard: Bool
+    @Binding var expiry: String
+    @Binding var pinPrefix: String
+    @Binding var deviceOnly: Bool
+    /// 카드 칸을 못 쓰는 요금제. 칸을 누르면 `onLockedTap`.
+    let detailsLocked: Bool
+    let onLockedTap: () -> Void
+
+    @Environment(\.appTheme) private var theme
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            promise
+            if isCard { cardFields }
+            ToggleOptionRow(
+                activeIcon: AppSymbol.lockIphone,
+                inactiveIcon: AppSymbol.iphone,
+                title: NSLocalizedString("이 기기에만 두기", comment: "Toggle on the snippet editor: keep this snippet only on this device, out of iCloud backup and sync"),
+                description: NSLocalizedString("앱의 iCloud 백업과 다른 기기에 싣지 않아요", comment: "Toggle description: this snippet is left out of the app's iCloud backup and is not synced to the user's other devices"),
+                activeColor: .green,
+                isOn: $deviceOnly
+            )
+        }
+    }
+
+    /// 이 값이 어디에 있는가. 스위치를 따라 바뀐다.
+    private var promise: some View {
+        HStack(alignment: .top, spacing: 10) {
+            Image(systemName: AppSymbol.lockShieldFill)
+                .font(.title3)
+                .foregroundColor(.green)
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(deviceOnly
+                     ? NSLocalizedString("이 기기 밖으로 내보내지 않아요", comment: "Privacy promise headline when the snippet is kept on this device only")
+                     : NSLocalizedString("저희에게는 오지 않아요", comment: "Privacy promise headline: the snippet's content is never sent to the app's developer"))
+                    .font(.body)
+                    .fontWeight(.semibold)
+                    .foregroundColor(theme.text)
+                Text(deviceOnly
+                     ? NSLocalizedString("앱의 iCloud 백업에도, 다른 기기에도 싣지 않아요. 저희에게도 오지 않아요.", comment: "Privacy promise body when kept on this device only: not in the app's iCloud backup, not synced to other devices, never sent to the developer")
+                     : NSLocalizedString("iCloud 백업이나 동기화를 켜 두었다면 내 iCloud에만 실려요.", comment: "Privacy promise body when not device-only: if the user turned on iCloud backup or sync, it goes only to the user's own iCloud"))
+                    .font(.footnote)
+                    .foregroundColor(theme.textMuted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(.vertical, 12)
+        .padding(.horizontal, 16)
+        .background(Color.green.opacity(0.08))
+        .cornerRadius(theme.radiusMd)
+        .accessibilityElement(children: .combine)
+    }
+
+    private var cardFields: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(spacing: 10) {
+                field(NSLocalizedString("유효기간", comment: "Card expiry date field label")) {
+                    TextField("", text: $expiry, prompt: Text(verbatim: "MM/YY"))
+                        .keyboardType(.numberPad)
+                        .onChange(of: expiry) { _, new in
+                            let formatted = CardDetails.formatExpiry(new)
+                            if formatted != new { expiry = formatted }
+                        }
+                }
+                field(NSLocalizedString("비밀번호 앞 2자리", comment: "Field label: the first two digits of the card PIN, which Korean online payment forms ask for")) {
+                    SecureField("", text: $pinPrefix, prompt: Text(verbatim: "••"))
+                        .keyboardType(.numberPad)
+                        .onChange(of: pinPrefix) { _, new in
+                            let formatted = CardDetails.formatPinPrefix(new)
+                            if formatted != new { pinPrefix = formatted }
+                        }
+                }
+            }
+            .disabled(detailsLocked)
+            .overlay {
+                if detailsLocked {
+                    // 못 쓰는 요금제: 칸 자리를 누르면 요금제를 보여 준다.
+                    Button(action: onLockedTap) { Color.clear.contentShape(Rectangle()) }
+                        .accessibilityLabel(NSLocalizedString("카드 정보 함께 넣기", comment: "Paywall title: keep a card's expiry date and first two PIN digits with the card number so one key enters them in turn"))
+                }
+            }
+            Text(NSLocalizedString("키보드에서 누를 때마다 카드번호, 유효기간, 앞 2자리가 차례로 들어가요.", comment: "Card details hint: each tap on the keyboard key enters the card number, then the expiry date, then the two PIN digits"))
+                .font(.footnote)
+                .foregroundColor(theme.textMuted)
+                .fixedSize(horizontal: false, vertical: true)
+            Text(NSLocalizedString("CVC와 비밀번호 전체는 저장하지 마세요.", comment: "Card details warning: do not save the CVC or the full PIN here"))
+                .font(.footnote)
+                .foregroundColor(Color("OrangeText"))
+                .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+
+    private func field<Input: View>(_ label: String, @ViewBuilder input: () -> Input) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            HStack(spacing: 4) {
+                Text(label)
+                    .font(.footnote)
+                    .foregroundColor(theme.textMuted)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+                if detailsLocked {
+                    Text(verbatim: "Pro")
+                        .font(.caption2.weight(.bold))
+                        .foregroundColor(theme.accent)
+                }
+            }
+            input()
+                .font(.body.monospacedDigit())
+                .padding(.vertical, 10)
+                .padding(.horizontal, 12)
+                .background(theme.surfaceAlt)
+                .cornerRadius(theme.radiusSm)
+                .accessibilityLabel(label)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+}
+
 // MARK: - Content Input Section
 
 struct ContentInputSection: View {

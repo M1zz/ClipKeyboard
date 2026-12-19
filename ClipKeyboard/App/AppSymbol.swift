@@ -123,6 +123,8 @@ enum AppSymbol {
     static let textCursor = "text.cursor"
     static let lockFill = "lock.fill"
     static let lockOpenFill = "lock.open.fill"
+    static let lockIphone = "lock.iphone"
+    static let iphone = "iphone"
     static let lockShield = "lock.shield"
     static let lockShieldFill = "lock.shield.fill"
     /// 쓰면 지우기(한 장씩 뜯어 주는 표)

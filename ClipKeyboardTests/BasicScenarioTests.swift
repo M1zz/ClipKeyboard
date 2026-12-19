@@ -1523,4 +1523,100 @@ final class BasicScenarioTests: XCTestCase {
         #endif
     }
 
+    // MARK: - 새면 곤란한 값 (2026-12 사용자 요청)
+
+    /// 카드번호를 저장할 때 유효기간과 비밀번호 앞 2자리를 함께 둔다. 따로 칸을 만들지 않고
+    /// 이어지는 단계로 저장하므로, 키보드에서 한 키가 카드번호 · 유효기간 · 앞 2자리를 차례로 넣는다.
+    func test_카드번호에_유효기간과_비밀번호_앞_2자리가_차례로_딸려_간다() {
+        // 1. 적는 대로 모양이 잡힌다. 구분자는 다음 글자가 있을 때만(지울 수 있게)
+        XCTAssertEqual(CardDetails.formatExpiry("1"), "1")
+        XCTAssertEqual(CardDetails.formatExpiry("12"), "12")
+        XCTAssertEqual(CardDetails.formatExpiry("122"), "12/2")
+        XCTAssertEqual(CardDetails.formatExpiry("12/28"), "12/28")
+        XCTAssertEqual(CardDetails.formatExpiry("12289"), "12/28")
+        XCTAssertEqual(CardDetails.formatExpiry(CardDetails.formatExpiry("1228")), "12/28", "두 번 다듬으면 달라진다")
+        XCTAssertEqual(CardDetails.formatPinPrefix("12ab34"), "12", "비밀번호 전체를 받으면 안 된다")
+
+        // 2. 다 적은 것만 단계가 된다. 유효기간이 먼저, 앞 2자리가 다음
+        XCTAssertEqual(CardDetails.steps(expiry: "12/28", pinPrefix: "34"), ["12/28", "34"])
+        XCTAssertEqual(CardDetails.steps(expiry: "12/", pinPrefix: "3"), [], "적다 만 것이 저장된다")
+        XCTAssertEqual(CardDetails.steps(expiry: "13/28", pinPrefix: "34"), ["34"], "13월이 저장된다")
+        XCTAssertEqual(CardDetails.steps(expiry: "", pinPrefix: ""), [], "아무것도 안 적었는데 스택이 된다")
+
+        // 3. 저장된 단축어는 한 키가 차례로 넣는 스택이다
+        var memo = Memo(title: "카드", value: "1234-5678-9012-3456")
+        memo.setStackValues([memo.value] + CardDetails.steps(expiry: "12/28", pinPrefix: "34"))
+        XCTAssertEqual(memo.stackItems.map(\.value), ["1234-5678-9012-3456", "12/28", "34"])
+
+        // 4. 고칠 때 다시 알아본다. 내가 더한 다른 단계는 순서 그대로 남는다
+        let found = CardDetails.split(["홍길동", "12/28", "34", "56"])
+        XCTAssertEqual(found.expiry, "12/28")
+        XCTAssertEqual(found.pinPrefix, "34")
+        XCTAssertEqual(found.rest, ["홍길동", "56"])
+        XCTAssertNil(CardDetails.split(["123", "2028/12"]).expiry)
+        XCTAssertNil(CardDetails.split(["123", "2028/12"]).pinPrefix)
+    }
+
+    /// "이 기기에만 두기" 를 켠 단축어는 iCloud 백업 · 동기화에 실리지 않고, 이미 올라간 사본은 지워진다.
+    /// 그 삭제가 되돌아오거나 백업에서 되살려도 이 기기의 단축어는 그대로 있다.
+    func test_이_기기에만_두는_단축어는_iCloud에_실리지_않고_이_기기에는_남는다() throws {
+        let old = Date(timeIntervalSince1970: 1_000)
+        let now = Date(timeIntervalSince1970: 9_000)
+        var plain = Memo(title: "인사", value: "안녕하세요")
+        plain.lastEdited = old
+        var card = Memo(title: "카드", value: "1234-5678-9012-3456")
+        card.lastEdited = old
+
+        // 1. 켜기 전에는 둘 다 올라가 있다
+        let shadow = MemoSyncCore.buildShadow([plain, card])
+        card.deviceOnly = true
+        let local = [card, plain]
+
+        // 2. 켜면 올릴 목록에서 빠지고, 이미 올라간 사본에는 삭제가 나간다
+        XCTAssertEqual(MemoSyncCore.uploadable(local).map(\.id), [plain.id])
+        let changes = MemoSyncCore.localChanges(current: MemoSyncCore.uploadable(local), shadow: shadow,
+                                                knownTombstones: [:], now: now)
+        XCTAssertTrue(changes.upserts.isEmpty)
+        XCTAssertEqual(Array(changes.newTombstones.keys), [card.id])
+
+        // 3. 그 삭제가 되돌아와도 이 기기의 단축어는 지워지지 않는다. 자리도 그대로다
+        let echoed = MemoSyncCore.mergeKeepingDeviceOnly(
+            local: local, localTombstones: [card.id: now],
+            remote: [RemoteMemo(id: card.id, memo: nil, lastEdited: now)], now: now)
+        XCTAssertEqual(echoed.memos.map(\.id), [card.id, plain.id])
+        XCTAssertTrue(echoed.memos[0].deviceOnly)
+
+        // 4. 다른 기기가 제 사본을 고쳐 다시 올리면: 사본이 둘이 되지 않고, 그쪽에 삭제를 다시 알린다
+        var theirs = card
+        theirs.deviceOnly = false
+        theirs.value = "다른 기기에서 고친 값"
+        theirs.lastEdited = now
+        let later = now.addingTimeInterval(60)
+        let revived = MemoSyncCore.mergeKeepingDeviceOnly(
+            local: local, localTombstones: [:],
+            remote: [RemoteMemo(id: card.id, memo: theirs, lastEdited: now)], now: later)
+        XCTAssertEqual(revived.memos.map(\.id), [card.id, plain.id])
+        XCTAssertEqual(revived.memos[0].value, "1234-5678-9012-3456")
+        XCTAssertEqual(revived.tombstonesToReupload[card.id], later)
+
+        // 5. 다른 단축어는 평소대로 병합된다
+        var newer = plain
+        newer.value = "반갑습니다"
+        newer.lastEdited = now
+        let merged = MemoSyncCore.mergeKeepingDeviceOnly(
+            local: local, localTombstones: [:],
+            remote: [RemoteMemo(id: plain.id, memo: newer, lastEdited: now)], now: later)
+        XCTAssertEqual(merged.memos.map(\.value), ["1234-5678-9012-3456", "반갑습니다"])
+
+        // 6. 백업에서 되살려도(목록이 통째로 바뀐다) 이 기기에만 두던 것은 남는다
+        let restored = MemoSyncCore.restoring([plain], keepingDeviceOnlyFrom: local)
+        XCTAssertEqual(Set(restored.map(\.id)), [plain.id, card.id])
+
+        // 7. 껐다 켜도 남는다. 켜지 않은 단축어의 파일 모양은 바뀌지 않는다(전부 다시 올라가지 않게)
+        let saved = try JSONEncoder().encode(card)
+        XCTAssertTrue(try JSONDecoder().decode(Memo.self, from: saved).deviceOnly)
+        let plainJSON = String(data: try JSONEncoder().encode(plain), encoding: .utf8) ?? ""
+        XCTAssertFalse(plainJSON.contains("deviceOnly"))
+    }
+
 }
