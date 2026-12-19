@@ -14327,6 +14327,12 @@
     "comment": "Review question",
     "h": "b784a1b96b"
   },
+  "잠가서 담았어요. 앱에서 이어 만들 수 있어요.": {
+    "ko": "잠가서 담았어요. 앱에서 이어 만들 수 있어요.",
+    "en": "Saved to Drafts, locked. Finish it in the app.",
+    "comment": "Keyboard toast after tapping Save as snippet on a sensitive value such as a card number: it was stored encrypted in Drafts and is not shown on the keyboard; the user can finish making the snippet in the app",
+    "h": "1c4c0aca53"
+  },
   "잠근 단축어도 값을 골라서 넣어요": {
     "ko": "잠근 단축어도 값을 골라서 넣어요",
     "en": "Locked snippets let you pick a value",

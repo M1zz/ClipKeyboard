@@ -18,6 +18,7 @@ final class DraftStore: ObservableObject {
 
     private init() {
         reload()
+        sealLeftovers()
         changeObserver = NotificationCenter.default.addObserver(
             forName: .draftsChanged, object: nil, queue: .main
         ) { [weak self] _ in
@@ -41,18 +42,27 @@ final class DraftStore: ObservableObject {
 
     /// 화면에 보일 목록. 고칠 때는 이것을 쓰지 않는다(`change`).
     static func loadFromDisk() -> [SavedDraft] {
-        file.readForDisplay().sorted { $0.savedAt > $1.savedAt }
+        file.readForDisplay().compactMap { $0.openedFromDisk() }.sorted { $0.savedAt > $1.savedAt }
+    }
+
+    /// 잠그기 전 버전이 맨글로 남긴 민감한 임시 저장을 암호문으로 바꾼다. 없으면 파일을 건드리지 않는다.
+    private func sealLeftovers() {
+        guard Self.file.readForDisplay().contains(where: { $0.isLocked }) else { return }
+        change { _ in }
     }
 
     /// 읽고 · 바꾸고 · 쓴다. 읽기에 실패하면 쓰지 않는다(다른 임시 저장본을 덮지 않게).
+    /// 파일에는 잠글 것이 암호문으로 들어간다(`SavedDraft.sealedForDisk`). 화면에는 푼 것을 올린다.
     private func change(_ edit: (inout [SavedDraft]) -> Void) {
         do {
             let items = try Self.file.modify { items in
                 edit(&items)
+                items = items.map { $0.sealedForDisk() }
                 items.sort { $0.savedAt > $1.savedAt }
             }
+            let shown = items.compactMap { $0.openedFromDisk() }
             DispatchQueue.main.async { [weak self] in
-                self?.drafts = items
+                self?.drafts = shown
             }
             NotificationCenter.postOnMain(name: .draftsChanged, object: nil)
         } catch {

@@ -489046,6 +489046,149 @@
           }
         }
       }
+    },
+    "잠가서 담았어요. 앱에서 이어 만들 수 있어요." : {
+      "comment" : "Keyboard toast after tapping Save as snippet on a sensitive value such as a card number: it was stored encrypted in Drafts and is not shown on the keyboard; the user can finish making the snippet in the app",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حُفظت مقفلة في «للترتيب». أكملها في التطبيق."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uloženo zamčené do K roztřídění. Dokončíte to v aplikaci."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemt i Til sortering, låst. Gør den færdig i appen."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gesperrt in „Zu sortieren“ gelegt. In der App fertigstellen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποθηκεύτηκε κλειδωμένο στο «Προς ταξινόμηση». Ολοκληρώστε το στην εφαρμογή."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved to Drafts, locked. Finish it in the app."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardada en Por ordenar, bloqueada. Termínala en la app."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tallennettu lukittuna Lajiteltavat-kohtaan. Viimeistele se apissa."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistré dans À trier, verrouillé. À finir dans l'app."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disimpan ke Perlu Dipilah, terkunci. Selesaikan di aplikasi."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvata in Da riordinare, bloccata. Completala nell'app."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ロックして仕分け待ちに保存。アプリで続きを作れます。"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lagret i Til sortering, låst. Fullfør i appen."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vergrendeld bewaard in Te sorteren. Maak het af in de app."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapisano w Do uporządkowania i zablokowano. Dokończ w aplikacji."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvo em Para organizar, bloqueado. Termine no app."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранено в «К разбору» под замком. Доделайте в приложении."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sparad i Att sortera, låst. Gör klart den i appen."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกไว้ใน รอจัดการ แบบล็อกแล้ว ทำต่อได้ในแอป"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kilitlenip Ayıklanacaklar'a eklendi. Uygulamada tamamlayabilirsiniz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã lưu vào Cần sắp xếp và khóa. Hoàn tất trong ứng dụng."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已加密存入草稿，可在 App 中继续完成。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已加密存入草稿，可在 App 中繼續完成。"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

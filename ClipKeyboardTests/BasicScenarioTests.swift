@@ -1569,7 +1569,8 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertNil(SavedDraft.fromKeyboard("  \n", existing: []), "빈 글이 담긴다")
 
         // 2. 담은 것은 키보드 '임시 저장' 탭에 서서 바로 넣어 쓸 수 있다
-        XCTAssertEqual(SavedDraft.keyboardShelf([draft!]).map(\.id), [draft!.id])
+        let plain = SavedDraft.fromKeyboard("내일 3시에 뵙겠습니다", existing: [], now: now)!
+        XCTAssertEqual(SavedDraft.keyboardShelf([plain]).map(\.id), [plain.id])
 
         // 3. 같은 글을 또 누르면 하나 더 생기지 않고 그것이 맨 위로 온다
         let other = SavedDraft(keyword: "", value: "다른 글", savedAt: now)
@@ -1580,6 +1581,36 @@ final class BasicScenarioTests: XCTestCase {
 
         // 4. 앱에서 이어 만들 때 카드번호로 알아보고 카드 칸이 선다(종류는 앱이 값에서 다시 읽는다)
         XCTAssertEqual(ClipboardClassificationService.shared.classify(content: draft!.value).type, .creditCard)
+    }
+
+    /// 키보드에서 담은 카드번호는 이름을 붙이기 전에도 잠겨 있다: 파일에는 암호문으로 들어가고,
+    /// 키보드 탭에 서지 않으며, 앱 목록에서는 끝 네 자리만 보인다. 앱에서 이어 만들 때는 원문이 돌아온다.
+    func test_키보드에서_담은_카드번호는_만들기_전에도_잠겨_있다() throws {
+        let card = try XCTUnwrap(SavedDraft.fromKeyboard("4242-4242-4242-4242", existing: []))
+        let plain = try XCTUnwrap(SavedDraft.fromKeyboard("내일 3시에 뵙겠습니다", existing: []))
+
+        // 1. 새면 곤란한 값만 잠근다. 보통 글은 그대로다
+        XCTAssertTrue(card.isLocked)
+        XCTAssertFalse(plain.isLocked)
+        XCTAssertEqual(plain.sealedForDisk(), plain)
+
+        // 2. 키보드 탭에는 서지 않는다(키보드는 남 앞에서도 열린다)
+        XCTAssertEqual(SavedDraft.keyboardShelf([card, plain]).map(\.id), [plain.id])
+
+        // 3. 목록에서는 끝 네 자리만 보인다
+        XCTAssertEqual(card.displayTitle, "\u{2022}\u{2022}\u{2022}\u{2022} 4242")
+        XCTAssertFalse(card.previewLine.contains("4242-4242"))
+
+        // 4. 파일에는 암호문으로 들어가고, 앱에서 이어 만들 때는 원문이 돌아온다
+        try XCTSkipUnless(SecureMemoCrypto.encrypt("probe") != nil, "이 환경에는 키체인이 없다")
+        let sealed = card.sealedForDisk()
+        XCTAssertTrue(SecureMemoCrypto.isEncrypted(sealed.value))
+        XCTAssertFalse(sealed.value.contains("4242"))
+        XCTAssertEqual(sealed.openedFromDisk(), card)
+
+        // 5. 같은 번호를 또 눌러도 하나다(읽을 때 풀어서 견준다)
+        let again = SavedDraft.fromKeyboard("4242-4242-4242-4242", existing: [try XCTUnwrap(sealed.openedFromDisk())])
+        XCTAssertEqual(again?.id, card.id)
     }
 
     /// "이 기기에만 두기" 를 켠 단축어는 iCloud 백업 · 동기화에 실리지 않고, 이미 올라간 사본은 지워진다.

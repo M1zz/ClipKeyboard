@@ -405,7 +405,7 @@ struct ShortcutCandidatesView: View {
             draftToResume = draft
         } label: {
             HStack(spacing: 12) {
-                Image(systemName: draft.isSecure ? AppSymbol.lockFill : AppSymbol.squareAndPencil)
+                Image(systemName: draft.isLocked ? AppSymbol.lockFill : AppSymbol.squareAndPencil)
                     .foregroundColor(theme.textMuted)
                     .frame(width: 22)
                     .accessibilityHidden(true)
