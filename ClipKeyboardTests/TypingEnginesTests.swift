@@ -18,6 +18,7 @@ final class FakeTypingProxy: TypingInputProxy {
     func advanceToNextInputMode() {}
     func attachInputModeSwitch(to button: UIButton) {}
     func cursorRight() {}
+    func moveCursor(by offset: Int) {}
     func clearAll() { text = "" }
 }
 
@@ -510,6 +511,7 @@ class MarkedTextProxy: TypingInputProxy {
     func advanceToNextInputMode() {}
     func attachInputModeSwitch(to button: UIButton) {}
     func cursorRight() {}
+    func moveCursor(by offset: Int) {}
     func clearAll() {}
 }
 

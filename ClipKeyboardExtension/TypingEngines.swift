@@ -33,6 +33,8 @@ protocol TypingInputProxy: AnyObject {
     func attachInputModeSwitch(to button: UIButton)
 
     func cursorRight()
+    /// 커서를 글자 수만큼 옮긴다(왼쪽은 음수). 스페이스를 누른 채 옆으로 밀 때 쓴다.
+    func moveCursor(by offset: Int)
     func clearAll()
 
     /// 조합 중인 글을 `shown` 에서 `text` 로 바꿔 보인다. 진짜 키보드는 밑줄 친 글(marked text)로 보이고,
@@ -934,5 +936,32 @@ struct KeyTouchModel: Equatable {
     mutating func interrupted() {
         pending = nil
         retracted = nil
+    }
+}
+
+// MARK: - 스페이스를 밀어 커서 옮기기
+
+/// 스페이스를 누른 채 옆으로 민 거리를 옮길 글자 수로 바꾼다(기본 키보드의 트랙패드 자리).
+struct CursorSlide {
+    /// 이만큼은 밀어야 커서 옮기기로 본다. 누르다 손이 조금 미끄러진 것은 스페이스다.
+    static let threshold: CGFloat = 12
+    /// 글자 하나를 옮기는 거리.
+    static let stepWidth: CGFloat = 8
+
+    /// 커서를 옮기는 중인가. 이때 손을 떼면 스페이스를 넣지 않는다.
+    private(set) var isActive = false
+    private var origin: CGFloat = 0
+    private var moved = 0
+
+    /// 손가락이 누른 자리에서 옆으로 `dx` 만큼 갔다. 지금 더 옮길 글자 수를 돌려준다(왼쪽은 음수).
+    mutating func steps(to dx: CGFloat) -> Int {
+        if !isActive {
+            guard abs(dx) >= Self.threshold else { return 0 }
+            isActive = true
+            origin = dx
+        }
+        let total = Int(((dx - origin) / Self.stepWidth).rounded(.towardZero))
+        defer { moved = total }
+        return total - moved
     }
 }

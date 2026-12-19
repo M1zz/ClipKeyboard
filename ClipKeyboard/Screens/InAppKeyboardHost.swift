@@ -177,6 +177,12 @@ final class InAppKeyboardHost: ObservableObject, TypingInputProxy {
         }
     }
 
+    nonisolated func moveCursor(by offset: Int) {
+        MainActor.assumeIsolated {
+            caret = min(max(caret + offset, 0), text.count)
+        }
+    }
+
     /// 무대도 진짜 입력칸처럼 문장 첫 글자에서 대문자를 켠다.
     nonisolated var typingContextBefore: String? {
         MainActor.assumeIsolated { String(text.prefix(caret)) }

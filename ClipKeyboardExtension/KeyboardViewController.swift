@@ -1295,6 +1295,23 @@ extension KeyboardViewController: TypingInputProxy {
     func cursorRight() {
         textDocumentProxy.adjustTextPosition(byCharacterOffset: 1)
     }
+
+    /// ⚠️ 입력칸은 거리를 UTF-16 단위로 센다. 이모지 하나는 둘이라, 글자 수를 그대로 주면
+    ///    이모지 한가운데에 서거나 덜 간다. 옮길 글자를 읽어 그 길이로 준다.
+    /// ⚠️ 줄 첫머리에서는 앞 글이 비어 온다(입력칸은 지금 문단만 준다). 그때는 한 칸씩 가서 줄을 넘는다.
+    func moveCursor(by offset: Int) {
+        guard offset != 0 else { return }
+        let proxy = textDocumentProxy
+        let units: Int
+        if offset < 0 {
+            let before = proxy.documentContextBeforeInput ?? ""
+            units = before.isEmpty ? -1 : -before.suffix(-offset).utf16.count
+        } else {
+            let after = proxy.documentContextAfterInput ?? ""
+            units = after.isEmpty ? 1 : after.prefix(offset).utf16.count
+        }
+        proxy.adjustTextPosition(byCharacterOffset: units)
+    }
     var typingContextBefore: String? {
         textDocumentProxy.documentContextBeforeInput
     }

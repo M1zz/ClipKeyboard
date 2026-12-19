@@ -828,8 +828,17 @@ struct TypingKeyboardPanel: View {
     }
 
     /// 스페이스. 기본 키보드(iOS 26)는 이름을 적지 않는다. 천지인 판만 "스페이스" 라고 적는다.
+    /// 누른 채 옆으로 밀면 커서가 따라간다(`CursorSlide`).
     private func spaceKey(metrics: NativeKeyMetrics, width: CGFloat, height: CGFloat? = nil, label: String?) -> some View {
-        PressableKey(action: {
+        PressableKey(onSlide: { steps in
+            // 짓던 글자는 그 자리에 두고 옮긴다. 안 그러면 다음 키가 옮긴 자리에 낱말을 다시 쓴다.
+            session.touch.interrupted()
+            if let engine = session.engine, engine.isComposing {
+                engine.commit()
+                session.refresh()
+            }
+            proxy.moveCursor(by: steps)
+        }, action: {
             session.touch.interrupted()
             if let engine = session.engine, engine.isComposing {
                 engine.commit()
@@ -1512,6 +1521,8 @@ private struct PressableKey<Face: View>: View {
     var repeats = false
     /// 꾹 누르면 이것을 하고, 뗄 때의 `action` 은 하지 않는다(천지인 숫자).
     var onLongPress: (() -> Void)? = nil
+    /// 누른 채 옆으로 밀면 민 만큼 이것을 부르고, 뗄 때의 `action` 은 하지 않는다(스페이스의 커서 옮기기).
+    var onSlide: ((_ steps: Int) -> Void)? = nil
     /// 손이 닿는 순간의 느낌. 조작 키는 `.modifier`.
     var feel: KeyboardHaptics.Feel = .key
     let action: () -> Void
@@ -1521,11 +1532,12 @@ private struct PressableKey<Face: View>: View {
     @State private var repeater = KeyRepeater()
     @State private var longPressWork: DispatchWorkItem?
     @State private var longPressFired = false
+    @State private var slide = CursorSlide()
 
     var body: some View {
         face(pressed)
             .contentShape(Rectangle())
-            .overlay(KeyTouchSurface(feel: feel, onBegan: began,
+            .overlay(KeyTouchSurface(feel: feel, onBegan: began, onMoved: moved,
                                      onEnded: { ended(fire: true) },
                                      onCancelled: { ended(fire: false) }))
             .onDisappear { repeater.stop(); longPressWork?.cancel() }
@@ -1536,6 +1548,7 @@ private struct PressableKey<Face: View>: View {
 
     private func began() {
         pressed = true
+        slide = CursorSlide()
         if firesOnTouchDown { action() }
         // 되풀이할 때마다 한 번씩 또 울린다(기본 키보드의 지우기와 같다). 첫 번은 닿을 때 울렸다.
         if repeats { repeater.start { [feel] in KeyboardHaptics.press(feel); action() } }
@@ -1551,12 +1564,19 @@ private struct PressableKey<Face: View>: View {
         }
     }
 
+    private func moved(_ translation: CGSize) {
+        guard let onSlide else { return }
+        let steps = slide.steps(to: translation.width)
+        if steps != 0 { onSlide(steps) }
+    }
+
     private func ended(fire: Bool) {
         pressed = false
         repeater.stop()
         longPressWork?.cancel()
         longPressWork = nil
         if longPressFired { longPressFired = false; return }
+        if slide.isActive { slide = CursorSlide(); return }
         if fire && !firesOnTouchDown { action() }
     }
 }

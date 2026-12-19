@@ -86,6 +86,31 @@ struct InAppKeyboardHostTests {
         #expect(host.caret == 2)
     }
 
+    @Test("스페이스를 밀어 옮기는 커서는 글의 처음과 끝을 넘지 않는다")
+    func moveCursorStaysInsideText() {
+        let host = InAppKeyboardHost()
+        host.insertText("가나다")
+        host.moveCursor(by: -2)
+        #expect(host.caret == 1)
+        host.moveCursor(by: -5)
+        #expect(host.caret == 0)
+        host.moveCursor(by: 9)
+        #expect(host.caret == 3)
+    }
+
+    @Test("스페이스를 조금 민 것은 커서를 옮기지 않고, 넘게 밀면 민 만큼 옮긴다")
+    func cursorSlideCountsSteps() {
+        var slide = CursorSlide()
+        #expect(slide.steps(to: CursorSlide.threshold - 1) == 0)
+        #expect(slide.isActive == false)
+        // 문턱을 넘은 자리가 시작이다. 거기서 세 글자만큼 더 왼쪽으로.
+        #expect(slide.steps(to: -CursorSlide.threshold) == 0)
+        #expect(slide.isActive)
+        #expect(slide.steps(to: -CursorSlide.threshold - CursorSlide.stepWidth * 3) == -3)
+        // 한 글자만큼 되돌아오면 오른쪽으로 하나.
+        #expect(slide.steps(to: -CursorSlide.threshold - CursorSlide.stepWidth * 2) == 1)
+    }
+
     // MARK: - 문구 삽입 (KeyboardView가 쏘는 알림 경로)
 
     @Test("문구를 누르면 입력창에 들어간다")
