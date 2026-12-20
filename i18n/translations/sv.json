@@ -4157,7 +4157,7 @@
       "one": "%1$d frasplats kvar",
       "other": "%1$d frasplatser kvar"
     },
-    "src": "479a6c5d83"
+    "src": "d123e2154b"
   },
   "단축어 %d개": {
     "v": {
@@ -4239,7 +4239,7 @@
   },
   "단축어 관리": {
     "v": "Hantera fraser",
-    "src": "144e72245c"
+    "src": "cdbeba8c30"
   },
   "단축어 구분 표시": {
     "v": "Visa visuella ledtrådar",
@@ -4327,7 +4327,7 @@
   },
   "단축어 수": {
     "v": "Antal fraser",
-    "src": "dc854ee6ca"
+    "src": "a346286510"
   },
   "단축어 수정": {
     "v": "Redigera fras",
@@ -4399,7 +4399,7 @@
   },
   "단축어 키 판으로 바꿉니다": {
     "v": "Byter till frastangenterna",
-    "src": "2c793ede35"
+    "src": "53f124a03f"
   },
   "단축어 탭을 열었을 때 보이는 화면이에요. 어느 쪽을 골라도 저장한 단축어는 그대로예요.": {
     "v": "Det du ser när du öppnar fliken Fraser. Dina sparade fraser är kvar oavsett vilket du väljer.",
@@ -4519,7 +4519,7 @@
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "v": "När du skapar en fras trycker du på Skanna in text, tar ett foto och drar fingret över den del du behöver. Bara den texten hamnar i värdet: till exempel bara kontonumret från en bankbok eller bara telefonnumret från ett visitkort.",
-    "src": "43153f8ee0"
+    "src": "383845d531"
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "v": "Åtgärdade att appen kraschade när man tog bort ett efterföljande steg medan man skapade en fras",
@@ -4531,7 +4531,7 @@
   },
   "단축어를 만듦": {
     "v": "Fras skapad",
-    "src": "0a6bbc0851"
+    "src": "51008ca015"
   },
   "단축어를 몇 개 더 만드시면 그에 맞는 예시와 기능을 먼저 보여 드려요. 그때까지는 모두에게 맞는 것부터 보여 드려요.": {
     "v": "Skapa några fraser till så visar vi exempel och funktioner som passar dig först. Tills dess ser du sådant som passar alla.",
@@ -4571,7 +4571,7 @@
   },
   "단축어를 탭해보세요. 클립보드에 바로 복사돼요.": {
     "v": "Tryck på en fras: den kopieras direkt till urklipp.",
-    "src": "c68f8fba0f"
+    "src": "b1b5fc6019"
   },
   "닫기": {
     "v": "Stäng",
@@ -5950,7 +5950,7 @@
   },
   "보관함에 담아 둬요. 나중에 앱에서 단축어로 만들지 정하면 돼요.": {
     "v": "Vi sparar den i inkorgen. Sedan kan du i appen välja om den ska bli en fras.",
-    "src": "4a86c5f66b"
+    "src": "e1e1cea9ca"
   },
   "보기": {
     "v": "Titta",
@@ -6661,7 +6661,7 @@
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Tryck på den lysande frasen",
-    "src": "3ea9f77272"
+    "src": "48133d480d"
   },
   "빠르고 간편하게 리뷰를 남길 수 있습니다 (권장)": {
     "v": "Ett snabbt och enkelt sätt att lämna en recension (Rekommenderas)",
@@ -6877,7 +6877,7 @@
   },
   "사파리 등에서 공유하면 바로 단축어로 담겨요. 앱에 들어가 한 번 더 누르지 않아도 돼요": {
     "v": "Dela från Safari så sparas det direkt som en fras, utan extra steg i appen",
-    "src": "5df8001ac8"
+    "src": "a544b4fdae"
   },
   "사흘에 한 번, 아직 안 본 것만 하나씩 알려드려요. 다 보고 나면 더 뜨지 않아요.": {
     "v": "Ett tips var tredje dag, bara sådana du inte har sett. När du har sett alla slutar de komma.",
@@ -7355,7 +7355,7 @@
   },
   "설정을 열면 단축어를 몇 칸 더 만들 수 있는지 맨 위에 보여요": {
     "v": "Öppna Inställningar så ser du överst hur många fler fraser du kan skapa.",
-    "src": "9d24f0dfce"
+    "src": "afe3b888cd"
   },
   "설정을 열어 아래 두 단계를 순서대로 완료해주세요": {
     "v": "Öppna Inställningar och slutför de två stegen nedan i ordning",
@@ -7911,7 +7911,7 @@
   },
   "아직 단축어가 없어요. 위 + 를 눌러 하나 만들어요.": {
     "v": "Inga fraser än. Tryck på + ovan för att skapa en.",
-    "src": "aae712a392"
+    "src": "55ca4833a2"
   },
   "아직 담아 둔 것이 없어요": {
     "v": "Inget sparat än",
@@ -9246,7 +9246,7 @@
   },
   "이미지 단축어 수": {
     "v": "Antal bildfraser",
-    "src": "3cc8c32e67"
+    "src": "35721e6a2d"
   },
   "이미지 단축어 옆의 키가 눌리지 않던 것을 고쳤어요. 가로로 긴 사진이 자기 칸을 넘어 옆 키를 덮고 있었어요": {
     "v": "Åtgärdat: tangenter bredvid en bildfras reagerade inte. Ett brett foto flödade över sin ruta och täckte tangenten bredvid",
@@ -9893,7 +9893,7 @@
   },
   "잠긴 단축어라 복사되지 않아요. 눌러서 인증하면 입력돼요.": {
     "v": "Låsta fraser kan inte kopieras. Tryck på tangenten och verifiera dig för att skriva in dem.",
-    "src": "ce28495ced"
+    "src": "65dcd0fde8"
   },
   "잠긴 단축어를 열 수 없어요": {
     "v": "Dina låsta fraser kan inte öppnas",
@@ -10196,7 +10196,7 @@
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
     "v": "Att städda upp tar aldrig bort dina fraser. När du tar bort en kategori flyttas fraserna i den till fliken Grundläggande.",
-    "src": "f397ff1ecb"
+    "src": "1b17ee9358"
   },
   "정말 백업할까요?": {
     "v": "Säkerhetskopiera ändå?",
@@ -10753,7 +10753,7 @@
   },
   "처음 쓰는 분께는 만들라고 하지 않고, 준비된 단축어를 하나씩 눌러보게 안내해요": {
     "v": "Nya användare behöver inte skapa något. De får färdiga fraser att prova",
-    "src": "adfb64d0e0"
+    "src": "8bf388fac3"
   },
   "처음 쓰시는 분께 쓰임새에 맞는 예시를 세 개씩 보여드려요": {
     "v": "Ny här? Tre exempel som passar hur du använder appen",
@@ -10785,7 +10785,7 @@
   },
   "첫 단축어까지 못 갔어요. 여기가 막히면 그 뒤는 전부 안 일어나요.": {
     "v": "De kom aldrig till en första fras. Om det stoppar här händer inget efter det.",
-    "src": "88a9af0d06"
+    "src": "a78cbb03d3"
   },
   "첫 단축어를 만드는 자리까지 안내가 이어져요. 이름, 값을 가져오는 방법, 붙여넣을 내용, 저장까지 위에서부터 하나씩 짚어 드려요": {
     "v": "Guiden följer med när du skapar din första fras. Den går igenom fälten uppifrån: namn, varifrån värdet kommer, vad som klistras in och Spara",
@@ -11127,7 +11127,7 @@
   },
   "카테고리 %1$d개 가운데 %2$d개에는 단축어가 하나도 없어요. 안 쓰는 것을 정리하면 목록을 옆으로 넘길 때 훨씬 가벼워집니다.": {
     "v": "%2$d av dina %1$d kategorier har inga fraser alls. Städar du bort dem du inte använder går det lättare att svepa i listan.",
-    "src": "5ef80cb556"
+    "src": "3ddd12f865"
   },
   "카테고리 '%@'": {
     "v": "Kategori '%@'",
@@ -11584,7 +11584,7 @@
   },
   "키를 길게 누르면 값이 키보드를 꽉 채워 보여요. 잠긴 단축어는 값을 보여주지 않아요": {
     "v": "Håll in en tangent så fyller värdet hela tangentbordet. Låsta fraser visar aldrig sitt värde.",
-    "src": "7876fc5bf8"
+    "src": "bfc6307746"
   },
   "키를 누를 때 진동": {
     "v": "Vibration när du trycker på tangenter",
@@ -12017,7 +12017,7 @@
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Tryck på fliken igen för att växla mellan fraslistan och tangentbordet.",
-    "src": "0cc180a325"
+    "src": "ab9a46b4dc"
   },
   "탭하면 PIN 인증 후 붙여넣기합니다": {
     "v": "Tryck för att klistra in efter PIN-verifiering.",

@@ -4157,7 +4157,7 @@
       "one": "%1$d frase igjen",
       "other": "%1$d fraser igjen"
     },
-    "src": "479a6c5d83"
+    "src": "d123e2154b"
   },
   "단축어 %d개": {
     "v": {
@@ -4239,7 +4239,7 @@
   },
   "단축어 관리": {
     "v": "Fraser",
-    "src": "144e72245c"
+    "src": "cdbeba8c30"
   },
   "단축어 구분 표시": {
     "v": "Vis visuelle hint",
@@ -4327,7 +4327,7 @@
   },
   "단축어 수": {
     "v": "Fraser",
-    "src": "dc854ee6ca"
+    "src": "a346286510"
   },
   "단축어 수정": {
     "v": "Rediger frase",
@@ -4399,7 +4399,7 @@
   },
   "단축어 키 판으로 바꿉니다": {
     "v": "Bytter til frasetastene dine",
-    "src": "2c793ede35"
+    "src": "53f124a03f"
   },
   "단축어 탭을 열었을 때 보이는 화면이에요. 어느 쪽을 골라도 저장한 단축어는 그대로예요.": {
     "v": "Dette ser du når du åpner Fraser-fanen. De lagrede frasene dine forblir uendret uansett valg.",
@@ -4519,7 +4519,7 @@
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "v": "Når du lager en frase, trykk på Skann tekst, ta et bilde og stryk fingeren over delen du trenger. Bare den teksten settes inn som verdi: kun kontonummeret fra et kontobevis, kun telefonnummeret fra et visittkort.",
-    "src": "43153f8ee0"
+    "src": "383845d531"
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "v": "Fikset en krasj når du fjernet et oppfølgingstrinn mens du lagde en frase",
@@ -4531,7 +4531,7 @@
   },
   "단축어를 만듦": {
     "v": "Frase opprettet",
-    "src": "0a6bbc0851"
+    "src": "51008ca015"
   },
   "단축어를 몇 개 더 만드시면 그에 맞는 예시와 기능을 먼저 보여 드려요. 그때까지는 모두에게 맞는 것부터 보여 드려요.": {
     "v": "Lag noen flere fraser, så viser vi eksempler og funksjoner som passer deg først. Frem til da ser du det som passer for alle.",
@@ -4571,7 +4571,7 @@
   },
   "단축어를 탭해보세요. 클립보드에 바로 복사돼요.": {
     "v": "Trykk på en frase: den kopieres rett til utklippstavlen.",
-    "src": "c68f8fba0f"
+    "src": "b1b5fc6019"
   },
   "닫기": {
     "v": "Lukk",
@@ -5950,7 +5950,7 @@
   },
   "보관함에 담아 둬요. 나중에 앱에서 단축어로 만들지 정하면 돼요.": {
     "v": "Vi legger den i innboksen, så kan du bestemme senere om den skal bli en frase.",
-    "src": "4a86c5f66b"
+    "src": "e1e1cea9ca"
   },
   "보기": {
     "v": "Se",
@@ -6661,7 +6661,7 @@
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Trykk på den lysende frasen",
-    "src": "3ea9f77272"
+    "src": "48133d480d"
   },
   "빠르고 간편하게 리뷰를 남길 수 있습니다 (권장)": {
     "v": "Raskt og enkelt å skrive en omtale (anbefalt)",
@@ -6877,7 +6877,7 @@
   },
   "사파리 등에서 공유하면 바로 단축어로 담겨요. 앱에 들어가 한 번 더 누르지 않아도 돼요": {
     "v": "Del fra Safari, så lagres det som en frase med en gang. Du trenger ikke åpne appen og trykke én gang til",
-    "src": "5df8001ac8"
+    "src": "a544b4fdae"
   },
   "사흘에 한 번, 아직 안 본 것만 하나씩 알려드려요. 다 보고 나면 더 뜨지 않아요.": {
     "v": "Ett tips hver tredje dag, bare de du ikke har sett. Når du har sett alle, kommer det ikke flere.",
@@ -7355,7 +7355,7 @@
   },
   "설정을 열면 단축어를 몇 칸 더 만들 수 있는지 맨 위에 보여요": {
     "v": "Åpne Innstillinger, så ser du øverst hvor mange fraser du kan lage til",
-    "src": "9d24f0dfce"
+    "src": "afe3b888cd"
   },
   "설정을 열어 아래 두 단계를 순서대로 완료해주세요": {
     "v": "Åpne Innstillinger og fullfør de to trinnene nedenfor",
@@ -7911,7 +7911,7 @@
   },
   "아직 단축어가 없어요. 위 + 를 눌러 하나 만들어요.": {
     "v": "Ingen fraser ennå. Trykk på + over for å lage en.",
-    "src": "aae712a392"
+    "src": "55ca4833a2"
   },
   "아직 담아 둔 것이 없어요": {
     "v": "Ingenting lagret ennå",
@@ -9246,7 +9246,7 @@
   },
   "이미지 단축어 수": {
     "v": "Antall bildefraser",
-    "src": "3cc8c32e67"
+    "src": "35721e6a2d"
   },
   "이미지 단축어 옆의 키가 눌리지 않던 것을 고쳤어요. 가로로 긴 사진이 자기 칸을 넘어 옆 키를 덮고 있었어요": {
     "v": "Rettet: Tastene ved siden av en bildefrase svarte ikke. Et bredt bilde gikk utenfor ruten sin og dekket tasten ved siden av",
@@ -9893,7 +9893,7 @@
   },
   "잠긴 단축어라 복사되지 않아요. 눌러서 인증하면 입력돼요.": {
     "v": "Låste fraser kan ikke kopieres. Trykk på nøkkelen og autentiser for å sette inn.",
-    "src": "ce28495ced"
+    "src": "65dcd0fde8"
   },
   "잠긴 단축어를 열 수 없어요": {
     "v": "De låste frasene kan ikke åpnes",
@@ -10196,7 +10196,7 @@
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
     "v": "Opprydding sletter aldri fraser. Når du fjerner en kategori, flyttes frasene i den til fanen Grunnleggende.",
-    "src": "f397ff1ecb"
+    "src": "1b17ee9358"
   },
   "정말 백업할까요?": {
     "v": "Sikkerhetskopiere likevel?",
@@ -10753,7 +10753,7 @@
   },
   "처음 쓰는 분께는 만들라고 하지 않고, 준비된 단축어를 하나씩 눌러보게 안내해요": {
     "v": "Nye brukere blir ikke bedt om å lage noe. De får ferdige fraser å prøve ut",
-    "src": "adfb64d0e0"
+    "src": "8bf388fac3"
   },
   "처음 쓰시는 분께 쓰임새에 맞는 예시를 세 개씩 보여드려요": {
     "v": "Ny her? Tre eksempler som passer måten du bruker appen på",
@@ -10785,7 +10785,7 @@
   },
   "첫 단축어까지 못 갔어요. 여기가 막히면 그 뒤는 전부 안 일어나요.": {
     "v": "De kom aldri til første frase. Stopper det her, skjer ingenting etter det.",
-    "src": "88a9af0d06"
+    "src": "a78cbb03d3"
   },
   "첫 단축어를 만드는 자리까지 안내가 이어져요. 이름, 값을 가져오는 방법, 붙여넣을 내용, 저장까지 위에서부터 하나씩 짚어 드려요": {
     "v": "Veiledningen følger deg helt til du lager din første frase. Du går gjennom feltene fra toppen: navnet, hvor verdien kommer fra, hva som limes inn, og Lagre.",
@@ -11127,7 +11127,7 @@
   },
   "카테고리 %1$d개 가운데 %2$d개에는 단축어가 하나도 없어요. 안 쓰는 것을 정리하면 목록을 옆으로 넘길 때 훨씬 가벼워집니다.": {
     "v": "%2$d av %1$d kategorier har ingen fraser. Rydder du bort de du ikke bruker, blir det mye lettere å bla gjennom listen.",
-    "src": "5ef80cb556"
+    "src": "3ddd12f865"
   },
   "카테고리 '%@'": {
     "v": "Kategori '%@'",
@@ -11584,7 +11584,7 @@
   },
   "키를 길게 누르면 값이 키보드를 꽉 채워 보여요. 잠긴 단축어는 값을 보여주지 않아요": {
     "v": "Hold inne en tast, så fyller verdien hele tastaturet. Låste fraser viser aldri verdien sin.",
-    "src": "7876fc5bf8"
+    "src": "bfc6307746"
   },
   "키를 누를 때 진동": {
     "v": "Vibrasjon når du trykker på tastene",
@@ -12017,7 +12017,7 @@
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Trykk på fanen igjen for å bytte mellom frasellisten og tastaturet.",
-    "src": "0cc180a325"
+    "src": "ab9a46b4dc"
   },
   "탭하면 PIN 인증 후 붙여넣기합니다": {
     "v": "Trykk for å lime inn etter PIN-bekreftelse.",

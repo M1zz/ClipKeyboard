@@ -46,8 +46,11 @@ struct GraceQuotaBannerView: View {
                         .padding(6)
                         .background(theme.surfaceAlt)
                         .clipShape(Circle())
+                        .padding(8)
+                        .contentShape(Rectangle())
                 }
                 .buttonStyle(.squish)
+                .padding(-8) // 누르는 자리만 44 로 넓히고 줄 높이는 그대로 둔다
                 .accessibilityLabel(Text(NSLocalizedString("Dismiss", comment: "Dismiss banner")))
             }
         }

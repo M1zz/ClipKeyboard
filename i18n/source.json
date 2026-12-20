@@ -5971,9 +5971,9 @@
   },
   "단축어 %1$d칸 남았어요": {
     "ko": "단축어 %1$d칸 남았어요",
-    "en": "%1$d shortcut slots left",
+    "en": "%1$d snippet slots left",
     "comment": "Settings: remaining free shortcut slots",
-    "h": "479a6c5d83"
+    "h": "d123e2154b"
   },
   "단축어 %d개": {
     "ko": "단축어 %d개",
@@ -6067,9 +6067,9 @@
   },
   "단축어 관리": {
     "ko": "단축어 관리",
-    "en": "Shortcuts",
+    "en": "Snippets",
     "comment": "Settings section: shortcut management",
-    "h": "144e72245c"
+    "h": "cdbeba8c30"
   },
   "단축어 구분 표시": {
     "ko": "단축어 구분 표시",
@@ -6199,9 +6199,9 @@
   },
   "단축어 수": {
     "ko": "단축어 수",
-    "en": "Shortcuts",
+    "en": "Snippets",
     "comment": "Usage metric: shortcuts",
-    "h": "dc854ee6ca"
+    "h": "a346286510"
   },
   "단축어 수정": {
     "ko": "단축어 수정",
@@ -6307,9 +6307,9 @@
   },
   "단축어 키 판으로 바꿉니다": {
     "ko": "단축어 키 판으로 바꿉니다",
-    "en": "Switches to your shortcut keys",
+    "en": "Switches to your snippet keys",
     "comment": "Typing keyboard: snippets button hint",
-    "h": "2c793ede35"
+    "h": "53f124a03f"
   },
   "단축어 탭을 열었을 때 보이는 화면이에요. 어느 쪽을 골라도 저장한 단축어는 그대로예요.": {
     "ko": "단축어 탭을 열었을 때 보이는 화면이에요. 어느 쪽을 골라도 저장한 단축어는 그대로예요.",
@@ -6469,9 +6469,9 @@
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "ko": "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.",
-    "en": "When you create a shortcut, tap Scan text in, take a photo, then swipe your finger over the part you need. Only that text goes into the value: just the account number from a bankbook, just the phone number from a business card.",
+    "en": "When you create a snippet, tap Scan text in, take a photo, then swipe your finger over the part you need. Only that text goes into the value: just the account number from a bankbook, just the phone number from a business card.",
     "comment": "DYK body: photo smear",
-    "h": "43153f8ee0"
+    "h": "383845d531"
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "ko": "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요",
@@ -6487,9 +6487,9 @@
   },
   "단축어를 만듦": {
     "ko": "단축어를 만듦",
-    "en": "Shortcut created",
+    "en": "Snippet created",
     "comment": "Event label: shortcut created",
-    "h": "0a6bbc0851"
+    "h": "51008ca015"
   },
   "단축어를 몇 개 더 만드시면 그에 맞는 예시와 기능을 먼저 보여 드려요. 그때까지는 모두에게 맞는 것부터 보여 드려요.": {
     "ko": "단축어를 몇 개 더 만드시면 그에 맞는 예시와 기능을 먼저 보여 드려요. 그때까지는 모두에게 맞는 것부터 보여 드려요.",
@@ -6547,9 +6547,9 @@
   },
   "단축어를 탭해보세요. 클립보드에 바로 복사돼요.": {
     "ko": "단축어를 탭해보세요. 클립보드에 바로 복사돼요.",
-    "en": "Tap a shortcut: it copies straight to your clipboard.",
+    "en": "Tap a snippet: it copies straight to your clipboard.",
     "comment": "Welcome tip message",
-    "h": "c68f8fba0f"
+    "h": "b1b5fc6019"
   },
   "닫기": {
     "ko": "닫기",
@@ -8575,9 +8575,9 @@
   },
   "보관함에 담아 둬요. 나중에 앱에서 단축어로 만들지 정하면 돼요.": {
     "ko": "보관함에 담아 둬요. 나중에 앱에서 단축어로 만들지 정하면 돼요.",
-    "en": "We'll keep it in your inbox so you can decide later whether to make it a shortcut.",
+    "en": "We'll keep it in your inbox so you can decide later whether to make it a snippet.",
     "comment": "Share destination explanation: inbox",
-    "h": "4a86c5f66b"
+    "h": "e1e1cea9ca"
   },
   "보기": {
     "ko": "보기",
@@ -9619,9 +9619,9 @@
   },
   "빛나는 단축어를 눌러 보세요": {
     "ko": "빛나는 단축어를 눌러 보세요",
-    "en": "Tap the highlighted shortcut",
+    "en": "Tap the highlighted snippet",
     "comment": "Tutorial cue on the stage",
-    "h": "3ea9f77272"
+    "h": "48133d480d"
   },
   "빠르고 간편하게 리뷰를 남길 수 있습니다 (권장)": {
     "ko": "빠르고 간편하게 리뷰를 남길 수 있습니다 (권장)",
@@ -9943,9 +9943,9 @@
   },
   "사파리 등에서 공유하면 바로 단축어로 담겨요. 앱에 들어가 한 번 더 누르지 않아도 돼요": {
     "ko": "사파리 등에서 공유하면 바로 단축어로 담겨요. 앱에 들어가 한 번 더 누르지 않아도 돼요",
-    "en": "Share from Safari and it becomes a shortcut right away, no second step inside the app",
+    "en": "Share from Safari and it becomes a snippet right away, no second step inside the app",
     "comment": "Changelog 4.4.5 item 6",
-    "h": "5df8001ac8"
+    "h": "a544b4fdae"
   },
   "사흘에 한 번, 아직 안 본 것만 하나씩 알려드려요. 다 보고 나면 더 뜨지 않아요.": {
     "ko": "사흘에 한 번, 아직 안 본 것만 하나씩 알려드려요. 다 보고 나면 더 뜨지 않아요.",
@@ -10645,9 +10645,9 @@
   },
   "설정을 열면 단축어를 몇 칸 더 만들 수 있는지 맨 위에 보여요": {
     "ko": "설정을 열면 단축어를 몇 칸 더 만들 수 있는지 맨 위에 보여요",
-    "en": "Open Settings and see how many shortcut slots you have left, right at the top.",
+    "en": "Open Settings and see how many snippet slots you have left, right at the top.",
     "comment": "Changelog 4.4.7 item 5",
-    "h": "9d24f0dfce"
+    "h": "afe3b888cd"
   },
   "설정을 열어 아래 두 단계를 순서대로 완료해주세요": {
     "ko": "설정을 열어 아래 두 단계를 순서대로 완료해주세요",
@@ -11461,9 +11461,9 @@
   },
   "아직 단축어가 없어요. 위 + 를 눌러 하나 만들어요.": {
     "ko": "아직 단축어가 없어요. 위 + 를 눌러 하나 만들어요.",
-    "en": "No shortcuts yet. Tap + above to make one.",
+    "en": "No snippets yet. Tap + above to make one.",
     "comment": "Empty list: no shortcuts yet",
-    "h": "aae712a392"
+    "h": "55ca4833a2"
   },
   "아직 담아 둔 것이 없어요": {
     "ko": "아직 담아 둔 것이 없어요",
@@ -13441,9 +13441,9 @@
   },
   "이미지 단축어 수": {
     "ko": "이미지 단축어 수",
-    "en": "Image shortcuts",
+    "en": "Image snippets",
     "comment": "Usage metric: image shortcuts",
-    "h": "3cc8c32e67"
+    "h": "35721e6a2d"
   },
   "이미지 단축어 옆의 키가 눌리지 않던 것을 고쳤어요. 가로로 긴 사진이 자기 칸을 넘어 옆 키를 덮고 있었어요": {
     "ko": "이미지 단축어 옆의 키가 눌리지 않던 것을 고쳤어요. 가로로 긴 사진이 자기 칸을 넘어 옆 키를 덮고 있었어요",
@@ -14389,9 +14389,9 @@
   },
   "잠긴 단축어라 복사되지 않아요. 눌러서 인증하면 입력돼요.": {
     "ko": "잠긴 단축어라 복사되지 않아요. 눌러서 인증하면 입력돼요.",
-    "en": "Locked shortcuts can't be copied. Tap the key and authenticate to insert it.",
+    "en": "Locked snippets can't be copied. Tap the key and authenticate to insert it.",
     "comment": "Toast: secure memo cannot be copied by long press",
-    "h": "ce28495ced"
+    "h": "65dcd0fde8"
   },
   "잠긴 단축어를 열 수 없어요": {
     "ko": "잠긴 단축어를 열 수 없어요",
@@ -14839,9 +14839,9 @@
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
     "ko": "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.",
-    "en": "Tidying up never deletes shortcuts. When you remove a category, the shortcuts inside move to the Basic tab.",
+    "en": "Tidying up never deletes snippets. When you remove a category, the snippets inside move to the Basic tab.",
     "comment": "",
-    "h": "f397ff1ecb"
+    "h": "1b17ee9358"
   },
   "정말 백업할까요?": {
     "ko": "정말 백업할까요?",
@@ -15643,9 +15643,9 @@
   },
   "처음 쓰는 분께는 만들라고 하지 않고, 준비된 단축어를 하나씩 눌러보게 안내해요": {
     "ko": "처음 쓰는 분께는 만들라고 하지 않고, 준비된 단축어를 하나씩 눌러보게 안내해요",
-    "en": "New users are no longer asked to create things. We hand them ready-made shortcuts to try",
+    "en": "New users are no longer asked to create things. We hand them ready-made snippets to try",
     "comment": "Changelog 5.0.0 item 10",
-    "h": "adfb64d0e0"
+    "h": "8bf388fac3"
   },
   "처음 쓰시는 분께 쓰임새에 맞는 예시를 세 개씩 보여드려요": {
     "ko": "처음 쓰시는 분께 쓰임새에 맞는 예시를 세 개씩 보여드려요",
@@ -15691,9 +15691,9 @@
   },
   "첫 단축어까지 못 갔어요. 여기가 막히면 그 뒤는 전부 안 일어나요.": {
     "ko": "첫 단축어까지 못 갔어요. 여기가 막히면 그 뒤는 전부 안 일어나요.",
-    "en": "They never made a first shortcut. If this is blocked, nothing after it happens.",
+    "en": "They never made a first snippet. If this is blocked, nothing after it happens.",
     "comment": "Segment hint: not started",
-    "h": "88a9af0d06"
+    "h": "a78cbb03d3"
   },
   "첫 단축어를 만드는 자리까지 안내가 이어져요. 이름, 값을 가져오는 방법, 붙여넣을 내용, 저장까지 위에서부터 하나씩 짚어 드려요": {
     "ko": "첫 단축어를 만드는 자리까지 안내가 이어져요. 이름, 값을 가져오는 방법, 붙여넣을 내용, 저장까지 위에서부터 하나씩 짚어 드려요",
@@ -16195,9 +16195,9 @@
   },
   "카테고리 %1$d개 가운데 %2$d개에는 단축어가 하나도 없어요. 안 쓰는 것을 정리하면 목록을 옆으로 넘길 때 훨씬 가벼워집니다.": {
     "ko": "카테고리 %1$d개 가운데 %2$d개에는 단축어가 하나도 없어요. 안 쓰는 것을 정리하면 목록을 옆으로 넘길 때 훨씬 가벼워집니다.",
-    "en": "%2$d of your %1$d categories have no shortcuts at all. Tidying up the ones you don't use makes swiping through the list much lighter.",
+    "en": "%2$d of your %1$d categories have no snippets at all. Tidying up the ones you don't use makes swiping through the list much lighter.",
     "comment": "",
-    "h": "5ef80cb556"
+    "h": "3ddd12f865"
   },
   "카테고리 '%@'": {
     "ko": "카테고리 '%@'",
@@ -16867,9 +16867,9 @@
   },
   "키를 길게 누르면 값이 키보드를 꽉 채워 보여요. 잠긴 단축어는 값을 보여주지 않아요": {
     "ko": "키를 길게 누르면 값이 키보드를 꽉 채워 보여요. 잠긴 단축어는 값을 보여주지 않아요",
-    "en": "Press and hold a key and the value fills the keyboard. Locked shortcuts never show theirs.",
+    "en": "Press and hold a key and the value fills the keyboard. Locked snippets never show theirs.",
     "comment": "Changelog 4.4.7 item 4",
-    "h": "7876fc5bf8"
+    "h": "bfc6307746"
   },
   "키를 누를 때 진동": {
     "ko": "키를 누를 때 진동",
@@ -17503,9 +17503,9 @@
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "ko": "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요",
-    "en": "Tap the tab again to switch between your shortcut list and the keyboard.",
+    "en": "Tap the tab again to switch between your snippet list and the keyboard.",
     "comment": "Changelog 4.4.7 item 6",
-    "h": "0cc180a325"
+    "h": "ab9a46b4dc"
   },
   "탭하면 PIN 인증 후 붙여넣기합니다": {
     "ko": "탭하면 PIN 인증 후 붙여넣기합니다",

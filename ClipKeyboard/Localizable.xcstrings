@@ -161454,7 +161454,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$d shortcut slots left"
+            "value" : "%1$d snippet slots left"
           }
         },
         "es" : {
@@ -165138,7 +165138,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shortcuts"
+            "value" : "Snippets"
           }
         },
         "es" : {
@@ -168323,7 +168323,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shortcuts"
+            "value" : "Snippets"
           }
         },
         "es" : {
@@ -170905,7 +170905,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Switches to your shortcut keys"
+            "value" : "Switches to your snippet keys"
           }
         },
         "es" : {
@@ -175806,7 +175806,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "When you create a shortcut, tap Scan text in, take a photo, then swipe your finger over the part you need. Only that text goes into the value: just the account number from a bankbook, just the phone number from a business card."
+            "value" : "When you create a snippet, tap Scan text in, take a photo, then swipe your finger over the part you need. Only that text goes into the value: just the account number from a bankbook, just the phone number from a business card."
           }
         },
         "es" : {
@@ -176235,7 +176235,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shortcut created"
+            "value" : "Snippet created"
           }
         },
         "es" : {
@@ -177684,7 +177684,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tap a shortcut: it copies straight to your clipboard."
+            "value" : "Tap a snippet: it copies straight to your clipboard."
           }
         },
         "es" : {
@@ -225968,7 +225968,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "We'll keep it in your inbox so you can decide later whether to make it a shortcut."
+            "value" : "We'll keep it in your inbox so you can decide later whether to make it a snippet."
           }
         },
         "es" : {
@@ -250511,7 +250511,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tap the highlighted shortcut"
+            "value" : "Tap the highlighted snippet"
           }
         },
         "es" : {
@@ -258003,7 +258003,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Share from Safari and it becomes a shortcut right away, no second step inside the app"
+            "value" : "Share from Safari and it becomes a snippet right away, no second step inside the app"
           }
         },
         "es" : {
@@ -275079,7 +275079,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open Settings and see how many shortcut slots you have left, right at the top."
+            "value" : "Open Settings and see how many snippet slots you have left, right at the top."
           }
         },
         "es" : {
@@ -295184,7 +295184,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No shortcuts yet. Tap + above to make one."
+            "value" : "No snippets yet. Tap + above to make one."
           }
         },
         "es" : {
@@ -342756,7 +342756,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Image shortcuts"
+            "value" : "Image snippets"
           }
         },
         "es" : {
@@ -362501,7 +362501,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Locked shortcuts can't be copied. Tap the key and authenticate to insert it."
+            "value" : "Locked snippets can't be copied. Tap the key and authenticate to insert it."
           }
         },
         "es" : {
@@ -373140,7 +373140,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tidying up never deletes shortcuts. When you remove a category, the shortcuts inside move to the Basic tab."
+            "value" : "Tidying up never deletes snippets. When you remove a category, the snippets inside move to the Basic tab."
           }
         },
         "es" : {
@@ -393904,7 +393904,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "New users are no longer asked to create things. We hand them ready-made shortcuts to try"
+            "value" : "New users are no longer asked to create things. We hand them ready-made snippets to try"
           }
         },
         "es" : {
@@ -395049,7 +395049,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "They never made a first shortcut. If this is blocked, nothing after it happens."
+            "value" : "They never made a first snippet. If this is blocked, nothing after it happens."
           }
         },
         "es" : {
@@ -407401,7 +407401,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%2$d of your %1$d categories have no shortcuts at all. Tidying up the ones you don't use makes swiping through the list much lighter."
+            "value" : "%2$d of your %1$d categories have no snippets at all. Tidying up the ones you don't use makes swiping through the list much lighter."
           }
         },
         "es" : {
@@ -423407,7 +423407,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Press and hold a key and the value fills the keyboard. Locked shortcuts never show theirs."
+            "value" : "Press and hold a key and the value fills the keyboard. Locked snippets never show theirs."
           }
         },
         "es" : {
@@ -438764,7 +438764,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tap the tab again to switch between your shortcut list and the keyboard."
+            "value" : "Tap the tab again to switch between your snippet list and the keyboard."
           }
         },
         "es" : {

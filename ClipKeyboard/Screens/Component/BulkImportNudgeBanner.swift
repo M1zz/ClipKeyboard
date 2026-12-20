@@ -90,9 +90,11 @@ struct BulkImportNudgeBanner: View {
                     Image(systemName: AppSymbol.xmark)
                         .font(.subheadline.weight(.semibold))
                         .foregroundColor(theme.textFaint)
-                        .padding(6)
+                        .padding(14)
+                        .contentShape(Rectangle())
                 }
                 .buttonStyle(.squish)
+                .padding(-8) // 누르는 자리만 44 로 넓히고 줄 높이는 그대로 둔다
                 .accessibilityLabel(NSLocalizedString("닫기", comment: "Close / dismiss"))
             }
             .padding(14)

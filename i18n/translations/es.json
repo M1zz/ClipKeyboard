@@ -4157,7 +4157,7 @@
       "one": "Queda %1$d espacio para frases",
       "other": "Quedan %1$d espacios para frases"
     },
-    "src": "479a6c5d83"
+    "src": "d123e2154b"
   },
   "단축어 %d개": {
     "v": {
@@ -4239,7 +4239,7 @@
   },
   "단축어 관리": {
     "v": "Administrar frases",
-    "src": "144e72245c"
+    "src": "cdbeba8c30"
   },
   "단축어 구분 표시": {
     "v": "Mostrar indicadores visuales",
@@ -4327,7 +4327,7 @@
   },
   "단축어 수": {
     "v": "Frases",
-    "src": "dc854ee6ca"
+    "src": "a346286510"
   },
   "단축어 수정": {
     "v": "Editar frase",
@@ -4399,7 +4399,7 @@
   },
   "단축어 키 판으로 바꿉니다": {
     "v": "Cambia a tus teclas de frases",
-    "src": "2c793ede35"
+    "src": "53f124a03f"
   },
   "단축어 탭을 열었을 때 보이는 화면이에요. 어느 쪽을 골라도 저장한 단축어는 그대로예요.": {
     "v": "Es la pantalla que ves al abrir la pestaña Frases. Elijas lo que elijas, tus frases guardadas se quedan igual.",
@@ -4519,7 +4519,7 @@
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "v": "Al crear una frase, toca Escanear texto, toma una foto y pasa el dedo sobre la parte que necesitas. Solo ese texto entra como valor: el número de cuenta de una libreta, o el teléfono de una tarjeta de presentación.",
-    "src": "43153f8ee0"
+    "src": "383845d531"
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "v": "Corregimos el cierre de la app al quitar un paso siguiente mientras creabas una frase",
@@ -4531,7 +4531,7 @@
   },
   "단축어를 만듦": {
     "v": "Frase creada",
-    "src": "0a6bbc0851"
+    "src": "51008ca015"
   },
   "단축어를 몇 개 더 만드시면 그에 맞는 예시와 기능을 먼저 보여 드려요. 그때까지는 모두에게 맞는 것부터 보여 드려요.": {
     "v": "Cuando crees unas frases más, te mostraremos primero los ejemplos y funciones que van contigo. Mientras tanto, verás los que sirven para todos.",
@@ -4571,7 +4571,7 @@
   },
   "단축어를 탭해보세요. 클립보드에 바로 복사돼요.": {
     "v": "Toca una frase: se copia directo al portapapeles.",
-    "src": "c68f8fba0f"
+    "src": "b1b5fc6019"
   },
   "닫기": {
     "v": "Cerrar",
@@ -5950,7 +5950,7 @@
   },
   "보관함에 담아 둬요. 나중에 앱에서 단축어로 만들지 정하면 돼요.": {
     "v": "Se guarda en Recibidos. Luego decides en la app si la conviertes en frase.",
-    "src": "4a86c5f66b"
+    "src": "e1e1cea9ca"
   },
   "보기": {
     "v": "Ver",
@@ -6661,7 +6661,7 @@
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Toca la frase que brilla",
-    "src": "3ea9f77272"
+    "src": "48133d480d"
   },
   "빠르고 간편하게 리뷰를 남길 수 있습니다 (권장)": {
     "v": "Una forma rápida y sencilla de dejar una reseña (recomendado)",
@@ -6877,7 +6877,7 @@
   },
   "사파리 등에서 공유하면 바로 단축어로 담겨요. 앱에 들어가 한 번 더 누르지 않아도 돼요": {
     "v": "Comparte desde Safari y se guarda como frase al instante, sin otro paso dentro de la app",
-    "src": "5df8001ac8"
+    "src": "a544b4fdae"
   },
   "사흘에 한 번, 아직 안 본 것만 하나씩 알려드려요. 다 보고 나면 더 뜨지 않아요.": {
     "v": "Un consejo cada tres días, solo los que aún no has visto. Cuando los veas todos, ya no aparecen.",
@@ -7355,7 +7355,7 @@
   },
   "설정을 열면 단축어를 몇 칸 더 만들 수 있는지 맨 위에 보여요": {
     "v": "Abre Ajustes y verás arriba cuántas frases más puedes crear",
-    "src": "9d24f0dfce"
+    "src": "afe3b888cd"
   },
   "설정을 열어 아래 두 단계를 순서대로 완료해주세요": {
     "v": "Abre Ajustes y completa los dos pasos de abajo en orden",
@@ -7911,7 +7911,7 @@
   },
   "아직 단축어가 없어요. 위 + 를 눌러 하나 만들어요.": {
     "v": "Aún no hay frases. Toca + arriba para crear una.",
-    "src": "aae712a392"
+    "src": "55ca4833a2"
   },
   "아직 담아 둔 것이 없어요": {
     "v": "Aún no has guardado nada",
@@ -9246,7 +9246,7 @@
   },
   "이미지 단축어 수": {
     "v": "Frases con imagen",
-    "src": "3cc8c32e67"
+    "src": "35721e6a2d"
   },
   "이미지 단축어 옆의 키가 눌리지 않던 것을 고쳤어요. 가로로 긴 사진이 자기 칸을 넘어 옆 키를 덮고 있었어요": {
     "v": "Corregimos las teclas junto a una frase con imagen que no respondían. Una foto ancha se salía de su celda y tapaba la tecla de al lado",
@@ -9893,7 +9893,7 @@
   },
   "잠긴 단축어라 복사되지 않아요. 눌러서 인증하면 입력돼요.": {
     "v": "Una frase bloqueada no se puede copiar. Tócala y autentícate para insertarla.",
-    "src": "ce28495ced"
+    "src": "65dcd0fde8"
   },
   "잠긴 단축어를 열 수 없어요": {
     "v": "No se pueden abrir tus frases bloqueadas",
@@ -10196,7 +10196,7 @@
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
     "v": "Ordenar no borra tus frases. Si eliminas una categoría, las frases que tenía pasan a la pestaña Básico.",
-    "src": "f397ff1ecb"
+    "src": "1b17ee9358"
   },
   "정말 백업할까요?": {
     "v": "¿Seguro que quieres respaldar?",
@@ -10753,7 +10753,7 @@
   },
   "처음 쓰는 분께는 만들라고 하지 않고, 준비된 단축어를 하나씩 눌러보게 안내해요": {
     "v": "A quien empieza ya no le pedimos crear nada. Le mostramos frases listas para probar una por una",
-    "src": "adfb64d0e0"
+    "src": "8bf388fac3"
   },
   "처음 쓰시는 분께 쓰임새에 맞는 예시를 세 개씩 보여드려요": {
     "v": "¿Eres nuevo? Te mostramos tres ejemplos según cómo usas la app",
@@ -10785,7 +10785,7 @@
   },
   "첫 단축어까지 못 갔어요. 여기가 막히면 그 뒤는 전부 안 일어나요.": {
     "v": "No llegaron a su primera frase. Si se traba aquí, nada de lo que sigue ocurre.",
-    "src": "88a9af0d06"
+    "src": "a78cbb03d3"
   },
   "첫 단축어를 만드는 자리까지 안내가 이어져요. 이름, 값을 가져오는 방법, 붙여넣을 내용, 저장까지 위에서부터 하나씩 짚어 드려요": {
     "v": "La guía te acompaña hasta crear tu primera frase. Te muestra cada campo de arriba abajo: el nombre, de dónde viene el valor, qué se pega y Guardar",
@@ -11127,7 +11127,7 @@
   },
   "카테고리 %1$d개 가운데 %2$d개에는 단축어가 하나도 없어요. 안 쓰는 것을 정리하면 목록을 옆으로 넘길 때 훨씬 가벼워집니다.": {
     "v": "%2$d de tus %1$d categorías no tienen ninguna frase. Si ordenas las que no usas, la lista se desliza mucho más ligera.",
-    "src": "5ef80cb556"
+    "src": "3ddd12f865"
   },
   "카테고리 '%@'": {
     "v": "Categoría '%@'",
@@ -11584,7 +11584,7 @@
   },
   "키를 길게 누르면 값이 키보드를 꽉 채워 보여요. 잠긴 단축어는 값을 보여주지 않아요": {
     "v": "Mantén presionada una tecla y el valor llena el teclado. Las frases bloqueadas no muestran su valor.",
-    "src": "7876fc5bf8"
+    "src": "bfc6307746"
   },
   "키를 누를 때 진동": {
     "v": "Vibración al tocar las teclas",
@@ -12017,7 +12017,7 @@
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Toca la pestaña otra vez para alternar entre tu lista de frases y el teclado.",
-    "src": "0cc180a325"
+    "src": "ab9a46b4dc"
   },
   "탭하면 PIN 인증 후 붙여넣기합니다": {
     "v": "Toca para pegar después de verificar el PIN.",

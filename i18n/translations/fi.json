@@ -4157,7 +4157,7 @@
       "one": "%1$d fraasipaikka jäljellä",
       "other": "%1$d fraasipaikkaa jäljellä"
     },
-    "src": "479a6c5d83"
+    "src": "d123e2154b"
   },
   "단축어 %d개": {
     "v": {
@@ -4239,7 +4239,7 @@
   },
   "단축어 관리": {
     "v": "Fraasit",
-    "src": "144e72245c"
+    "src": "cdbeba8c30"
   },
   "단축어 구분 표시": {
     "v": "Näytä visuaaliset vihjeet",
@@ -4327,7 +4327,7 @@
   },
   "단축어 수": {
     "v": "Fraasien määrä",
-    "src": "dc854ee6ca"
+    "src": "a346286510"
   },
   "단축어 수정": {
     "v": "Muokkaa fraasia",
@@ -4399,7 +4399,7 @@
   },
   "단축어 키 판으로 바꿉니다": {
     "v": "Vaihtaa fraasinäppäimiin",
-    "src": "2c793ede35"
+    "src": "53f124a03f"
   },
   "단축어 탭을 열었을 때 보이는 화면이에요. 어느 쪽을 골라도 저장한 단축어는 그대로예요.": {
     "v": "Tämä näkyy, kun avaat Fraasit-välilehden. Tallennetut fraasit säilyvät kummassakin vaihtoehdossa.",
@@ -4519,7 +4519,7 @@
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "v": "Kun luot fraasin, valitse Skannaa teksti, ota kuva ja pyyhkäise sormella tarvitsemasi kohdan yli. Vain se teksti tulee arvoksi: esimerkiksi pelkkä tilinumero tiliotteesta tai pelkkä puhelinnumero käyntikortista.",
-    "src": "43153f8ee0"
+    "src": "383845d531"
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "v": "Korjasimme virheen, jossa appi sulkeutui, kun poistit jatkovaiheen fraasia luodessasi",
@@ -4531,7 +4531,7 @@
   },
   "단축어를 만듦": {
     "v": "Fraasi luotu",
-    "src": "0a6bbc0851"
+    "src": "51008ca015"
   },
   "단축어를 몇 개 더 만드시면 그에 맞는 예시와 기능을 먼저 보여 드려요. 그때까지는 모두에게 맞는 것부터 보여 드려요.": {
     "v": "Kun teet vielä muutaman fraasin, näytämme ensin sinulle sopivat esimerkit ja toiminnot. Siihen asti näet kaikille sopivat.",
@@ -4571,7 +4571,7 @@
   },
   "단축어를 탭해보세요. 클립보드에 바로 복사돼요.": {
     "v": "Napauta fraasia: se kopioituu heti leikepöydälle.",
-    "src": "c68f8fba0f"
+    "src": "b1b5fc6019"
   },
   "닫기": {
     "v": "Sulje",
@@ -5950,7 +5950,7 @@
   },
   "보관함에 담아 둬요. 나중에 앱에서 단축어로 만들지 정하면 돼요.": {
     "v": "Säilytämme sen Saapuneissa. Voit myöhemmin päättää, tehdäänkö siitä fraasi.",
-    "src": "4a86c5f66b"
+    "src": "e1e1cea9ca"
   },
   "보기": {
     "v": "Katso",
@@ -6661,7 +6661,7 @@
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Napauta korostettua fraasia",
-    "src": "3ea9f77272"
+    "src": "48133d480d"
   },
   "빠르고 간편하게 리뷰를 남길 수 있습니다 (권장)": {
     "v": "Nopea ja helppo tapa jättää arvostelu (suositus)",
@@ -6877,7 +6877,7 @@
   },
   "사파리 등에서 공유하면 바로 단축어로 담겨요. 앱에 들어가 한 번 더 누르지 않아도 돼요": {
     "v": "Jaa Safarista, niin se tallentuu heti fraasiksi. Sovelluksessa ei tarvitse tehdä mitään lisää",
-    "src": "5df8001ac8"
+    "src": "a544b4fdae"
   },
   "사흘에 한 번, 아직 안 본 것만 하나씩 알려드려요. 다 보고 나면 더 뜨지 않아요.": {
     "v": "Yksi vinkki kolmen päivän välein, vain sellaisia, joita et ole vielä nähnyt. Kun olet nähnyt kaikki, ne loppuvat.",
@@ -7355,7 +7355,7 @@
   },
   "설정을 열면 단축어를 몇 칸 더 만들 수 있는지 맨 위에 보여요": {
     "v": "Asetuksissa näet ylhäällä, montako Fraasia voit vielä luoda.",
-    "src": "9d24f0dfce"
+    "src": "afe3b888cd"
   },
   "설정을 열어 아래 두 단계를 순서대로 완료해주세요": {
     "v": "Avaa asetukset ja tee kaksi alla olevaa vaihetta järjestyksessä",
@@ -7911,7 +7911,7 @@
   },
   "아직 단축어가 없어요. 위 + 를 눌러 하나 만들어요.": {
     "v": "Ei vielä fraaseja. Luo uusi painamalla + yllä.",
-    "src": "aae712a392"
+    "src": "55ca4833a2"
   },
   "아직 담아 둔 것이 없어요": {
     "v": "Ei vielä mitään tallennettuna",
@@ -9246,7 +9246,7 @@
   },
   "이미지 단축어 수": {
     "v": "Kuvafraasien määrä",
-    "src": "3cc8c32e67"
+    "src": "35721e6a2d"
   },
   "이미지 단축어 옆의 키가 눌리지 않던 것을 고쳤어요. 가로로 긴 사진이 자기 칸을 넘어 옆 키를 덮고 있었어요": {
     "v": "Korjattu: kuvafraasin viereiset näppäimet eivät reagoineet. Leveä kuva ylitti ruutunsa ja peitti viereisen näppäimen",
@@ -9893,7 +9893,7 @@
   },
   "잠긴 단축어라 복사되지 않아요. 눌러서 인증하면 입력돼요.": {
     "v": "Lukittua fraasia ei voi kopioida. Napauta näppäintä ja todenna, niin se lisätään.",
-    "src": "ce28495ced"
+    "src": "65dcd0fde8"
   },
   "잠긴 단축어를 열 수 없어요": {
     "v": "Lukittuja fraaseja ei voi avata",
@@ -10196,7 +10196,7 @@
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
     "v": "Järjestely ei poista fraaseja. Kun poistat luokan, sen fraasit siirtyvät Perus-välilehdelle.",
-    "src": "f397ff1ecb"
+    "src": "1b17ee9358"
   },
   "정말 백업할까요?": {
     "v": "Varmuuskopioidaanko silti?",
@@ -10753,7 +10753,7 @@
   },
   "처음 쓰는 분께는 만들라고 하지 않고, 준비된 단축어를 하나씩 눌러보게 안내해요": {
     "v": "Uusia käyttäjiä ei enää pyydetä luomaan mitään. Heille annetaan valmiita fraaseja kokeiltavaksi",
-    "src": "adfb64d0e0"
+    "src": "8bf388fac3"
   },
   "처음 쓰시는 분께 쓰임새에 맞는 예시를 세 개씩 보여드려요": {
     "v": "Uusi täällä? Kolme esimerkkiä, jotka sopivat tapaasi käyttää",
@@ -10785,7 +10785,7 @@
   },
   "첫 단축어까지 못 갔어요. 여기가 막히면 그 뒤는 전부 안 일어나요.": {
     "v": "He eivät päässeet ensimmäiseen fraasiin. Jos tässä tyssää, mikään ei tapahdu sen jälkeen.",
-    "src": "88a9af0d06"
+    "src": "a78cbb03d3"
   },
   "첫 단축어를 만드는 자리까지 안내가 이어져요. 이름, 값을 가져오는 방법, 붙여넣을 내용, 저장까지 위에서부터 하나씩 짚어 드려요": {
     "v": "Opastus jatkuu ensimmäisen fraasin luontiin: nimi, arvon lähde, liitettävä sisältö ja tallennus, ylhäältä alas.",
@@ -11127,7 +11127,7 @@
   },
   "카테고리 %1$d개 가운데 %2$d개에는 단축어가 하나도 없어요. 안 쓰는 것을 정리하면 목록을 옆으로 넘길 때 훨씬 가벼워집니다.": {
     "v": "Kategorioita on %1$d, ja %2$d:ssa ei ole yhtään fraasia. Käyttämättömien siivoaminen keventää luettelon selaamista.",
-    "src": "5ef80cb556"
+    "src": "3ddd12f865"
   },
   "카테고리 '%@'": {
     "v": "Kategoria '%@'",
@@ -11584,7 +11584,7 @@
   },
   "키를 길게 누르면 값이 키보드를 꽉 채워 보여요. 잠긴 단축어는 값을 보여주지 않아요": {
     "v": "Pidä näppäintä painettuna, niin arvo täyttää näppäimistön. Lukitut fraasit eivät näytä arvoaan.",
-    "src": "7876fc5bf8"
+    "src": "bfc6307746"
   },
   "키를 누를 때 진동": {
     "v": "Värinä näppäimiä painaessa",
@@ -12017,7 +12017,7 @@
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Kun napautat välilehteä uudelleen, vaihdat fraasilistan ja näppäimistön välillä.",
-    "src": "0cc180a325"
+    "src": "ab9a46b4dc"
   },
   "탭하면 PIN 인증 후 붙여넣기합니다": {
     "v": "Napauta, niin liitetään PIN-tunnuksen vahvistuksen jälkeen.",

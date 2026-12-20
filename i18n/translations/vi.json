@@ -3989,7 +3989,7 @@
   },
   "단축어 %1$d칸 남았어요": {
     "v": "Còn %1$d chỗ cho cụm từ",
-    "src": "479a6c5d83"
+    "src": "d123e2154b"
   },
   "단축어 %d개": {
     "v": "%d cụm từ",
@@ -4053,7 +4053,7 @@
   },
   "단축어 관리": {
     "v": "Cụm từ",
-    "src": "144e72245c"
+    "src": "cdbeba8c30"
   },
   "단축어 구분 표시": {
     "v": "Hiện dấu phân biệt",
@@ -4141,7 +4141,7 @@
   },
   "단축어 수": {
     "v": "Số cụm từ",
-    "src": "dc854ee6ca"
+    "src": "a346286510"
   },
   "단축어 수정": {
     "v": "Sửa cụm từ",
@@ -4213,7 +4213,7 @@
   },
   "단축어 키 판으로 바꿉니다": {
     "v": "Chuyển sang bàn phím cụm từ",
-    "src": "2c793ede35"
+    "src": "53f124a03f"
   },
   "단축어 탭을 열었을 때 보이는 화면이에요. 어느 쪽을 골라도 저장한 단축어는 그대로예요.": {
     "v": "Màn hình bạn thấy khi mở tab Cụm từ. Chọn bên nào thì các cụm từ đã lưu vẫn giữ nguyên.",
@@ -4321,7 +4321,7 @@
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "v": "Khi tạo cụm từ, chạm Quét chữ vào, chụp ảnh rồi lướt ngón tay qua phần bạn cần. Chỉ chữ đó được đưa vào giá trị: chỉ số tài khoản từ sổ ngân hàng, chỉ số điện thoại từ danh thiếp.",
-    "src": "43153f8ee0"
+    "src": "383845d531"
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "v": "Đã sửa lỗi ứng dụng tắt khi bạn xóa bước tiếp theo lúc đang tạo cụm từ",
@@ -4333,7 +4333,7 @@
   },
   "단축어를 만듦": {
     "v": "Đã tạo cụm từ",
-    "src": "0a6bbc0851"
+    "src": "51008ca015"
   },
   "단축어를 몇 개 더 만드시면 그에 맞는 예시와 기능을 먼저 보여 드려요. 그때까지는 모두에게 맞는 것부터 보여 드려요.": {
     "v": "Bạn tạo thêm vài cụm từ nữa, chúng tôi sẽ hiển thị trước các ví dụ và tính năng phù hợp với bạn. Cho đến lúc đó, bạn sẽ thấy những gì phù hợp với mọi người.",
@@ -4373,7 +4373,7 @@
   },
   "단축어를 탭해보세요. 클립보드에 바로 복사돼요.": {
     "v": "Chạm vào một cụm từ: nội dung được chép thẳng vào bảng tạm.",
-    "src": "c68f8fba0f"
+    "src": "b1b5fc6019"
   },
   "닫기": {
     "v": "Đóng",
@@ -5725,7 +5725,7 @@
   },
   "보관함에 담아 둬요. 나중에 앱에서 단축어로 만들지 정하면 돼요.": {
     "v": "Chúng tôi sẽ giữ trong Hộp thư đến để bạn quyết định sau có tạo thành Cụm từ hay không.",
-    "src": "4a86c5f66b"
+    "src": "e1e1cea9ca"
   },
   "보기": {
     "v": "Xem",
@@ -6421,7 +6421,7 @@
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Nhấn vào cụm từ đang sáng",
-    "src": "3ea9f77272"
+    "src": "48133d480d"
   },
   "빠르고 간편하게 리뷰를 남길 수 있습니다 (권장)": {
     "v": "Cách nhanh và dễ để để lại đánh giá (Khuyên dùng)",
@@ -6637,7 +6637,7 @@
   },
   "사파리 등에서 공유하면 바로 단축어로 담겨요. 앱에 들어가 한 번 더 누르지 않아도 돼요": {
     "v": "Chia sẻ từ Safari là được lưu ngay thành cụm từ, không cần thêm bước nào trong ứng dụng",
-    "src": "5df8001ac8"
+    "src": "a544b4fdae"
   },
   "사흘에 한 번, 아직 안 본 것만 하나씩 알려드려요. 다 보고 나면 더 뜨지 않아요.": {
     "v": "Ba ngày một lần, chỉ nhắc mẹo bạn chưa xem. Xem hết rồi thì sẽ không hiện nữa.",
@@ -7109,7 +7109,7 @@
   },
   "설정을 열면 단축어를 몇 칸 더 만들 수 있는지 맨 위에 보여요": {
     "v": "Mở Cài đặt để xem bạn còn tạo thêm được bao nhiêu cụm từ, ngay ở đầu trang",
-    "src": "9d24f0dfce"
+    "src": "afe3b888cd"
   },
   "설정을 열어 아래 두 단계를 순서대로 완료해주세요": {
     "v": "Mở Cài đặt và hoàn tất hai bước bên dưới theo thứ tự",
@@ -7653,7 +7653,7 @@
   },
   "아직 단축어가 없어요. 위 + 를 눌러 하나 만들어요.": {
     "v": "Chưa có cụm từ nào. Chạm + ở trên để tạo một cụm từ.",
-    "src": "aae712a392"
+    "src": "55ca4833a2"
   },
   "아직 담아 둔 것이 없어요": {
     "v": "Chưa có gì được lưu",
@@ -8973,7 +8973,7 @@
   },
   "이미지 단축어 수": {
     "v": "Số cụm từ hình ảnh",
-    "src": "3cc8c32e67"
+    "src": "35721e6a2d"
   },
   "이미지 단축어 옆의 키가 눌리지 않던 것을 고쳤어요. 가로로 긴 사진이 자기 칸을 넘어 옆 키를 덮고 있었어요": {
     "v": "Đã sửa lỗi các phím cạnh cụm từ hình ảnh không phản hồi. Ảnh ngang rộng tràn ra khỏi ô và che phím bên cạnh",
@@ -9605,7 +9605,7 @@
   },
   "잠긴 단축어라 복사되지 않아요. 눌러서 인증하면 입력돼요.": {
     "v": "Cụm từ đã khóa không thể sao chép. Nhấn vào phím và xác thực để nhập.",
-    "src": "ce28495ced"
+    "src": "65dcd0fde8"
   },
   "잠긴 단축어를 열 수 없어요": {
     "v": "Không thể mở cụm từ đã khóa",
@@ -9905,7 +9905,7 @@
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
     "v": "Sắp xếp không xoá cụm từ nào. Khi bạn xoá một danh mục, các cụm từ bên trong sẽ chuyển sang tab Cơ bản.",
-    "src": "f397ff1ecb"
+    "src": "1b17ee9358"
   },
   "정말 백업할까요?": {
     "v": "Vẫn sao lưu?",
@@ -10441,7 +10441,7 @@
   },
   "처음 쓰는 분께는 만들라고 하지 않고, 준비된 단축어를 하나씩 눌러보게 안내해요": {
     "v": "Người mới không còn bị yêu cầu tự tạo. Chúng tôi đưa sẵn các cụm từ có sẵn để bạn thử",
-    "src": "adfb64d0e0"
+    "src": "8bf388fac3"
   },
   "처음 쓰시는 분께 쓰임새에 맞는 예시를 세 개씩 보여드려요": {
     "v": "Bạn mới dùng? Ba ví dụ phù hợp với cách bạn dùng",
@@ -10473,7 +10473,7 @@
   },
   "첫 단축어까지 못 갔어요. 여기가 막히면 그 뒤는 전부 안 일어나요.": {
     "v": "Họ chưa tạo cụm từ đầu tiên. Nếu bước này bị kẹt, các bước sau sẽ không xảy ra.",
-    "src": "88a9af0d06"
+    "src": "a78cbb03d3"
   },
   "첫 단축어를 만드는 자리까지 안내가 이어져요. 이름, 값을 가져오는 방법, 붙여넣을 내용, 저장까지 위에서부터 하나씩 짚어 드려요": {
     "v": "Phần hướng dẫn theo bạn đến lúc tạo cụm từ đầu tiên, đi qua từng mục từ trên xuống: tên, nguồn của giá trị, nội dung sẽ dán và Lưu.",
@@ -10809,7 +10809,7 @@
   },
   "카테고리 %1$d개 가운데 %2$d개에는 단축어가 하나도 없어요. 안 쓰는 것을 정리하면 목록을 옆으로 넘길 때 훨씬 가벼워집니다.": {
     "v": "Trong %1$d danh mục, có %2$d danh mục chưa có cụm từ nào. Dọn những mục bạn không dùng sẽ giúp việc vuốt qua danh sách nhẹ hơn nhiều.",
-    "src": "5ef80cb556"
+    "src": "3ddd12f865"
   },
   "카테고리 '%@'": {
     "v": "Danh mục '%@'",
@@ -11257,7 +11257,7 @@
   },
   "키를 길게 누르면 값이 키보드를 꽉 채워 보여요. 잠긴 단축어는 값을 보여주지 않아요": {
     "v": "Nhấn giữ một phím để giá trị hiện đầy bàn phím. Cụm từ bị khóa không bao giờ hiện giá trị.",
-    "src": "7876fc5bf8"
+    "src": "bfc6307746"
   },
   "키를 누를 때 진동": {
     "v": "Rung khi bạn nhấn phím",
@@ -11681,7 +11681,7 @@
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Nhấn tab lần nữa để chuyển giữa danh sách cụm từ và bàn phím",
-    "src": "0cc180a325"
+    "src": "ab9a46b4dc"
   },
   "탭하면 PIN 인증 후 붙여넣기합니다": {
     "v": "Nhấn để dán sau khi xác thực mã PIN",
