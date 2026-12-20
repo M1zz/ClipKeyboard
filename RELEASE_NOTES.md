@@ -56,7 +56,7 @@ Sensitive values like card numbers stay locked
 可以用照片裡的文字建立片語
 卡號等重要內容會上鎖保存
 
-### App Store (ru)
+### App Store (Russian)
 
 Удерживайте пробел и ведите пальцем, курсор сдвинется
 Сохраняйте выделенный текст прямо с клавиатуры
@@ -88,7 +88,7 @@ Der nächste passende Baustein steht jetzt vorn
 Erstelle Textbausteine aus Text in Fotos
 Sensible Werte wie Kartennummern bleiben gesperrt
 
-### App Store (th)
+### App Store (Thai)
 
 กดเว้นวรรคค้างแล้วเลื่อนเพื่อย้ายเคอร์เซอร์
 บันทึกข้อความที่เลือกได้จากแป้นพิมพ์
@@ -96,7 +96,7 @@ Sensible Werte wie Kartennummern bleiben gesperrt
 สร้างข้อความลัดจากตัวอักษรในรูป
 ข้อมูลสำคัญเช่นเลขบัตรจะถูกล็อกไว้
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Giữ phím cách rồi trượt để di chuyển con trỏ
 Lưu đoạn chữ đã chọn ngay từ bàn phím
@@ -112,7 +112,7 @@ L'extrait utile ensuite s'affiche en premier
 Créez un extrait à partir du texte d'une photo
 Les données sensibles, comme les cartes, sont verrouillées
 
-### App Store (it)
+### App Store (Italian)
 
 Tieni premuto spazio e scorri per muovere il cursore
 Salva il testo scelto direttamente dalla tastiera
@@ -128,7 +128,7 @@ O próximo atalho útil aparece primeiro
 Crie atalhos com o texto de uma foto
 Dados sensíveis, como cartões, ficam bloqueados
 
-### App Store (cs)
+### App Store (Czech)
 
 Podržte mezerník a tahem posuňte kurzor
 Vybraný text uložíte přímo z klávesnice
@@ -136,7 +136,7 @@ Další potřebný úryvek se ukáže jako první
 Vytvořte úryvek z textu na fotce
 Citlivé údaje, třeba čísla karet, jsou zamčené
 
-### App Store (da)
+### App Store (Danish)
 
 Hold mellemrum og træk for at flytte markøren
 Gem valgt tekst direkte fra tastaturet
@@ -144,7 +144,7 @@ Den næste tekstbid du skal bruge vises først
 Lav tekstbidder af tekst i et foto
 Følsomme data som kortnumre holdes låst
 
-### App Store (el)
+### App Store (Greek)
 
 Κρατήστε το διάστημα και σύρετε για να πάει ο κέρσορας
 Αποθηκεύστε επιλεγμένο κείμενο από το πληκτρολόγιο
@@ -152,7 +152,7 @@ Følsomme data som kortnumre holdes låst
 Φτιάξτε απόσπασμα από κείμενο σε φωτογραφία
 Ευαίσθητα στοιχεία, όπως κάρτες, μένουν κλειδωμένα
 
-### App Store (fi)
+### App Store (Finnish)
 
 Pidä välilyöntiä ja liu'uta kohdistinta
 Tallenna valittu teksti suoraan näppäimistöltä
@@ -160,7 +160,7 @@ Seuraavaksi tarvittava teksti näkyy ensin
 Luo tekstipätkä kuvan tekstistä
 Arkaluontoiset tiedot, kuten korttinumerot, lukitaan
 
-### App Store (id)
+### App Store (Indonesian)
 
 Tahan spasi lalu geser untuk memindahkan kursor
 Simpan teks terpilih langsung dari papan ketik
@@ -168,7 +168,7 @@ Potongan teks berikutnya muncul lebih dulu
 Buat potongan teks dari tulisan di foto
 Data penting seperti nomor kartu tetap terkunci
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Hold mellomrom og dra for å flytte markøren
 Lagre valgt tekst rett fra tastaturet
@@ -176,7 +176,7 @@ Neste tekstbit du trenger vises først
 Lag tekstbiter av tekst i et bilde
 Sensitive data som kortnumre holdes låst
 
-### App Store (nl)
+### App Store (Dutch)
 
 Houd de spatiebalk vast en schuif de cursor
 Bewaar gekozen tekst direct vanuit het toetsenbord
@@ -184,7 +184,7 @@ Het volgende fragment dat je nodig hebt staat vooraan
 Maak fragmenten van tekst in een foto
 Gevoelige gegevens zoals kaartnummers blijven op slot
 
-### App Store (pl)
+### App Store (Polish)
 
 Przytrzymaj spację i przesuń, aby ruszyć kursorem
 Zapisuj zaznaczony tekst prosto z klawiatury
@@ -192,7 +192,7 @@ Następny potrzebny fragment pojawia się pierwszy
 Twórz fragmenty z tekstu na zdjęciu
 Ważne dane, jak numery kart, są zablokowane
 
-### App Store (sv)
+### App Store (Swedish)
 
 Håll ned mellanslag och dra för att flytta markören
 Spara markerad text direkt från tangentbordet
@@ -200,7 +200,7 @@ Nästa textsnutt du behöver visas först
 Skapa textsnuttar av text i ett foto
 Känsliga uppgifter som kortnummer hålls låsta
 
-### App Store (tr)
+### App Store (Turkish)
 
 Boşluk tuşunu basılı tutup kaydırarak imleci oynatın
 Seçtiğiniz metni doğrudan klavyeden kaydedin
@@ -208,7 +208,7 @@ Sıradaki metin kısayolu önce görünür
 Fotoğraftaki yazıdan metin kısayolu oluşturun
 Kart numarası gibi önemli bilgiler kilitli kalır
 
-### App Store (ar)
+### App Store (Arabic)
 
 اضغط مطولًا على المسافة واسحب لتحريك المؤشر
 احفظ النص المحدد مباشرة من لوحة المفاتيح
