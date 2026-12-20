@@ -14,6 +14,208 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+스페이스를 누른 채 밀면 커서가 움직여요
+키보드에서 고른 글을 바로 단축어로 담아요
+다음에 넣을 단축어를 먼저 보여 드려요
+사진 속 글자로 단축어를 만들 수 있어요
+카드번호 같은 중요한 값은 잠가서 보관해요
+
+### App Store (en-US)
+
+Hold the space bar and slide to move the cursor
+Save selected text as a snippet from the keyboard
+The snippet you need next now shows up first
+Make a snippet from text in a photo
+Sensitive values like card numbers stay locked
+
+### App Store (en-GB)
+
+Hold the space bar and slide to move the cursor
+Save selected text as a snippet from the keyboard
+The snippet you need next now shows up first
+Make a snippet from text in a photo
+Sensitive values like card numbers stay locked
+
+### App Store (zh-Hans)
+
+按住空格键滑动就能移动光标
+在键盘里直接把选中的文字存为短语
+下一个要用的短语会先显示出来
+可以用照片里的文字创建短语
+银行卡号等重要内容会加锁保存
+
+### App Store (zh-Hant)
+
+按住空白鍵滑動就能移動游標
+在鍵盤裡直接把選取的文字存成片語
+下一個要用的片語會先顯示出來
+可以用照片裡的文字建立片語
+卡號等重要內容會上鎖保存
+
+### App Store (ru)
+
+Удерживайте пробел и ведите пальцем, курсор сдвинется
+Сохраняйте выделенный текст прямо с клавиатуры
+Следующая нужная заготовка появляется первой
+Создавайте заготовки из текста на фото
+Важные данные, например номера карт, под замком
+
+### App Store (ja)
+
+空白キーを長押しして動かすとカーソルが動きます
+キーボードで選んだ文をそのまま保存できます
+次に使いそうな定型文を先に出します
+写真の文字から定型文を作れます
+カード番号などの大事な値は鍵をかけて保管します
+
+### App Store (es-MX)
+
+Mantén la barra espaciadora y desliza el cursor
+Guarda el texto elegido desde el teclado
+El fragmento que necesitas después sale primero
+Crea fragmentos con el texto de una foto
+Los datos sensibles, como tarjetas, van bloqueados
+
+### App Store (de-DE)
+
+Leertaste halten und wischen bewegt den Cursor
+Markierten Text direkt in der Tastatur speichern
+Der nächste passende Baustein steht jetzt vorn
+Erstelle Textbausteine aus Text in Fotos
+Sensible Werte wie Kartennummern bleiben gesperrt
+
+### App Store (th)
+
+กดเว้นวรรคค้างแล้วเลื่อนเพื่อย้ายเคอร์เซอร์
+บันทึกข้อความที่เลือกได้จากแป้นพิมพ์
+ข้อความที่จะใช้ต่อไปจะแสดงก่อน
+สร้างข้อความลัดจากตัวอักษรในรูป
+ข้อมูลสำคัญเช่นเลขบัตรจะถูกล็อกไว้
+
+### App Store (vi)
+
+Giữ phím cách rồi trượt để di chuyển con trỏ
+Lưu đoạn chữ đã chọn ngay từ bàn phím
+Mẫu cần dùng tiếp theo hiện lên trước
+Tạo mẫu từ chữ trong ảnh
+Dữ liệu quan trọng như số thẻ được khóa lại
+
+### App Store (fr-FR)
+
+Maintenez la barre d'espace pour déplacer le curseur
+Enregistrez le texte choisi depuis le clavier
+L'extrait utile ensuite s'affiche en premier
+Créez un extrait à partir du texte d'une photo
+Les données sensibles, comme les cartes, sont verrouillées
+
+### App Store (it)
+
+Tieni premuto spazio e scorri per muovere il cursore
+Salva il testo scelto direttamente dalla tastiera
+Il prossimo frammento utile compare per primo
+Crea frammenti dal testo di una foto
+I dati sensibili, come le carte, restano bloccati
+
+### App Store (pt-BR)
+
+Segure o espaço e deslize para mover o cursor
+Salve o texto escolhido direto no teclado
+O próximo atalho útil aparece primeiro
+Crie atalhos com o texto de uma foto
+Dados sensíveis, como cartões, ficam bloqueados
+
+### App Store (cs)
+
+Podržte mezerník a tahem posuňte kurzor
+Vybraný text uložíte přímo z klávesnice
+Další potřebný úryvek se ukáže jako první
+Vytvořte úryvek z textu na fotce
+Citlivé údaje, třeba čísla karet, jsou zamčené
+
+### App Store (da)
+
+Hold mellemrum og træk for at flytte markøren
+Gem valgt tekst direkte fra tastaturet
+Den næste tekstbid du skal bruge vises først
+Lav tekstbidder af tekst i et foto
+Følsomme data som kortnumre holdes låst
+
+### App Store (el)
+
+Κρατήστε το διάστημα και σύρετε για να πάει ο κέρσορας
+Αποθηκεύστε επιλεγμένο κείμενο από το πληκτρολόγιο
+Το επόμενο απόσπασμα εμφανίζεται πρώτο
+Φτιάξτε απόσπασμα από κείμενο σε φωτογραφία
+Ευαίσθητα στοιχεία, όπως κάρτες, μένουν κλειδωμένα
+
+### App Store (fi)
+
+Pidä välilyöntiä ja liu'uta kohdistinta
+Tallenna valittu teksti suoraan näppäimistöltä
+Seuraavaksi tarvittava teksti näkyy ensin
+Luo tekstipätkä kuvan tekstistä
+Arkaluontoiset tiedot, kuten korttinumerot, lukitaan
+
+### App Store (id)
+
+Tahan spasi lalu geser untuk memindahkan kursor
+Simpan teks terpilih langsung dari papan ketik
+Potongan teks berikutnya muncul lebih dulu
+Buat potongan teks dari tulisan di foto
+Data penting seperti nomor kartu tetap terkunci
+
+### App Store (nb)
+
+Hold mellomrom og dra for å flytte markøren
+Lagre valgt tekst rett fra tastaturet
+Neste tekstbit du trenger vises først
+Lag tekstbiter av tekst i et bilde
+Sensitive data som kortnumre holdes låst
+
+### App Store (nl)
+
+Houd de spatiebalk vast en schuif de cursor
+Bewaar gekozen tekst direct vanuit het toetsenbord
+Het volgende fragment dat je nodig hebt staat vooraan
+Maak fragmenten van tekst in een foto
+Gevoelige gegevens zoals kaartnummers blijven op slot
+
+### App Store (pl)
+
+Przytrzymaj spację i przesuń, aby ruszyć kursorem
+Zapisuj zaznaczony tekst prosto z klawiatury
+Następny potrzebny fragment pojawia się pierwszy
+Twórz fragmenty z tekstu na zdjęciu
+Ważne dane, jak numery kart, są zablokowane
+
+### App Store (sv)
+
+Håll ned mellanslag och dra för att flytta markören
+Spara markerad text direkt från tangentbordet
+Nästa textsnutt du behöver visas först
+Skapa textsnuttar av text i ett foto
+Känsliga uppgifter som kortnummer hålls låsta
+
+### App Store (tr)
+
+Boşluk tuşunu basılı tutup kaydırarak imleci oynatın
+Seçtiğiniz metni doğrudan klavyeden kaydedin
+Sıradaki metin kısayolu önce görünür
+Fotoğraftaki yazıdan metin kısayolu oluşturun
+Kart numarası gibi önemli bilgiler kilitli kalır
+
+### App Store (ar)
+
+اضغط مطولًا على المسافة واسحب لتحريك المؤشر
+احفظ النص المحدد مباشرة من لوحة المفاتيح
+يظهر أولًا النص الذي ستحتاجه بعد ذلك
+أنشئ نصًا محفوظًا من كلام داخل صورة
+البيانات الحساسة مثل أرقام البطاقات تبقى مقفلة
+
 ## 2026.51.3
 
 ### 앱스토어 (한국어)
