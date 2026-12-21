@@ -5218,6 +5218,10 @@
     "v": "Vlastní fráze můžete vytvořit později. Nejdřív na některou klepněte a uvidíte, co umí.",
     "src": "235cae7e81"
   },
+  "만든 것은 그대로 쓰고, 새로 만들려면 업그레이드가 필요해요": {
+    "v": "Co jste vytvořili, funguje dál. Pro další je potřeba upgrade.",
+    "src": "9a08b594f0"
+  },
   "만든 단축어는 결제하지 않아도 계속 써요": {
     "v": "Vytvořené zkratky fungují i bez placení",
     "src": "0c7057a722"
@@ -5557,6 +5561,15 @@
   "무료 %1$d개 · 지금 %2$d개": {
     "v": "Zdarma: %1$d · Nyní: %2$d",
     "src": "5d017ebee9"
+  },
+  "무료 %d번을 다 썼어요": {
+    "v": {
+      "one": "Využili jste všech %d bezplatných použití",
+      "few": "Využili jste všechna %d bezplatná použití",
+      "many": "Využili jste všech %d bezplatných použití",
+      "other": "Využili jste všech %d bezplatných použití"
+    },
+    "src": "77d1ae6e38"
   },
   "무료 단축어 %d칸 남았어요. Pro로 무제한": {
     "v": {

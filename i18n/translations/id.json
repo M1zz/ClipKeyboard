@@ -4889,6 +4889,10 @@
     "v": "Cara membuat sendiri bisa nanti. Ketuk satu dulu dan lihat fungsinya.",
     "src": "235cae7e81"
   },
+  "만든 것은 그대로 쓰고, 새로 만들려면 업그레이드가 필요해요": {
+    "v": "Yang sudah Anda buat tetap bisa dipakai. Untuk menambah, silakan upgrade.",
+    "src": "9a08b594f0"
+  },
   "만든 단축어는 결제하지 않아도 계속 써요": {
     "v": "Pintasan yang sudah dibuat tetap bisa dipakai tanpa bayar",
     "src": "0c7057a722"
@@ -5228,6 +5232,10 @@
   "무료 %1$d개 · 지금 %2$d개": {
     "v": "Gratis: %1$d · Sekarang: %2$d",
     "src": "5d017ebee9"
+  },
+  "무료 %d번을 다 썼어요": {
+    "v": "Anda sudah memakai semua %d jatah gratis",
+    "src": "77d1ae6e38"
   },
   "무료 단축어 %d칸 남았어요. Pro로 무제한": {
     "v": "Sisa %d slot frasa gratis, beralih ke Pro untuk tanpa batas",

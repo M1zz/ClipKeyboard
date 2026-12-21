@@ -44,6 +44,22 @@ final class FreeUseTests: XCTestCase {
         ProFeatureManager.isPro || ProFeatureManager.isGrandfathered || ProFeatureManager.isInTrial
     }
 
+    // MARK: - 설정 맨 위 요금 줄
+
+    func test_무료_기간을_다_쓰면_설정이_다_썼다고_말한다() {
+        func status(pro: Bool = false, active: Bool, tier: AccessTier = .free, trial: Bool = false) -> SettingsPlanStatus {
+            SettingsPlanStatus.resolve(hasPermanentPro: pro, freeUseActive: active, purchasedTier: tier, isInTrial: trial)
+        }
+        XCTAssertEqual(status(active: true), .freeUse, "문턱 전에는 몇 번 남았는지를 말한다")
+        XCTAssertEqual(status(active: false), .freeUseEnded,
+                       "문턱 뒤에 줄이 말없이 사라지면 왜 한도가 생겼는지 알 길이 없다")
+        // 돈을 낸 사람 · 체험 중인 사람에게는 '다 썼다' 를 말하지 않는다
+        XCTAssertEqual(status(pro: true, active: false, tier: .pro), .pro)
+        XCTAssertEqual(status(active: false, tier: .plus), .plus)
+        XCTAssertEqual(status(active: true, tier: .plus), .plus, "Plus 를 샀으면 무료 기간 줄 대신 Plus 줄")
+        XCTAssertEqual(status(active: false, trial: true), .trial)
+    }
+
     // MARK: - ① 문턱 전에는 전부 열려 있다
 
     func test_문턱_전에는_전부_열려_있고_문턱에서_닫힌다() {

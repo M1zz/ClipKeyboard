@@ -7313,6 +7313,12 @@
     "comment": "Tutorial welcome: body",
     "h": "235cae7e81"
   },
+  "만든 것은 그대로 쓰고, 새로 만들려면 업그레이드가 필요해요": {
+    "ko": "만든 것은 그대로 쓰고, 새로 만들려면 업그레이드가 필요해요",
+    "en": "Everything you made still works. To add more, upgrade.",
+    "comment": "Settings: subtitle after the free use period ended. Existing shortcuts keep working, creating new ones beyond the free limit needs a paid plan",
+    "h": "9a08b594f0"
+  },
   "만든 단축어는 결제하지 않아도 계속 써요": {
     "ko": "만든 단축어는 결제하지 않아도 계속 써요",
     "en": "Snippets you made keep working without paying",
@@ -7822,6 +7828,12 @@
     "en": "Free: %1$d · Now: %2$d",
     "comment": "Pro benefits row: the free limit, then how many the user has now",
     "h": "5d017ebee9"
+  },
+  "무료 %d번을 다 썼어요": {
+    "ko": "무료 %d번을 다 썼어요",
+    "en": "You've used all %d free uses",
+    "comment": "Settings: row title shown after the free use period ended. %d is the number of free uses, e.g. 100",
+    "h": "77d1ae6e38"
   },
   "무료 단축어 %d칸 남았어요. Pro로 무제한": {
     "ko": "무료 단축어 %d칸 남았어요. Pro로 무제한",

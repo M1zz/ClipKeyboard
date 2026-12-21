@@ -40,7 +40,8 @@ struct SettingView: View {
     /// → 그랜드파더/TestFlight 유저도 "Pro 활성화됨"으로 올바르게 표시(업그레이드 안내 X)
     @ViewBuilder
     private var proRows: some View {
-        if ProFeatureManager.hasPermanentPro {
+        switch SettingsPlanStatus.current {
+        case .pro:
             // 누르면 **지금 누리는 혜택과 그 양**을 본다(ProBenefitsView).
             // 산 사람에게 "활성화됨" 한 줄은 영수증일 뿐이다. 무엇을 얼마나 쓰고 있는지가 보여야 산 값이 보인다.
             FoldLink(destination: ProBenefitsView()) {
@@ -57,7 +58,7 @@ struct SettingView: View {
                 .accessibilityLabel(NSLocalizedString("Pro 활성화됨", comment: "Pro activated"))
             }
             subscriptionRows
-        } else if FreeUse.isActive && ProFeatureManager.purchasedTier < .plus {   // Plus 를 샀으면 아래 Plus 줄
+        case .freeUse:
             // 무료로 쓰는 기간 - 칸 수 대신 **몇 번 남았는지**를 말한다. 이 동안은 칸이 무제한이라
             // 아래 `remainingSlotsRow` 를 그리면 한도 숫자 대신 Int.max 가 찍힌다.
             // ⚠️ 설정의 다른 줄처럼 **화면으로 넘어간다**(FoldLink). 예전에는 꺾쇠만 그린 단추가 시트를 띄워,
@@ -87,7 +88,7 @@ struct SettingView: View {
             }
             .accessibilityHint(NSLocalizedString("무료로 쓰는 방법을 봅니다", comment: "Settings: open free use guide hint"))
 
-        } else if ProFeatureManager.purchasedTier == .plus {
+        case .plus:
             // Plus 를 쓰는 사람: 지금 칸과 **다음 칸(Pro)** 을 함께 말한다
             FoldLink(destination: PaywallView(embedded: true)) {
                 HStack(spacing: 12) {
@@ -105,7 +106,7 @@ struct SettingView: View {
                 }
             }
             subscriptionRows
-        } else if ProFeatureManager.isInTrial {
+        case .trial:
             FoldLink(destination: PaywallView(embedded: true)) {
                 HStack {
                     Image(systemName: AppSymbol.clockBadgeCheckmarkFill)
@@ -123,7 +124,8 @@ struct SettingView: View {
             }
             .accessibilityHint(NSLocalizedString("Pro 업그레이드 화면을 엽니다", comment: "Open paywall hint"))
 
-        } else {
+        case .freeUseEnded:
+            freeUseEndedRow
             remainingSlotsRow
             FoldLink(destination: PaywallView(embedded: true)) {
                 HStack {
@@ -145,6 +147,30 @@ struct SettingView: View {
             .accessibilityHint(NSLocalizedString("Pro 업그레이드 화면을 엽니다", comment: "Open paywall hint"))
 
         }
+    }
+
+    /// **무료로 다 쓰는 기간이 끝났다**는 것을 설정이 계속 말한다.
+    ///
+    /// 왜 있는가: 문턱에 닿으면 "무료로 쓰는 중" 줄이 사라지고 영수증 화면이 한 번 뜰 뿐이었다. 그 화면을
+    /// 닫은 사람은 왜 한도가 생겼는지 설정 어디에서도 알 수 없어, 있던 것이 사라졌다고 느꼈다(2026-12 사용자 문의).
+    /// 누르면 무엇이 그대로이고 무엇이 달라지는지 말하는 안내 화면으로 간다(문턱 뒤에는 이 줄이 유일한 입구다).
+    private var freeUseEndedRow: some View {
+        FoldLink(destination: FreeUseGuideView(embedded: true)) {
+            HStack(spacing: 12) {
+                Image(systemName: AppSymbol.sparkles)
+                    .font(.title2)
+                    .foregroundColor(.orange)
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(String(format: NSLocalizedString("무료 %d번을 다 썼어요", comment: "Settings: row title shown after the free use period ended. %d is the number of free uses, e.g. 100"), FreeUse.threshold))
+                        .font(.headline).foregroundColor(theme.text)
+                    Text(NSLocalizedString("만든 것은 그대로 쓰고, 새로 만들려면 업그레이드가 필요해요", comment: "Settings: subtitle after the free use period ended. Existing shortcuts keep working, creating new ones beyond the free limit needs a paid plan"))
+                        .font(.body).foregroundColor(theme.textMuted)
+                }
+                Spacer()
+            }
+        }
+        .accessibilityHint(NSLocalizedString("무료로 쓰는 방법을 봅니다", comment: "Settings: open free use guide hint"))
     }
 
     /// **몇 개 더 만들 수 있는가** - Pro 구매 자리 바로 위.
@@ -1184,5 +1210,39 @@ struct KeyColorSettingsView: View {
         .background(theme.surfaceAlt)
         .clipShape(RoundedRectangle(cornerRadius: theme.radiusMd, style: .continuous))
         .animation(.easeInOut(duration: 0.2), value: prefs.accent)
+    }
+}
+
+// MARK: - 설정 맨 위 요금 줄
+
+/// 설정 맨 위 요금 자리에 무엇을 보일지. 판정을 화면에서 떼어 시험으로 지킨다(`FreeUseTests`).
+enum SettingsPlanStatus: Equatable {
+    /// 프로 이상을 샀거나 그랜드파더.
+    case pro
+    /// 무료로 다 쓰는 기간 - 몇 번 남았는지.
+    case freeUse
+    /// Plus 를 쓰는 중 - 다음 칸은 Pro.
+    case plus
+    /// 7일 체험 중.
+    case trial
+    /// 무료 기간을 다 썼고 아무것도 사지 않았다 - **다 썼다는 것과 업그레이드 길**을 말한다.
+    case freeUseEnded
+
+    /// 상태만 받아 판정한다(순수 함수). 위에서부터 먼저 맞는 것이 이긴다.
+    static func resolve(hasPermanentPro: Bool, freeUseActive: Bool,
+                        purchasedTier: AccessTier, isInTrial: Bool) -> SettingsPlanStatus {
+        if hasPermanentPro { return .pro }
+        if freeUseActive && purchasedTier < .plus { return .freeUse }   // Plus 를 샀으면 Plus 줄
+        if purchasedTier == .plus { return .plus }
+        if isInTrial { return .trial }
+        return .freeUseEnded
+    }
+
+    /// 지금 이 기기의 상태.
+    static var current: SettingsPlanStatus {
+        resolve(hasPermanentPro: ProFeatureManager.hasPermanentPro,
+                freeUseActive: FreeUse.isActive,
+                purchasedTier: ProFeatureManager.purchasedTier,
+                isInTrial: ProFeatureManager.isInTrial)
     }
 }

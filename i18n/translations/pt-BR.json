@@ -5084,6 +5084,10 @@
     "v": "Você pode aprender a criar depois. Primeiro toque em um e veja o que ele faz.",
     "src": "235cae7e81"
   },
+  "만든 것은 그대로 쓰고, 새로 만들려면 업그레이드가 필요해요": {
+    "v": "O que você criou continua funcionando. Para criar mais, é preciso fazer upgrade.",
+    "src": "9a08b594f0"
+  },
   "만든 단축어는 결제하지 않아도 계속 써요": {
     "v": "Os atalhos que você criou continuam funcionando sem pagar",
     "src": "0c7057a722"
@@ -5423,6 +5427,13 @@
   "무료 %1$d개 · 지금 %2$d개": {
     "v": "Grátis: %1$d · Agora: %2$d",
     "src": "5d017ebee9"
+  },
+  "무료 %d번을 다 썼어요": {
+    "v": {
+      "one": "Você usou o %d uso grátis",
+      "other": "Você usou todos os %d usos grátis"
+    },
+    "src": "77d1ae6e38"
   },
   "무료 단축어 %d칸 남았어요. Pro로 무제한": {
     "v": {

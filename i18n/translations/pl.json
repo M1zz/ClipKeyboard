@@ -5218,6 +5218,10 @@
     "v": "Własne możesz zrobić później. Najpierw stuknij jedną i zobacz, co robi.",
     "src": "235cae7e81"
   },
+  "만든 것은 그대로 쓰고, 새로 만들려면 업그레이드가 필요해요": {
+    "v": "Zapisane elementy nadal działają. Aby dodać nowe, przejdź na wyższy plan.",
+    "src": "9a08b594f0"
+  },
   "만든 단축어는 결제하지 않아도 계속 써요": {
     "v": "Utworzone skróty działają bez płacenia",
     "src": "0c7057a722"
@@ -5557,6 +5561,15 @@
   "무료 %1$d개 · 지금 %2$d개": {
     "v": "Darmowe: %1$d · Teraz: %2$d",
     "src": "5d017ebee9"
+  },
+  "무료 %d번을 다 썼어요": {
+    "v": {
+      "one": "Wykorzystano %d darmowe użycie",
+      "few": "Wykorzystano %d darmowe użycia",
+      "many": "Wykorzystano %d darmowych użyć",
+      "other": "Wykorzystano %d darmowego użycia"
+    },
+    "src": "77d1ae6e38"
   },
   "무료 단축어 %d칸 남았어요. Pro로 무제한": {
     "v": {
