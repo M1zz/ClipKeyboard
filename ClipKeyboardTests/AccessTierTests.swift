@@ -132,4 +132,31 @@ final class AccessTierTests: XCTestCase {
         XCTAssertEqual(AccessTier.proMonthlyProductID, "com.Ysoup.TokenMemo.pro.monthly")
         XCTAssertEqual(AccessTier.retiredProProductIDs, ["com.Ysoup.TokenMemo.pro.halfoff"])
     }
+
+    /// Plus 만 산 사람은 회원 카드가 Plus(실버)로 서고, Pro 권한은 열리지 않는다.
+    func testPlusOnlyBuyer_GetsPlusCard_NotPro() {
+        let config = ClipKeyboardSpec.paywall!
+        let policy = config.gate
+        let plusOnly = AccessTier.productIDs(opening: .plus)
+        XCTAssertEqual(policy.tiers.map(\.id), ["plus", "pro"])
+
+        // 산 상품이 무엇이든(평생 · 월 · 연) Plus 칸이다.
+        for id in plusOnly {
+            XCTAssertEqual(policy.tierIndex(owning: [id]).map { policy.tiers[$0].id }, "plus", id)
+        }
+        XCTAssertEqual(LeeoCardGrade.of(planID: "plus", supporter: nil), .silver)
+
+        // Pro 권한이 아니다 - Plus 상품은 `entitlementIDs` 밖에 있다.
+        XCTAssertTrue(plusOnly.isDisjoint(with: config.entitlementIDs))
+        XCTAssertEqual(AccessTier.purchased(from: plusOnly), .plus)
+        // 등급은 아무것도 열지 않는다 - 판정은 예전 그대로다.
+        XCTAssertTrue(policy.tiers.allSatisfy(\.features.isEmpty))
+        XCTAssertFalse(LeeoGate(policy: policy, hasPro: false, isTrialActive: false).isUnlocked)
+
+        // Pro 칸은 Pro 권한 상품을 모두 담는다 - Pro 인 사람은 늘 가장 높은 칸이다.
+        XCTAssertEqual(Set(policy.tiers[1].productIDs), config.entitlementIDs)
+        for id in config.entitlementIDs {
+            XCTAssertEqual(policy.tierIndex(owning: plusOnly.union([id])), 1, id)
+        }
+    }
 }

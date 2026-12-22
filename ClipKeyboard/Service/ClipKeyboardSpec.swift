@@ -102,6 +102,17 @@ enum ClipKeyboardSpec: LeeoAppSpec {
         )
     }
 
+    /// 회원 카드 · 감사가 읽는 등급(Plus 실버 · Pro). **판정에는 쓰지 않는다** - `features` 가 비어 있어서
+    /// 무엇을 열고 막는지는 `AccessTier` 그대로다. 이 앱은 LeeoKit 페이월을 쓰지 않으니 화면도 그대로다.
+    /// ⚠️ Pro 칸에는 `entitlementIDs`(`proOrHigherProductIDs`)를 **모두** 적는다 - 빠진 Pro 상품이 있으면
+    ///    그 사람을 아래 칸으로 읽는다.
+    static let memberTiers: [LeeoTier] = [
+        LeeoTier(id: "plus", name: PaywallPlan.plus.name,
+                 productIDs: AccessTier.productIDs(opening: .plus).sorted(), features: []),
+        LeeoTier(id: "pro", name: PaywallPlan.pro.name,
+                 productIDs: AccessTier.proOrHigherProductIDs.sorted(), features: []),
+    ]
+
     static let monetization = LeeoMonetization.freemiumSubscription(
         LeeoSubscriptionConfig(
             productIDs: [AccessTier.plusProductID,
@@ -117,7 +128,8 @@ enum ClipKeyboardSpec: LeeoAppSpec {
             entitlementIDs: AccessTier.proOrHigherProductIDs,
             gate: LeeoGatePolicy(
                 freeLimits: ["shortcut": ProFeatureManager.freeMemoLimit],
-                warnWhenRemaining: 3
+                warnWhenRemaining: 3,
+                tiers: memberTiers
             ),
             cacheSuiteName: AppGroup.identifier,
             // Pro 선물하기 - App Store 오퍼 코드 링크로(LeeoKit `LeeoOfferCodePool`).
