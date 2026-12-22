@@ -245,10 +245,12 @@ struct SettingView: View {
         .accessibilityHint(NSLocalizedString("이전에 구매한 Pro를 복원합니다", comment: "Restore purchases accessibility hint"))
     }
 
-    /// 요금제 · 응원 · 선물을 한 칸에. 돈 이야기는 여기 모여 있다.
+    /// 요금제 · 내 회원 카드 · 응원 · 선물을 한 칸에. 돈 이야기는 여기 모여 있다.
     private var planSection: some View {
         Section {
             proRows
+            // 내 회원 카드 - 요금제 · 응원 중 높은 쪽의 등급. 등급이 있을 때만 선다.
+            LeeoMemberCardRow<ClipKeyboardSpec>()
             tipRow
             giftRow
             // 평생 Pro 는 되돌릴 구매가 없다. 나머지는 칸 끝에 복원을 둔다.
