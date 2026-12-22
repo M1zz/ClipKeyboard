@@ -468,7 +468,13 @@ enum DefaultsKey {
     /// 화면키는 `"390x844-P"` 처럼 크기와 방향을 함께 담는다.
     /// ⚠️ 적는 쪽은 메인 앱뿐이다. 익스텐션이 적으면 자기 높이를 정답으로 삼는 고리가 생긴다.
     ///    자세한 이유: ClipKeyboard/Service/KeyboardHeightBook.swift
-    static let systemKeyboardHeights = "systemKeyboardHeights.v1"
+    /// ⚠️ v2: v1 장부에는 자판 띠가 접힌 우리 키보드 높이가 시스템 높이로 적힌 값이 섞여 있다
+    ///    (2026-12 사용자 신고, `KeyboardHeightBook.isOwnKeyboard`). 가려낼 길이 없어 장부를 새로 연다.
+    static let systemKeyboardHeights = "systemKeyboardHeights.v2"
+    static let systemKeyboardHeightsV1 = "systemKeyboardHeights.v1"
+    /// 우리 키보드가 실제로 서는 판 높이들(App Group, `[화면키: [Double]]`, 맨 앞이 다 편 높이).
+    /// 적는 쪽은 익스텐션, 읽는 쪽은 앱이다. 앱이 우리 키보드 높이를 시스템 높이로 적지 않게 한다.
+    static let ownKeyboardHeights = "ownKeyboardHeights.v1"
     static let showVisualCues = "showVisualCues"
     static let useCaseSelection = "useCaseSelection"
     static let userCategoryColorsV1 = "userCategoryColors_v1"

@@ -386,6 +386,8 @@ enum KeyboardHeightBook {
     /// 자기 높이를 정답으로 적어 버리고, 그 값이 다시 자기 입력이 되는 고리가 생긴다.
     static func startWatching() {
         guard observer == nil else { return }
+        // 옛 장부는 버린다(`DefaultsKey.systemKeyboardHeights` 머리말).
+        AppGroup.defaults?.removeObject(forKey: DefaultsKey.systemKeyboardHeightsV1)
         observer = NotificationCenter.default.addObserver(
             forName: UIResponder.keyboardWillShowNotification,
             object: nil,
@@ -430,8 +432,48 @@ enum KeyboardHeightBook {
     ///    앱에서 올라오는 키보드가 늘 우리 키보드다. 그 높이(시스템 높이 + 머리 줄)를 시스템 높이로
     ///    적으면, 다음에 우리 키보드가 그 위에 머리 줄을 또 얹어 키보드를 띄울 때마다 불어났다.
     ///    한국어 키보드가 있을 때와 없을 때 높이가 달랐던 까닭이다(2026-10 사용자 신고).
+    ///
+    /// ⚠️ 우리 키보드는 다 편 높이로만 서지 않는다. 자판은 맨 위 띠가 비면 그만큼 낮춘다
+    ///    (`KeyboardStripFold`). 다 편 높이만 우리 것으로 보면 접힌 높이가 시스템 높이로 적히고,
+    ///    그 값으로 다시 선 판이 또 접혀 자판과 단축어 판을 오갈 때마다 낮아졌다(2026-12 사용자 신고).
+    ///    접는 양은 익스텐션만 알아서, 익스텐션이 제가 서는 높이를 적어 둔다(`noteOwnHeights`).
     static func isOwnKeyboard(height: CGFloat, for size: CGSize) -> Bool {
-        abs(height - (currentHeight(for: size) + systemChrome(for: size))) < 2
+        let chrome = systemChrome(for: size)
+        let panels = [currentHeight(for: size)] + ownHeights(for: size)
+        return panels.contains { abs(height - ($0 + chrome)) < 2 }
+    }
+
+    // MARK: - 우리 키보드가 서는 높이 (익스텐션이 적는다)
+
+    /// 익스텐션이 적어 둔, 이 화면에서 우리 판이 서는 높이들.
+    static func ownHeights(for size: CGSize) -> [CGFloat] {
+        (ownBook[key(for: size)] ?? []).map { CGFloat($0) }
+    }
+
+    /// 우리 판이 서는 높이를 적는다. **익스텐션이 부른다.**
+    ///
+    /// - Parameter full: 다 편 판 높이. 이 값이 바뀌면(설정 · 장부가 바뀌면) 예전 높이들은 버린다.
+    ///   남겨 두면 우연히 같은 진짜 시스템 높이를 영영 못 적는다.
+    /// - Parameter shown: 띠를 접었을 때처럼 판이 실제로 서는 다른 높이들.
+    ///
+    /// ⚠️ 값이 그대로면 쓰지 않는다(`record` 와 같은 이유). 접을 때마다 쓰는 일은 없다.
+    static func noteOwnHeights(full: CGFloat, shown: [CGFloat], for size: CGSize) {
+        let key = key(for: size)
+        let fullValue = Double(full.rounded())
+        var current = ownBook
+        var list = current[key] ?? []
+        if list.first != fullValue { list = [fullValue] }
+        for value in shown.map({ Double($0.rounded()) }) where !list.contains(value) {
+            list.append(value)
+        }
+        guard current[key] != list else { return }
+        current[key] = list
+        ownBook = current
+    }
+
+    private static var ownBook: [String: [Double]] {
+        get { (AppGroup.defaults?.dictionary(forKey: DefaultsKey.ownKeyboardHeights) as? [String: [Double]]) ?? [:] }
+        set { AppGroup.defaults?.set(newValue, forKey: DefaultsKey.ownKeyboardHeights) }
     }
 }
 

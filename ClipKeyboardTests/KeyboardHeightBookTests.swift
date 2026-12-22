@@ -28,6 +28,7 @@ final class KeyboardHeightBookTests: XCTestCase {
     override func tearDown() {
         AppGroup.defaults?.removeObject(forKey: DefaultsKey.systemKeyboardHeights)
         AppGroup.defaults?.removeObject(forKey: DefaultsKey.keyboardHeightPreset)
+        AppGroup.defaults?.removeObject(forKey: DefaultsKey.ownKeyboardHeights)
         super.tearDown()
     }
 
@@ -300,6 +301,44 @@ final class KeyboardHeightBookTests: XCTestCase {
             KeyboardHeightBook.consider(frame: CGRect(x: 0, y: 852 - ours, width: 393, height: ours), screen: screen)
         }
         XCTAssertEqual(KeyboardHeightBook.currentHeight(for: screen), first)
+    }
+
+    /// 사용자(2026-12): "자판과 클립보드를 번갈아 누르면 돌아올 때마다 높이가 계속 낮아진다."
+    /// 자판은 띠가 비면 키보드를 낮춘다. 앱이 그 접힌 높이를 시스템 높이로 적으면 판이 오갈 때마다 낮아진다.
+    /// 익스텐션이 하는 그대로(`KeyboardViewController.noteOwnHeights`) 접힌 높이를 알리고 앱이 받는다.
+    func test_자판_띠가_접힌_높이는_시스템_높이로_적지_않는다() {
+        let screen = CGSize(width: 393, height: 852)
+        for preset in KeyboardHeightPreset.allCases {
+            AppGroup.defaults?.set(preset.rawValue, forKey: DefaultsKey.keyboardHeightPreset)
+            KeyboardHeightBook.record(height: 336, for: screen)
+            let first = KeyboardHeightBook.currentHeight(for: screen)
+            let chrome = KeyboardHeightBook.systemChrome(for: screen)
+
+            for _ in 0..<6 {
+                let full = KeyboardHeightBook.currentHeight(for: screen)
+                let strip = NativeKeyMetrics(size: CGSize(width: 393, height: full), rowCount: 4, columns: 10).stripHeight
+                let folded = full - (strip - NativeKeyMetrics.foldedStripHeight).rounded()
+                KeyboardHeightBook.noteOwnHeights(full: full, shown: [folded], for: screen)
+                // 자판으로 가면 접힌 높이, 단축어 판으로 돌아오면 다 편 높이가 앱에 온다.
+                for panel in [folded, full] {
+                    let total = panel + chrome
+                    KeyboardHeightBook.consider(frame: CGRect(x: 0, y: 852 - total, width: 393, height: total), screen: screen)
+                }
+            }
+
+            XCTAssertEqual(KeyboardHeightBook.measuredHeight(for: screen), 336, "\(preset.rawValue): 장부가 바뀌었다")
+            XCTAssertEqual(KeyboardHeightBook.currentHeight(for: screen), first, "\(preset.rawValue): 판이 낮아졌다")
+        }
+    }
+
+    /// 다 편 높이가 바뀌면(설정을 바꾸면) 예전에 적어 둔 우리 높이는 버린다.
+    /// 남겨 두면 우연히 같은 진짜 시스템 높이를 못 적는다.
+    func test_판_높이가_바뀌면_예전_우리_높이는_잊는다() {
+        let screen = CGSize(width: 393, height: 852)
+        KeyboardHeightBook.noteOwnHeights(full: 289, shown: [216], for: screen)
+        KeyboardHeightBook.noteOwnHeights(full: 251, shown: [190], for: screen)
+
+        XCTAssertEqual(KeyboardHeightBook.ownHeights(for: screen), [251, 190])
     }
 
     /// 예전 앱이 부풀려 적어 둔 값은 읽을 때 버리고 어림값으로 돌아간다.

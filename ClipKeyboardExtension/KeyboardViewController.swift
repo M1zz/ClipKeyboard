@@ -311,6 +311,7 @@ class KeyboardViewController: UIInputViewController {
         constraint.isActive = true
         heightConstraint = constraint
         stripFold.fullHeight = desiredHeight
+        noteOwnHeights(full: desiredHeight)
         // 자판 띠가 비거나 차면 높이만 다시 건다. 칩이 서고 내리는 것이라 짧게 움직인다.
         stripFold.onChange = { [weak self] in
             UIView.animate(withDuration: 0.18, delay: 0, options: [.curveEaseOut, .beginFromCurrentState]) {
@@ -347,9 +348,27 @@ class KeyboardViewController: UIInputViewController {
         let full = desiredHeight
         if stripFold.fullHeight != full { stripFold.fullHeight = full }
         let target = full - stripFold.requested
+        noteOwnHeights(full: full)
         guard let heightConstraint, heightConstraint.constant != target else { return }
         heightConstraint.constant = target
         view.layoutIfNeeded()
+    }
+
+    /// 우리 판이 서는 높이를 앱에 알린다. 앱이 이 높이를 시스템 키보드 높이로 적지 않게 한다
+    /// (`KeyboardHeightBook.isOwnKeyboard`).
+    ///
+    /// ⚠️ 띠를 접은 높이는 **접기 전에 미리** 적는다. 접은 뒤에 적으면 앱이 그 높이를 먼저 받아
+    ///    시스템 높이로 적을 수 있다(App Group 은 프로세스 사이에 늦게 닿는다).
+    ///    자판 줄 수는 4 · 5 뿐이라 둘 다 적고, 지금 실제로 접은 높이도 함께 적는다.
+    private func noteOwnHeights(full: CGFloat) {
+        let folded = [4, 5].map { rows -> CGFloat in
+            let metrics = NativeKeyMetrics(size: CGSize(width: screenSize.width, height: full),
+                                           rowCount: rows, columns: 10)
+            return full - (metrics.stripHeight - NativeKeyMetrics.foldedStripHeight).rounded()
+        }
+        KeyboardHeightBook.noteOwnHeights(full: full,
+                                          shown: folded + [full - stripFold.requested],
+                                          for: screenSize)
     }
 
     /// 가로와 세로는 시스템 키보드 높이가 완전히 다르다.
