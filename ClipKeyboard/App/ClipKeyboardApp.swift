@@ -1397,6 +1397,8 @@ struct ClipKeyboardApp: App {
                     checkVoiceOverAndNudge()
                 }
                 .onChange(of: scenePhase) { _, phase in
+                    // 공유 화면이 곧 열릴 수 있다(앱을 나가 사진을 공유한다). 그 전에 답을 새로 적어 둔다.
+                    if phase == .active || phase == .background { ProFeatureManager.mirrorForExtensions() }
                     // 앱이 다시 앞으로 오면 즉시 동기화 - 다른 기기의 최신 메모를 바로 반영.
                     // (start는 멱등 - 토글이 KV로 전파돼 막 켜진 경우 여기서 시작될 수 있음.)
                     // ⚠️ 세이프 모드에서는 쉰다. 런치에서 죽은 원인이 이 근처일 수 있는데,

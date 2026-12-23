@@ -983,9 +983,13 @@
     "v": "İş / Ofis",
     "src": "ede0cb3ba9"
   },
-  "CVC와 비밀번호 전체는 저장하지 마세요.": {
-    "v": "CVC veya PIN'in tamamını buraya kaydetmeyin.",
-    "src": "0e5e992b6a"
+  "CVC (선택)": {
+    "v": "CVC (isteğe bağlı)",
+    "src": "99e8e9d111"
+  },
+  "CVC는 원할 때만 넣으세요. 이 기기에만 잠가서 보관해요. 비밀번호 전체는 저장하지 마세요.": {
+    "v": "CVC isteğe bağlıdır. Yalnızca bu cihazda kilitli olarak saklanır. PIN'in tamamını kaydetmeyin.",
+    "src": "463c289aff"
   },
   "Can you send your Wise details?": {
     "v": "Wise bilgilerinizi gönderebilir misiniz?",
@@ -1054,6 +1058,10 @@
   "ClipKeyboard needs Accessibility permission to register global shortcuts. Grant access in System Settings → Privacy & Security → Accessibility.": {
     "v": "ClipKeyboard'un genel kısayolları kaydedebilmesi için Erişilebilirlik izni gerekir. Sistem Ayarları → Gizlilik ve Güvenlik → Erişilebilirlik bölümünden izin verin.",
     "src": "0248a71c60"
+  },
+  "ClipKeyboard 앱을 한 번 연 뒤 다시 공유해 주세요.": {
+    "v": "ClipKeyboard uygulamasını bir kez açın, sonra yeniden paylaşın.",
+    "src": "97b9930590"
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "v": "ClipKeyboard'u beğendiniz mi? Yorumunuz uygulamayı geliştirmemize çok yardımcı olur.",
@@ -6830,6 +6838,10 @@
     "v": "Fotoğraftan veya kameradan metin tanıyıp alın, kart fotoğraflarından yalnızca numara ve son kullanma tarihi alınır",
     "src": "1aaeaf6685"
   },
+  "사진과 같은지 확인해 주세요": {
+    "v": "Fotoğrafla aynı olduğunu kontrol edin",
+    "src": "c7d2d7a91b"
+  },
   "사진에서 가져오기": {
     "v": "Fotoğraflar'dan al",
     "src": "0420fe7acd"
@@ -9986,6 +9998,10 @@
     "v": "Yalnızca ifadelerinizin başlıkları, türleri ve doldurulacak alan adları kullanılır. Hiçbir şey cihazınızdan çıkmaz.",
     "src": "492eaa4797"
   },
+  "저장하지 못했어요": {
+    "v": "Kaydedilemedi",
+    "src": "60abd2fa54"
+  },
   "저장한 IBAN이나 여권번호를 탭하면 양식에 바로 입력돼요": {
     "v": "Kayıtlı IBAN veya pasaport numaranıza dokunun, formlara anında girilsin",
     "src": "4a1aaf8fe6"
@@ -11072,6 +11088,10 @@
     "v": "Kart Bilgileri Tek Tuşta",
     "src": "0aad25f87b"
   },
+  "카드가 아니에요. 사진으로 담기": {
+    "v": "Kart değil. Fotoğrafı kaydet",
+    "src": "e9f42c03fb"
+  },
   "카드가 잠시 머물면 제목 아래에 내용이 살며시 맺혀요": {
     "v": "Bir kartın üzerinde bekleyince başlığın altında içeriği hafifçe belirir",
     "src": "10e066f802"
@@ -11123,6 +11143,10 @@
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "v": "Kartın üzerindeki tüm rakamları girin",
     "src": "22888e372f"
+  },
+  "카드인지 살펴보고 있어요": {
+    "v": "Kart olup olmadığına bakılıyor",
+    "src": "84141c98e4"
   },
   "카메라로 찍어서": {
     "v": "Kamerayla Çek",
@@ -11911,9 +11935,13 @@
     "v": "Klavyeden kullanın",
     "src": "0baef71bc4"
   },
-  "키보드에서 누를 때마다 카드번호, 유효기간, 앞 2자리가 차례로 들어가요.": {
-    "v": "Klavyede her dokunuşta sırayla kart numarası, son kullanma tarihi ve ilk 2 hane girilir.",
-    "src": "f0661459e3"
+  "키보드에서 누를 때마다 채운 칸이 차례로 들어가요.": {
+    "v": "Klavyede her dokunuş, doldurduğunuz sıradaki alanı girer.",
+    "src": "a631f5c411"
+  },
+  "키보드에서 누를 때마다 채운 칸이 차례로 들어가요. 카드 사진은 저장하지 않아요.": {
+    "v": "Klavyede her dokunuş, doldurduğunuz sıradaki alanı girer. Kart fotoğrafı kaydedilmez.",
+    "src": "825dc26e5b"
   },
   "키보드에서 단축어를 %d번 꺼내 쓰셨어요": {
     "v": {

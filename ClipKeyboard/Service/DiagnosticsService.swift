@@ -62,7 +62,7 @@ final class DiagnosticsService: NSObject, MXMetricManagerSubscriber {
 
             reports += payload.crashDiagnostics?.prefix(Self.maxReportsPerPayload).map {
                 Report(kind: "crash",
-                       detail: $0.terminationReason ?? "-",
+                       detail: Self.crashDetail($0),
                        stack: Self.stackString($0.callStackTree),
                        meta: $0.metaData,
                        occurredAt: occurredAt,
@@ -117,6 +117,41 @@ final class DiagnosticsService: NSObject, MXMetricManagerSubscriber {
         var exceptionType: String? = nil
         var exceptionCode: String? = nil
         var signal: String? = nil
+    }
+
+    /// 크래시 한 건의 사유 한 줄. 종료 사유 뒤에 **어느 프로세스가 어떤 예외로** 죽었는지 붙인다.
+    ///
+    /// 왜: 확장이 시작되다 죽는 SIGABRT 는 스택에 우리 코드가 한 줄도 없다. 종료 사유는 늘 같은 글이라
+    /// 공유 · 동작 · 키보드 · 위젯 중 무엇이 죽었는지, 무슨 예외인지 가를 수가 없었다
+    /// (docs/postmortem/EXTENSION_BEGIN_REQUEST_ABORT.md).
+    /// ⚠️ 새 필드를 만들지 않고 `detail` 에 붙인다. 허브 스키마에 없는 필드를 실으면 저장이 통째로 실패한다.
+    private static func crashDetail(_ crash: MXCrashDiagnostic) -> String {
+        var process: String?
+        if #available(iOS 26.0, *) { process = crash.metaData.bundleIdentifier }
+        let reason = crash.exceptionReason
+        return crashDetail(termination: crash.terminationReason, process: process,
+                           exceptionName: reason?.exceptionName, exceptionClass: reason?.className,
+                           format: reason?.formatString, message: reason?.composedMessage)
+    }
+
+    /// 위 함수의 알맹이. `MXCrashDiagnostic` 은 만들 수가 없어 갈라 둔다.
+    ///
+    /// ⚠️ 완성된 예외 문장(`composedMessage`)은 보내지 않는다. 문장에 끼운 값이 사용자의 글일 수 있다.
+    ///    끼우기 **전** 틀(`formatString`)만 보낸다. 하나만 예외다: "unrecognized selector" 는
+    ///    끼운 값이 클래스와 메서드 이름뿐이고, 그 이름이 곧 원인이다.
+    static func crashDetail(termination: String?, process: String?, exceptionName: String?,
+                            exceptionClass: String?, format: String?, message: String?) -> String {
+        var parts = [termination ?? "-"]
+        if let process, !process.isEmpty { parts.append("process=\(process)") }
+        if let exceptionName, !exceptionName.isEmpty {
+            let kind = exceptionClass.map { $0 == "NSException" ? "" : " (\($0))" } ?? ""
+            parts.append("exception=\(exceptionName)\(kind)")
+        }
+        if let format, !format.isEmpty {
+            let isSelector = format.contains("unrecognized selector")
+            parts.append("reason=\(String(((isSelector ? message : nil) ?? format).prefix(300)))")
+        }
+        return parts.joined(separator: " | ")
     }
 
     /// MXCallStackTree 를 **프레임 한 줄짜리 텍스트**로 편다. 0번이 죽은 자리다.

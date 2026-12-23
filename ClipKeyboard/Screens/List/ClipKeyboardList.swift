@@ -275,10 +275,10 @@ struct ClipKeyboardList: View {
                 .onScrollPhaseChange { _, phase in
                     isPageScrolling = phase != .idle
                 }
-                .onScrollGeometryChange(for: Bool.self) { geo in
-                geo.contentOffset.y + geo.contentInsets.top > 44
-            } action: { _, scrolled in
-                guard scrolled != showsInlineNavTitle else { return }
+                .onScrollGeometryChange(for: TitleScrollZone.self) { geo in
+                TitleScrollZone(distance: geo.contentOffset.y + geo.contentInsets.top)
+            } action: { _, zone in
+                guard let scrolled = zone.collapsesTitle, scrolled != showsInlineNavTitle else { return }
                 // ⚠️ **손이 굴린 것만 스크롤로 친다.** 단축어가 채워질 때, 팁·배너가 늦게 끼어들 때
                 //    페이지가 다시 만들어지며 오프셋이 한 번 출렁이는데, 그걸 스크롤로 읽으면
                 //    제목이 접혔다가 도로 펼쳐지면서 카드가 통째로 위에서 아래로 미끄러져
@@ -1137,6 +1137,35 @@ struct ClipKeyboardList: View {
 struct ClipKeyboardList_Previews: PreviewProvider {
     static var previews: some View {
         ClipKeyboardList()
+    }
+}
+
+// MARK: - 제목을 접고 펴는 문턱
+
+/// 맨 위에서 얼마나 내려왔는가. 제목은 많이 내려왔을 때 접고, **거의 맨 위로 돌아왔을 때만** 편다.
+///
+/// ⚠️ 문턱을 하나로 되돌리지 말 것. 제목을 접으면 위 여백이 줄어 이 거리도 같이 준다. 문턱이 하나면
+///    방금 접은 판정이 곧바로 뒤집혀 펴지고, 펴면 다시 접힌다. 손이 문턱 근처에 있는 동안 메인 스레드가
+///    그 고리를 돌 수 있다(docs/postmortem/LIST_TITLE_COLLAPSE_LOOP.md). 두 문턱 사이에서는 지금 모습을 둔다.
+enum TitleScrollZone: Equatable {
+    case top, between, past
+
+    static let expandBelow: CGFloat = 4
+    static let collapseAbove: CGFloat = 44
+
+    init(distance: CGFloat) {
+        if distance > Self.collapseAbove { self = .past }
+        else if distance < Self.expandBelow { self = .top }
+        else { self = .between }
+    }
+
+    /// 접을까(true) · 펼까(false). 사이에서는 nil: 그대로 둔다.
+    var collapsesTitle: Bool? {
+        switch self {
+        case .top: return false
+        case .between: return nil
+        case .past: return true
+        }
     }
 }
 

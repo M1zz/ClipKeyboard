@@ -1265,11 +1265,17 @@
     "comment": "Persona category",
     "h": "ede0cb3ba9"
   },
-  "CVC와 비밀번호 전체는 저장하지 마세요.": {
-    "ko": "CVC와 비밀번호 전체는 저장하지 마세요.",
-    "en": "Don't save your CVC or full PIN here.",
-    "comment": "Card details warning: do not save the CVC or the full PIN here",
-    "h": "0e5e992b6a"
+  "CVC (선택)": {
+    "ko": "CVC (선택)",
+    "en": "CVC (optional)",
+    "comment": "Optional field label: the card's 3 or 4 digit security code. Keep CVC as is.",
+    "h": "99e8e9d111"
+  },
+  "CVC는 원할 때만 넣으세요. 이 기기에만 잠가서 보관해요. 비밀번호 전체는 저장하지 마세요.": {
+    "ko": "CVC는 원할 때만 넣으세요. 이 기기에만 잠가서 보관해요. 비밀번호 전체는 저장하지 마세요.",
+    "en": "The CVC is optional. It stays locked on this device only. Don't save your full PIN.",
+    "comment": "Card details note: the CVC is optional and is kept locked on this device only; do not save the full PIN",
+    "h": "463c289aff"
   },
   "Can you send your Wise details?": {
     "ko": "Wise 정보를 보내줄 수 있을까요?",
@@ -1372,6 +1378,12 @@
     "en": "ClipKeyboard needs Accessibility permission to register global shortcuts. Grant access in System Settings → Privacy & Security → Accessibility.",
     "comment": "Auto-registered",
     "h": "0248a71c60"
+  },
+  "ClipKeyboard 앱을 한 번 연 뒤 다시 공유해 주세요.": {
+    "ko": "ClipKeyboard 앱을 한 번 연 뒤 다시 공유해 주세요.",
+    "en": "Open the ClipKeyboard app once, then share again.",
+    "comment": "Share sheet alert message: open the ClipKeyboard app once, then share again. Keep ClipKeyboard as is.",
+    "h": "97b9930590"
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "ko": "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.",
@@ -9869,6 +9881,12 @@
     "comment": "Changelog 4.3.9 item 4",
     "h": "1aaeaf6685"
   },
+  "사진과 같은지 확인해 주세요": {
+    "ko": "사진과 같은지 확인해 주세요",
+    "en": "Check that this matches the photo",
+    "comment": "Share sheet section header: check that the card details read from the photo match the photo",
+    "h": "c7d2d7a91b"
+  },
   "사진에서 가져오기": {
     "ko": "사진에서 가져오기",
     "en": "Import from Photos",
@@ -14525,6 +14543,12 @@
     "comment": "Usage profile settings: privacy note about what is inspected",
     "h": "492eaa4797"
   },
+  "저장하지 못했어요": {
+    "ko": "저장하지 못했어요",
+    "en": "Couldn't save",
+    "comment": "Share sheet alert title: saving the shared item failed",
+    "h": "60abd2fa54"
+  },
   "저장한 IBAN이나 여권번호를 탭하면 양식에 바로 입력돼요": {
     "ko": "저장한 IBAN이나 여권번호를 탭하면 양식에 바로 입력돼요",
     "en": "Tap your saved IBAN or passport to fill in forms instantly",
@@ -16109,6 +16133,12 @@
     "comment": "Paywall title: keep a card's expiry date and first two PIN digits with the card number so one key enters them in turn",
     "h": "0aad25f87b"
   },
+  "카드가 아니에요. 사진으로 담기": {
+    "ko": "카드가 아니에요. 사진으로 담기",
+    "en": "Not a card. Save the photo",
+    "comment": "Share sheet button: this is not a card, save the photo itself as an image snippet instead",
+    "h": "e9f42c03fb"
+  },
   "카드가 잠시 머물면 제목 아래에 내용이 살며시 맺혀요": {
     "ko": "카드가 잠시 머물면 제목 아래에 내용이 살며시 맺혀요",
     "en": "Rest on a card and a line of its content surfaces under the title",
@@ -16186,6 +16216,12 @@
     "en": "Enter every digit on the card",
     "comment": "Card number field: shown while the number is still incomplete",
     "h": "22888e372f"
+  },
+  "카드인지 살펴보고 있어요": {
+    "ko": "카드인지 살펴보고 있어요",
+    "en": "Checking if this is a card",
+    "comment": "Share sheet: progress text while checking whether the shared photo is a bank card",
+    "h": "84141c98e4"
   },
   "카메라로 찍어서": {
     "ko": "카메라로 찍어서",
@@ -17345,11 +17381,17 @@
     "comment": "Action Button guide flow: use it from the keyboard",
     "h": "0baef71bc4"
   },
-  "키보드에서 누를 때마다 카드번호, 유효기간, 앞 2자리가 차례로 들어가요.": {
-    "ko": "키보드에서 누를 때마다 카드번호, 유효기간, 앞 2자리가 차례로 들어가요.",
-    "en": "Each tap on the keyboard enters the card number, then the expiry date, then the 2 digits.",
-    "comment": "Card details hint: each tap on the keyboard key enters the card number, then the expiry date, then the two PIN digits",
-    "h": "f0661459e3"
+  "키보드에서 누를 때마다 채운 칸이 차례로 들어가요.": {
+    "ko": "키보드에서 누를 때마다 채운 칸이 차례로 들어가요.",
+    "en": "Each tap on the keyboard enters the next filled field.",
+    "comment": "Card details hint: each tap on the keyboard key enters the next filled field in order (card number, expiry date, CVC, PIN digits)",
+    "h": "a631f5c411"
+  },
+  "키보드에서 누를 때마다 채운 칸이 차례로 들어가요. 카드 사진은 저장하지 않아요.": {
+    "ko": "키보드에서 누를 때마다 채운 칸이 차례로 들어가요. 카드 사진은 저장하지 않아요.",
+    "en": "Each tap on the keyboard enters the next filled field. The card photo isn't saved.",
+    "comment": "Share sheet footer under the card fields: each tap on the keyboard key enters the next filled field; the card photo itself is not saved",
+    "h": "825dc26e5b"
   },
   "키보드에서 단축어를 %d번 꺼내 쓰셨어요": {
     "ko": "키보드에서 단축어를 %d번 꺼내 쓰셨어요",

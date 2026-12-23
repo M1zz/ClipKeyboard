@@ -130,6 +130,30 @@ final class DiagnosticsStackTests: XCTestCase {
         XCTAssertEqual(ordered.first, "libsystem_kernel.dylib +28892")
     }
 
+    // MARK: - 누가 무슨 예외로 죽었는가
+
+    func test_크래시_사유에_죽은_확장과_예외_이름이_붙는다() {
+        let detail = DiagnosticsService.crashDetail(
+            termination: "Namespace SIGNAL, Code 6", process: "com.Ysoup.TokenMemo.share",
+            exceptionName: "NSInternalInconsistencyException", exceptionClass: "NSException",
+            format: "bad state %@", message: "bad state 사용자가 쓴 글")
+        XCTAssertTrue(detail.hasPrefix("Namespace SIGNAL, Code 6"), "허브는 앞부분으로 종류를 가른다")
+        XCTAssertTrue(detail.contains("process=com.Ysoup.TokenMemo.share"))
+        XCTAssertTrue(detail.contains("exception=NSInternalInconsistencyException"))
+        XCTAssertTrue(detail.contains("reason=bad state %@"))
+        XCTAssertFalse(detail.contains("사용자가 쓴 글"), "예외 문장에 끼운 값은 보내지 않는다")
+    }
+
+    func test_없는_메서드를_부른_예외는_이름까지_보낸다() {
+        let detail = DiagnosticsService.crashDetail(
+            termination: nil, process: nil, exceptionName: "NSInvalidArgumentException", exceptionClass: "NSException",
+            format: "-[%s %s]: unrecognized selector sent to instance %p",
+            message: "-[Foo bar]: unrecognized selector sent to instance 0x1")
+        XCTAssertTrue(detail.contains("-[Foo bar]"))
+        XCTAssertEqual(DiagnosticsService.crashDetail(termination: nil, process: nil, exceptionName: nil,
+                                                      exceptionClass: nil, format: nil, message: nil), "-")
+    }
+
     // MARK: - ② 바이너리 이름이 붙는다
 
     func test_바이너리_이름이_모든_줄에_붙는다() {

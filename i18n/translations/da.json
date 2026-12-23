@@ -983,9 +983,13 @@
     "v": "Erhverv / kontor",
     "src": "ede0cb3ba9"
   },
-  "CVC와 비밀번호 전체는 저장하지 마세요.": {
-    "v": "Gem ikke din CVC eller hele din pinkode her.",
-    "src": "0e5e992b6a"
+  "CVC (선택)": {
+    "v": "CVC (valgfrit)",
+    "src": "99e8e9d111"
+  },
+  "CVC는 원할 때만 넣으세요. 이 기기에만 잠가서 보관해요. 비밀번호 전체는 저장하지 마세요.": {
+    "v": "CVC er valgfrit. Koden gemmes låst kun på denne enhed. Gem ikke hele din pinkode.",
+    "src": "463c289aff"
   },
   "Can you send your Wise details?": {
     "v": "Kan du sende dine Wise-oplysninger?",
@@ -1054,6 +1058,10 @@
   "ClipKeyboard needs Accessibility permission to register global shortcuts. Grant access in System Settings → Privacy & Security → Accessibility.": {
     "v": "ClipKeyboard skal have tilladelse til Tilgængelighed for at registrere globale genveje. Giv adgang i Systemindstillinger → Anonymitet og sikkerhed → Tilgængelighed.",
     "src": "0248a71c60"
+  },
+  "ClipKeyboard 앱을 한 번 연 뒤 다시 공유해 주세요.": {
+    "v": "Åbn appen ClipKeyboard én gang, og del så igen.",
+    "src": "97b9930590"
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "v": "Kan du lide ClipKeyboard? Din anmeldelse hjælper os med at forbedre appen.",
@@ -6830,6 +6838,10 @@
     "v": "Hent tekst fra fotos eller kameraet. Ved kortfotos hentes kun nummer og udløbsdato",
     "src": "1aaeaf6685"
   },
+  "사진과 같은지 확인해 주세요": {
+    "v": "Tjek, at det passer med billedet",
+    "src": "c7d2d7a91b"
+  },
   "사진에서 가져오기": {
     "v": "Hent fra Fotos",
     "src": "0420fe7acd"
@@ -9986,6 +9998,10 @@
     "v": "Kun titler, typer og navne på udfyldningsfelter i dine fraser bruges. Intet forlader din enhed.",
     "src": "492eaa4797"
   },
+  "저장하지 못했어요": {
+    "v": "Kunne ikke gemme",
+    "src": "60abd2fa54"
+  },
   "저장한 IBAN이나 여권번호를 탭하면 양식에 바로 입력돼요": {
     "v": "Tryk på din gemte IBAN eller dit pas for at udfylde formularer med det samme",
     "src": "4a1aaf8fe6"
@@ -11072,6 +11088,10 @@
     "v": "Kortoplysninger i én tast",
     "src": "0aad25f87b"
   },
+  "카드가 아니에요. 사진으로 담기": {
+    "v": "Ikke et kort. Gem billedet",
+    "src": "e9f42c03fb"
+  },
   "카드가 잠시 머물면 제목 아래에 내용이 살며시 맺혀요": {
     "v": "Hold pause på et kort, så dukker en linje af indholdet op under titlen",
     "src": "10e066f802"
@@ -11123,6 +11143,10 @@
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "v": "Skriv alle cifrene på kortet",
     "src": "22888e372f"
+  },
+  "카드인지 살펴보고 있어요": {
+    "v": "Tjekker, om det er et kort",
+    "src": "84141c98e4"
   },
   "카메라로 찍어서": {
     "v": "Tag et billede",
@@ -11911,9 +11935,13 @@
     "v": "Brug fra tastaturet",
     "src": "0baef71bc4"
   },
-  "키보드에서 누를 때마다 카드번호, 유효기간, 앞 2자리가 차례로 들어가요.": {
-    "v": "Hvert tryk på tastaturet indsætter først kortnummer, så udløbsdato og til sidst de 2 cifre.",
-    "src": "f0661459e3"
+  "키보드에서 누를 때마다 채운 칸이 차례로 들어가요.": {
+    "v": "Hvert tryk på tastaturet indsætter det næste udfyldte felt.",
+    "src": "a631f5c411"
+  },
+  "키보드에서 누를 때마다 채운 칸이 차례로 들어가요. 카드 사진은 저장하지 않아요.": {
+    "v": "Hvert tryk på tastaturet indsætter det næste udfyldte felt. Billedet af kortet gemmes ikke.",
+    "src": "825dc26e5b"
   },
   "키보드에서 단축어를 %d번 꺼내 쓰셨어요": {
     "v": {

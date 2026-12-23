@@ -98,7 +98,7 @@ class KeyboardViewController: UIInputViewController {
 
     /// 단계를 앞으로 옮기고 적는다. 이미 지난 단계면 아무것도 쓰지 않는다(레이아웃마다 불린다).
     private func advanceLaunchStage(to stage: KeyboardLaunchStage) {
-        let order: [KeyboardLaunchStage] = [.load, .idle, .appearing, .shown]
+        let order: [KeyboardLaunchStage] = [.load, .idle, .layout, .appearing, .shown]
         guard let now = order.firstIndex(of: launchStage), let next = order.firstIndex(of: stage), next > now else { return }
         launchStage = stage
         KeyboardLaunchTrail.mark(stage, in: AppGroup.defaults)
@@ -724,7 +724,8 @@ class KeyboardViewController: UIInputViewController {
         // 버튼 자체는 `handleInputModeList` 타깃 때문에 남겨 두고 숨기기만 한다.
         self.nextKeyboardButton?.isHidden = true
         // 첫 레이아웃이 곧 첫 그림이다. `viewWillAppear` 보다 먼저 올 수도 있어 여기서도 적는다.
-        advanceLaunchStage(to: .appearing)
+        // 창에 붙지 않은 레이아웃은 따로 적는다. 보이지도 않은 판이 "보이다 죽음" 에 섞이지 않게.
+        advanceLaunchStage(to: viewIfLoaded?.window == nil ? .layout : .appearing)
         super.viewWillLayoutSubviews()
     }
 

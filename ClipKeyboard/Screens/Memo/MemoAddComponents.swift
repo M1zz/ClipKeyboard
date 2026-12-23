@@ -315,14 +315,15 @@ struct PlaceholderValueEditor: View {
 /// 카드번호처럼 새면 곤란한 값을 저장할 때 서는 칸.
 ///
 /// 하는 일은 셋이다. 이 값이 어디에 있는지 말하고(약속), 카드번호면 함께 넣을 것을 더 받고
-/// (유효기간 · 비밀번호 앞 2자리), 이 기기 밖으로 내보내지 않게 하는 스위치를 둔다.
+/// (유효기간 · CVC · 비밀번호 앞 2자리), 이 기기 밖으로 내보내지 않게 하는 스위치를 둔다.
 ///
 /// ⚠️ 약속 문구는 스위치 상태를 그대로 따른다. 켜져 있지 않은데 "이 기기에만" 이라고 말하지 않는다.
 ///    켜지 않아도 참인 것은 "저희에게는 오지 않는다" 까지다(백업 · 동기화는 그 사람의 iCloud 로 간다).
-/// ⚠️ CVC 와 비밀번호 전체는 받지 않는다. 받지 않는다는 것도 같이 말한다.
+/// ⚠️ CVC 는 넣고 싶은 사람만 넣는다. 꼭 채워야 하는 칸처럼 보이지 않게 그 말을 같이 둔다. 비밀번호 전체는 받지 않는다.
 struct SensitiveValueSection: View {
     let isCard: Bool
     @Binding var expiry: String
+    @Binding var cvc: String
     @Binding var pinPrefix: String
     @Binding var deviceOnly: Bool
     /// 카드 칸을 못 쓰는 요금제. 칸을 누르면 `onLockedTap`.
@@ -378,14 +379,24 @@ struct SensitiveValueSection: View {
 
     private var cardFields: some View {
         VStack(alignment: .leading, spacing: 8) {
-            HStack(spacing: 10) {
-                field(NSLocalizedString("유효기간", comment: "Card expiry date field label")) {
-                    TextField("", text: $expiry, prompt: Text(verbatim: "MM/YY"))
-                        .keyboardType(.numberPad)
-                        .onChange(of: expiry) { _, new in
-                            let formatted = CardDetails.formatExpiry(new)
-                            if formatted != new { expiry = formatted }
-                        }
+            VStack(spacing: 10) {
+                HStack(spacing: 10) {
+                    field(NSLocalizedString("유효기간", comment: "Card expiry date field label")) {
+                        TextField("", text: $expiry, prompt: Text(verbatim: "MM/YY"))
+                            .keyboardType(.numberPad)
+                            .onChange(of: expiry) { _, new in
+                                let formatted = CardDetails.formatExpiry(new)
+                                if formatted != new { expiry = formatted }
+                            }
+                    }
+                    field(NSLocalizedString("CVC (선택)", comment: "Optional field label: the card's 3 or 4 digit security code. Keep CVC as is.")) {
+                        SecureField("", text: $cvc, prompt: Text(verbatim: "•••"))
+                            .keyboardType(.numberPad)
+                            .onChange(of: cvc) { _, new in
+                                let formatted = CardDetails.formatCVC(new)
+                                if formatted != new { cvc = formatted }
+                            }
+                    }
                 }
                 field(NSLocalizedString("비밀번호 앞 2자리", comment: "Field label: the first two digits of the card PIN, which Korean online payment forms ask for")) {
                     SecureField("", text: $pinPrefix, prompt: Text(verbatim: "••"))
@@ -404,13 +415,13 @@ struct SensitiveValueSection: View {
                         .accessibilityLabel(NSLocalizedString("카드 정보 함께 넣기", comment: "Paywall title: keep a card's expiry date and first two PIN digits with the card number so one key enters them in turn"))
                 }
             }
-            Text(NSLocalizedString("키보드에서 누를 때마다 카드번호, 유효기간, 앞 2자리가 차례로 들어가요.", comment: "Card details hint: each tap on the keyboard key enters the card number, then the expiry date, then the two PIN digits"))
-                .font(.footnote)
+            Text(NSLocalizedString("키보드에서 누를 때마다 채운 칸이 차례로 들어가요.", comment: "Card details hint: each tap on the keyboard key enters the next filled field in order (card number, expiry date, CVC, PIN digits)"))
+                .font(.body)
                 .foregroundColor(theme.textMuted)
                 .fixedSize(horizontal: false, vertical: true)
-            Text(NSLocalizedString("CVC와 비밀번호 전체는 저장하지 마세요.", comment: "Card details warning: do not save the CVC or the full PIN here"))
-                .font(.footnote)
-                .foregroundColor(Color("OrangeText"))
+            Text(NSLocalizedString("CVC는 원할 때만 넣으세요. 이 기기에만 잠가서 보관해요. 비밀번호 전체는 저장하지 마세요.", comment: "Card details note: the CVC is optional and is kept locked on this device only; do not save the full PIN"))
+                .font(.body)
+                .foregroundColor(theme.textMuted)
                 .fixedSize(horizontal: false, vertical: true)
         }
     }

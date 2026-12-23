@@ -142,6 +142,9 @@ enum DefaultsKey {
     /// 앱이 돌아오면 한 번 읽고 지운다. 그 단축어가 있는 탭으로 가서 알린다
     /// (`ClipKeyboardListViewModel.consumeSharedShortcutNotice`).
     static let sharedShortcutPendingTitle = "share.pendingShortcutTitle"
+    /// 지금 Pro 기능이 열려 있는가 (App Group). 앱이 적고 공유 · 동작 확장이 읽는다
+    /// (`ProFeatureManager.mirrorForExtensions`).
+    static let extensionProOpen = "share.proOpen"
     /// 이미지 단축어에서 읽은 날짜 기록 (standard UD, JSON `[ImageDateRecord]`). 그림 하나를 한 번만 읽으려고 남긴다.
     static let imageDateRecords = "imageDate.records.v1"
     /// 이미지에 적힌 날짜 · 쿠폰 만료를 알릴지 (standard UD). 기본 켬.

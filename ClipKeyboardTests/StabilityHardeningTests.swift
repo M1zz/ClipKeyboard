@@ -50,6 +50,25 @@ final class StabilityHardeningTests: XCTestCase {
                        .init(sources: [], idleExits: 0), "가드가 센 것이 없으면 아무것도 안 보낸다")
     }
 
+    /// 창에 붙기 전 레이아웃에서 사라진 실행은 이름만 갈라 보낸다. 세는 것도 세이프 모드도 그대로다.
+    func testLayoutStageIsNamedButStillCounted() {
+        XCTAssertEqual(KeyboardLaunchTrail.report(missed: 2, stages: ["layout", "appearing"]),
+                       .init(sources: ["keyboard-layout", "keyboard-appearing"], idleExits: 0))
+        XCTAssertTrue(KeyboardLaunchTrail.opensSafeMode(guardSaysSafe: true, lastIncompleteStage: "layout"))
+    }
+
+    /// 제목을 접으면 위 여백이 줄어 거리도 준다. 그 때문에 방금 접은 제목이 도로 펴지면 고리가 된다.
+    func testTitleCollapseDoesNotFlipBackWhenInsetChanges() {
+        XCTAssertEqual(TitleScrollZone(distance: 0).collapsesTitle, false)
+        XCTAssertEqual(TitleScrollZone(distance: 45).collapsesTitle, true)
+        for insetChange in stride(from: CGFloat(1), through: 40, by: 1) {
+            XCTAssertNotEqual(TitleScrollZone(distance: 45 - insetChange).collapsesTitle, false,
+                              "여백이 \(insetChange) 줄자 접은 제목이 도로 펴진다")
+            XCTAssertNotEqual(TitleScrollZone(distance: 3 + insetChange).collapsesTitle, true,
+                              "여백이 \(insetChange) 늘자 편 제목이 도로 접힌다")
+        }
+    }
+
     func testIdleExitDoesNotForceSafeMode() {
         XCTAssertTrue(KeyboardLaunchTrail.opensSafeMode(guardSaysSafe: true, lastIncompleteStage: "load"))
         XCTAssertTrue(KeyboardLaunchTrail.opensSafeMode(guardSaysSafe: true, lastIncompleteStage: nil))

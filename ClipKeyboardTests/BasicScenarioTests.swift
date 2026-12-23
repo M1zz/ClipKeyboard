@@ -1557,6 +1557,103 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertNil(CardDetails.split(["123", "2028/12"]).pinPrefix)
     }
 
+    /// CVC 는 넣고 싶은 사람만 넣는다. 넣으면 유효기간 다음에 들어가고, 잠금과 "이 기기에만 두기" 가 켜진다.
+    func test_CVC는_원할_때만_넣고_넣으면_이_기기에만_잠근다() {
+        // 1. 결제 화면의 칸 순서: 유효기간 · CVC · 앞 2자리. 적다 만 것은 저장하지 않는다
+        XCTAssertEqual(CardDetails.steps(expiry: "12/28", cvc: "123", pinPrefix: "34"), ["12/28", "123", "34"])
+        XCTAssertEqual(CardDetails.steps(expiry: "12/28", cvc: "12", pinPrefix: ""), ["12/28"], "적다 만 CVC 가 저장된다")
+        XCTAssertEqual(CardDetails.formatCVC("12a345"), "1234")
+
+        // 2. 고칠 때 다시 알아본다. 유효기간 바로 다음이 아닌 서너 자리 숫자는 사람이 더한 단계다
+        let found = CardDetails.split(["12/28", "123", "34"])
+        XCTAssertEqual([found.expiry, found.cvc, found.pinPrefix], ["12/28", "123", "34"])
+        let own = CardDetails.split(["12/28", "홍길동", "1203"])
+        XCTAssertNil(own.cvc)
+        XCTAssertEqual(own.rest, ["홍길동", "1203"], "내가 더한 동 · 호수를 CVC 로 가져간다")
+
+        // 3. CVC 를 다 적은 순간 켜진다. 사람이 끈 스위치는 다시 켜지 않는다
+        let viewModel = MemoAddViewModel(memoRepository: MemoRepository())
+        viewModel.cardCVC = "12"
+        viewModel.noteCVC(was: "1")
+        XCTAssertFalse(viewModel.deviceOnly)
+        viewModel.cardCVC = "123"
+        viewModel.noteCVC(was: "12")
+        XCTAssertTrue(viewModel.deviceOnly)
+        XCTAssertEqual(viewModel.isSecure, ProFeatureManager.isBiometricLockAvailable)
+        viewModel.setDeviceOnly(false)
+        viewModel.cardCVC = "124"
+        viewModel.noteCVC(was: "12")
+        XCTAssertFalse(viewModel.deviceOnly, "사람이 끈 것을 앱이 도로 켠다")
+    }
+
+    /// 카드 사진을 공유하면 카드로 알아보고 칸을 채운다. 번호는 모두 시험용 가짜 값이다.
+    func test_카드_사진을_공유하면_번호와_유효기간과_CVC가_채워진다() {
+        func line(_ text: String, _ x: Double, _ y: Double) -> CardPhotoLine { .init(text: text, x: x, y: y) }
+
+        // 1. 세로 카드: 번호가 네 줄로 나뉘고, 마지막 줄 옆에 회원번호가 붙어 읽힌다
+        let vertical = [
+            line("9999 2222", 0.10, 0.90), line("테스트카드 the First", 0.30, 0.10),
+            line("4111 DATE", 0.32, 0.40), line("1111", 0.33, 0.46), line("1111", 0.32, 0.52),
+            line("1111 1234 5678 9012", 0.33, 0.58),
+            line("12/28 123", 0.32, 0.66), line("고객센터 1588-0000", 0.30, 0.95)
+        ]
+        XCTAssertEqual(CardPhotoParser.parse(vertical),
+                       CardPhotoScan(number: "4111-1111-1111-1111", expiry: "12/28", cvc: "123", name: "테스트카드 the First"))
+
+        // 2. 가로 카드: 한 줄, 또는 높이가 같은 네 토막. 날짜가 둘이면 늦은 쪽이 유효기간이다
+        let single = CardPhotoParser.parse([line("4111 1111 1111 1111", 0.1, 0.5), line("VALID FROM 01/24 THRU 01/29", 0.1, 0.6)])
+        XCTAssertEqual(single?.number, "4111-1111-1111-1111")
+        XCTAssertEqual(single?.expiry, "01/29")
+        XCTAssertEqual(single?.cvc, "", "없는 CVC 를 지어낸다")
+        let pieces = (0..<4).map { line($0 == 0 ? "4111" : "1111", 0.1 + Double($0) * 0.2, 0.5) }
+        XCTAssertEqual(CardPhotoParser.parse(pieces.reversed())?.number, "4111-1111-1111-1111")
+        XCTAssertEqual(CardPhotoParser.parse([line("3782 822463 10005", 0.1, 0.5)])?.number, "3782-822463-10005")
+
+        // 3. 카드가 아니면 카드라고 하지 않는다: 검사 숫자가 틀린 번호, 전화번호, 떨어져 있는 숫자들
+        XCTAssertNil(CardPhotoParser.parse([line("4111 1111 1111 1112", 0.1, 0.5)]))
+        XCTAssertNil(CardPhotoParser.parse([line("010-1234-5678", 0.1, 0.5), line("12/28", 0.1, 0.6)]))
+        XCTAssertNil(CardPhotoParser.parse([line("4111", 0.1, 0.1), line("1111", 0.7, 0.3), line("1111", 0.2, 0.5), line("1111", 0.9, 0.9)]))
+        XCTAssertNil(CardPhotoParser.parse([]))
+    }
+
+    /// 공유로 담은 카드번호도 앱에서 만든 것처럼 잠긴다. 예전에는 공유로 담으면 파일에 맨글로 놓였다.
+    func test_공유로_담은_카드번호는_잠기고_못_잠그면_저장하지_않는다() throws {
+        let text = "신한카드\n4111 1111 1111 1111\n12/28\nCVC 123"
+        let suggestion = ShortcutSuggester.suggest(for: text)
+
+        // 1. 잠금을 쓸 수 있으면 잠그고, 카드는 요금제와 상관없이 이 기기에만 둔다. 보통 글은 그대로다
+        let locked = SharedSnippetRecord.Protection.suggested(for: suggestion, lockAvailable: true)
+        XCTAssertEqual(locked, .init(locked: true, deviceOnly: true))
+        XCTAssertEqual(SharedSnippetRecord.Protection.suggested(for: suggestion, lockAvailable: false),
+                       .init(locked: false, deviceOnly: true))
+        XCTAssertEqual(SharedSnippetRecord.Protection.suggested(for: ShortcutSuggester.suggest(for: "안녕하세요"), lockAvailable: true), .init())
+
+        func record(_ encrypt: (String) -> String?) -> [String: Any]? {
+            SharedSnippetRecord.make(id: UUID().uuidString, title: suggestion.title, value: text, steps: suggestion.steps,
+                                     category: suggestion.category, contentType: "text", imageFileNames: [],
+                                     protection: locked, encrypt: encrypt)
+        }
+
+        // 2. 파일에 적히는 어디에도 값이 맨글로 없고, 앱은 잠근 스택으로 읽는다
+        let made = try XCTUnwrap(record { SecureMemoCrypto.marker + Data($0.utf8).base64EncodedString() })
+        let data = try JSONSerialization.data(withJSONObject: [made])
+        let raw = try XCTUnwrap(String(data: data, encoding: .utf8))
+        for secret in ["4111", "12\\/28", "\"123\""] { XCTAssertFalse(raw.contains(secret), "\(secret) 가 맨글로 남는다") }
+        let memo = try XCTUnwrap(JSONDecoder().decode([Memo].self, from: data).first)
+        XCTAssertTrue(memo.isSecure)
+        XCTAssertTrue(memo.deviceOnly)
+        XCTAssertEqual(memo.stackValues.count, 3)
+        XCTAssertTrue(([memo.value] + memo.stackValues).allSatisfy(SecureMemoCrypto.isEncrypted))
+
+        // 3. 하나라도 못 잠그면 저장하지 않는다
+        XCTAssertNil(record { _ in nil })
+        XCTAssertNil(record { $0 == "123" ? nil : SecureMemoCrypto.marker + $0 })
+
+        // 4. 이름을 비워도 번호가 이름이 되지 않는다(이름은 잠기지 않는다)
+        let bare = "4111 1111 1111 1111"
+        XCTAssertFalse(SharedSnippetRecord.title(" ", value: bare, suggestion: ShortcutSuggester.suggest(for: bare)).contains("4111"))
+    }
+
     /// 사람이 실제로 쓰는 곳은 키보드다. 거기서는 한 번 누르는 것이 전부다: 임시 저장에 담기고,
     /// 키보드에서 바로 넣어 쓸 수 있으며, 앱을 열면 그것을 이어 만든다.
     func test_키보드에서는_한_번_눌러_임시로_담고_앱에서_이어_만든다() {

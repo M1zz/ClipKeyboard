@@ -206,7 +206,10 @@ enum KeyboardLaunchStage: String {
     case load
     /// `viewDidLoad` 는 끝났고, 아직 보이라는 말도 첫 레이아웃도 없다. **우리 코드는 돌지 않는다.**
     case idle
-    /// 보이기 시작했다(`viewWillAppear` 또는 첫 레이아웃). 첫 그림을 그린다.
+    /// 첫 레이아웃이 왔는데 아직 창에 붙지 않았다. 보여 줄 키보드인지 iOS 가 미리 만들어 보는 것인지 모른다.
+    /// 우리 그림이 도는 자리라 사고로 센다. `appearing` 과 섞지 않으려고 이름만 가른다.
+    case layout
+    /// 보이기 시작했다(`viewWillAppear` 또는 창에 붙은 첫 레이아웃). 첫 그림을 그린다.
     case appearing
     /// 떴다(`viewDidAppear`). 몇 초 버티면 성공으로 적힌다.
     case shown

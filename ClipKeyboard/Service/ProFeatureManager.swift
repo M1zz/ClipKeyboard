@@ -120,7 +120,15 @@ struct ProFeatureManager {
         purchasedTier >= .plus || isGrandfathered
     }
 
-    /// 카드번호에 유효기간 · 비밀번호 앞 2자리를 함께 두기(`CardDetails`) - 프로 이상.
+    /// 공유 · 동작 확장이 읽을 답을 적어 둔다. 앱이 앞으로 올 때와 뒤로 갈 때 부른다.
+    ///
+    /// 확장은 요금제 판정을 스스로 하지 않는다. 체험 · 무료 횟수 · 예전 구매까지 보는 이 파일을 확장마다
+    /// 컴파일하면 판정이 여러 곳에서 돈다. 답 하나만 넘긴다.
+    static func mirrorForExtensions() {
+        groupDefaults?.set(hasProTier, forKey: DefaultsKey.extensionProOpen)
+    }
+
+    /// 카드번호에 유효기간 · CVC · 비밀번호 앞 2자리를 함께 두기(`CardDetails`) - 프로 이상.
     static var isCardDetailsAvailable: Bool { hasProTier }
     /// 넣던 순서 · 넣던 자리를 배워 먼저 내밀기(`ContextSuggest` 의 배운 것). 칸 종류로 맞추기와
     /// 스택의 다음 단계는 요금제를 가리지 않는다(전부터 있던 기능의 연장이다).

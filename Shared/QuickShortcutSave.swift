@@ -148,13 +148,35 @@ enum QuickShortcutSave {
 
     // MARK: - 단축어로 저장
 
+    /// 생체 잠금과 카드 사진 읽기를 쓸 수 있는가(Pro). 판정은 앱이 하고 확장은 앱이 적어 둔 답을 읽는다
+    /// (`ProFeatureManager.mirrorForExtensions`). 아직 안 적힌 설치는 산 기록만 본다.
+    static var isProOpen: Bool {
+        guard let store = AppGroup.defaults else { return false }
+        return store.object(forKey: DefaultsKey.extensionProOpen) as? Bool ?? store.bool(forKey: DefaultsKey.proStatus)
+    }
+
+    /// 이 글을 저장할 때의 보호. 공유 화면은 이 값에서 시작해 사람이 바꿀 수 있고, 동작 확장은 그대로 쓴다.
+    static func protection(for text: String) -> SharedSnippetRecord.Protection {
+        .suggested(for: ShortcutSuggester.suggest(for: text), lockAvailable: isProOpen)
+    }
+
     /// 바로 쓸 수 있는 단축어로 저장한다 - 키보드에 곧장 올라온다.
     /// 안전하지 않은 상황(파일을 읽지 못함·쓰기 실패)에서는 **덮어쓰지 않고** 보관함으로 물러선다.
+    ///
+    /// - Parameter steps: 차례로 넣을 값들. nil 이면 글의 모양을 보고 정한다.
+    /// - Parameter protection: 잠금과 "이 기기에만 두기". nil 이면 글의 모양을 보고 정한다.
+    /// ⚠️ 보호하기로 한 것은 보관함으로 물러서지 않는다. 보관함은 맨글로 적는다. 저장하지 않고 실패로 알린다.
     @discardableResult
     static func saveAsShortcut(title: String,
                                value: String,
                                category: String,
-                               images: [UIImage] = []) -> Outcome {
+                               images: [UIImage] = [],
+                               steps explicitSteps: [String]? = nil,
+                               protection explicitProtection: SharedSnippetRecord.Protection? = nil) -> Outcome {
+        let suggestion = ShortcutSuggester.suggest(for: value)
+        let protection = explicitProtection
+            ?? (images.isEmpty ? .suggested(for: suggestion, lockAvailable: isProOpen) : .init())
+        let isProtected = protection != .init()
         guard let containerURL = FileManager.default
             .containerURL(forSecurityApplicationGroupIdentifier: AppGroup.identifier) else {
             saveLog.error("📤 [QuickSave] App Group 컨테이너 접근 실패")
@@ -168,7 +190,8 @@ enum QuickShortcutSave {
             memos = decoded
         } else if FileManager.default.fileExists(atPath: memosURL.path) {
             // ⚠️ 읽지 못한 파일을 덮어쓰면 남의 단축어가 통째로 날아간다.
-            saveLog.error("📤 [QuickSave] memos.data 를 읽지 못함. 덮어쓰지 않고 보관함으로 우회")
+            saveLog.error("📤 [QuickSave] memos.data 를 읽지 못함. 덮어쓰지 않는다")
+            if isProtected { return .failed }
             return saveToInbox(title: title, value: value, category: category, images: images)
         }
 
@@ -178,21 +201,16 @@ enum QuickShortcutSave {
         let contentType = imageFileNames.isEmpty ? "text" : (hasText ? "mixed" : "image")
 
         // 여러 값짜리(로그인 · 카드 묶음 · 연락처)는 한 키가 차례로 넣는 스택으로. 앱과 같은 규칙이다.
-        // 옛 키 `comboValues` 로 적는다. 앱이 이름 없는 칸으로 옮겨 읽는다(Memo.init(from:)).
-        let steps = imageFileNames.isEmpty ? ShortcutSuggester.suggest(for: value).steps : []
-
-        // 빠진 키는 앱의 관용적 디코더가 기본값으로 채운다(Memo.init(from:)).
-        var newMemo: [String: Any] = [
-            "id": id,
-            "title": title.isEmpty ? String(value.prefix(20)) : title,
-            "value": steps.first ?? value,
-            "lastEdited": Date().timeIntervalSinceReferenceDate,
-            "category": category,
-            "contentType": contentType,
-            "imageFileNames": imageFileNames,
-            "isFavorite": false
-        ]
-        if !steps.isEmpty { newMemo["comboValues"] = steps }
+        let steps = explicitSteps ?? (imageFileNames.isEmpty ? suggestion.steps : [])
+        let name = SharedSnippetRecord.title(title, value: value, suggestion: suggestion)
+        guard let newMemo = SharedSnippetRecord.make(
+            id: id, title: name, value: value, steps: steps, category: category,
+            contentType: contentType, imageFileNames: imageFileNames,
+            protection: protection, encrypt: SecureMemoCrypto.encrypt
+        ) else {
+            saveLog.error("📤 [QuickSave] 잠그지 못했다. 맨글로 저장하지 않는다")
+            return .failed
+        }
         // 맨 앞에 둔다 - 방금 담은 것이 목록 위에 보여야 "들어갔구나"가 확인된다.
         memos.insert(newMemo, at: 0)
 
@@ -201,11 +219,12 @@ enum QuickShortcutSave {
             try data.write(to: memosURL, options: .atomic)
             markExternalChange()
             // 앱이 돌아왔을 때 "방금 공유한 것이 여기 있다" 를 보여 주게 이름을 남긴다.
-            AppGroup.defaults?.set(newMemo["title"] as? String ?? title, forKey: DefaultsKey.sharedShortcutPendingTitle)
+            AppGroup.defaults?.set(name, forKey: DefaultsKey.sharedShortcutPendingTitle)
             saveLog.info("📤 [QuickSave] 단축어로 저장 완료, 총 \(memos.count)개")
             return .shortcut
         } catch {
-            saveLog.error("📤 [QuickSave] 단축어 저장 실패: \(error), 보관함으로 우회")
+            saveLog.error("📤 [QuickSave] 단축어 저장 실패: \(error)")
+            if isProtected { return .failed }
             return saveToInbox(title: title, value: value, category: category, images: images)
         }
     }

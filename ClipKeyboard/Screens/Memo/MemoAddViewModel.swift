@@ -98,7 +98,7 @@ final class MemoAddViewModel: ObservableObject {
 
     /// 저장용 콤보 단계 = [본문] + 카드에 딸린 것 + 비어있지 않은 이어지는 단계들. 이어지는 단계가 없으면 빈 배열(=일반 메모).
     private var resolvedStackValues: [String] {
-        let extra = CardDetails.steps(expiry: cardExpiry, pinPrefix: cardPinPrefix) + continuations
+        let extra = CardDetails.steps(expiry: cardExpiry, cvc: cardCVC, pinPrefix: cardPinPrefix) + continuations
             .map { $0.text.trimmingCharacters(in: .whitespacesAndNewlines) }
             .filter { !$0.isEmpty }
         return extra.isEmpty ? [] : ([value] + extra)
@@ -107,13 +107,15 @@ final class MemoAddViewModel: ObservableObject {
     // MARK: - 새면 곤란한 값 (2026-12 사용자 요청)
     //
     // 내용이 카드번호 같은 모양이면 그 종류에 맞는 것을 더 받고, 어디에 저장되는지를 그 자리에서 말한다.
-    // - 카드번호: 유효기간 · 비밀번호 앞 2자리(`CardDetails`). 이어지는 단계로 저장된다
+    // - 카드번호: 유효기간 · CVC · 비밀번호 앞 2자리(`CardDetails`). 이어지는 단계로 저장된다
     // - 이 기기에만 두기(`Memo.deviceOnly`): iCloud 백업 · 동기화에 싣지 않는다
 
     /// 지금 내용의 모양. 화면이 이 값을 보고 그 종류의 칸을 세운다.
     @Published private(set) var valueKind: ClipboardItemType?
     @Published var cardExpiry = ""
     @Published var cardPinPrefix = ""
+    /// 넣고 싶은 사람만 넣는다. 다 적히면 잠금과 "이 기기에만 두기" 를 켠다(`noteCVC`).
+    @Published var cardCVC = ""
     @Published var deviceOnly = false
     /// 사람이 스위치를 직접 만졌는가. 만졌으면 앱이 대신 켜고 끄지 않는다.
     private var deviceOnlyTouched = false
@@ -125,6 +127,15 @@ final class MemoAddViewModel: ObservableObject {
         deviceOnly = on
         deviceOnlyTouched = true
         deviceOnlyAuto = false
+    }
+
+    /// CVC 를 사람이 적었다. 다 적힌 순간 잠금과 "이 기기에만 두기" 를 켠다.
+    ///
+    /// ⚠️ 켜기만 하고 끄지 않으며, 사람이 스위치를 만졌으면 그 뜻을 따른다. 잠금은 쓸 수 있는 요금제에서만 켠다.
+    func noteCVC(was old: String) {
+        guard CardDetails.isCVC(cardCVC), !CardDetails.isCVC(old) else { return }
+        if ProFeatureManager.isBiometricLockAvailable { isSecure = true }
+        if !deviceOnlyTouched { deviceOnly = true }
     }
 
     /// 내용이 바뀌었다. 모양을 다시 보고 그 종류에 맞게 맞춘다.
@@ -164,6 +175,12 @@ final class MemoAddViewModel: ObservableObject {
            let index = kept.firstIndex(where: { $0.text.trimmingCharacters(in: .whitespacesAndNewlines) == expiry }) {
             cardExpiry = expiry
             kept.remove(at: index)
+            // CVC 는 유효기간 바로 다음 단계다(`CardDetails.split`). 방금 뺀 자리에 와 있다.
+            if cardCVC.isEmpty, let cvc = found.cvc, kept.indices.contains(index),
+               kept[index].text.trimmingCharacters(in: .whitespacesAndNewlines) == cvc {
+                cardCVC = cvc
+                kept.remove(at: index)
+            }
         }
         if cardPinPrefix.isEmpty, let pin = found.pinPrefix,
            let index = kept.firstIndex(where: { $0.text.trimmingCharacters(in: .whitespacesAndNewlines) == pin }) {
@@ -230,6 +247,7 @@ final class MemoAddViewModel: ObservableObject {
         continuations = before.continuations
         cardExpiry = ""
         cardPinPrefix = ""
+        cardCVC = ""
         isSecure = before.isSecure
         recognitionUndo = nil
         recognizedKind = nil
@@ -553,6 +571,7 @@ final class MemoAddViewModel: ObservableObject {
         continuations = []
         cardExpiry = ""
         cardPinPrefix = ""
+        cardCVC = ""
         deviceOnly = false
         deviceOnlyTouched = false
         deviceOnlyAuto = false

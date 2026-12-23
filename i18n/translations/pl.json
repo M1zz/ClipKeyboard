@@ -1071,9 +1071,13 @@
     "v": "Biznes / Biuro",
     "src": "ede0cb3ba9"
   },
-  "CVC와 비밀번호 전체는 저장하지 마세요.": {
-    "v": "Nie zapisuj tu kodu CVC ani całego PIN-u.",
-    "src": "0e5e992b6a"
+  "CVC (선택)": {
+    "v": "CVC (opcjonalnie)",
+    "src": "99e8e9d111"
+  },
+  "CVC는 원할 때만 넣으세요. 이 기기에만 잠가서 보관해요. 비밀번호 전체는 저장하지 마세요.": {
+    "v": "Kod CVC jest opcjonalny. Jest przechowywany pod blokadą tylko na tym urządzeniu. Nie zapisuj całego PIN-u.",
+    "src": "463c289aff"
   },
   "Can you send your Wise details?": {
     "v": "Czy możesz wysłać dane Wise?",
@@ -1142,6 +1146,10 @@
   "ClipKeyboard needs Accessibility permission to register global shortcuts. Grant access in System Settings → Privacy & Security → Accessibility.": {
     "v": "ClipKeyboard potrzebuje uprawnienia Dostępność, aby rejestrować globalne skróty. Przyznaj dostęp w Ustawienia systemowe → Prywatność i ochrona → Dostępność.",
     "src": "0248a71c60"
+  },
+  "ClipKeyboard 앱을 한 번 연 뒤 다시 공유해 주세요.": {
+    "v": "Otwórz raz aplikację ClipKeyboard, a potem udostępnij ponownie.",
+    "src": "97b9930590"
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "v": "Podoba Ci się ClipKeyboard? Twoja opinia bardzo pomaga ulepszać aplikację.",
@@ -6992,6 +7000,10 @@
     "v": "Rozpoznawanie tekstu ze zdjęć i aparatu, ze zdjęcia karty tylko numer i data ważności",
     "src": "1aaeaf6685"
   },
+  "사진과 같은지 확인해 주세요": {
+    "v": "Sprawdź, czy zgadza się ze zdjęciem",
+    "src": "c7d2d7a91b"
+  },
   "사진에서 가져오기": {
     "v": "Importuj ze zdjęć",
     "src": "0420fe7acd"
@@ -10180,6 +10192,10 @@
     "v": "Sprawdzamy tylko tytuły, typy i nazwy pól Twoich fraz. Nic nie opuszcza urządzenia.",
     "src": "492eaa4797"
   },
+  "저장하지 못했어요": {
+    "v": "Nie udało się zapisać",
+    "src": "60abd2fa54"
+  },
   "저장한 IBAN이나 여권번호를 탭하면 양식에 바로 입력돼요": {
     "v": "Stuknij zapisany IBAN lub numer paszportu, by od razu wpisać go w formularzu",
     "src": "4a1aaf8fe6"
@@ -11286,6 +11302,10 @@
     "v": "Dane karty pod jednym klawiszem",
     "src": "0aad25f87b"
   },
+  "카드가 아니에요. 사진으로 담기": {
+    "v": "To nie karta. Zapisz zdjęcie",
+    "src": "e9f42c03fb"
+  },
   "카드가 잠시 머물면 제목 아래에 내용이 살며시 맺혀요": {
     "v": "Zatrzymaj się na karcie, a pod tytułem pojawi się jedna linijka jej treści",
     "src": "10e066f802"
@@ -11337,6 +11357,10 @@
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "v": "Wpisz wszystkie cyfry z karty",
     "src": "22888e372f"
+  },
+  "카드인지 살펴보고 있어요": {
+    "v": "Sprawdzam, czy to karta",
+    "src": "84141c98e4"
   },
   "카메라로 찍어서": {
     "v": "Zrób zdjęcie",
@@ -12135,9 +12159,13 @@
     "v": "Użyj z klawiatury",
     "src": "0baef71bc4"
   },
-  "키보드에서 누를 때마다 카드번호, 유효기간, 앞 2자리가 차례로 들어가요.": {
-    "v": "Każde stuknięcie klawisza wpisuje kolejno numer karty, datę ważności i te 2 cyfry.",
-    "src": "f0661459e3"
+  "키보드에서 누를 때마다 채운 칸이 차례로 들어가요.": {
+    "v": "Każde stuknięcie na klawiaturze wpisuje następne wypełnione pole.",
+    "src": "a631f5c411"
+  },
+  "키보드에서 누를 때마다 채운 칸이 차례로 들어가요. 카드 사진은 저장하지 않아요.": {
+    "v": "Każde stuknięcie na klawiaturze wpisuje następne wypełnione pole. Zdjęcie karty nie jest zapisywane.",
+    "src": "825dc26e5b"
   },
   "키보드에서 단축어를 %d번 꺼내 쓰셨어요": {
     "v": {

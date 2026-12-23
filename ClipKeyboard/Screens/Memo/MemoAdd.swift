@@ -851,13 +851,18 @@ struct MemoAdd: View {
     }
 
     /// 새면 곤란한 값(카드번호 · 계좌 · 여권 …)일 때만 서는 칸. 어디에 저장되는지 말하고,
-    /// 카드번호면 유효기간 · 비밀번호 앞 2자리를 더 받는다(`SensitiveValueSection`).
+    /// 카드번호면 유효기간 · CVC · 비밀번호 앞 2자리를 더 받는다(`SensitiveValueSection`).
     @ViewBuilder
     private var sensitiveValueSection: some View {
         if viewModel.valueKind?.isSensitive == true || viewModel.deviceOnly {
             SensitiveValueSection(
                 isCard: viewModel.valueKind == .creditCard,
                 expiry: $viewModel.cardExpiry,
+                cvc: Binding(get: { viewModel.cardCVC }, set: { new in
+                    let old = viewModel.cardCVC
+                    viewModel.cardCVC = new
+                    viewModel.noteCVC(was: old)
+                }),
                 pinPrefix: $viewModel.cardPinPrefix,
                 deviceOnly: Binding(get: { viewModel.deviceOnly }, set: { viewModel.setDeviceOnly($0) }),
                 detailsLocked: !ProFeatureManager.isCardDetailsAvailable,

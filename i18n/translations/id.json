@@ -853,9 +853,13 @@
     "v": "Bisnis / Kantor",
     "src": "ede0cb3ba9"
   },
-  "CVC와 비밀번호 전체는 저장하지 마세요.": {
-    "v": "Jangan simpan CVC atau PIN lengkap di sini.",
-    "src": "0e5e992b6a"
+  "CVC (선택)": {
+    "v": "CVC (opsional)",
+    "src": "99e8e9d111"
+  },
+  "CVC는 원할 때만 넣으세요. 이 기기에만 잠가서 보관해요. 비밀번호 전체는 저장하지 마세요.": {
+    "v": "CVC bersifat opsional. CVC disimpan terkunci hanya di perangkat ini. Jangan simpan PIN lengkap.",
+    "src": "463c289aff"
   },
   "Can you send your Wise details?": {
     "v": "Bisa kirim detail Wise Anda?",
@@ -924,6 +928,10 @@
   "ClipKeyboard needs Accessibility permission to register global shortcuts. Grant access in System Settings → Privacy & Security → Accessibility.": {
     "v": "ClipKeyboard memerlukan izin Aksesibilitas untuk mendaftarkan pintasan global. Berikan akses di Pengaturan Sistem → Privasi & Keamanan → Aksesibilitas.",
     "src": "0248a71c60"
+  },
+  "ClipKeyboard 앱을 한 번 연 뒤 다시 공유해 주세요.": {
+    "v": "Buka aplikasi ClipKeyboard sekali, lalu bagikan lagi.",
+    "src": "97b9930590"
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "v": "Suka dengan ClipKeyboard? Ulasan Anda sangat membantu mengembangkan aplikasi ini.",
@@ -6593,6 +6601,10 @@
     "v": "Impor teks dari foto atau kamera, foto kartu hanya mengambil nomor dan masa berlaku",
     "src": "1aaeaf6685"
   },
+  "사진과 같은지 확인해 주세요": {
+    "v": "Periksa apakah sesuai dengan foto",
+    "src": "c7d2d7a91b"
+  },
   "사진에서 가져오기": {
     "v": "Impor dari Foto",
     "src": "0420fe7acd"
@@ -9703,6 +9715,10 @@
     "v": "Hanya judul, jenis, dan nama kolom isian dari Frasa Anda yang dibaca. Tidak ada yang keluar dari perangkat.",
     "src": "492eaa4797"
   },
+  "저장하지 못했어요": {
+    "v": "Tidak dapat menyimpan",
+    "src": "60abd2fa54"
+  },
   "저장한 IBAN이나 여권번호를 탭하면 양식에 바로 입력돼요": {
     "v": "Ketuk IBAN atau paspor yang tersimpan untuk mengisi formulir seketika",
     "src": "4a1aaf8fe6"
@@ -10759,6 +10775,10 @@
     "v": "Info Kartu dalam Satu Tombol",
     "src": "0aad25f87b"
   },
+  "카드가 아니에요. 사진으로 담기": {
+    "v": "Bukan kartu. Simpan fotonya",
+    "src": "e9f42c03fb"
+  },
   "카드가 잠시 머물면 제목 아래에 내용이 살며시 맺혀요": {
     "v": "Diamkan kartu sejenak, dan satu baris isinya muncul di bawah judul",
     "src": "10e066f802"
@@ -10810,6 +10830,10 @@
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "v": "Masukkan semua angka yang tertera pada kartu",
     "src": "22888e372f"
+  },
+  "카드인지 살펴보고 있어요": {
+    "v": "Memeriksa apakah ini kartu",
+    "src": "84141c98e4"
   },
   "카메라로 찍어서": {
     "v": "Ambil Foto",
@@ -11583,9 +11607,13 @@
     "v": "Pakai dari keyboard",
     "src": "0baef71bc4"
   },
-  "키보드에서 누를 때마다 카드번호, 유효기간, 앞 2자리가 차례로 들어가요.": {
-    "v": "Setiap ketukan di keyboard memasukkan nomor kartu, lalu masa berlaku, lalu 2 digit PIN.",
-    "src": "f0661459e3"
+  "키보드에서 누를 때마다 채운 칸이 차례로 들어가요.": {
+    "v": "Setiap ketukan di keyboard memasukkan kolom terisi berikutnya.",
+    "src": "a631f5c411"
+  },
+  "키보드에서 누를 때마다 채운 칸이 차례로 들어가요. 카드 사진은 저장하지 않아요.": {
+    "v": "Setiap ketukan di keyboard memasukkan kolom terisi berikutnya. Foto kartu tidak disimpan.",
+    "src": "825dc26e5b"
   },
   "키보드에서 단축어를 %d번 꺼내 쓰셨어요": {
     "v": "Anda sudah memakai frasa dari keyboard sebanyak %d kali",

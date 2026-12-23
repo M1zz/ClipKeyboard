@@ -371,7 +371,7 @@ enum ShortcutSuggester {
         text.range(of: pattern, options: .regularExpression) != nil
     }
 
-    private static func passesLuhn(_ digits: String) -> Bool {
+    static func passesLuhn(_ digits: String) -> Bool {
         var sum = 0
         for (index, character) in digits.reversed().enumerated() {
             guard var digit = character.wholeNumberValue else { return false }
