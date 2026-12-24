@@ -19138,5 +19138,17 @@
     "en": "Expired items that can no longer be used: %d. Delete them all?",
     "comment": "Alert message: number of expired snippets that can no longer be used; ask whether to delete them all",
     "h": "86d318bb0d"
+  },
+  "사진 속 번호와 글자를 골라 담는 것은 Pro에서 할 수 있어요.": {
+    "ko": "사진 속 번호와 글자를 골라 담는 것은 Pro에서 할 수 있어요.",
+    "en": "Picking numbers and text out of a photo is a Pro feature.",
+    "comment": "Share sheet note: picking numbers and text out of a shared photo is a Pro feature",
+    "h": "14c34f6efb"
+  },
+  "사진에서 글자를 찾지 못했어요. 그림으로 담을 수 있어요.": {
+    "ko": "사진에서 글자를 찾지 못했어요. 그림으로 담을 수 있어요.",
+    "en": "No text found in this photo. You can still save it as an image.",
+    "comment": "Share sheet note: no text was found in the shared photo; it can still be saved as an image",
+    "h": "18b949adcb"
   }
 }

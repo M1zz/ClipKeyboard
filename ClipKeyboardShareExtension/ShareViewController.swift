@@ -38,7 +38,9 @@ class ShareViewController: UIViewController {
         }
 
         // 읽는 길은 동작 확장과 **같은 곳**에 있다(`QuickShortcutSave.loadShared`).
-        QuickShortcutSave.loadShared(from: providers) { [weak self] text, pageTitle, images in
+        // 한 장이면 글자를 읽으므로 크게 받는다. 여러 장이면 읽지 않으니 메모리를 아낀다.
+        let size = providers.count == 1 ? PhotoReader.readSizes[0] : QuickShortcutSave.maxImageDimension
+        QuickShortcutSave.loadShared(from: providers, maxDimension: size) { [weak self] text, pageTitle, images in
             guard let self else { return }
             self.sharedText = images.isEmpty ? QuickShortcutSave.cleanedValue(text) : text
             self.sharedImages = images
@@ -292,6 +294,16 @@ private struct ShareSaveView: View {
         }
     }
 
+    /// 사진에서 아무것도 내놓지 못한 까닭. 말없이 그림만 보이면 고장으로 보인다.
+    private var photoNotice: String? {
+        guard images.count == 1 else { return nil }
+        if !lockAvailable {
+            return NSLocalizedString("사진 속 번호와 글자를 골라 담는 것은 Pro에서 할 수 있어요.", comment: "Share sheet note: picking numbers and text out of a shared photo is a Pro feature")
+        }
+        guard findings.values.isEmpty, findings.otherLines.isEmpty else { return nil }
+        return NSLocalizedString("사진에서 글자를 찾지 못했어요. 그림으로 담을 수 있어요.", comment: "Share sheet note: no text was found in the shared photo; it can still be saved as an image")
+    }
+
     private var contentSection: some View {
         Section(NSLocalizedString("Content", comment: "Content section")) {
             if isImageShare {
@@ -304,6 +316,10 @@ private struct ShareSaveView: View {
                             .foregroundColor(.secondary)
                     }
                     .accessibilityElement(children: .combine)
+                } else if let photoNotice {
+                    Text(photoNotice)
+                        .font(.body)
+                        .foregroundColor(.secondary)
                 }
             } else {
                 Text(text)

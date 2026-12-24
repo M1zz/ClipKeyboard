@@ -7040,6 +7040,10 @@
     "v": "Z fotky se načte jen text. Fotka se neuloží",
     "src": "b083f97f3b"
   },
+  "사진 속 번호와 글자를 골라 담는 것은 Pro에서 할 수 있어요.": {
+    "v": "Výběr čísel a textu z fotky je funkce Pro.",
+    "src": "14c34f6efb"
+  },
   "사진 찍어서 만들기": {
     "v": "Nová fráze z fotky",
     "src": "7336ea90a4"
@@ -7067,6 +7071,10 @@
   "사진에서 글자를 읽는 중…": {
     "v": "Načítám text…",
     "src": "39b27a30e2"
+  },
+  "사진에서 글자를 찾지 못했어요. 그림으로 담을 수 있어요.": {
+    "v": "Na fotce nebyl nalezen text. Můžete ji uložit jako obrázek.",
+    "src": "18b949adcb"
   },
   "사진에서 배경 고르기": {
     "v": "Vybrat pozadí z Fotek",

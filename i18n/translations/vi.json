@@ -6635,6 +6635,10 @@
     "v": "Chỉ lấy chữ từ ảnh. Ảnh sẽ không được lưu",
     "src": "b083f97f3b"
   },
+  "사진 속 번호와 글자를 골라 담는 것은 Pro에서 할 수 있어요.": {
+    "v": "Chọn số và chữ từ ảnh là tính năng Pro.",
+    "src": "14c34f6efb"
+  },
   "사진 찍어서 만들기": {
     "v": "Cụm từ mới từ ảnh",
     "src": "7336ea90a4"
@@ -6662,6 +6666,10 @@
   "사진에서 글자를 읽는 중…": {
     "v": "Đang đọc chữ…",
     "src": "39b27a30e2"
+  },
+  "사진에서 글자를 찾지 못했어요. 그림으로 담을 수 있어요.": {
+    "v": "Không tìm thấy chữ trong ảnh. Bạn vẫn có thể lưu dưới dạng hình ảnh.",
+    "src": "18b949adcb"
   },
   "사진에서 배경 고르기": {
     "v": "Chọn nền từ Ảnh",

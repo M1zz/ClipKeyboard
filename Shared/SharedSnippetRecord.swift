@@ -68,3 +68,16 @@ enum SharedSnippetRecord {
         return suggestion.isSensitive ? suggestion.title : String(value.prefix(20))
     }
 }
+
+// MARK: - 확장이 보는 요금제
+
+enum ExtensionAccess {
+    /// Pro 가 열려 있는가. 앱이 적어 둔 답이 먼저다(`ProFeatureManager.mirrorForExtensions`).
+    static func isProOpen(in store: UserDefaults) -> Bool {
+        if let answer = store.object(forKey: DefaultsKey.extensionProOpen) as? Bool { return answer }
+        // 업데이트하고 앱을 아직 안 열었다. 산 기록이면 무엇이든 본다(지금 요금제 · 예전 Pro · 유료 앱 시절 구매).
+        // 하나라도 빠뜨리면 산 사람의 사진을 말없이 안 읽는다.
+        return store.integer(forKey: DefaultsKey.purchasedTier) >= 2   // AccessTier.pro
+            || store.bool(forKey: DefaultsKey.proStatus) || store.bool(forKey: DefaultsKey.wasProAtV3)
+    }
+}

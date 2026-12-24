@@ -90,7 +90,8 @@ enum QuickShortcutSave {
 
     /// 공유 시트가 넘긴 것(그림 · 글 · 링크)을 모두 읽는다. 공유 확장과 동작 확장이 같은 길로 읽는다.
     /// `completion` 은 메인에서 한 번 불린다. `pageTitle` 은 링크와 같이 온 짧은 한 줄(페이지 제목)이다.
-    static func loadShared(from providers: [NSItemProvider],
+    /// `maxDimension` 은 그림의 긴 변. 글자를 읽을 화면은 크게 받는다. 저장할 때는 어차피 다시 줄인다(`persistImages`).
+    static func loadShared(from providers: [NSItemProvider], maxDimension: CGFloat = maxImageDimension,
                            completion: @escaping (_ text: String, _ pageTitle: String?, _ images: [UIImage]) -> Void) {
         let imageType = UTType.image.identifier
         let textType = UTType.plainText.identifier
@@ -105,7 +106,7 @@ enum QuickShortcutSave {
                 group.enter()
                 provider.loadItem(forTypeIdentifier: imageType, options: nil) { item, error in
                     // UIImage · 파일 URL · Data(스크린샷 공유 등) 어느 것이 와도 줄인 그림이 된다.
-                    let image = downsampledImage(from: item)
+                    let image = downsampledImage(from: item, maxDimension: maxDimension)
                     if image == nil {
                         saveLog.error("📤 [QuickSave] 이미지 로드 실패: item=\(String(describing: type(of: item))), error=\(String(describing: error))")
                     }
@@ -149,10 +150,10 @@ enum QuickShortcutSave {
     // MARK: - 단축어로 저장
 
     /// 생체 잠금과 카드 사진 읽기를 쓸 수 있는가(Pro). 판정은 앱이 하고 확장은 앱이 적어 둔 답을 읽는다
-    /// (`ProFeatureManager.mirrorForExtensions`). 아직 안 적힌 설치는 산 기록만 본다.
+    /// (`ProFeatureManager.mirrorForExtensions`).
     static var isProOpen: Bool {
         guard let store = AppGroup.defaults else { return false }
-        return store.object(forKey: DefaultsKey.extensionProOpen) as? Bool ?? store.bool(forKey: DefaultsKey.proStatus)
+        return ExtensionAccess.isProOpen(in: store)
     }
 
     /// 이 글을 저장할 때의 보호. 공유 화면은 이 값에서 시작해 사람이 바꿀 수 있고, 동작 확장은 그대로 쓴다.
@@ -335,9 +336,9 @@ enum QuickShortcutSave {
     /// ⚠️ 원본을 펼치지 않는다. 1200만 화소 사진 한 장이 펼치면 약 48MB 라,
     ///    여러 장이면 확장의 메모리 한도를 넘어 죽는다. 파일·Data 는 ImageIO 로
     ///    줄인 크기로만 풀어낸다. 백그라운드에서 부른다.
-    static func downsampledImage(from item: Any?) -> UIImage? {
+    static func downsampledImage(from item: Any?, maxDimension: CGFloat = maxImageDimension) -> UIImage? {
         if let image = item as? UIImage {
-            return resized(image, maxDimension: maxImageDimension)
+            return resized(image, maxDimension: maxDimension)
         }
         let source: CGImageSource?
         if let url = item as? URL {
@@ -352,7 +353,7 @@ enum QuickShortcutSave {
             kCGImageSourceCreateThumbnailFromImageAlways: true,
             kCGImageSourceCreateThumbnailWithTransform: true,
             kCGImageSourceShouldCacheImmediately: true,
-            kCGImageSourceThumbnailMaxPixelSize: maxImageDimension
+            kCGImageSourceThumbnailMaxPixelSize: maxDimension
         ]
         guard let cgImage = CGImageSourceCreateThumbnailAtIndex(source, 0, options as CFDictionary) else { return nil }
         return UIImage(cgImage: cgImage)

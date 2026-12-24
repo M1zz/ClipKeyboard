@@ -93,14 +93,15 @@ enum CardPhotoParser {
         var expiry = "", latest = 0, besideExpiry = "", labeled = ""
         var alone: [String] = []
         for line in lines {
-            for hit in matches(#"(?<![\d/])(0[1-9]|1[0-2])\s*/\s*(20\d{2}|\d{2})(?![\d/])(?:\s+(\d{3,4})(?!\d))?"#, line.text) {
+            for hit in matches(#"(?<![\d/])(0[1-9]|1[0-2])\s*/\s*(20\d{2}|\d{2})(?:(?![\d/])(?:\s+(\d{3,4})(?!\d))?|(\d{3})(?!\d))"#, line.text) {
                 let year = String(hit[2].suffix(2))
                 let order = (Int(year) ?? 0) * 12 + (Int(hit[1]) ?? 0)
                 if order > latest {
                     latest = order
                     expiry = "\(hit[1])/\(year)"
                 }
-                if besideExpiry.isEmpty { besideExpiry = hit[3] }
+                // CVC 가 유효기간에 붙어 읽히기도 한다("12/28123").
+                if besideExpiry.isEmpty { besideExpiry = hit[3].isEmpty ? hit[4] : hit[3] }
             }
             if labeled.isEmpty,
                let hit = matches(#"(?i)(?:\b(?:CVC|CVV|CID)2?|보안\s?코드)\D{0,3}(\d{3,4})(?!\d)"#, line.text).first {

@@ -6878,6 +6878,10 @@
     "v": "Fotoğraftan yalnızca yazıyı okur. Fotoğraf kaydedilmez",
     "src": "b083f97f3b"
   },
+  "사진 속 번호와 글자를 골라 담는 것은 Pro에서 할 수 있어요.": {
+    "v": "Fotoğraftan numara ve metin seçmek bir Pro özelliğidir.",
+    "src": "14c34f6efb"
+  },
   "사진 찍어서 만들기": {
     "v": "Fotoğraftan Yeni İfade",
     "src": "7336ea90a4"
@@ -6905,6 +6909,10 @@
   "사진에서 글자를 읽는 중…": {
     "v": "Fotoğraftaki yazı okunuyor…",
     "src": "39b27a30e2"
+  },
+  "사진에서 글자를 찾지 못했어요. 그림으로 담을 수 있어요.": {
+    "v": "Fotoğrafta metin bulunamadı. Görsel olarak kaydedebilirsiniz.",
+    "src": "18b949adcb"
   },
   "사진에서 배경 고르기": {
     "v": "Fotoğraflar'dan arka plan seç",

@@ -1610,6 +1610,9 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertEqual(CardPhotoParser.parse([line("3782 822463 10005", 0.1, 0.5)])?.number, "3782-822463-10005")
 
         // 3. 카드가 아니면 카드라고 하지 않는다: 검사 숫자가 틀린 번호, 전화번호, 떨어져 있는 숫자들
+        // CVC 가 유효기간에 붙어 읽혀도 나눈다
+        let joined = CardPhotoParser.parse([line("4111 1111 1111 1111", 0.1, 0.5), line("12/28123", 0.1, 0.6)])
+        XCTAssertEqual([joined?.expiry, joined?.cvc], ["12/28", "123"])
         XCTAssertNil(CardPhotoParser.parse([line("4111 1111 1111 1112", 0.1, 0.5)]))
         XCTAssertNil(CardPhotoParser.parse([line("010-1234-5678", 0.1, 0.5), line("12/28", 0.1, 0.6)]))
         XCTAssertNil(CardPhotoParser.parse([line("4111", 0.1, 0.1), line("1111", 0.7, 0.3), line("1111", 0.2, 0.5), line("1111", 0.9, 0.9)]))
@@ -1652,6 +1655,26 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertEqual(memo.value, "991234567801")
         XCTAssertEqual(memo.contentType, .mixed)
         XCTAssertEqual(memo.imageFileNames, ["a.jpg"])
+    }
+
+    /// 업데이트하고 앱을 아직 안 연 사람도 산 사람이면 공유한 사진을 읽는다.
+    func test_앱을_열기_전에도_산_사람의_공유_사진은_읽는다() throws {
+        let store = try XCTUnwrap(AppGroup.defaults)
+        let keys = [DefaultsKey.extensionProOpen, DefaultsKey.purchasedTier, DefaultsKey.proStatus, DefaultsKey.wasProAtV3]
+        let before = keys.map { store.object(forKey: $0) }
+        defer { for (key, value) in zip(keys, before) { store.set(value, forKey: key) } }
+        func open(_ values: [String: Any]) -> Bool {
+            keys.forEach { store.removeObject(forKey: $0) }
+            values.forEach { store.set($0.value, forKey: $0.key) }
+            return ExtensionAccess.isProOpen(in: store)
+        }
+        XCTAssertFalse(open([:]))
+        XCTAssertFalse(open([DefaultsKey.purchasedTier: AccessTier.plus.rawValue]))
+        XCTAssertTrue(open([DefaultsKey.purchasedTier: AccessTier.pro.rawValue]))
+        XCTAssertTrue(open([DefaultsKey.proStatus: true]))
+        XCTAssertTrue(open([DefaultsKey.wasProAtV3: true]), "유료 앱 시절에 산 사람")
+        // 앱이 답을 적어 두었으면 그 답이 먼저다
+        XCTAssertFalse(open([DefaultsKey.extensionProOpen: false, DefaultsKey.wasProAtV3: true]))
     }
 
     /// 기프티콘은 만료 전에 알리고, 기간이 지나면 쓸 수 없게 하고, 지울지 묻는다.
