@@ -164,7 +164,7 @@ struct AttachedTemplateTip: Tip {
 /// ⚠️ **App Group 에 적는다.** 이 표를 보고 한도가 "자기 것" 을 센다
 /// (`ProFeatureManager.ownMemoCount`). 앱만 볼 수 있는 자리에 두면 키보드는
 /// 심어 준 것과 만든 것을 구분하지 못해, 같은 화면에서 남은 칸을 다르게 말한다.
-enum SampleMemoStorage {
+nonisolated enum SampleMemoStorage {
     private static let key = DefaultsKey.sampleMemoIdsV1
 
     /// 표준 UserDefaults 에 적던 시절의 자리. 옮겨 오기 위해서만 읽는다.

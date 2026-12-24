@@ -43,7 +43,7 @@ SHARED_MAP=(
 #
 # 형식: "Mac상대경로|iOS상대경로|시작패턴"
 EMBEDDED_MAP=(
-  "Shared/SampleMemoStorage.swift|ClipKeyboard/App/Tips.swift|enum SampleMemoStorage {"
+  "Shared/SampleMemoStorage.swift|ClipKeyboard/App/Tips.swift|nonisolated enum SampleMemoStorage {"
   # 카테고리 탭 구성: 맥이 아이폰과 "같은 탭"을 보여주려면 이 두 선언이 같아야 한다.
   # 어긋나면 같은 계정인데 기기마다 탭 목록·순서·소속이 달라진다(사용자에겐 단축어가 사라진 것으로 보인다).
   "ClipKeyboard.tap/MacCategoryTabs.swift|ClipKeyboard/Screens/List/ClipKeyboardListViewModel.swift|enum BuiltInCategory: String, CaseIterable, Hashable {"
