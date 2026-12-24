@@ -467,6 +467,10 @@
     "v": "Có %2$d cụm từ '%1$@'",
     "src": "b3308dbf7b"
   },
+  "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
+    "v": "“%@” đã hết hạn và không dùng được nữa. Xóa nhé?",
+    "src": "865518f9cc"
+  },
   "'%@' 단축어로 저장했어요": {
     "v": "Đã lưu thành cụm từ '%@'",
     "src": "2c6683eb63"
@@ -3011,10 +3015,6 @@
     "v": "Lưu cả ảnh",
     "src": "5e432158fd"
   },
-  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
-    "v": "Ứng dụng đọc ngày hết hạn trên ảnh và nhắc bạn trước.",
-    "src": "0a7675dde0"
-  },
   "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
     "v": "Lưu ảnh để đưa ra ngay tại cửa hàng. Bản thân ảnh không được khóa.",
     "src": "f5dddb6cb7"
@@ -3107,9 +3107,25 @@
     "v": "Đơn vị thời gian",
     "src": "fedfe7a907"
   },
+  "기간 지남": {
+    "v": "Hết hạn",
+    "src": "bf78b12c41"
+  },
   "기간별 추이": {
     "v": "Xu hướng theo thời gian",
     "src": "d144242ed0"
+  },
+  "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?": {
+    "v": "Có %d mục đã hết hạn và không dùng được nữa. Xóa tất cả?",
+    "src": "86d318bb0d"
+  },
+  "기간이 지나서 쓸 수 없어요": {
+    "v": "Đã hết hạn, không dùng được",
+    "src": "6456907702"
+  },
+  "기간이 지났어요": {
+    "v": "Đã hết hạn",
+    "src": "93f34d48a9"
   },
   "기계식": {
     "v": "Cơ học",
@@ -3418,6 +3434,10 @@
   "날짜와 시간이 사시는 곳의 모양으로 들어가요. 미국은 08/31/2026 과 9:57 PM, 영국은 31/08/2026 이에요": {
     "v": "Ngày và giờ hiển thị theo định dạng nơi bạn sống. Mỹ là 08/31/2026 và 9:57 PM, Anh là 31/08/2026",
     "src": "b88031789a"
+  },
+  "남겨두기": {
+    "v": "Giữ lại",
+    "src": "b800b597c9"
   },
   "남에게 보여주기 싫은 건 잠글 수 있어요": {
     "v": "Bạn có thể khóa những mục không muốn cho người khác thấy",
@@ -4962,6 +4982,10 @@
   "만료일": {
     "v": "Ngày hết hạn",
     "src": "7f72b53ee8"
+  },
+  "만료일 바꾸기": {
+    "v": "Đổi ngày",
+    "src": "4a27778e6b"
   },
   "많아지면 탭으로 찾아요": {
     "v": "Nhiều lên thì tìm theo tab",
@@ -7846,6 +7870,10 @@
   "알려 주기": {
     "v": "Báo cho họ",
     "src": "4d885eaa68"
+  },
+  "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.": {
+    "v": "Khi bật thông báo, bạn được nhắc trước 3 ngày và 1 ngày. Hết hạn thì không dùng được nữa và ứng dụng sẽ hỏi có xóa không.",
+    "src": "b6c41ac43d"
   },
   "알아본 모양: %@": {
     "v": "Nhận diện là: %@",

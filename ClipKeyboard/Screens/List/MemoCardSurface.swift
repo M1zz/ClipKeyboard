@@ -82,11 +82,15 @@ struct MemoCardSurface: View {
         //
         //    예외는 스택 하나다. 여러 값을 차례로 넣는 단축어라 **여러 장이 쌓인 묶음**으로
         //    보여야 한 장짜리와 손이 다르게 간다(`stackedCard`).
-        if memo.isStack {
-            stackedCard(imageFileName: imageFileName, hasImage: hasImage)
-        } else {
-            face(imageFileName: imageFileName, hasImage: hasImage, minHeight: cardHeight)
+        Group {
+            if memo.isStack {
+                stackedCard(imageFileName: imageFileName, hasImage: hasImage)
+            } else {
+                face(imageFileName: imageFileName, hasImage: hasImage, minHeight: cardHeight)
+            }
         }
+        // 기간이 지난 것은 흐리게. 쓸 수 없다는 것이 한눈에 보여야 한다.
+        .opacity(memo.isExpired ? 0.45 : 1)
     }
 
     /// 카드 한 장의 얼굴.
@@ -265,8 +269,10 @@ struct MemoCardSurface: View {
                 .lineLimit(2)
                 .fixedSize(horizontal: false, vertical: true)
             // 쓰면 지우기 단축어는 몇 장 남았는지가 곧 내용이다.
-            if let remaining = memo.remainingUses {
-                RemainingUsesBadge(count: remaining, onColor: onColor)
+            if memo.isExpired {
+                CardBadge(text: CardBadge.expired, onColor: onColor)
+            } else if let remaining = memo.remainingUses {
+                CardBadge(text: CardBadge.remaining(remaining), onColor: onColor)
             }
         }
     }
@@ -371,7 +377,8 @@ struct MemoCardSurface: View {
         if memo.isSecure { parts.append(NSLocalizedString("보안 단축어", comment: "VoiceOver: secure memo badge")) }
         if memo.isTemplate { parts.append(NSLocalizedString("템플릿", comment: "VoiceOver: template badge")) }
         if memo.isStack { parts.append(NSLocalizedString("스택", comment: "VoiceOver: combo badge")) }
-        if let remaining = memo.remainingUses { parts.append(RemainingUsesBadge.text(remaining)) }
+        if let remaining = memo.remainingUses { parts.append(CardBadge.remaining(remaining)) }
+        if memo.isExpired { parts.append(CardBadge.expired) }
         if CategoryStore.shared.isFeatureEnabled, categories.contains(memo.category) {
             parts.append(NSLocalizedString(memo.category, comment: "Category name"))
         }
@@ -410,21 +417,25 @@ struct MemoCardStyle {
     }
 }
 
-// MARK: - 남은 장 수
+// MARK: - 남은 장 수 · 기간 지남
 
-/// 쓰면 지우기 단축어에 몇 줄이 남았는지. 카드 제목 옆 작은 알약.
-struct RemainingUsesBadge: View {
-    let count: Int
+/// 카드 제목 옆 작은 알약. 쓰면 지우기에 몇 줄이 남았는지, 또는 기간이 지났는지.
+struct CardBadge: View {
+    let text: String
     let onColor: Bool
     @Environment(\.appTheme) private var theme
 
-    static func text(_ count: Int) -> String {
+    static var expired: String {
+        NSLocalizedString("기간 지남", comment: "Badge: the snippet's expiry date has passed, such as an expired gift coupon")
+    }
+
+    static func remaining(_ count: Int) -> String {
         if count == 0 { return NSLocalizedString("다 씀", comment: "Badge: consume-on-use snippet with no lines left") }
         return String(format: NSLocalizedString("%d개 남음", comment: "Badge: lines left on a consume-on-use snippet"), count)
     }
 
     var body: some View {
-        Text(Self.text(count))
+        Text(text)
             .font(.caption.weight(.semibold))
             .monospacedDigit()
             .foregroundColor(onColor ? .white : theme.accent)

@@ -186,7 +186,7 @@ enum ClipMemoCopier {
     /// 내줄 값을 꺼낸다(복사 · 값 가져오기가 같이 쓴다). 못 찾거나 실어선 안 되는 단축어면 nil.
     static func take(_ id: UUID) -> (title: String, text: String)? {
         guard let memo = ((try? MemoStore.shared.load(type: .memo)) ?? []).first(where: { $0.id == id }),
-              ClipMemoEntity.isOffered(memo), !memo.isUsedUp else { return nil }
+              ClipMemoEntity.isOffered(memo), !memo.isUnusable else { return nil }
         let text = memo.textToUse()
         // 쓰면 지우기 코드는 Siri 로 줬어도 준 것이다. 그 줄을 지운다.
         MemoStore.shared.consumeIfNeeded(memo, copiedText: text)

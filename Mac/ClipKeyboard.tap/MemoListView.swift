@@ -284,6 +284,7 @@ struct MemoListView: View {
 
     /// 메모 탭 시 동작: 이미지/보안/플레이스홀더/일반 분기.
     private func handleMemoTap(_ memo: Memo) {
+        guard !memo.isExpired else { NSSound.beep(); return }   // 기간이 지난 것은 내주지 않는다
         if memo.contentType == .image {
             copyImageToClipboard(memo)
         } else if memo.isSecure {

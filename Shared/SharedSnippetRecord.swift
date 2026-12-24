@@ -29,6 +29,7 @@ enum SharedSnippetRecord {
     /// ⚠️ 못 잠갔다고 맨글로 저장하지 않는다. 잠갔다고 믿는 카드번호가 파일에 그대로 놓인다.
     static func make(id: String, title: String, value: String, steps: [String], category: String,
                      contentType: String, imageFileNames: [String], protection: Protection,
+                     expiresAt: Date? = nil,
                      now: Date = Date(), encrypt: (String) -> String?) -> [String: Any]? {
         var storedValue = steps.first ?? value
         var storedSteps = steps
@@ -55,6 +56,7 @@ enum SharedSnippetRecord {
         if !storedSteps.isEmpty { record["comboValues"] = storedSteps }
         if protection.locked { record["isSecure"] = true }
         if protection.deviceOnly { record["deviceOnly"] = true }
+        if let expiresAt { record["expiresAt"] = expiresAt.timeIntervalSinceReferenceDate }
         return record
     }
 

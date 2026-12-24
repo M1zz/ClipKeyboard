@@ -19091,10 +19091,52 @@
     "comment": "Share sheet footer: keeping the photo lets the user show it at a store; the photo itself is not locked with Face ID",
     "h": "f5dddb6cb7"
   },
-  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
-    "ko": "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.",
-    "en": "The app reads the expiry date on the photo and reminds you ahead of time.",
-    "comment": "Share sheet footer: when the photo is kept, the app reads the expiry date on it and reminds the user beforehand",
-    "h": "0a7675dde0"
+  "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.": {
+    "ko": "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.",
+    "en": "With notifications on, you’re reminded 3 days and 1 day before. Once expired, it can’t be used and you’re asked whether to delete it.",
+    "comment": "Expiry date description: with notifications on, reminders come 3 days and 1 day before; after the date the snippet can no longer be used and the app asks whether to delete it",
+    "h": "b6c41ac43d"
+  },
+  "기간 지남": {
+    "ko": "기간 지남",
+    "en": "Expired",
+    "comment": "Badge: the snippet's expiry date has passed, such as an expired gift coupon",
+    "h": "bf78b12c41"
+  },
+  "기간이 지나서 쓸 수 없어요": {
+    "ko": "기간이 지나서 쓸 수 없어요",
+    "en": "Expired, so it can’t be used",
+    "comment": "Notice when tapping a snippet whose expiry date has passed, such as an expired gift coupon",
+    "h": "6456907702"
+  },
+  "기간이 지났어요": {
+    "ko": "기간이 지났어요",
+    "en": "Expired",
+    "comment": "Alert title: a snippet with an expiry date, such as a gift coupon, has expired",
+    "h": "93f34d48a9"
+  },
+  "만료일 바꾸기": {
+    "ko": "만료일 바꾸기",
+    "en": "Change Date",
+    "comment": "Alert button: open the editor to change the expiry date of an expired snippet",
+    "h": "4a27778e6b"
+  },
+  "남겨두기": {
+    "ko": "남겨두기",
+    "en": "Keep",
+    "comment": "Alert button: keep the expired snippet instead of deleting it",
+    "h": "b800b597c9"
+  },
+  "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
+    "ko": "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?",
+    "en": "“%@” has expired and can no longer be used. Delete it?",
+    "comment": "Alert message: this snippet has expired and can no longer be used; ask whether to delete it. %@ is its title",
+    "h": "865518f9cc"
+  },
+  "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?": {
+    "ko": "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?",
+    "en": "Expired items that can no longer be used: %d. Delete them all?",
+    "comment": "Alert message: number of expired snippets that can no longer be used; ask whether to delete them all",
+    "h": "86d318bb0d"
   }
 }

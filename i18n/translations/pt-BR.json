@@ -596,6 +596,10 @@
     "v": "Frases em '%1$@': %2$d",
     "src": "b3308dbf7b"
   },
+  "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
+    "v": "“%@” venceu e não pode mais ser usado. Apagar?",
+    "src": "865518f9cc"
+  },
   "'%@' 단축어로 저장했어요": {
     "v": "Salva como frase '%@'",
     "src": "2c6683eb63"
@@ -3173,10 +3177,6 @@
     "v": "Salvar a foto também",
     "src": "5e432158fd"
   },
-  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
-    "v": "O app lê a validade na foto e avisa você antes.",
-    "src": "0a7675dde0"
-  },
   "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
     "v": "Com a foto salva, você pode mostrá-la na loja. A foto não fica bloqueada.",
     "src": "f5dddb6cb7"
@@ -3269,9 +3269,25 @@
     "v": "Unidade de período",
     "src": "fedfe7a907"
   },
+  "기간 지남": {
+    "v": "Vencido",
+    "src": "bf78b12c41"
+  },
   "기간별 추이": {
     "v": "Evolução ao longo do tempo",
     "src": "d144242ed0"
+  },
+  "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?": {
+    "v": "Itens vencidos que não podem mais ser usados: %d. Apagar todos?",
+    "src": "86d318bb0d"
+  },
+  "기간이 지나서 쓸 수 없어요": {
+    "v": "Venceu e não pode mais ser usado",
+    "src": "6456907702"
+  },
+  "기간이 지났어요": {
+    "v": "Já venceu",
+    "src": "93f34d48a9"
   },
   "기계식": {
     "v": "Mecânico",
@@ -3580,6 +3596,10 @@
   "날짜와 시간이 사시는 곳의 모양으로 들어가요. 미국은 08/31/2026 과 9:57 PM, 영국은 31/08/2026 이에요": {
     "v": "Datas e horas seguem o formato do lugar onde você mora. Nos EUA: 08/31/2026 e 9:57 PM. No Reino Unido: 31/08/2026",
     "src": "b88031789a"
+  },
+  "남겨두기": {
+    "v": "Manter",
+    "src": "b800b597c9"
   },
   "남에게 보여주기 싫은 건 잠글 수 있어요": {
     "v": "Você pode bloquear o que não quer mostrar",
@@ -5163,6 +5183,10 @@
   "만료일": {
     "v": "Validade",
     "src": "7f72b53ee8"
+  },
+  "만료일 바꾸기": {
+    "v": "Mudar data",
+    "src": "4a27778e6b"
   },
   "많아지면 탭으로 찾아요": {
     "v": "Com muitas, procure pela aba",
@@ -8107,6 +8131,10 @@
   "알려 주기": {
     "v": "Avisar",
     "src": "4d885eaa68"
+  },
+  "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.": {
+    "v": "Com as notificações ativadas, avisamos 3 dias e 1 dia antes. Depois de vencer, não pode mais ser usado e perguntamos se você quer apagar.",
+    "src": "b6c41ac43d"
   },
   "알아본 모양: %@": {
     "v": "Reconhecido como: %@",

@@ -86,6 +86,8 @@ final class MemoAddViewModel: ObservableObject {
     @Published var isSecure: Bool = false
     /// 쓰면 지우기 - 한 번 쓸 때마다 윗줄 하나가 나가고 지워진다(`Memo.consumesOnUse`).
     @Published var consumesOnUse: Bool = false
+    /// 만료일(`Memo.expiresAt`). nil 이면 기간이 없다.
+    @Published var expiresAt: Date?
     /// 쓰면 지우기로 이미 나간 줄들(먼저 나간 것부터). 편집 화면에서 줄마다 · 한꺼번에 되살린다.
     /// 잠근 단축어여도 여기서는 평문이다. 저장할 때 다시 잠근다(`Memo.usedLines`).
     @Published var usedLines: [String] = []
@@ -480,6 +482,7 @@ final class MemoAddViewModel: ObservableObject {
             hintShownOnKeyboard = existing.hintShownOnKeyboard
             deviceOnly = existing.deviceOnly
             consumesOnUse = existing.consumesOnUse
+            expiresAt = existing.expiresAt
             let usedPlain = existing.usedLines.flatMap { SecureMemoCrypto.isEncrypted($0) ? SecureMemoCrypto.decrypt($0) : $0 }
             usedLines = ConsumableLines.lines(in: usedPlain ?? "")
             icon = SnippetIcon(raw: existing.icon)
@@ -565,6 +568,7 @@ final class MemoAddViewModel: ObservableObject {
         userCategory = initialUserCategory
         isSecure = false
         consumesOnUse = false
+        expiresAt = nil
         usedLines = []
         icon = nil
         isTemplate = false
@@ -951,6 +955,7 @@ final class MemoAddViewModel: ObservableObject {
             updatedMemo.hint = hint.isEmpty ? nil : hint
             updatedMemo.hintShownOnKeyboard = hintShownOnKeyboard
             updatedMemo.consumesOnUse = consumesOnUse
+            updatedMemo.expiresAt = expiresAt
             updatedMemo.usedLines = storedUsedLines
             updatedMemo.icon = icon?.raw
             updatedMemo.lastEdited = Date()
@@ -993,6 +998,7 @@ final class MemoAddViewModel: ObservableObject {
             )
             newMemo.icon = icon?.raw
             newMemo.deviceOnly = deviceOnly
+            newMemo.expiresAt = expiresAt
             newMemo.videoFileName = videoFileName
             loadedMemos.append(newMemo)
             ReviewManager.shared.incrementMemoCreatedCount()

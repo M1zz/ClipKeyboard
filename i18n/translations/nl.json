@@ -596,6 +596,10 @@
     "v": "'%1$@': %2$d fragmenten",
     "src": "b3308dbf7b"
   },
+  "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
+    "v": "‘%@’ is verlopen en niet meer bruikbaar. Verwijderen?",
+    "src": "865518f9cc"
+  },
   "'%@' 단축어로 저장했어요": {
     "v": "Opgeslagen als fragment: %@",
     "src": "2c6683eb63"
@@ -3170,10 +3174,6 @@
     "v": "Bewaar ook de foto",
     "src": "5e432158fd"
   },
-  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
-    "v": "De app leest de vervaldatum op de foto en herinnert je op tijd.",
-    "src": "0a7675dde0"
-  },
   "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
     "v": "Met de foto erbij kun je hem in de winkel laten zien. De foto zelf wordt niet vergrendeld.",
     "src": "f5dddb6cb7"
@@ -3266,9 +3266,25 @@
     "v": "Periode-eenheid",
     "src": "fedfe7a907"
   },
+  "기간 지남": {
+    "v": "Verlopen",
+    "src": "bf78b12c41"
+  },
   "기간별 추이": {
     "v": "Verloop in de tijd",
     "src": "d144242ed0"
+  },
+  "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?": {
+    "v": "Verlopen en niet meer bruikbaar: %d. Alles verwijderen?",
+    "src": "86d318bb0d"
+  },
+  "기간이 지나서 쓸 수 없어요": {
+    "v": "Verlopen, niet meer bruikbaar",
+    "src": "6456907702"
+  },
+  "기간이 지났어요": {
+    "v": "Verlopen",
+    "src": "93f34d48a9"
   },
   "기계식": {
     "v": "Mechanisch",
@@ -3577,6 +3593,10 @@
   "날짜와 시간이 사시는 곳의 모양으로 들어가요. 미국은 08/31/2026 과 9:57 PM, 영국은 31/08/2026 이에요": {
     "v": "Datum en tijd volgen de notatie van de plek waar je woont. In de VS is dat 08/31/2026 en 9:57 PM, in het VK 31/08/2026",
     "src": "b88031789a"
+  },
+  "남겨두기": {
+    "v": "Bewaar",
+    "src": "b800b597c9"
   },
   "남에게 보여주기 싫은 건 잠글 수 있어요": {
     "v": "Wat je liever niet laat zien, kun je vergrendelen",
@@ -5160,6 +5180,10 @@
   "만료일": {
     "v": "Geldig tot",
     "src": "7f72b53ee8"
+  },
+  "만료일 바꾸기": {
+    "v": "Wijzig datum",
+    "src": "4a27778e6b"
   },
   "많아지면 탭으로 찾아요": {
     "v": "Zoek per tabblad als het er meer worden",
@@ -8107,6 +8131,10 @@
   "알려 주기": {
     "v": "Vertel het door",
     "src": "4d885eaa68"
+  },
+  "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.": {
+    "v": "Met meldingen aan krijg je 3 dagen en 1 dag van tevoren bericht. Daarna is het niet meer bruikbaar en vragen we of je het wilt verwijderen.",
+    "src": "b6c41ac43d"
   },
   "알아본 모양: %@": {
     "v": "Herkend als: %@",

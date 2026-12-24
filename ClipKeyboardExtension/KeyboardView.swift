@@ -877,7 +877,7 @@ struct KeyboardView: View {
                     memo: memo,
                     theme: theme,
                     onCopy: {
-                        guard !memo.isUsedUp else { KeyboardHaptics.notify(.warning); return }
+                        guard !memo.isUsedUp, !refuseIfExpired(memo) else { KeyboardHaptics.notify(.warning); return }
                         let text = memo.stackValues.first ?? memo.textToUse()
                         copyTextToClipboard(text)
                         MemoStore.shared.consumeIfNeeded(memo, copiedText: text)
@@ -2897,8 +2897,14 @@ struct KeyboardView: View {
 
     // MARK: - Memo Button
 
-    @ViewBuilder
+    /// 기간이 지난 것은 흐리게. 자리는 그대로 둔다(말없이 사라지면 잃어버린 줄 안다).
     private func memoButton(for memo: Memo, useTemplate: Bool = false) -> some View {
+        memoButtonFace(for: memo, useTemplate: useTemplate)
+            .opacity(memo.isExpired ? 0.4 : 1)
+    }
+
+    @ViewBuilder
+    private func memoButtonFace(for memo: Memo, useTemplate: Bool) -> some View {
         // 카테고리 색 틴트는 카테고리 정체성이라 구분 표시 토글과 무관하다. 다만 키 색을 직접 골랐으면 입히지 않는다(`keyTint`).
         let catColor = keyTint(for: memo)
         let isImageMemo = (memo.contentType == .image || memo.contentType == .mixed)
@@ -3125,6 +3131,7 @@ struct KeyboardView: View {
     }
 
     private func insertStackValue(memo: Memo, value: String, step: Int? = nil) {
+        if refuseIfExpired(memo) { return }
         noteInserted(memo, step: step ?? stackValueIndex[memo.id] ?? 0)
         if isSearching {
             withAnimation(.easeOut(duration: 0.18)) {
@@ -3158,6 +3165,7 @@ struct KeyboardView: View {
         if memo.isSecure { parts.append(NSLocalizedString("보안 단축어", comment: "VoiceOver: secure memo badge")) }
         if memo.isTemplate { parts.append(NSLocalizedString("템플릿", comment: "VoiceOver: template badge")) }
         if memo.isStack { parts.append(NSLocalizedString("스택", comment: "VoiceOver: combo badge")) }
+        if memo.isExpired { parts.append(NSLocalizedString("기간 지남", comment: "Badge: the snippet's expiry date has passed, such as an expired gift coupon")) }
         if memo.isVideo {
             parts.append(NSLocalizedString("동영상 단축어", comment: "VoiceOver: video memo"))
         } else if memo.contentType == .image || memo.contentType == .mixed {
@@ -3198,6 +3206,7 @@ struct KeyboardView: View {
             KeyboardHaptics.notify(.warning)
             return
         }
+        if refuseIfExpired(memo) { return }
 
         // ⚠️ 여기서 햅틱을 울리지 않는다. 각 종착지가 자기 피드백을 갖고 있어서
         //    여기서도 울리면 한 번 눌렀는데 "또깍-또깍" 두 번 난다.
@@ -3228,6 +3237,7 @@ struct KeyboardView: View {
 
     /// - Parameter learns: 커서 앞 낱말과 이 단축어의 짝을 배운다(`ShortcutLearning`). 잠근 단축어는 배우지 않는다.
     private func insertMemo(_ memo: Memo, bypassTemplate: Bool = false, learns: Bool = true) {
+        if refuseIfExpired(memo) { return }
         // 동영상이 값이다. 글을 넣지 않고 클립보드에 얹는다(본문이 비어 있다).
         // 여기서 가르는 이유: 잠근 단축어의 PIN 뒤 · 자판 위 칩 · 탭이 모두 이 문을 지난다.
         if memo.isVideo {
@@ -3390,6 +3400,14 @@ struct KeyboardView: View {
         }
     }
 
+    /// 기간이 지난 단축어(기프티콘)면 넣지 않고 그렇다고 말한다. 지우는 일은 앱이 묻는다.
+    private func refuseIfExpired(_ memo: Memo) -> Bool {
+        guard memo.isExpired else { return false }
+        KeyboardHaptics.notify(.warning)
+        showVideoNotice(NSLocalizedString("기간이 지나서 쓸 수 없어요", comment: "Notice when tapping a snippet whose expiry date has passed, such as an expired gift coupon"))
+        return true
+    }
+
     private func showVideoNotice(_ message: String) {
         guard !message.isEmpty else { return }
         withAnimation { videoNotice = message }
@@ -3512,6 +3530,7 @@ struct KeyboardView: View {
             }
             return
         }
+        if refuseIfExpired(memo) { return }
         if memo.isVideo {
             copyVideoToClipboard(memo: memo)
             return

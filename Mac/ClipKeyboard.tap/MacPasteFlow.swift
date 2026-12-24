@@ -29,6 +29,7 @@ enum MacPasteFlow {
     }
 
     static func open(_ memo: Memo) {
+        guard !memo.isExpired else { NSSound.beep(); return }   // 기간이 지난 것은 내주지 않는다
         if memo.isStack && !memo.pasteStackValues.isEmpty {
             // 스택을 꺼내 쓰는 것은 Pro 다.
             guard MacPlan.shared.require(.stacksAndSecure, .stacksAndSecure) else { return }

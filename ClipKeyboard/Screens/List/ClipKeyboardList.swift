@@ -708,6 +708,30 @@ struct ClipKeyboardList: View {
             } message: {
                 Text(NSLocalizedString("보안 단축어에 접근하려면 인증이 필요합니다", comment: "Biometric auth reason"))
             }
+            // 기간이 지난 단축어(기프티콘)를 지울지
+            .alert(
+                NSLocalizedString("기간이 지났어요", comment: "Alert title: a snippet with an expiry date, such as a gift coupon, has expired"),
+                isPresented: Binding(get: { viewModel.expiredPrompt != nil },
+                                     set: { if !$0 { viewModel.expiredPrompt = nil } }),
+                presenting: viewModel.expiredPrompt
+            ) { prompt in
+                Button(NSLocalizedString("삭제", comment: "Confirm delete"), role: .destructive) { viewModel.deleteExpired(prompt) }
+                if prompt.memos.count == 1, let memo = prompt.memos.first {
+                    Button(NSLocalizedString("만료일 바꾸기", comment: "Alert button: open the editor to change the expiry date of an expired snippet")) {
+                        viewModel.keepExpired(prompt)
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { memoToEdit = memo }
+                    }
+                }
+                Button(NSLocalizedString("남겨두기", comment: "Alert button: keep the expired snippet instead of deleting it"), role: .cancel) {
+                    viewModel.keepExpired(prompt)
+                }
+            } message: { prompt in
+                if prompt.memos.count == 1 {
+                    Text(String(format: NSLocalizedString("'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?", comment: "Alert message: this snippet has expired and can no longer be used; ask whether to delete it. %@ is its title"), prompt.memos[0].title))
+                } else {
+                    Text(String(format: NSLocalizedString("기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?", comment: "Alert message: number of expired snippets that can no longer be used; ask whether to delete them all"), prompt.memos.count))
+                }
+            }
             // 메모 삭제 확인 Alert
             .alert(
                 NSLocalizedString("단축어 삭제", comment: "Delete memo alert title"),

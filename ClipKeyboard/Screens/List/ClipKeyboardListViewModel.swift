@@ -817,6 +817,9 @@ final class ClipKeyboardListViewModel: ObservableObject {
     }
 
     #if os(iOS)
+    /// 기간이 지난 단축어를 지울지 묻는 중이면 그 물음(`offerExpiredCleanup`).
+    @Published var expiredPrompt: ExpiredPrompt?
+
     /// 비활성일 때 미뤄 둔 클립보드 확인. 활성이 되면 한 번 돌고 지운다(`checkFreshClipboard`).
     private var pendingActiveClipboardCheck: NSObjectProtocol?
     #endif
@@ -875,6 +878,7 @@ final class ClipKeyboardListViewModel: ObservableObject {
         ImageDateReminderCenter.shared.onFound = { [weak self] message in self?.showPlainToast(message) }
         ImageDateReminderCenter.shared.start()
         #endif
+        offerExpiredCleanup()
 
         print("✅ [ClipKeyboardListViewModel] onAppear 완료")
     }
@@ -883,6 +887,7 @@ final class ClipKeyboardListViewModel: ObservableObject {
 
     func onSceneResume() {
         reloadIfChangedOutsideApp()
+        offerExpiredCleanup()
         consumeSharedShortcutNotice()
         checkFreshClipboard()
         let newCount = currentPasteCount
@@ -1117,6 +1122,52 @@ final class ClipKeyboardListViewModel: ObservableObject {
         }
     }
 
+    // MARK: - 기간이 지난 단축어
+
+    /// "기간이 지났어요. 지울까요?" 에 실어 보낼 것.
+    struct ExpiredPrompt: Identifiable {
+        let id = UUID()
+        let memos: [Memo]
+    }
+
+    /// 기간이 지난 것 가운데 **아직 묻지 않은 것**을 한 번 묻는다. 앱을 열거나 돌아올 때 부른다.
+    /// 남겨 두기로 한 것은 저절로 다시 묻지 않는다. 그 단축어를 누르면 그때 다시 묻는다.
+    func offerExpiredCleanup(now: Date = Date()) {
+        guard expiredPrompt == nil else { return }
+        let asked = Set(UserDefaults.standard.stringArray(forKey: DefaultsKey.expiredAsked) ?? [])
+        let fresh = loadedData.filter { $0.isExpired(now: now) && !asked.contains(Self.expiredKey($0)) }
+        if !fresh.isEmpty { expiredPrompt = ExpiredPrompt(memos: fresh) }
+    }
+
+    /// 만료일을 늘렸다가 또 지나면 다시 물어야 하므로 날짜까지 열쇠에 넣는다.
+    private static func expiredKey(_ memo: Memo) -> String {
+        "\(memo.id.uuidString)|\(Int(memo.expiresAt?.timeIntervalSince1970 ?? 0))"
+    }
+
+    /// 남겨 둔다. 물어봤다고 적는다. 이미 없는 단축어의 기록은 걷는다.
+    func keepExpired(_ prompt: ExpiredPrompt) {
+        let alive = Set(loadedData.map(Self.expiredKey))
+        let asked = Set(UserDefaults.standard.stringArray(forKey: DefaultsKey.expiredAsked) ?? [])
+        UserDefaults.standard.set(Array(asked.union(prompt.memos.map(Self.expiredKey)).intersection(alive)),
+                                  forKey: DefaultsKey.expiredAsked)
+    }
+
+    func deleteExpired(_ prompt: ExpiredPrompt) {
+        let ids = Set(prompt.memos.map(\.id))
+        let backup = loadedData
+        loadedData.removeAll { ids.contains($0.id) }
+        do {
+            try MemoStore.shared.save(memos: loadedData, type: .memo)
+            applyFilters()
+            print("✅ [deleteExpired] 기간이 지난 단축어 \(backup.count - loadedData.count)개 삭제")
+        } catch {
+            print("❌ [deleteExpired] 삭제 저장 실패: \(error)")
+            loadedData = backup
+            applyFilters()
+            showPlainToast(NSLocalizedString("삭제하지 못했습니다", comment: "Delete failed toast"))
+        }
+    }
+
     /// 롱프레스에서 보안 설정/해제. ON=평문을 암호화. OFF=평문이 드러나므로 생체 인증 후 복호화.
     func toggleSecure(memoId: UUID) {
         guard let memo = loadedData.first(where: { $0.id == memoId }) else { return }
@@ -1213,6 +1264,12 @@ final class ClipKeyboardListViewModel: ObservableObject {
         if memo.isUsedUp {
             showPlainToast(NSLocalizedString("다 썼어요. 편집에서 쓴 줄을 되살릴 수 있어요",
                                              comment: "Toast: consume-on-use snippet has no lines left"))
+            return
+        }
+
+        // 기간이 지났다. 쓰게 하지 않고 지울지 묻는다.
+        if memo.isExpired {
+            expiredPrompt = ExpiredPrompt(memos: [memo])
             return
         }
 

@@ -97,6 +97,7 @@ struct ShortcutsSettingsView: View {
             }
             .onChange(of: imageDateReminders) { _, isOn in
                 #if os(iOS)
+                ProFeatureManager.mirrorForExtensions()   // 공유 확장도 이 스위치를 따른다
                 if isOn { ImageDateReminderCenter.shared.refresh() } else { ImageDateReminderCenter.shared.disable() }
                 #endif
             }

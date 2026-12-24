@@ -546,6 +546,9 @@ struct Memo: Identifiable, Codable {
     /// 카드번호처럼 새면 곤란한 것을 위한 것이다(2026-12 사용자 요청).
     /// ⚠️ 켰을 때만 파일에 적는다. 늘 적으면 모든 단축어의 동기화 지문이 바뀌어 전부 다시 올라간다.
     var deviceOnly: Bool = false
+    /// **만료일.** 기프티콘을 쓸 수 있는 마지막 날(그날까지 쓴다). 지나면 넣지도 복사하지도 않고, 지울지 묻는다.
+    /// 만료 전에 알린다(`CouponExpiry`). 파일에 없으면 nil. ⚠️ 있을 때만 적는다(`deviceOnly` 와 같은 이유).
+    var expiresAt: Date?
 
     init(id: UUID = UUID(), title: String, value: String, isChecked: Bool = false, lastEdited: Date = Date(), isFavorite: Bool = false, category: String = "기본", isSecure: Bool = false, templateVariables: [String] = [], placeholderValues: [String: [String]] = [:], stackValues: [String] = [], stackInterval: TimeInterval = 2.0, autoDetectedType: ClipboardItemType? = nil, imageFileName: String? = nil, imageFileNames: [String] = [], contentType: ClipboardContentType = .text, lastUsedAt: Date? = nil, hint: String? = nil, hintShownOnKeyboard: Bool = true, consumesOnUse: Bool = false) {
         self.id = id
@@ -628,6 +631,7 @@ struct Memo: Identifiable, Codable {
         self.usedLines = try c.decodeIfPresent(String.self, forKey: .usedLines)
         self.videoFileName = try? c.decodeIfPresent(String.self, forKey: .videoFileName)
         self.deviceOnly = (try? c.decodeIfPresent(Bool.self, forKey: .deviceOnly)) ?? false
+        self.expiresAt = (try? c.decodeIfPresent(Date.self, forKey: .expiresAt)) ?? nil
     }
 
     enum CodingKeys: String, CodingKey {
@@ -661,6 +665,7 @@ struct Memo: Identifiable, Codable {
         case usedLines
         case videoFileName
         case deviceOnly
+        case expiresAt
     }
 
     /// ⚠️ 하위호환(다운그레이드 안전): 구버전(4.3.0 이하)의 **합성** Codable 디코더는
@@ -706,6 +711,7 @@ struct Memo: Identifiable, Codable {
         try c.encodeIfPresent(usedLines, forKey: .usedLines)
         try c.encodeIfPresent(videoFileName, forKey: .videoFileName)
         if deviceOnly { try c.encode(true, forKey: .deviceOnly) }
+        try c.encodeIfPresent(expiresAt, forKey: .expiresAt)
 
         // 레거시 키도 함께 기록 - 구버전 디코더가 필수로 요구하는 키.
         var legacy = encoder.container(keyedBy: LegacyCompatKeys.self)
@@ -852,6 +858,17 @@ extension Memo {
         if SecureMemoCrypto.isEncrypted(value) { return false }
         return ConsumableLines.lines(in: value).isEmpty
     }
+
+    /// 만료일이 지났다. 만료일 **그날까지는** 쓸 수 있다.
+    var isExpired: Bool { isExpired(now: Date()) }
+
+    func isExpired(now: Date, calendar: Calendar = .current) -> Bool {
+        guard let expiresAt else { return false }
+        return calendar.startOfDay(for: now) > calendar.startOfDay(for: expiresAt)
+    }
+
+    /// 지금은 쓸 수 없다(다 썼거나 기간이 지났다). 값을 내주는 길은 모두 이것을 먼저 본다.
+    var isUnusable: Bool { isUsedUp || isExpired }
 
     /// 이번에 넣을 글. 쓰면 지우기면 첫 줄, 아니면 본문 전체.
     /// - Parameter plain: 잠근 단축어를 푼 값. 넘기지 않으면 저장된 본문을 쓴다.

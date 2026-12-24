@@ -379,7 +379,7 @@ enum TypedShortcut {
     static func learnedPicks(ids: [UUID], typed: String, memos: [Memo], limit: Int = 3) -> [Pick] {
         let byID = Dictionary(memos.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
         return ids.compactMap { byID[$0] }
-            .filter { !$0.isSecure && !$0.isTemplate && !$0.isStack && !$0.isUsedUp && $0.contentType == .text }
+            .filter { !$0.isSecure && !$0.isTemplate && !$0.isStack && !$0.isUnusable && $0.contentType == .text }
             .prefix(limit)
             .map { Pick(typed: typed, title: $0.title, text: $0.value, memoID: $0.id) }
     }
@@ -454,7 +454,7 @@ enum TypedShortcut {
         func same(_ a: String) -> Bool { a.compare(word, options: options) == .orderedSame }
 
         let usable = memos
-            .filter { !$0.isSecure && !$0.isTemplate && !$0.isStack && !$0.isUsedUp && $0.contentType == .text }
+            .filter { !$0.isSecure && !$0.isTemplate && !$0.isStack && !$0.isUnusable && $0.contentType == .text }
             .sorted { $0.clipCount > $1.clipCount }
         func pick(_ memo: Memo) -> Pick {
             Pick(typed: word, title: memo.title.isEmpty ? memo.value : memo.title, text: memo.value, memoID: memo.id)
@@ -659,7 +659,7 @@ enum ContextSuggest {
 
         func push(memoID: UUID, step: Int?, _ reason: Reason) {
             guard picks.count < limit, let memo = byID[memoID], !seen.contains(memoID) else { return }
-            guard !memo.isTemplate, !memo.isUsedUp, memo.contentType == .text else { return }
+            guard !memo.isTemplate, !memo.isUnusable, memo.contentType == .text else { return }
             if let step {
                 guard memo.isStack, memo.stackValues.indices.contains(step) else { return }
             }

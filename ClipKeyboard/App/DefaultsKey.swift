@@ -145,6 +145,10 @@ enum DefaultsKey {
     /// 지금 Pro 기능이 열려 있는가 (App Group). 앱이 적고 공유 · 동작 확장이 읽는다
     /// (`ProFeatureManager.mirrorForExtensions`).
     static let extensionProOpen = "share.proOpen"
+    /// 만료 알림을 켜 두었는가 (App Group). 앱의 `imageDateReminders` 를 옮겨 적고 공유 확장이 읽는다.
+    static let extensionExpiryAlerts = "share.expiryAlerts"
+    /// 기간이 지난 단축어 가운데 지울지 이미 물어본 것 (standard UD, `[id|만료일]`).
+    static let expiredAsked = "expired.asked.v1"
     /// 이미지 단축어에서 읽은 날짜 기록 (standard UD, JSON `[ImageDateRecord]`). 그림 하나를 한 번만 읽으려고 남긴다.
     static let imageDateRecords = "imageDate.records.v1"
     /// 이미지에 적힌 날짜 · 쿠폰 만료를 알릴지 (standard UD). 기본 켬.

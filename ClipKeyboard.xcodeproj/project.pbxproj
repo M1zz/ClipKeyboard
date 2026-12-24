@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A5A2DB28645BBAF9E8BB3329 /* CouponExpiry.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD671AB9F7E0935119554244 /* CouponExpiry.swift */; };
+		DE0C40FF4BC9C46D7C9A7EF7 /* CouponExpiry.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD671AB9F7E0935119554244 /* CouponExpiry.swift */; };
 		3F24DB6EAE7E2F00D195E9FA /* PhotoValueFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63374CF8FA66EA1214A156EB /* PhotoValueFinder.swift */; };
 		F3141482D89853E56C9A4C81 /* PhotoValueFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63374CF8FA66EA1214A156EB /* PhotoValueFinder.swift */; };
 		0BFC9663A6412BBAC3F2FA4C /* PhotoValuesForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E587620CA1FAFB872BC428E /* PhotoValuesForm.swift */; };
@@ -496,6 +498,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		DD671AB9F7E0935119554244 /* CouponExpiry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CouponExpiry.swift; sourceTree = "<group>"; };
 		63374CF8FA66EA1214A156EB /* PhotoValueFinder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoValueFinder.swift; sourceTree = "<group>"; };
 		4E587620CA1FAFB872BC428E /* PhotoValuesForm.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoValuesForm.swift; sourceTree = "<group>"; };
 		1A3DE85F73D0277A542F67FA /* CardShareForm.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CardShareForm.swift; sourceTree = "<group>"; };
@@ -1029,6 +1032,7 @@
 				E78B5D6AAF30BF07A6D5DAAE /* ShortcutSuggester.swift */,
 				D95B47A5006942821271387B /* SharedSnippetRecord.swift */,
 				BC52DC554D98D4D0C05453B4 /* CardPhotoParser.swift */,
+				DD671AB9F7E0935119554244 /* CouponExpiry.swift */,
 				63374CF8FA66EA1214A156EB /* PhotoValueFinder.swift */,
 				FCDABEB164AFA0FD310AF2C3 /* CardDetails.swift */,
 			);
@@ -1896,6 +1900,7 @@
 				7D40C5386FBB63A5ADA6E3AE /* PhotoReader.swift in Sources */,
 				59DBBB16AE5220C9E5ACB9BF /* SharedSnippetRecord.swift in Sources */,
 				94420F4B75B1BB83301C873C /* CardPhotoParser.swift in Sources */,
+				DE0C40FF4BC9C46D7C9A7EF7 /* CouponExpiry.swift in Sources */,
 				F3141482D89853E56C9A4C81 /* PhotoValueFinder.swift in Sources */,
 				0BFC9663A6412BBAC3F2FA4C /* PhotoValuesForm.swift in Sources */,
 				938E894D5B0CD516D51A8698 /* ImageDateFinder.swift in Sources */,
@@ -2281,6 +2286,7 @@
 				45F8BACE9FACD1B153D47FE7 /* ShortcutSuggester.swift in Sources */,
 				2C999F03C1F6C0D1F896653C /* SharedSnippetRecord.swift in Sources */,
 				403BDBDE45935F4FCBDDB312 /* CardPhotoParser.swift in Sources */,
+				A5A2DB28645BBAF9E8BB3329 /* CouponExpiry.swift in Sources */,
 				3F24DB6EAE7E2F00D195E9FA /* PhotoValueFinder.swift in Sources */,
 				CCF6AA6B247A7F5618BB6D23 /* CardDetails.swift in Sources */,
 				E8460273ADF1F9EB11D24807 /* ImageDateFinder.swift in Sources */,

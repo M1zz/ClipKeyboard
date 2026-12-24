@@ -7,7 +7,7 @@
 //  인증 전까지 평문이 노출되지 않는다.
 //
 
-import Foundation
+import AppKit
 import LocalAuthentication
 
 enum MacSecureAccess {
@@ -16,6 +16,12 @@ enum MacSecureAccess {
     /// - 일반 메모: 즉시 resolvedForPaste() 반환.
     /// - 보안 메모: Touch ID/암호 인증 후 복호화 + 템플릿 자동변수 처리. 실패/취소/키 미동기화 시 nil.
     static func resolveForPaste(_ memo: Memo, completion: @escaping (String?) -> Void) {
+        // 기간이 지난 것(아이폰에서 담은 기프티콘)은 내주지 않는다. 지울지는 아이폰이 묻는다.
+        guard !memo.isExpired else {
+            NSSound.beep()
+            completion(nil)
+            return
+        }
         guard memo.isSecure else {
             completion(memo.resolvedForPaste())
             return

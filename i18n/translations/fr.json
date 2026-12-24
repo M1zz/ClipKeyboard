@@ -596,6 +596,10 @@
     "v": "« %1$@ » : %2$d phrases",
     "src": "b3308dbf7b"
   },
+  "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
+    "v": "« %@ » a expiré et n’est plus utilisable. Le supprimer ?",
+    "src": "865518f9cc"
+  },
   "'%@' 단축어로 저장했어요": {
     "v": "« %@ » enregistré comme phrase",
     "src": "2c6683eb63"
@@ -3173,10 +3177,6 @@
     "v": "Enregistrer aussi la photo",
     "src": "5e432158fd"
   },
-  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
-    "v": "L’app lit la date d’expiration sur la photo et vous prévient à l’avance.",
-    "src": "0a7675dde0"
-  },
   "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
     "v": "Avec la photo, vous pouvez la présenter en magasin. La photo n’est pas verrouillée.",
     "src": "f5dddb6cb7"
@@ -3269,9 +3269,25 @@
     "v": "Unité de période",
     "src": "fedfe7a907"
   },
+  "기간 지남": {
+    "v": "Expiré",
+    "src": "bf78b12c41"
+  },
   "기간별 추이": {
     "v": "Évolution dans le temps",
     "src": "d144242ed0"
+  },
+  "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?": {
+    "v": "Éléments expirés et inutilisables : %d. Tout supprimer ?",
+    "src": "86d318bb0d"
+  },
+  "기간이 지나서 쓸 수 없어요": {
+    "v": "Expiré, il n’est plus utilisable",
+    "src": "6456907702"
+  },
+  "기간이 지났어요": {
+    "v": "Date dépassée",
+    "src": "93f34d48a9"
   },
   "기계식": {
     "v": "Mécanique",
@@ -3580,6 +3596,10 @@
   "날짜와 시간이 사시는 곳의 모양으로 들어가요. 미국은 08/31/2026 과 9:57 PM, 영국은 31/08/2026 이에요": {
     "v": "La date et l'heure s'affichent selon le format de votre région. Aux États-Unis : 08/31/2026 et 9:57 PM, au Royaume-Uni : 31/08/2026",
     "src": "b88031789a"
+  },
+  "남겨두기": {
+    "v": "Conserver",
+    "src": "b800b597c9"
   },
   "남에게 보여주기 싫은 건 잠글 수 있어요": {
     "v": "Vous pouvez verrouiller ce que vous préférez ne pas montrer",
@@ -5163,6 +5183,10 @@
   "만료일": {
     "v": "Expire le",
     "src": "7f72b53ee8"
+  },
+  "만료일 바꾸기": {
+    "v": "Modifier la date",
+    "src": "4a27778e6b"
   },
   "많아지면 탭으로 찾아요": {
     "v": "Quand il y en a plus, cherchez par onglet",
@@ -8110,6 +8134,10 @@
   "알려 주기": {
     "v": "Prévenir",
     "src": "4d885eaa68"
+  },
+  "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.": {
+    "v": "Avec les notifications activées, vous êtes prévenu 3 jours et 1 jour avant. Une fois expiré, il n’est plus utilisable et l’app vous demande s’il faut le supprimer.",
+    "src": "b6c41ac43d"
   },
   "알아본 모양: %@": {
     "v": "Reconnu comme : %@",

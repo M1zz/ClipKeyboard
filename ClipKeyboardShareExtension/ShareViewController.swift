@@ -77,6 +77,7 @@ class ShareViewController: UIViewController {
     private func save(_ request: ShareSaveRequest) -> Bool {
         guard !didFinish else { return true }
         let outcome: QuickShortcutSave.Outcome
+        var reminder: (id: String, title: String, expiry: Date)?
         switch request {
         case .card(let title, let card, let protection):
             // 카드 사진은 넘기지 않는다. 확인한 값만 저장한다.
@@ -86,6 +87,16 @@ class ShareViewController: UIViewController {
             outcome = QuickShortcutSave.saveAsShortcut(title: title, value: values.first ?? "", category: category,
                                                        images: keepsPhoto ? sharedImages : [],
                                                        steps: values.count > 1 ? values : [], protection: protection)
+        case .coupon(let title, let coupon, let keepsPhoto):
+            let id = UUID().uuidString
+            outcome = QuickShortcutSave.saveAsShortcut(id: id, title: title,
+                                                       value: coupon.code.trimmingCharacters(in: .whitespaces),
+                                                       category: detectedCategory, images: keepsPhoto ? sharedImages : [],
+                                                       steps: [], protection: .init(), expiresAt: coupon.expiry)
+            if outcome == .shortcut, let expiry = coupon.expiry,
+               AppGroup.defaults?.object(forKey: DefaultsKey.extensionExpiryAlerts) as? Bool ?? true {
+                reminder = (id, title, expiry)
+            }
         case .shortcut(let title, let protection):
             outcome = QuickShortcutSave.saveAsShortcut(title: title, value: sharedText, category: detectedCategory,
                                                        images: sharedImages, protection: protection)
@@ -99,7 +110,11 @@ class ShareViewController: UIViewController {
         }
         didFinish = true
         UINotificationFeedbackGenerator().notificationOccurred(.success)
-        extensionContext?.completeRequest(returningItems: nil)
+        // 만료 알림을 건 다음에 끝낸다. 끝내면 확장이 바로 사라져 알림이 안 걸릴 수 있다.
+        Task { @MainActor in
+            if let reminder { await CouponExpiry.schedule(id: reminder.id, title: reminder.title, expiry: reminder.expiry) }
+            extensionContext?.completeRequest(returningItems: nil)
+        }
         return true
     }
 
@@ -119,7 +134,9 @@ class ShareViewController: UIViewController {
 /// 저장 단추를 눌렀을 때 화면이 넘기는 것.
 enum ShareSaveRequest {
     case card(title: String, card: CardShareDraft, protection: SharedSnippetRecord.Protection)
-    /// 사진에서 고른 값(기프티콘 번호 포함). 여럿이면 차례로 넣는다.
+    /// 기프티콘. 만료일이 있으면 만료 전에 알리고, 지나면 쓸 수 없다.
+    case coupon(title: String, coupon: CouponScan, keepsPhoto: Bool)
+    /// 사진에서 고른 값. 여럿이면 차례로 넣는다.
     case values(title: String, values: [String], category: String, keepsPhoto: Bool,
                 protection: SharedSnippetRecord.Protection)
     case shortcut(title: String, protection: SharedSnippetRecord.Protection)
@@ -373,8 +390,7 @@ private struct ShareSaveView: View {
         if let card {
             request = .card(title: title, card: card, protection: protection)
         } else if let coupon {
-            request = .values(title: title, values: [coupon.code.trimmingCharacters(in: .whitespaces)],
-                              category: category, keepsPhoto: keepsPhoto, protection: .init())
+            request = .coupon(title: title, coupon: coupon, keepsPhoto: keepsPhoto)
         } else if !picked.isEmpty {
             let values = pickedValues.map(\.text)
             let kind = values.count == 1 ? ShortcutSuggester.suggest(for: values[0]).category : "기본"

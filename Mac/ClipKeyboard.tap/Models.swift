@@ -257,6 +257,13 @@ struct Memo: Identifiable, Codable {
     /// 함께 쓰는 동기화 코드(`MemoSyncCore.uploadable`)가 읽는 칸이라 자리만 둔다. 파일에는 적지 않는다.
     var deviceOnly: Bool = false
 
+    /// 만료일(기프티콘). 아이폰이 적고 맥은 그대로 실어 나르며, 지난 것은 복사하지 않는다.
+    /// ⚠️ `CodingKeys` 에서 빠지면 맥이 고쳐 올릴 때 만료일이 사라져 지난 쿠폰이 되살아난다.
+    var expiresAt: Date?
+    var isExpired: Bool {
+        expiresAt.map { Calendar.current.startOfDay(for: Date()) > Calendar.current.startOfDay(for: $0) } ?? false
+    }
+
     init(id: UUID = UUID(), title: String, value: String, isChecked: Bool = false, lastEdited: Date = Date(), isFavorite: Bool = false, category: String = "기본", isSecure: Bool = false, isTemplate: Bool = false, templateVariables: [String] = [], shortcut: String? = nil, placeholderValues: [String: [String]] = [:], imageFileName: String? = nil, imageFileNames: [String] = [], contentType: ClipboardContentType = .text, hint: String? = nil, hintShownOnKeyboard: Bool = true) {
         self.id = id
         self.title = title
@@ -311,7 +318,7 @@ struct Memo: Identifiable, Codable {
         case stackInterval = "comboInterval"
         case stackItems
         case imageFileName, imageFileNames, contentType
-        case hint, hintShownOnKeyboard
+        case hint, hintShownOnKeyboard, expiresAt
     }
 
     /// 관용 디코더: 누락 키를 모두 기본값으로 허용한다. ⚠️ 하위호환 필수:
@@ -356,6 +363,7 @@ struct Memo: Identifiable, Codable {
         self.contentType = try c.decodeIfPresent(ClipboardContentType.self, forKey: .contentType) ?? .text
         self.hint = try c.decodeIfPresent(String.self, forKey: .hint)
         self.hintShownOnKeyboard = try c.decodeIfPresent(Bool.self, forKey: .hintShownOnKeyboard) ?? true
+        self.expiresAt = (try? c.decodeIfPresent(Date.self, forKey: .expiresAt)) ?? nil
     }
 }
 

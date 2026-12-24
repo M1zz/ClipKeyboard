@@ -32,16 +32,23 @@ struct CouponShareForm: View {
                     .textInputAutocapitalization(.never)
                     .multilineTextAlignment(.trailing)
             }
+            Toggle(NSLocalizedString("만료일", comment: "Share sheet label: the date a gift coupon expires"),
+                   isOn: Binding(get: { coupon.expiry != nil },
+                                 set: { coupon.expiry = $0 ? Calendar.current.date(byAdding: .month, value: 1, to: Date()) : nil }))
+            // 잘못 읽으면 멀쩡한 쿠폰이 막힌다. 여기서 고칠 수 있어야 한다.
             if let expiry = coupon.expiry {
-                LabeledContent(NSLocalizedString("만료일", comment: "Share sheet label: the date a gift coupon expires")) {
-                    Text(expiry, format: .dateTime.year().month().day())
-                }
+                DatePicker(NSLocalizedString("만료일", comment: "Share sheet label: the date a gift coupon expires"),
+                           selection: Binding(get: { expiry }, set: { coupon.expiry = $0 }), displayedComponents: .date)
+                    .labelsHidden()
             }
         } header: {
             Text(NSLocalizedString("사진과 같은지 확인해 주세요", comment: "Share sheet section header: check that the card details read from the photo match the photo"))
+        } footer: {
+            Text(NSLocalizedString("알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.", comment: "Expiry date description: with notifications on, reminders come 3 days and 1 day before; after the date the snippet can no longer be used and the app asks whether to delete it"))
+                .font(.body)
         }
 
-        KeepPhotoSection(keepsPhoto: $keepsPhoto, showsExpiryNote: coupon.expiry != nil)
+        KeepPhotoSection(keepsPhoto: $keepsPhoto)
 
         Section {
             Button(NSLocalizedString("쿠폰이 아니에요", comment: "Share sheet button: this photo is not a gift coupon, go back to the plain photo screen"),
@@ -111,21 +118,14 @@ struct PhotoValuesSection: View {
 /// 값과 함께 그림도 담을지.
 struct KeepPhotoSection: View {
     @Binding var keepsPhoto: Bool
-    /// 만료일을 읽었다. 그림을 담으면 앱이 그 날짜를 읽어 미리 알린다(`ImageDateReminderCenter`).
-    var showsExpiryNote = false
 
     var body: some View {
         Section {
             Toggle(NSLocalizedString("그림도 함께 담기", comment: "Share sheet toggle: also save the photo itself together with the picked values"),
                    isOn: $keepsPhoto)
         } footer: {
-            VStack(alignment: .leading, spacing: 4) {
-                Text(NSLocalizedString("그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.", comment: "Share sheet footer: keeping the photo lets the user show it at a store; the photo itself is not locked with Face ID"))
-                if showsExpiryNote {
-                    Text(NSLocalizedString("그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.", comment: "Share sheet footer: when the photo is kept, the app reads the expiry date on it and reminds the user beforehand"))
-                }
-            }
-            .font(.body)
+            Text(NSLocalizedString("그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.", comment: "Share sheet footer: keeping the photo lets the user show it at a store; the photo itself is not locked with Face ID"))
+                .font(.body)
         }
     }
 }

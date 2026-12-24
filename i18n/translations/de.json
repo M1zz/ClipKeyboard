@@ -593,6 +593,10 @@
     "v": "'%1$@': %2$d Textbausteine",
     "src": "b3308dbf7b"
   },
+  "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
+    "v": "„%@“ ist abgelaufen und nicht mehr nutzbar. Löschen?",
+    "src": "865518f9cc"
+  },
   "'%@' 단축어로 저장했어요": {
     "v": "Als Textbaustein '%@' gespeichert",
     "src": "2c6683eb63"
@@ -3170,10 +3174,6 @@
     "v": "Foto mitsichern",
     "src": "5e432158fd"
   },
-  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
-    "v": "Die App liest das Ablaufdatum im Foto und erinnert dich rechtzeitig.",
-    "src": "0a7675dde0"
-  },
   "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
     "v": "Mit dem Foto kannst du es im Laden direkt zeigen. Das Foto selbst wird nicht gesperrt.",
     "src": "f5dddb6cb7"
@@ -3266,9 +3266,25 @@
     "v": "Zeiteinheit",
     "src": "fedfe7a907"
   },
+  "기간 지남": {
+    "v": "Abgelaufen",
+    "src": "bf78b12c41"
+  },
   "기간별 추이": {
     "v": "Verlauf im Zeitraum",
     "src": "d144242ed0"
+  },
+  "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?": {
+    "v": "Abgelaufen und nicht mehr nutzbar: %d. Alle löschen?",
+    "src": "86d318bb0d"
+  },
+  "기간이 지나서 쓸 수 없어요": {
+    "v": "Abgelaufen und nicht mehr nutzbar",
+    "src": "6456907702"
+  },
+  "기간이 지났어요": {
+    "v": "Abgelaufen",
+    "src": "93f34d48a9"
   },
   "기계식": {
     "v": "Mechanisch",
@@ -3577,6 +3593,10 @@
   "날짜와 시간이 사시는 곳의 모양으로 들어가요. 미국은 08/31/2026 과 9:57 PM, 영국은 31/08/2026 이에요": {
     "v": "Datum und Uhrzeit erscheinen so, wie es bei dir üblich ist. In den USA 08/31/2026 und 9:57 PM, in Großbritannien 31/08/2026",
     "src": "b88031789a"
+  },
+  "남겨두기": {
+    "v": "Behalten",
+    "src": "b800b597c9"
   },
   "남에게 보여주기 싫은 건 잠글 수 있어요": {
     "v": "Was niemand sehen soll, kannst du sperren",
@@ -5160,6 +5180,10 @@
   "만료일": {
     "v": "Gültig bis",
     "src": "7f72b53ee8"
+  },
+  "만료일 바꾸기": {
+    "v": "Datum ändern",
+    "src": "4a27778e6b"
   },
   "많아지면 탭으로 찾아요": {
     "v": "Bei vielen findest du alles per Tab",
@@ -8107,6 +8131,10 @@
   "알려 주기": {
     "v": "Weitersagen",
     "src": "4d885eaa68"
+  },
+  "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.": {
+    "v": "Mit aktivierten Mitteilungen wirst du 3 Tage und 1 Tag vorher erinnert. Danach ist es nicht mehr nutzbar, und du wirst gefragt, ob es gelöscht werden soll.",
+    "src": "b6c41ac43d"
   },
   "알아본 모양: %@": {
     "v": "Erkannt als: %@",

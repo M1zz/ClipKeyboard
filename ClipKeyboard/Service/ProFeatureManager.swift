@@ -126,6 +126,7 @@ struct ProFeatureManager {
     /// 컴파일하면 판정이 여러 곳에서 돈다. 답 하나만 넘긴다.
     static func mirrorForExtensions() {
         groupDefaults?.set(hasProTier, forKey: DefaultsKey.extensionProOpen)
+        groupDefaults?.set(AppPrefs.imageDateReminders.value(in: .standard), forKey: DefaultsKey.extensionExpiryAlerts)
     }
 
     /// 카드번호에 유효기간 · CVC · 비밀번호 앞 2자리를 함께 두기(`CardDetails`) - 프로 이상.

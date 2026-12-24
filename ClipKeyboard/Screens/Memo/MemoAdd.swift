@@ -897,6 +897,7 @@ struct MemoAdd: View {
             )
 
             consumeOnUseRow
+            expiryRow
 
             // 키보드가 스스로 배운 캐럿 자리. **배운 게 있을 때만** 나타난다.
             // 아무것도 안 배웠을 때도 자리를 차지하면, 조용히 해 주려던 것이
@@ -936,6 +937,29 @@ struct MemoAdd: View {
                 UsedLinesSection(lines: viewModel.usedLines,
                                  onRestore: { index in withAnimation { viewModel.restoreUsedLine(at: index) } },
                                  onRestoreAll: { withAnimation { viewModel.restoreAllUsedLines() } })
+            }
+        }
+    }
+
+    /// 만료일. 새로 정하는 것은 Pro 이고, 이미 있는 것은 누구나 고치거나 없앨 수 있다.
+    @ViewBuilder
+    private var expiryRow: some View {
+        if ProFeatureManager.hasProTier || viewModel.expiresAt != nil {
+            ToggleOptionRow(
+                activeIcon: AppSymbol.calendarBadgeClock,
+                inactiveIcon: AppSymbol.calendarBadgeClock,
+                title: NSLocalizedString("만료일", comment: "Share sheet label: the date a gift coupon expires"),
+                description: NSLocalizedString("알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.", comment: "Expiry date description: with notifications on, reminders come 3 days and 1 day before; after the date the snippet can no longer be used and the app asks whether to delete it"),
+                activeColor: .accentColor,
+                isOn: Binding(get: { viewModel.expiresAt != nil },
+                              set: { viewModel.expiresAt = $0 ? Calendar.current.date(byAdding: .month, value: 1, to: Date()) : nil })
+            )
+            if let expiresAt = viewModel.expiresAt {
+                DatePicker(NSLocalizedString("만료일", comment: "Share sheet label: the date a gift coupon expires"),
+                           selection: Binding(get: { expiresAt }, set: { viewModel.expiresAt = $0 }),
+                           displayedComponents: .date)
+                    .font(.body)
+                    .padding(.horizontal, 14)
             }
         }
     }

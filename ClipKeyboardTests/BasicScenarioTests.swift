@@ -1654,6 +1654,63 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertEqual(memo.imageFileNames, ["a.jpg"])
     }
 
+    /// 기프티콘은 만료 전에 알리고, 기간이 지나면 쓸 수 없게 하고, 지울지 묻는다.
+    @MainActor
+    func test_기프티콘은_만료_전에_알리고_지나면_막고_지울지_묻는다() throws {
+        let calendar = Calendar.current
+        func day(_ offset: Int) throws -> Date {
+            try XCTUnwrap(calendar.date(byAdding: .day, value: offset, to: calendar.startOfDay(for: Date())))
+        }
+        UserDefaults.standard.removeObject(forKey: DefaultsKey.expiredAsked)
+        defer {
+            UserDefaults.standard.removeObject(forKey: DefaultsKey.expiredAsked)
+            try? MemoStore.shared.save(memos: [], type: .memo, recordHistory: false)
+        }
+
+        // 1. 공유 화면이 적은 만료일을 앱이 읽고, 다시 적어도 남는다. 만료일이 없는 단축어에는 칸을 적지 않는다
+        let made = try XCTUnwrap(SharedSnippetRecord.make(
+            id: UUID().uuidString, title: "커피", value: "991234567801", steps: [], category: "기본", contentType: "text",
+            imageFileNames: [], protection: .init(), expiresAt: try day(10), encrypt: { _ in nil }))
+        let read = try XCTUnwrap(JSONDecoder().decode([Memo].self, from: JSONSerialization.data(withJSONObject: [made])).first)
+        XCTAssertEqual(read.expiresAt, try day(10))
+        XCTAssertEqual(try JSONDecoder().decode(Memo.self, from: JSONEncoder().encode(read)).expiresAt, try day(10))
+        let plain = try XCTUnwrap(String(data: JSONEncoder().encode(Memo(title: "가", value: "나")), encoding: .utf8))
+        XCTAssertFalse(plain.contains("expiresAt"), "늘 적으면 모든 단축어가 다시 올라간다")
+
+        // 2. 알림은 3일 전과 하루 전. 이미 지난 것에는 걸지 않는다
+        let requests = CouponExpiry.requests(id: "x", title: "커피", expiry: try day(10))
+        XCTAssertEqual(requests.map(\.identifier), ["expiry.x.0", "expiry.x.1"])
+        XCTAssertTrue(requests.allSatisfy { $0.content.body.hasPrefix("커피") })
+        XCTAssertTrue(CouponExpiry.requests(id: "x", title: "커피", expiry: try day(-1)).isEmpty)
+
+        // 3. 만료일 그날까지는 쓰고, 다음 날부터 막힌다
+        var today = Memo(title: "오늘까지", value: "1"), over = Memo(title: "지난 것", value: "2"), other = Memo(title: "지난 것 둘", value: "3")
+        today.expiresAt = try day(0)
+        over.expiresAt = try day(-1)
+        other.expiresAt = try day(-5)
+        XCTAssertFalse(today.isUnusable)
+        XCTAssertTrue(over.isUnusable)
+        try MemoStore.shared.save(memos: [today, over, other], type: .memo, recordHistory: false)
+        XCTAssertNil(ClipMemoCopier.take(over.id), "Siri 로도 나가지 않는다")
+
+        // 4. 앱을 열면 지난 것만 모아 한 번 묻는다. 남겨 두면 다시 묻지 않지만, 누르면 또 묻는다
+        let list = ClipKeyboardListViewModel()
+        list.loadMemos()
+        list.offerExpiredCleanup()
+        let prompt = try XCTUnwrap(list.expiredPrompt)
+        XCTAssertEqual(Set(prompt.memos.map(\.id)), [over.id, other.id])
+        list.keepExpired(prompt)
+        list.expiredPrompt = nil
+        list.offerExpiredCleanup()
+        XCTAssertNil(list.expiredPrompt)
+        list.copyMemo(memo: over)
+        XCTAssertEqual(list.expiredPrompt?.memos.map(\.id), [over.id])
+
+        // 5. 지우면 그것만 사라진다
+        list.deleteExpired(try XCTUnwrap(list.expiredPrompt))
+        XCTAssertEqual(Set(try MemoStore.shared.load(type: .memo).map(\.id)), [today.id, other.id])
+    }
+
     /// 카드도 기프티콘도 아닌 사진에서는 다시 쓸 값을 찾아 고르게 한다. 새면 곤란한 값은 표시한다.
     func test_사진을_공유하면_계좌_와이파이_전화번호를_찾아_고를_수_있다() {
         func find(_ texts: [String], _ codes: [PhotoCode] = []) -> PhotoFindings {

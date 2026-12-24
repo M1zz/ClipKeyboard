@@ -682,6 +682,10 @@
     "v": "Fraz w '%1$@': %2$d",
     "src": "b3308dbf7b"
   },
+  "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
+    "v": "Termin „%@” minął i nie można już go użyć. Usunąć?",
+    "src": "865518f9cc"
+  },
   "'%@' 단축어로 저장했어요": {
     "v": "Zapisano jako frazę '%@'",
     "src": "2c6683eb63"
@@ -3281,10 +3285,6 @@
     "v": "Zapisz też zdjęcie",
     "src": "5e432158fd"
   },
-  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
-    "v": "Aplikacja odczyta datę ważności ze zdjęcia i przypomni ci wcześniej.",
-    "src": "0a7675dde0"
-  },
   "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
     "v": "Zapisane zdjęcie możesz pokazać w sklepie. Samo zdjęcie nie jest blokowane.",
     "src": "f5dddb6cb7"
@@ -3377,9 +3377,25 @@
     "v": "Jednostka okresu",
     "src": "fedfe7a907"
   },
+  "기간 지남": {
+    "v": "Po terminie",
+    "src": "bf78b12c41"
+  },
   "기간별 추이": {
     "v": "Trend w czasie",
     "src": "d144242ed0"
+  },
+  "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?": {
+    "v": "Po terminie, nie można już użyć: %d. Usunąć wszystkie?",
+    "src": "86d318bb0d"
+  },
+  "기간이 지나서 쓸 수 없어요": {
+    "v": "Termin minął, nie można użyć",
+    "src": "6456907702"
+  },
+  "기간이 지났어요": {
+    "v": "Termin minął",
+    "src": "93f34d48a9"
   },
   "기계식": {
     "v": "Mechaniczna",
@@ -3688,6 +3704,10 @@
   "날짜와 시간이 사시는 곳의 모양으로 들어가요. 미국은 08/31/2026 과 9:57 PM, 영국은 31/08/2026 이에요": {
     "v": "Data i godzina mają format używany w Twoim regionie. W USA to 08/31/2026 i 9:57 PM, w Wielkiej Brytanii 31/08/2026",
     "src": "b88031789a"
+  },
+  "남겨두기": {
+    "v": "Zachowaj",
+    "src": "b800b597c9"
   },
   "남에게 보여주기 싫은 건 잠글 수 있어요": {
     "v": "Te, których nie chcesz pokazywać, możesz zablokować",
@@ -5297,6 +5317,10 @@
   "만료일": {
     "v": "Ważny do",
     "src": "7f72b53ee8"
+  },
+  "만료일 바꾸기": {
+    "v": "Zmień datę",
+    "src": "4a27778e6b"
   },
   "많아지면 탭으로 찾아요": {
     "v": "Gdy ich przybywa, szukaj w kartach",
@@ -8286,6 +8310,10 @@
   "알려 주기": {
     "v": "Daj znać",
     "src": "4d885eaa68"
+  },
+  "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.": {
+    "v": "Przy włączonych powiadomieniach przypomnimy 3 dni i 1 dzień wcześniej. Po terminie nie można go użyć, a aplikacja zapyta, czy go usunąć.",
+    "src": "b6c41ac43d"
   },
   "알아본 모양: %@": {
     "v": "Rozpoznano jako: %@",

@@ -167,12 +167,14 @@ enum QuickShortcutSave {
     /// - Parameter protection: 잠금과 "이 기기에만 두기". nil 이면 글의 모양을 보고 정한다.
     /// ⚠️ 보호하기로 한 것은 보관함으로 물러서지 않는다. 보관함은 맨글로 적는다. 저장하지 않고 실패로 알린다.
     @discardableResult
-    static func saveAsShortcut(title: String,
+    static func saveAsShortcut(id: String = UUID().uuidString,
+                               title: String,
                                value: String,
                                category: String,
                                images: [UIImage] = [],
                                steps explicitSteps: [String]? = nil,
-                               protection explicitProtection: SharedSnippetRecord.Protection? = nil) -> Outcome {
+                               protection explicitProtection: SharedSnippetRecord.Protection? = nil,
+                               expiresAt: Date? = nil) -> Outcome {
         let suggestion = ShortcutSuggester.suggest(for: value)
         let protection = explicitProtection
             ?? (images.isEmpty ? .suggested(for: suggestion, lockAvailable: isProOpen) : .init())
@@ -195,7 +197,6 @@ enum QuickShortcutSave {
             return saveToInbox(title: title, value: value, category: category, images: images)
         }
 
-        let id = UUID().uuidString
         let imageFileNames = persistImages(images, id: id, containerURL: containerURL)
         let hasText = !value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
         let contentType = imageFileNames.isEmpty ? "text" : (hasText ? "mixed" : "image")
@@ -206,7 +207,7 @@ enum QuickShortcutSave {
         guard let newMemo = SharedSnippetRecord.make(
             id: id, title: name, value: value, steps: steps, category: category,
             contentType: contentType, imageFileNames: imageFileNames,
-            protection: protection, encrypt: SecureMemoCrypto.encrypt
+            protection: protection, expiresAt: expiresAt, encrypt: SecureMemoCrypto.encrypt
         ) else {
             saveLog.error("📤 [QuickSave] 잠그지 못했다. 맨글로 저장하지 않는다")
             return .failed

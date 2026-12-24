@@ -596,6 +596,10 @@
     "v": "'%1$@' har %2$d fraser",
     "src": "b3308dbf7b"
   },
+  "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
+    "v": "”%@” har gått ut och kan inte längre användas. Radera?",
+    "src": "865518f9cc"
+  },
   "'%@' 단축어로 저장했어요": {
     "v": "Sparad som frasen '%@'",
     "src": "2c6683eb63"
@@ -3173,10 +3177,6 @@
     "v": "Spara bilden också",
     "src": "5e432158fd"
   },
-  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
-    "v": "Appen läser utgångsdatumet i bilden och påminner dig i förväg.",
-    "src": "0a7675dde0"
-  },
   "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
     "v": "Med bilden sparad kan du visa den i butiken. Själva bilden låses inte.",
     "src": "f5dddb6cb7"
@@ -3269,9 +3269,25 @@
     "v": "Periodenhet",
     "src": "fedfe7a907"
   },
+  "기간 지남": {
+    "v": "Utgången",
+    "src": "bf78b12c41"
+  },
   "기간별 추이": {
     "v": "Trend över tid",
     "src": "d144242ed0"
+  },
+  "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?": {
+    "v": "Har gått ut och kan inte användas: %d. Radera alla?",
+    "src": "86d318bb0d"
+  },
+  "기간이 지나서 쓸 수 없어요": {
+    "v": "Har gått ut och kan inte användas",
+    "src": "6456907702"
+  },
+  "기간이 지났어요": {
+    "v": "Har gått ut",
+    "src": "93f34d48a9"
   },
   "기계식": {
     "v": "Mekanisk",
@@ -3580,6 +3596,10 @@
   "날짜와 시간이 사시는 곳의 모양으로 들어가요. 미국은 08/31/2026 과 9:57 PM, 영국은 31/08/2026 이에요": {
     "v": "Datum och tid visas i det format som gäller där du bor. I USA blir det 08/31/2026 och 9:57 PM, i Storbritannien 31/08/2026",
     "src": "b88031789a"
+  },
+  "남겨두기": {
+    "v": "Behåll",
+    "src": "b800b597c9"
   },
   "남에게 보여주기 싫은 건 잠글 수 있어요": {
     "v": "Du kan låsa sådant du inte vill visa för andra",
@@ -5163,6 +5183,10 @@
   "만료일": {
     "v": "Giltig till",
     "src": "7f72b53ee8"
+  },
+  "만료일 바꾸기": {
+    "v": "Ändra datum",
+    "src": "4a27778e6b"
   },
   "많아지면 탭으로 찾아요": {
     "v": "Hitta med flikar när det blir många",
@@ -8110,6 +8134,10 @@
   "알려 주기": {
     "v": "Berätta",
     "src": "4d885eaa68"
+  },
+  "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.": {
+    "v": "Med notiser på påminns du 3 dagar och 1 dag innan. Efter det går det inte att använda, och du får frågan om det ska raderas.",
+    "src": "b6c41ac43d"
   },
   "알아본 모양: %@": {
     "v": "Känns igen som: %@",
