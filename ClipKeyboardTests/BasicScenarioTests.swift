@@ -1613,6 +1613,25 @@ final class BasicScenarioTests: XCTestCase {
         // CVC 가 유효기간에 붙어 읽혀도 나눈다
         let joined = CardPhotoParser.parse([line("4111 1111 1111 1111", 0.1, 0.5), line("12/28123", 0.1, 0.6)])
         XCTAssertEqual([joined?.expiry, joined?.cvc], ["12/28", "123"])
+        // 빗금이 사라지거나 1 로 읽히고, 사이가 줄표로 읽혀도 알아본다. 연도가 엉뚱하면 믿지 않는다
+        for text in ["1228 123", "12128 123", "12/28-123"] {
+            let scan = CardPhotoParser.parse([line("4111 1111 1111 1111", 0.1, 0.5), line(text, 0.1, 0.6)])
+            XCTAssertEqual([scan?.expiry, scan?.cvc], ["12/28", "123"], text)
+        }
+        XCTAssertEqual(CardPhotoParser.parse([line("4111 1111 1111 1111", 0.1, 0.5), line("1299 123", 0.1, 0.6)])?.expiry, "")
+        // 옆 글자가 빈칸 없이 붙은 세로 카드 · 두 줄로 나뉜 번호 · 줄표 유효기간 · 아멕스의 네 자리 보안 코드
+        let glued = CardPhotoParser.parse([line("411112/28 123", 0.4, 0.40), line("1111", 0.4, 0.44), line("1111", 0.4, 0.48),
+                                           line("1111112233445566", 0.4, 0.52)])
+        XCTAssertEqual([glued?.number, glued?.expiry, glued?.cvc], ["4111-1111-1111-1111", "12/28", "123"])
+        let halves = [line("5105 1051", 0.2, 0.4), line("0510 5100", 0.2, 0.46)]
+        XCTAssertEqual(CardPhotoParser.parse(halves + [line("GOOD THRU 06-29", 0.2, 0.6)])?.expiry, "06/29")
+        XCTAssertNil(CardPhotoParser.parse(halves), "유효기간이 없으면 카드라 하지 않는다")
+        let amex = CardPhotoParser.parse([line("3782 82246310005", 0.1, 0.5), line("08/27", 0.4, 0.6), line("1234", 0.8, 0.4)])
+        XCTAssertEqual([amex?.expiry, amex?.cvc], ["08/27", "1234"])
+        // 한 번은 번호만, 한 번은 유효기간과 CVC 만 읽혔으면 합친다
+        let merged = CardPhotoParser.parse(passes: [[line("4111 1111 1111 1111", 0.1, 0.5)], [line("12/28 123", 0.1, 0.6)]])
+        XCTAssertEqual([merged?.number, merged?.expiry, merged?.cvc], ["4111-1111-1111-1111", "12/28", "123"])
+        XCTAssertNil(CardPhotoParser.parse(passes: [[line("12/28 123", 0.1, 0.6)]]))
         XCTAssertNil(CardPhotoParser.parse([line("4111 1111 1111 1112", 0.1, 0.5)]))
         XCTAssertNil(CardPhotoParser.parse([line("010-1234-5678", 0.1, 0.5), line("12/28", 0.1, 0.6)]))
         XCTAssertNil(CardPhotoParser.parse([line("4111", 0.1, 0.1), line("1111", 0.7, 0.3), line("1111", 0.2, 0.5), line("1111", 0.9, 0.9)]))
