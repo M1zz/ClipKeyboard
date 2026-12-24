@@ -84,6 +84,9 @@ struct HelpSettingsView: View {
                 Label(NSLocalizedString("손쉬운 사용", comment: "Accessibility guide settings entry"),
                       systemImage: AppSymbol.figureWalkCircle)
             }
+            // 다른 앱의 공유 창에서 클립키보드를 맨 앞에 두는 법 (LeeoKit). 맥에서는 서지 않는다.
+            LeeoShareFavoriteRow()
+                .leeoStyle(theme.leeoStyle)
             // 업데이트 직후 1회 뜨는 WhatsNew 와 달리 언제든 다시 볼 수 있는 기록.
             FoldLink(destination: ChangelogView()) {
                 Label(NSLocalizedString("변경사항", comment: "Changelog settings entry"),
