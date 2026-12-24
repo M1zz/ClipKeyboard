@@ -256,12 +256,12 @@ class AppDelegate: NSObject, NSApplicationDelegate {
 ///    자동 백업 타이머·푸시 등록·사용 통계·클립보드 감시·예시 심기 전부 건너뛴다.
 ///    메뉴바 앱이라 창을 열려면 아이콘을 눌러야 하는데, 그 대신 인자로 받은 화면을 곧바로 연다.
 enum MacShotMode {
-    static var screen: String? { UserDefaults.standard.string(forKey: "ClipShotScreen") }
-    static var isOn: Bool { screen != nil }
+    nonisolated static var screen: String? { UserDefaults.standard.string(forKey: "ClipShotScreen") }
+    nonisolated static var isOn: Bool { screen != nil }
     /// 실행 인자로 받은 데모 데이터(base64 JSON: memos.data / clipboard.history.data 와 같은 형식).
     /// 촬영은 실제 App Group 의 파일을 읽지도 쓰지도 않는다 (`MemoStore` 의 촬영 모드 분기).
     /// 인자 도메인은 값을 plist 로 읽으려 들어 JSON 을 그대로 못 넘긴다: base64 로 받는다.
-    static func demoData(_ key: String) -> Data? {
+    nonisolated static func demoData(_ key: String) -> Data? {
         UserDefaults.standard.string(forKey: key).flatMap { Data(base64Encoded: $0) }
     }
 

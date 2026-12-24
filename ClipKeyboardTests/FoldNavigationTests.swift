@@ -62,7 +62,7 @@ final class FoldNavigationTests: XCTestCase {
         let columns = FoldColumns()
         columns.open(page("키보드 레이아웃"), companion: page("키보드 미리보기"), from: 0, sourceID: UUID())
         XCTAssertNotNil(columns.pages.last?.companion)
-        XCTAssertTrue(KeyboardLayoutSettings() is any FoldCompanionProviding,
-                      "키보드 레이아웃은 펼치면 미리보기를 결과 쪽 판에 세운다")
+        // 키보드 레이아웃은 펼치면 미리보기를 결과 쪽 판에 세운다. 약속을 떼면 여기서 컴파일이 멈춘다.
+        let _: any FoldCompanionProviding = KeyboardLayoutSettings()
     }
 }

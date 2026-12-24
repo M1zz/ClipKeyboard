@@ -11,7 +11,7 @@
 import CoreImage.CIFilterBuiltins
 import Foundation
 
-enum QRPayload {
+nonisolated enum QRPayload {
 
     // MARK: - Public Methods
 

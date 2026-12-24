@@ -10,7 +10,7 @@ import Combine
 import AppKit
 
 // Clipboard History Model
-struct ClipboardHistory: Identifiable, Codable {
+nonisolated struct ClipboardHistory: Identifiable, Codable {
     var id = UUID()
     var content: String
     var copiedAt: Date = Date()
@@ -31,7 +31,7 @@ struct ClipboardHistory: Identifiable, Codable {
 }
 
 // MARK: - Clipboard Item Type (자동 분류)
-enum ClipboardItemType: String, Codable, CaseIterable {
+nonisolated enum ClipboardItemType: String, Codable, CaseIterable {
     case email = "이메일"
     case phone = "전화번호"
     case address = "주소"
@@ -163,7 +163,7 @@ enum ClipboardItemType: String, Codable, CaseIterable {
     }
 }
 
-enum ClipboardContentType: String, Codable {
+nonisolated enum ClipboardContentType: String, Codable {
     case text
     case image
     case emoji
@@ -180,7 +180,7 @@ enum ClipboardContentType: String, Codable {
 ///    보여 주고 그대로 다시 쓰기만 한다. 그래도 필드를 가지고 있어야 하는 이유가 그것이다.
 ///    모르는 키는 합성 인코더가 **버리기** 때문에, 맥에서 메모를 한 번 저장하면
 ///    아이폰에서 지은 칸 이름이 통째로 사라진다.
-struct StackItem: Identifiable, Codable, Equatable, Hashable {
+nonisolated struct StackItem: Identifiable, Codable, Equatable, Hashable {
     var id: UUID
     var key: String
     var value: String
@@ -205,7 +205,7 @@ struct StackItem: Identifiable, Codable, Equatable, Hashable {
     enum CodingKeys: String, CodingKey { case id, key, value, reference }
 }
 
-struct Memo: Identifiable, Codable {
+nonisolated struct Memo: Identifiable, Codable {
     var id = UUID()
     var title: String
     var value: String
@@ -368,20 +368,20 @@ struct Memo: Identifiable, Codable {
 }
 
 /// 구버전(1.x) 메모 포맷: load() 폴백 디코딩용 (iOS Memo.swift와 동일).
-struct OldMemo: Identifiable, Codable {
+nonisolated struct OldMemo: Identifiable, Codable {
     var id = UUID()
     let title: String
     let value: String
     var isChecked: Bool = false
 }
 
-enum MemoType {
+nonisolated enum MemoType {
     case memo
     case clipboardHistory
 }
 
 // MARK: - Smart Clipboard History (자동 분류 + 메타데이터)
-struct SmartClipboardHistory: Identifiable, Codable {
+nonisolated struct SmartClipboardHistory: Identifiable, Codable {
     var id = UUID()
     var content: String
     var copiedAt: Date = Date()
@@ -424,7 +424,7 @@ struct SmartClipboardHistory: Identifiable, Codable {
 
 // MARK: - Combo Models
 
-enum ComboItemType: String, Codable {
+nonisolated enum ComboItemType: String, Codable {
     case memo = "메모"
     case clipboardHistory = "클립보드"
     case template = "템플릿"
@@ -442,7 +442,7 @@ enum ComboItemType: String, Codable {
 }
 
 // Combo에 포함되는 개별 항목
-struct ComboItem: Identifiable, Codable, Equatable {
+nonisolated struct ComboItem: Identifiable, Codable, Equatable {
     var id = UUID()
     var type: ComboItemType
     var referenceId: UUID  // 메모 또는 클립보드 항목의 ID
@@ -463,7 +463,7 @@ struct ComboItem: Identifiable, Codable, Equatable {
 }
 
 // Combo - 여러 메모를 순서대로 자동 입력하는 시스템
-struct Combo: Identifiable, Codable {
+nonisolated struct Combo: Identifiable, Codable {
     var id = UUID()
     var title: String
     var items: [ComboItem]  // 순서대로 실행될 항목들

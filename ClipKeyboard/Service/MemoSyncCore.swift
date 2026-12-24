@@ -14,7 +14,7 @@ import CryptoKit
 
 /// 원격(CloudKit `Memo` 레코드)에서 디코드한 한 항목의 동기화 표현.
 /// 살아있는 메모면 `memo`가 있고, 삭제(툼스톤)면 `memo == nil` + `lastEdited == deletedAt`.
-struct RemoteMemo {
+nonisolated struct RemoteMemo {
     let id: UUID
     let memo: Memo?
     /// 살아있으면 memo.lastEdited, 툼스톤이면 deletedAt.
@@ -22,7 +22,7 @@ struct RemoteMemo {
     var isTombstone: Bool { memo == nil }
 }
 
-enum MemoSyncCore {
+nonisolated enum MemoSyncCore {
 
     // MARK: - Fingerprint
 

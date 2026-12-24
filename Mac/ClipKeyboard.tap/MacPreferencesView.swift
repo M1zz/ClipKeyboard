@@ -185,7 +185,7 @@ struct MacPreferencesView: View {
                 isResetting = false
                 guard plan.cloudCount > 0 else {
                     showAlert(title: NSLocalizedString("받아올 것이 없습니다", comment: "Reset: nothing to pull title"),
-                              message: MacSyncReset.Failure.cloudEmpty.localizedDescription ?? "")
+                              message: MacSyncReset.Failure.cloudEmpty.localizedDescription)
                     return
                 }
 

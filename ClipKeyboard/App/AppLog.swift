@@ -24,7 +24,7 @@
 import Foundation
 import os
 
-enum AppLog {
+nonisolated enum AppLog {
 
     /// 로그 분류 - Console.app 에서 category 로 필터할 수 있다.
     enum Category: String {
@@ -81,7 +81,7 @@ enum AppLog {
 /// ⚠️ 사용자 기기에 남겨야 하는 기록은 `print` 가 아니라 `AppLog.error` 로 남긴다.
 ///    릴리즈에서 `print` 는 아무 데도 안 남는다.
 @inlinable
-func print(_ items: Any..., separator: String = " ", terminator: String = "\n") {
+nonisolated func print(_ items: Any..., separator: String = " ", terminator: String = "\n") {
     #if DEBUG
     Swift.print(items.map { "\($0)" }.joined(separator: separator), terminator: terminator)
     #endif

@@ -268,7 +268,7 @@ class WindowDelegate: NSObject, NSWindowDelegate {
         print("🔒 [WindowDelegate] windowShouldClose - 윈도우 닫기 요청: \(windowKey)")
 
         // 윈도우를 즉시 닫지 않고, 뷰를 안전하게 정리한 후 숨김
-        DispatchQueue.main.async {
+        DispatchQueue.main.async { [weak self] in
             print("   └─ contentViewController 정리 시작")
 
             // contentViewController를 먼저 정리

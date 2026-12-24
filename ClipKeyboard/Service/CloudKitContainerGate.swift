@@ -23,7 +23,7 @@ import CloudKit
 ///    액터 안에서 만들기 때문에, `@MainActor` 코드가 불러도 생성은 메인 스레드가 아닌
 ///    협력 스레드풀에서 일어난다. 부른 쪽은 `await` 로 비켜 서 있을 뿐 붙잡히지 않는다.
 ///    (`scripts/check_main_thread_cloudkit.sh` 가 이 규칙을 지킨다)
-enum CloudKitContainer {
+nonisolated enum CloudKitContainer {
 
     /// 만든 컨테이너를 identifier 별로 한 개씩만 들고 있는 곳.
     ///

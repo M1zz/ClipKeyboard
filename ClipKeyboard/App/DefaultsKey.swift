@@ -9,7 +9,7 @@
 
 import Foundation
 
-enum DefaultsKey {
+nonisolated enum DefaultsKey {
     static let autoBackupEnabled = "autoBackupEnabled"
     static let categoryBadgeNudgeDismissed = "categoryBadgeNudgeDismissed"
     /// "카테고리가 많아졌어요" 안내를 **마지막으로 띄웠을 때의 카테고리 수**(표준 UserDefaults).
@@ -719,7 +719,7 @@ enum DefaultsKey {
 ///    "꺼 달라고 했다"이다. 한 번 손대면 그 뜻을 끝까지 지킨다. 그래서 이 판정은
 ///    `bool(forKey:)` 가 아니라 `object(forKey:)` 로 시작한다.
 ///    설정 화면과 키보드가 **같은 답**을 보려면 양쪽 다 여기를 거쳐야 한다.
-enum KeyboardDisplayDefaults {
+nonisolated enum KeyboardDisplayDefaults {
 
     /// 이 수를 넘으면 '최근 사용' 줄이 저절로 선다.
     ///
@@ -750,7 +750,7 @@ enum KeyboardDisplayDefaults {
 // MARK: - 키보드 설정 (이름과 기본값을 한 몸으로)
 
 /// 설정 하나 - **키와 값이 없을 때의 값**을 한 몸으로 둔다.
-struct Pref<Value> {
+nonisolated struct Pref<Value> {
     let key: String
     let fallback: Value
 
@@ -768,7 +768,7 @@ struct Pref<Value> {
 ///    한쪽 기본값만 바뀌면 토글을 만진 적 없는 사람에게 설정과 키보드가 다른 것을 말한다.
 ///    `@AppStorage` 를 쓸 때도 기본값은 반드시 여기서 가져온다:
 ///    `@AppStorage(KeyboardPrefs.columnCount.key, store: AppGroup.defaults) var n = KeyboardPrefs.columnCount.fallback`
-enum KeyboardPrefs {
+nonisolated enum KeyboardPrefs {
     // 격자
     static let columnCount = Pref(key: DefaultsKey.keyboardColumnCount, fallback: 2)
     static let buttonHeight = Pref(key: DefaultsKey.keyboardButtonHeight, fallback: 44.0)
@@ -820,7 +820,7 @@ enum KeyboardPrefs {
 ///
 /// 사용자 요청(2026-11): 제목만으로는 찾는 내용이 맞는지 모를 때가 있다.
 /// 예전에는 "잠깐 보였다 사라지기"를 켜고 끄는 것뿐이었다.
-enum ContentPreviewMode: String, CaseIterable, Identifiable {
+nonisolated enum ContentPreviewMode: String, CaseIterable, Identifiable {
     /// 제목 아래에 늘 보인다.
     case always
     /// 잠깐 보였다 사라진다(예전의 내용 힌트).
@@ -848,7 +848,7 @@ enum ContentPreviewMode: String, CaseIterable, Identifiable {
 ///
 /// 사용자 요청(2026-11, 중국어): "며칠 전" 은 별 뜻이 없다, 시간으로 보여 달라.
 /// 얼마 전인지가 편한 사람도 있어 고르게 한다. 기본은 예전 그대로 얼마 전.
-enum RecentTimeStyle: String, CaseIterable, Identifiable {
+nonisolated enum RecentTimeStyle: String, CaseIterable, Identifiable {
     /// 3일 전 · 1주 전
     case relative
     /// 오늘이면 시각만, 올해면 월 · 일 · 시각, 그 전이면 연도까지.
@@ -893,7 +893,7 @@ enum RecentTimeStyle: String, CaseIterable, Identifiable {
 }
 
 /// 앱 목록의 모양.
-enum MemoListLayout: String, CaseIterable, Identifiable {
+nonisolated enum MemoListLayout: String, CaseIterable, Identifiable {
     case grid
     case list
 
@@ -915,7 +915,7 @@ enum MemoListLayout: String, CaseIterable, Identifiable {
 /// ⚠️ 넘기는 것은 **단축어 하나를 다 넣었을 때**뿐이다.
 ///    스택의 중간 단계에서 넘기면 남은 값이 들어갈 키보드가 사라지고,
 ///    스택 키의 값 하나만 넣는 오른쪽 칸은 다음 칸에 다음 값을 넣으러 다시 올 자리라 넘기지 않는다.
-enum SnippetReturnPolicy {
+nonisolated enum SnippetReturnPolicy {
     enum Insertion {
         /// 단축어 · 템플릿 · 스택의 마지막 값까지 다 들어갔다.
         case snippetFinished
@@ -933,7 +933,7 @@ enum SnippetReturnPolicy {
 }
 
 /// 앱 화면 설정 중 여러 화면이 같이 읽는 것.
-enum AppPrefs {
+nonisolated enum AppPrefs {
     /// 목록 카드 최소 높이. 설정 미리보기와 목록이 같은 값을 쓴다.
     static let memoCardHeight = Pref(key: DefaultsKey.memoCardHeight, fallback: 140.0)
     /// 목록 모양(`MemoListLayout`). 기본은 격자.

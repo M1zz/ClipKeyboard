@@ -11,7 +11,7 @@ import Combine
 import AppKit
 
 // MemoStore - Simplified for macOS
-class MemoStore: ObservableObject {
+nonisolated class MemoStore: ObservableObject {
     static let shared = MemoStore()
 
     /// `memoDataChanged` 의 userInfo 열쇠. iOS `MemoStore.changeKindKey` 와 같은 값이다.
@@ -119,6 +119,7 @@ class MemoStore: ObservableObject {
     }
 
     // 클립보드 히스토리 추가
+    @MainActor   // 칸 수를 정하는 `MacPlan` 이 화면 스레드에 산다
     func addToClipboardHistory(content: String) throws {
         var history = try loadClipboardHistory()
 
@@ -143,6 +144,7 @@ class MemoStore: ObservableObject {
     }
 
     // 이미지와 함께 클립보드 히스토리 추가
+    @MainActor
     func addImageToClipboardHistory(image: NSImage) throws {
         var history = try loadClipboardHistory()
 

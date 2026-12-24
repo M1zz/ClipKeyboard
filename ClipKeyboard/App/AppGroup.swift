@@ -9,7 +9,7 @@
 
 import Foundation
 
-enum AppGroup {
+nonisolated enum AppGroup {
     /// App Group 컨테이너 / 공유 UserDefaults suite 식별자
     static let identifier = "group.com.Ysoup.TokenMemo"
 

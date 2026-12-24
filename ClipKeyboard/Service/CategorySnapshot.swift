@@ -18,7 +18,7 @@
 import Foundation
 import CryptoKit
 
-struct CategorySnapshot: Codable, Equatable {
+nonisolated struct CategorySnapshot: Codable, Equatable {
 
     /// 사용자 정의 카테고리 - **순서가 곧 탭 순서**라 배열로 둔다.
     var categories: [String] = []
@@ -77,7 +77,7 @@ struct CategorySnapshot: Codable, Equatable {
 
 // MARK: - App Group UserDefaults ↔ 스냅샷
 
-enum CategorySnapshotStore {
+nonisolated enum CategorySnapshotStore {
 
     // ⚠️ 키 이름은 CategoryStore/CategoryIconSettings 와 **정확히 같아야 한다**.
     //    한 글자만 달라도 조용히 빈 값이 되어 "복원했는데 카테고리가 없다"가 반복된다.
@@ -351,7 +351,7 @@ enum CategorySnapshotStore {
 //
 // 설계: docs/engineering/CATEGORY_SYNC_UNIFICATION.md (iOS 저장소)
 
-struct CategoryItem: Codable, Equatable {
+nonisolated struct CategoryItem: Codable, Equatable {
     /// 만들 때 정하고 바뀌지 않는다. 이름을 바꿔도 그대로.
     let id: UUID
     var name: String
@@ -410,7 +410,7 @@ struct CategoryItem: Codable, Equatable {
     }
 }
 
-enum CategorySyncCore {
+nonisolated enum CategorySyncCore {
 
     /// 레코드 이름 앞머리. 옛 버전은 UUID 가 아닌 이름을 단축어로 읽지 않고 건너뛴다.
     /// 레코드 종류는 `CategorySettings` 다(`MemoSyncEngine.makeCategoryItemRecord` 의 이유 참고).
@@ -603,14 +603,14 @@ enum CategorySyncCore {
     }
 }
 
-extension Notification.Name {
+nonisolated extension Notification.Name {
     /// 카테고리 열쇠(목록·아이콘·색·숨김)가 바뀌었다 - 동기화 엔진만 듣는다.
     /// `.memoDataChanged` 에 얹지 않는 이유: 그 알림은 목록 새로고침·검색 색인 등 여럿이 들어서
     /// 카테고리 하나 숨길 때마다 전부 다시 돈다.
     static let categoryDataChanged = Notification.Name("CategoryDataChanged")
 }
 
-extension CategorySnapshotStore {
+nonisolated extension CategorySnapshotStore {
     /// 카테고리 열쇠에 쓴 뒤 부른다. 엔진이 곧바로 항목을 갱신해 올린다.
     /// 배경에서 불려도 듣는 쪽(동기화 엔진)은 메인에서 받는다.
     static func notifyChanged() {
@@ -619,7 +619,7 @@ extension CategorySnapshotStore {
 }
 
 /// 항목과 "올린 것" 섀도를 App Group 에 둔다.
-enum CategoryItemStore {
+nonisolated enum CategoryItemStore {
     static let itemsKey = "category.sync.items"
     static let shadowKey = "category.sync.shadow"
     /// 처음 옮기기를 마쳤는지 - 그 뒤로 새로 보는 이름은 무작위 id 로 만든다.

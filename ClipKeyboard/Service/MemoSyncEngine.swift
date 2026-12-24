@@ -16,7 +16,7 @@ import CloudKit
 import CryptoKit   // 카테고리 스냅샷 지문(SHA256) - 실행 간 안정적인 해시가 필요하다
 import os
 
-enum MemoSyncFlags {
+nonisolated enum MemoSyncFlags {
     /// 마스터 스위치. **이 기기의 값만** 본다(App Group).
     ///
     /// ⚠️ 예전에는 iCloud KV 값도 함께 봤다. 그런데 KV 는 **앱을 지워도 남고 계정을 따라
@@ -73,7 +73,7 @@ enum MemoSyncFlags {
 /// "지금 다른 기기(아이폰) 데이터를 받아오고 있나?"에 답하는 화면(맥 앱의 동기화 상태)이 이 값을 읽는다.
 /// 마지막 수신/전송/확인/오류는 App Group에 남겨 앱을 다시 켜도 유지되고,
 /// 엔진 실행 여부만 프로세스 메모리에 둔다(실행 때마다 새로 시작하므로).
-enum MemoSyncStatus {
+nonisolated enum MemoSyncStatus {
     private static var defaults: UserDefaults? { AppGroup.defaults }
 
     /// 이번 실행에서 엔진이 시작됐는지 - false면 게이트(플래그/Pro)에 막혀 아예 안 돌고 있는 것.
@@ -122,7 +122,7 @@ enum MemoSyncStatus {
 }
 
 @available(iOS 17.0, macOS 14.0, *)
-final class MemoSyncEngine: NSObject, CKSyncEngineDelegate {
+nonisolated final class MemoSyncEngine: NSObject, CKSyncEngineDelegate {
     static let shared = MemoSyncEngine()
 
     private let log = Logger(subsystem: "com.Ysoup.TokenMemo", category: "MemoSync")

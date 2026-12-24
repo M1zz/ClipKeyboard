@@ -17,7 +17,7 @@
 
 import Foundation
 
-enum CategoryBucketRule {
+nonisolated enum CategoryBucketRule {
 
     /// 즐겨찾기 탭을 숨길 때 쓰는 키 - 사용자 카테고리 이름과 같은 집합에 들어간다.
     static let favoritesTabKey = "__favorites__"

@@ -108,7 +108,7 @@ enum MacMemoActions {
 
     /// 중복 판정 기준: 눈에 보이는 내용이 같으면 같은 것으로 본다.
     /// 공백만 다른 경우도 중복으로 묶되, 이미지 구성이 다르면 다른 단축어다.
-    private static func duplicateKey(_ memo: Memo) -> String {
+    nonisolated private static func duplicateKey(_ memo: Memo) -> String {
         let title = memo.title.trimmingCharacters(in: .whitespacesAndNewlines)
         let value = memo.value.trimmingCharacters(in: .whitespacesAndNewlines)
         let images = imageNames(of: memo).sorted().joined(separator: ",")
@@ -117,7 +117,7 @@ enum MacMemoActions {
 
     /// 중복 묶음에서 **남길 순서**. 즐겨찾기 → 많이 쓴 것 → 먼저 만든 것(오래된 lastEdited).
     /// 사용 기록이 붙어 있는 쪽을 남겨야 사용자가 "쓰던 것"을 잃지 않는다.
-    private static func keepFirst(_ lhs: Memo, _ rhs: Memo) -> Bool {
+    nonisolated private static func keepFirst(_ lhs: Memo, _ rhs: Memo) -> Bool {
         if lhs.isFavorite != rhs.isFavorite { return lhs.isFavorite }
         if lhs.clipCount != rhs.clipCount { return lhs.clipCount > rhs.clipCount }
         if lhs.lastEdited != rhs.lastEdited { return lhs.lastEdited < rhs.lastEdited }
@@ -126,7 +126,7 @@ enum MacMemoActions {
 
     // MARK: - 내부
 
-    private static func imageNames(of memo: Memo) -> [String] {
+    nonisolated private static func imageNames(of memo: Memo) -> [String] {
         var names = memo.imageFileNames
         if let single = memo.imageFileName, !single.isEmpty, !names.contains(single) {
             names.append(single)

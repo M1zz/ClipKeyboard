@@ -15,7 +15,7 @@
 
 import Foundation
 
-enum SampleMemoStorage {
+nonisolated enum SampleMemoStorage {
     private static let key = DefaultsKey.sampleMemoIdsV1
 
     /// 표준 UserDefaults 에 적던 시절의 자리. 옮겨 오기 위해서만 읽는다.

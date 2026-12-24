@@ -148,14 +148,15 @@ final class ImageDateReminderCenter: NSObject, UNUserNotificationCenterDelegate 
         let center = UNUserNotificationCenter.current()
         let wanted = Set(requests.map(\.identifier))
         center.getPendingNotificationRequests { pending in
+            let center = UNUserNotificationCenter.current()
             let stale = pending.map(\.identifier).filter { $0.hasPrefix(CouponExpiry.identifierPrefix) && !wanted.contains($0) }
             center.removePendingNotificationRequests(withIdentifiers: stale)
         }
         guard !requests.isEmpty else { return }
         // 걸 것이 처음 생겼을 때만 허용을 묻는다.
-        center.requestAuthorization(options: [.alert, .sound]) { granted, _ in
-            guard granted else { return }
-            for request in requests { center.add(request) }
+        Task {
+            guard (try? await center.requestAuthorization(options: [.alert, .sound])) == true else { return }
+            for request in requests { try? await center.add(request) }
             print("🔔 [ImageDateReminderCenter.applyExpiries] 만료 알림 \(requests.count)개를 맞췄다")
         }
     }
@@ -203,12 +204,11 @@ final class ImageDateReminderCenter: NSObject, UNUserNotificationCenterDelegate 
 
     private func cancelAll() {
         expirySignature = nil
-        let center = UNUserNotificationCenter.current()
-        center.getPendingNotificationRequests { requests in
+        UNUserNotificationCenter.current().getPendingNotificationRequests { requests in
             let ours = requests.map(\.identifier).filter {
                 $0.hasPrefix(Self.identifierPrefix) || $0.hasPrefix(CouponExpiry.identifierPrefix)
             }
-            center.removePendingNotificationRequests(withIdentifiers: ours)
+            UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ours)
         }
     }
 
@@ -227,9 +227,9 @@ final class ImageDateReminderCenter: NSObject, UNUserNotificationCenterDelegate 
             onFound?(String(format: format, day))
         }
         guard !dated.isEmpty else { return }
-        let center = UNUserNotificationCenter.current()
         // 걸 것이 처음 생겼을 때만 허용을 묻는다. 날짜가 든 그림이 없는 사람에게는 묻지 않는다.
-        center.requestAuthorization(options: [.alert, .sound]) { granted, _ in
+        UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { granted, _ in
+            let center = UNUserNotificationCenter.current()
             guard granted else {
                 print("🔕 [ImageDateReminderCenter.schedule] 알림 허용이 꺼져 있어 걸지 않는다")
                 return

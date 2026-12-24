@@ -9,7 +9,7 @@
 
 import Foundation
 
-enum StorageFile {
+nonisolated enum StorageFile {
     static let clipboardHistory = "clipboard.history.data"
     static let combos = "combos.data"
     static let drafts = "drafts.data"

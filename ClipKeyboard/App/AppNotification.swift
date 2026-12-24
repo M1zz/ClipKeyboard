@@ -9,7 +9,7 @@
 
 import Foundation
 
-extension Notification.Name {
+nonisolated extension Notification.Name {
     static let addTextEntry = Notification.Name("addTextEntry")
     /// 이미지 단축어를 눌렀다 - **앱 안(무대)에서만** 쓴다.
     /// object = 이미지 파일 이름(String), userInfo["memoId"] = UUID.
@@ -118,7 +118,7 @@ extension Notification.Name {
 
 // MARK: - 알림은 메인에서 쏜다
 
-extension NotificationCenter {
+nonisolated extension NotificationCenter {
 
     /// 알림을 **언제나 메인 스레드에서** 발행한다. 앱 안의 모든 발행은 이 문을 지난다.
     ///
@@ -148,6 +148,9 @@ extension NotificationCenter {
         if Thread.isMainThread {
             NotificationCenter.default.post(name: name, object: object, userInfo: userInfo)
         } else {
+            // 넘긴 뒤로는 이쪽에서 다시 만지지 않는다. 메인으로 한 번 건네줄 뿐이라 겹쳐 쓸 일이 없다.
+            nonisolated(unsafe) let object = object
+            nonisolated(unsafe) let userInfo = userInfo
             DispatchQueue.main.async {
                 NotificationCenter.default.post(name: name, object: object, userInfo: userInfo)
             }

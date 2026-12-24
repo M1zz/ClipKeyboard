@@ -203,12 +203,9 @@ class CloudKitBackupService: ObservableObject {
         Task { [weak self] in
             guard let self else { return }
             guard let container = await self.backend().container else { return }
-            container.accountStatus { [weak self] status, _ in
-                DispatchQueue.main.async {
-                    self?.isAuthenticated = (status == .available)
-                    print("📱 [CloudKit] Account Status: \(status.rawValue)")
-                }
-            }
+            let status = (try? await container.accountStatus()) ?? .couldNotDetermine
+            self.isAuthenticated = (status == .available)
+            print("📱 [CloudKit] Account Status: \(status.rawValue)")
         }
     }
 

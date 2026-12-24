@@ -21,7 +21,7 @@
 
 import Foundation
 
-struct ShortcutSuggestion: Equatable {
+nonisolated struct ShortcutSuggestion: Equatable {
 
     enum Kind: String {
         case email, phone, url, bankAccount, creditCard, iban, address
@@ -48,7 +48,7 @@ struct ShortcutSuggestion: Equatable {
     var steps: [String] = []
 }
 
-enum ShortcutSuggester {
+nonisolated enum ShortcutSuggester {
 
     /// 이름으로 쓰는 첫 줄의 최대 길이.
     static let titleLimit = 20
