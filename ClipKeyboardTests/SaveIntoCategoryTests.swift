@@ -205,6 +205,34 @@ final class SaveIntoCategoryTests: XCTestCase {
         XCTAssertEqual(viewModel.newSnippetCategory, "")
     }
 
+    /// 신고(2026-12): "방금 복사함" 카드의 단축어로 저장을 누르면 보고 있던 카테고리가 아니라 기본에 생긴다.
+    func test_복사한_값_카드로_저장하면_보고_있는_카테고리에_생긴다() {
+        seed(categories: ["업무", "여행"], memos: [Memo(title: "있던 것", value: "값", category: "업무"),
+                                               Memo(title: "표", value: "값2", category: "여행"),
+                                               Memo(title: "기본 것", value: "값3")])
+        viewModel.selectCategoryTab(.custom("업무"), animated: false)
+
+        viewModel.value = "복사한 회의 메모"
+        viewModel.saveClipboardAsMemo()
+
+        XCTAssertEqual(viewModel.selectedCategoryTab, .custom("업무"))
+        XCTAssertTrue(viewModel.memos(for: .custom("업무")).contains { $0.value == "복사한 회의 메모" },
+                      "보고 있던 업무에 없다")
+
+        // 키보드 탭의 같은 카드는 목록이 아니라 제 키보드가 보는 칸으로 간다.
+        viewModel.value = "복사한 여행 메모"
+        viewModel.saveClipboardAsMemo(into: "여행")
+        XCTAssertTrue(viewModel.memos(for: .custom("여행")).contains { $0.value == "복사한 여행 메모" },
+                      "키보드가 보던 여행에 없다")
+
+        // 사용자 카테고리가 아닌 페이지에서는 예전처럼 기본.
+        viewModel.selectCategoryTab(.basic, animated: false)
+        viewModel.value = "복사한 그냥 메모"
+        viewModel.saveClipboardAsMemo()
+        XCTAssertTrue(viewModel.memos(for: .basic).contains { $0.value == "복사한 그냥 메모" },
+                      "기본 페이지에서 저장했는데 기본에 없다")
+    }
+
     // MARK: - 카테고리 고르기 시트
 
     /// 신고(2026-11, 중국어): 옆으로 넘기다 보면 원하는 것이 어디 있는지 못 찾는다.

@@ -71,6 +71,8 @@ struct ClipboardCaptureCard: View {
     /// 편집 화면에 채울 값. 다듬은 것(추적 꼬리표를 뗀 링크, 오늘 날짜를 빈칸으로 바꾼 글)이다.
     /// nil 이면 복사한 글 그대로.
     var editValue: String? = nil
+    /// 편집 화면에 미리 골라 둘 카테고리. 비어 있으면 기본.
+    var editCategory: String = ""
     /// 최근 7일 안에 이 글을 복사한 횟수(`RepeatCopyLedger`). 2 이상이면 한 줄로 짚어 준다.
     var repeatCopies: Int = 0
     let onDismiss: () -> Void
@@ -201,7 +203,8 @@ struct ClipboardCaptureCard: View {
     private var preview: some View {
         if showsEdit {
             FoldLink {
-                MemoAdd(insertedKeyword: suggestedTitle, insertedValue: editValue ?? value)
+                MemoAdd(insertedKeyword: suggestedTitle, insertedValue: editValue ?? value,
+                        insertedCategory: editCategory.isEmpty ? "텍스트" : editCategory)
             } label: {
                 previewText
             }
@@ -281,7 +284,7 @@ final class FreshClipboardOffer: ObservableObject {
         if next != snapshot { snapshot = next }
     }
 
-    func save() { owner?.saveClipboardAsMemo() }
+    func save(into category: String) { owner?.saveClipboardAsMemo(into: category) }
     func dismiss() { owner?.dismissClipboardCapture() }
 }
 

@@ -62,6 +62,7 @@ extension ClipKeyboardList {
             detectedType: viewModel.clipboardDetectedType,
             suggestedTitle: viewModel.suggestedClipboardTitle,
             editValue: viewModel.clipboardSuggestion.value,
+            editCategory: viewModel.newSnippetCategory,
             repeatCopies: viewModel.clipboardRepeatCopies,
             onDismiss: {
                 withAnimation(reduceMotion ? nil : .easeOut(duration: 0.25)) {

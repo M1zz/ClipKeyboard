@@ -1623,7 +1623,10 @@ final class ClipKeyboardListViewModel: ObservableObject {
 
     /// 원탭 저장: 방금 복사한 클립보드를 제안된 제목으로 즉시 메모로 저장한다.
     /// 제목 입력 없이 키보드에서 바로 꺼내 쓸 수 있게 - 이 앱의 핵심 마찰을 제거.
-    func saveClipboardAsMemo() {
+    ///
+    /// - Parameter category: 들어갈 카테고리. nil 이면 목록에서 보고 있는 칸(+ 와 같은 `newSnippetCategory`).
+    ///   키보드 탭은 제 키보드가 보는 칸을 넘긴다. 사용자 카테고리가 아니면 기본으로 간다.
+    func saveClipboardAsMemo(into category: String? = nil) {
         let trimmed = value.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else {
             hasFreshClipboard = false
@@ -1635,12 +1638,14 @@ final class ClipKeyboardListViewModel: ObservableObject {
         // 편집 화면에서만 쓴다. 한 번 눌러 저장한 글이 말없이 다른 글이 되면 안 된다.
         let suggestion = clipboardSuggestion
         // 여러 값짜리(로그인 · 카드 묶음 · 연락처)는 한 키가 차례로 넣는 스택으로. 새 단축어 화면과 같은 모양이다.
-        let memo = Memo(
+        var memo = Memo(
             title: title,
             value: suggestion.steps.first ?? (suggestion.kind == .datedText ? trimmed : suggestion.value),
             stackValues: suggestion.steps,
             autoDetectedType: suggestion.steps.isEmpty ? clipboardDetectedType : nil
         )
+        let target = category ?? newSnippetCategory
+        if !target.isEmpty { memo.category = target }
 
         do {
             var memos = try MemoStore.shared.load(type: .memo)

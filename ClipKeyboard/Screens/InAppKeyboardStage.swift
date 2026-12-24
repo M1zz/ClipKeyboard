@@ -363,7 +363,7 @@ struct InAppKeyboardStage: View {
             suggestedTitle: offer.suggestedTitle,
             repeatCopies: offer.repeatCopies,
             onDismiss: { withAnimation(.easeOut(duration: 0.25)) { freshClipboard.dismiss() } },
-            onSaveDirect: { withAnimation(.easeOut(duration: 0.25)) { freshClipboard.save() } },
+            onSaveDirect: { withAnimation(.easeOut(duration: 0.25)) { freshClipboard.save(into: currentKeyboardCategory) } },
             onEditTap: {},
             showsEdit: false,
             onTimeout: { withAnimation(.easeOut(duration: 0.3)) { freshClipboard.dismiss() } }
