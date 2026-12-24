@@ -453,6 +453,7 @@ struct MacPlanSettingsSection: View {
         if plan.isSelling || plan.owned > .free {
             Section {
                 LabeledContent(NSLocalizedString("지금 쓰는 칸", comment: "Paywall/Settings: the plan you are on"), value: status)
+                if let card = plan.owned.card { MacMemberCardRow(plan: card) }
                 Button(NSLocalizedString("요금제 보기", comment: "Settings: open the plans")) { MacPaywall.present(.settings) }
                 if !plan.ownsLifetimePro {
                     Button(LeeoLadderText.switchToLifetimeEntry) {
@@ -497,5 +498,60 @@ struct MacPlanSettingsSection: View {
                           Int64(plan.pastes), Int64(MacPlan.freeUsePastes))
         }
         return NSLocalizedString("무료", comment: "Plan name: free")
+    }
+}
+
+// MARK: - 내 회원 카드
+
+extension MacTier {
+    /// 산 칸의 회원 카드. 무료면 nil. 비교표의 줄에서, 새로 열린 것부터 아래 칸에서 열린 것까지 적는다.
+    var card: LeeoPlan? {
+        guard self > .free else { return nil }
+        let unlimited = NSLocalizedString("무제한", comment: "Plan compare: unlimited")
+        let pro: [LeeoPlan.Feature] = [
+            .init(icon: "icloud", title: NSLocalizedString("iCloud 백업 · 되돌리기", comment: "Plan compare row")),
+            .init(icon: "arrow.triangle.2.circlepath", title: NSLocalizedString("아이폰과 실시간 동기화", comment: "Plan compare row")),
+            .init(icon: "touchid", title: NSLocalizedString("스택 · 보안 단축어 (Touch ID)", comment: "Plan compare row")),
+            .init(icon: "qrcode", title: NSLocalizedString("QR 코드로 보여 주기", comment: "Action: show the memo value as a QR code")),
+        ]
+        let plus: [LeeoPlan.Feature] = [
+            .init(icon: "text.badge.plus", title: NSLocalizedString("만들 수 있는 단축어", comment: "Plan compare row: snippets you can create"), detail: unlimited),
+            .init(icon: "curlybraces", title: NSLocalizedString("만들 수 있는 템플릿", comment: "Plan compare row: templates you can create"), detail: unlimited),
+            .init(icon: "photo", title: NSLocalizedString("만들 수 있는 이미지 단축어", comment: "Plan compare row: image snippets you can create"), detail: unlimited),
+            .init(icon: "clock.arrow.circlepath", title: NSLocalizedString("클립보드 기록 (7일)", comment: "Plan compare row: clipboard history kept 7 days"), detail: "100"),
+        ]
+        return LeeoPlan(id: self == .pro ? "pro" : "plus", name: self == .pro ? "Pro" : "Plus",
+                        features: (self == .pro ? pro : []) + plus)
+    }
+}
+
+/// 환경설정의 '내 회원 카드' 줄. 환경설정 창에는 내비게이션이 없어 시트로 연다(응원하기와 같다).
+private struct MacMemberCardRow: View {
+    let plan: LeeoPlan
+    @State private var showsCard = false
+
+    var body: some View {
+        Button(LeeoMemberCardText.entry) { showsCard = true }
+            .sheet(isPresented: $showsCard) {
+                NavigationStack {
+                    LeeoMemberCardView<ClipKeyboardTapSpec>(plan) { MacPlansSheet() }
+                        .toolbar {
+                            ToolbarItem(placement: .cancellationAction) {
+                                Button(NSLocalizedString("닫기", comment: "Close button")) { showsCard = false }
+                            }
+                        }
+                }
+                .frame(minWidth: 420, minHeight: 560)
+            }
+    }
+}
+
+/// 카드의 '요금제 보기'. 페이월은 닫기를 주인에게 맡기므로, 시트로 띄울 때는 여기서 닫는다.
+private struct MacPlansSheet: View {
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        MacPaywallView(reason: .settings) { dismiss() }
+            .frame(minWidth: 760, minHeight: 600)
     }
 }

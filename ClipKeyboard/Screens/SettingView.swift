@@ -250,7 +250,7 @@ struct SettingView: View {
         Section {
             proRows
             // 내 회원 카드 - 요금제 · 응원 중 높은 쪽의 등급. 등급이 있을 때만 선다.
-            LeeoMemberCardRow<ClipKeyboardSpec>()
+            LeeoMemberCardRow<ClipKeyboardSpec>(PaywallPlan.owned?.card) { PaywallView() }
             tipRow
             giftRow
             // 평생 Pro 는 되돌릴 구매가 없다. 나머지는 칸 끝에 복원을 둔다.

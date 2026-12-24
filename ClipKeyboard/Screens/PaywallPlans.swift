@@ -515,3 +515,23 @@ private struct EverythingInPlusArt: View {
         .padding(16)
     }
 }
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoMemberCardRow)
+
+extension PaywallPlan {
+    /// 산 칸. 무료 · 체험이면 nil. v3.x 에 앱을 산 사람은 Pro 다.
+    static var owned: PaywallPlan? {
+        if ProFeatureManager.hasPermanentPro { return .pro }
+        return ProFeatureManager.purchasedTier >= .plus ? .plus : nil
+    }
+
+    /// 새로 열린 것부터, 아래 칸에서 열린 것까지 적는다. 'Plus 의 모든 것' 한 장은 풀어 적는다.
+    var card: LeeoPlan {
+        let icons = ["snippets": "text.badge.plus", "stacks": "square.stack.3d.up", "history": "clock.arrow.circlepath",
+                     "backup": "lock.icloud", "sync": "arrow.triangle.2.circlepath"]
+        let pages = (self == .pro ? showcases.filter { $0.id != "plus" } : []) + Self.plus.showcases
+        return LeeoPlan(id: rawValue, name: name, features: pages.map {
+            .init(icon: icons[$0.id] ?? "sparkles", title: $0.title, detail: $0.detail)
+        })
+    }
+}
