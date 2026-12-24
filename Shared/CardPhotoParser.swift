@@ -17,6 +17,8 @@ struct CardPhotoLine: Equatable {
     let x: Double
     /// 줄의 세로 가운데.
     let y: Double
+    /// 줄의 높이(글자 크기). 기프티콘의 상품 이름을 고를 때 본다.
+    var height: Double = 0
 }
 
 struct CardPhotoScan: Equatable {

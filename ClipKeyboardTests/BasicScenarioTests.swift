@@ -1616,6 +1616,70 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertNil(CardPhotoParser.parse([]))
     }
 
+    /// 기프티콘은 번호 · 상품 이름 · 만료일이 채워지고, 번호와 그림이 함께 담긴다.
+    func test_기프티콘을_공유하면_번호와_상품명과_만료일이_채워진다() throws {
+        func line(_ text: String, _ x: Double, _ y: Double, _ height: Double = 0.03) -> CardPhotoLine {
+            .init(text: text, x: x, y: y, height: height)
+        }
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(identifier: "Asia/Seoul")!
+        let now = try XCTUnwrap(calendar.date(from: DateComponents(year: 2026, month: 12, day: 24)))
+        let lines = [
+            line("별다방", 0.1, 0.05), line("아이스 아메리카노 T", 0.1, 0.12, 0.05), line("9912 3456 7801", 0.3, 0.6),
+            line("교환처", 0.1, 0.70), line("별다방 전 매장", 0.4, 0.70),
+            line("유효기간", 0.1, 0.76), line("2027년 03월 31일", 0.4, 0.76)
+        ]
+
+        // 1. 바코드가 있으면 바코드가, 없으면 적힌 번호가 쿠폰 번호다
+        let coupon = try XCTUnwrap(PhotoValueFinder.find(lines: lines, codes: [.init(payload: "991234567801", isQR: false)],
+                                                         now: now, calendar: calendar).coupon)
+        XCTAssertEqual(coupon.code, "991234567801")
+        XCTAssertEqual(coupon.name, "아이스 아메리카노 T")
+        XCTAssertEqual(coupon.expiry, calendar.date(from: DateComponents(year: 2027, month: 3, day: 31)))
+        XCTAssertEqual(PhotoValueFinder.find(lines: lines, codes: [], now: now, calendar: calendar).coupon?.code, "991234567801")
+
+        // 2. 물건 포장의 바코드와 유통기한은 쿠폰이 아니다
+        let package = PhotoValueFinder.find(lines: [line("고소한 우유", 0.1, 0.1), line("2027.01.05 까지", 0.1, 0.2)],
+                                            codes: [.init(payload: "8801234567893", isQR: false)], now: now, calendar: calendar)
+        XCTAssertNil(package.coupon)
+        XCTAssertEqual(package.values.map(\.text), ["8801234567893"])
+
+        // 3. 번호와 그림이 한 단축어로 담기고 앱이 그대로 읽는다
+        let made = try XCTUnwrap(SharedSnippetRecord.make(
+            id: UUID().uuidString, title: coupon.name, value: coupon.code, steps: [], category: "기본",
+            contentType: "mixed", imageFileNames: ["a.jpg"], protection: .init(), encrypt: { _ in nil }))
+        let memo = try XCTUnwrap(JSONDecoder().decode([Memo].self, from: JSONSerialization.data(withJSONObject: [made])).first)
+        XCTAssertEqual(memo.value, "991234567801")
+        XCTAssertEqual(memo.contentType, .mixed)
+        XCTAssertEqual(memo.imageFileNames, ["a.jpg"])
+    }
+
+    /// 카드도 기프티콘도 아닌 사진에서는 다시 쓸 값을 찾아 고르게 한다. 새면 곤란한 값은 표시한다.
+    func test_사진을_공유하면_계좌_와이파이_전화번호를_찾아_고를_수_있다() {
+        func find(_ texts: [String], _ codes: [PhotoCode] = []) -> PhotoFindings {
+            PhotoValueFinder.find(lines: texts.enumerated().map { .init(text: $1, x: 0.1, y: 0.1 + Double($0) * 0.1) }, codes: codes)
+        }
+        // 1. 통장: 은행 · 번호 · 예금주가 한 줄로. 날짜와 고객센터 번호는 계좌가 아니다
+        let passbook = find(["국민은행 저축예금 통장", "홍길동 님", "계좌번호 123456-01-123456", "신규일 2020-03-02", "고객센터 1588-9999"])
+        XCTAssertEqual(passbook.values.map(\.text), ["국민 123456-01-123456 홍길동", "1588-9999"])
+        XCTAssertEqual(passbook.values.map(\.isSensitive), [true, false])
+
+        // 2. 와이파이 QR: 비밀번호를 꺼내고 이름표는 와이파이 이름. 비밀번호 속 ; 도 살린다
+        let wifi = find([], [.init(payload: #"WIFI:T:WPA;S:CafeGuest;P:he\;llo1234;;"#, isQR: true)])
+        XCTAssertEqual(wifi.values, [.init(label: "CafeGuest", text: "he;llo1234", isSensitive: true)])
+
+        // 3. 명함과 송장
+        XCTAssertEqual(find(["홍길동", "010-1234-5678", "hong@example.com"]).values.map(\.text), ["010-1234-5678", "hong@example.com"])
+        let parcel = PhotoValueFinder.find(lines: [.init(text: "송장번호", x: 0.1, y: 0.2), .init(text: "6401-2345-6789", x: 0.5, y: 0.2)], codes: [])
+        XCTAssertEqual(parcel.values, [.init(label: "송장번호", text: "6401-2345-6789", isSensitive: false)])
+
+        // 4. 주민등록번호가 든 줄은 어디에도 내놓지 않는다
+        let id = find(["홍길동", "900101-1234567"])
+        XCTAssertTrue(id.values.isEmpty)
+        XCTAssertEqual(id.otherLines.map(\.text), ["홍길동"])
+        XCTAssertTrue(find([]).isEmpty)
+    }
+
     /// 공유로 담은 카드번호도 앱에서 만든 것처럼 잠긴다. 예전에는 공유로 담으면 파일에 맨글로 놓였다.
     func test_공유로_담은_카드번호는_잠기고_못_잠그면_저장하지_않는다() throws {
         let text = "신한카드\n4111 1111 1111 1111\n12/28\nCVC 123"

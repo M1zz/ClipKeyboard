@@ -3077,6 +3077,10 @@
     "v": "Wskażemy kategorie i frazy dopasowane do sposobu, w jaki używasz aplikacji",
     "src": "99d0651b2f"
   },
+  "고른 값만 담아요. 여러 개를 고르면 키보드에서 누를 때마다 차례로 들어가요.": {
+    "v": "Zapisane zostanie tylko to, co wybierzesz. Jeśli wybierzesz kilka, każde stuknięcie na klawiaturze wpisze następne.",
+    "src": "8f19804afd"
+  },
   "고른 글자": {
     "v": "Wybrany tekst",
     "src": "a58fed252a"
@@ -3272,6 +3276,18 @@
   "그림 단축어": {
     "v": "Fraza z obrazem",
     "src": "eaa36fcde2"
+  },
+  "그림도 함께 담기": {
+    "v": "Zapisz też zdjęcie",
+    "src": "5e432158fd"
+  },
+  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
+    "v": "Aplikacja odczyta datę ważności ze zdjęcia i przypomni ci wcześniej.",
+    "src": "0a7675dde0"
+  },
+  "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
+    "v": "Zapisane zdjęcie możesz pokazać w sklepie. Samo zdjęcie nie jest blokowane.",
+    "src": "f5dddb6cb7"
   },
   "그전까지는 일반으로 둬요. 예전 기본값이던 디지털 노마드는 앱이 출발한 자리지 쓰시는 분의 자리가 아니었어요": {
     "v": "Do tego czasu ustawiony jest Ogólny. Dawna wartość domyślna, Cyfrowy nomada, była miejscem startu aplikacji, a nie Twoim",
@@ -5278,6 +5294,10 @@
     "v": "Utworzone",
     "src": "759e04c013"
   },
+  "만료일": {
+    "v": "Ważny do",
+    "src": "7f72b53ee8"
+  },
   "많아지면 탭으로 찾아요": {
     "v": "Gdy ich przybywa, szukaj w kartach",
     "src": "e9812a3b39"
@@ -5825,6 +5845,10 @@
   "바로 키보드에 올라와요. 다른 앱에서 곧장 꺼내 쓸 수 있어요.": {
     "v": "Trafia od razu na klawiaturę. Użyjesz jej w każdej aplikacji.",
     "src": "24a6b860e4"
+  },
+  "바코드": {
+    "v": "Kod kreskowy",
+    "src": "9c85312aeb"
   },
   "박도윤": {
     "v": "Piotr Nowak",
@@ -7012,6 +7036,10 @@
     "v": "Wstawiono wartość ze zdjęcia",
     "src": "1e04e2b9d6"
   },
+  "사진에서 글자를 읽고 있어요": {
+    "v": "Odczytuję tekst ze zdjęcia",
+    "src": "371b91b10a"
+  },
   "사진에서 글자를 읽는 중…": {
     "v": "Odczytuję tekst ze zdjęcia…",
     "src": "39b27a30e2"
@@ -7039,6 +7067,10 @@
   "사진에서 읽을 수 있는 글자가 없었어요. 글자가 크고 또렷하게 나온 사진으로 다시 해보세요.": {
     "v": "Nie udało się odczytać tekstu na zdjęciu. Spróbuj ze zdjęciem, na którym tekst jest duży i wyraźny.",
     "src": "7aaa621563"
+  },
+  "사진에서 찾은 값": {
+    "v": "Znalezione na zdjęciu",
+    "src": "5ecb316f58"
   },
   "사진에서 텍스트 추출": {
     "v": "Wyodrębnij tekst ze zdjęcia",
@@ -10249,6 +10281,10 @@
     "v": "Prośba o opinię pojawia się tylko w odpowiednich chwilach",
     "src": "117a0b6852"
   },
+  "적힌 글 모두 보기": {
+    "v": "Pokaż cały tekst",
+    "src": "9740179653"
+  },
   "전": {
     "v": "temu",
     "src": "353a107fd8"
@@ -11358,10 +11394,6 @@
     "v": "Wpisz wszystkie cyfry z karty",
     "src": "22888e372f"
   },
-  "카드인지 살펴보고 있어요": {
-    "v": "Sprawdzam, czy to karta",
-    "src": "84141c98e4"
-  },
   "카메라로 찍어서": {
     "v": "Zrób zdjęcie",
     "src": "021ff3562a"
@@ -11667,6 +11699,10 @@
     "v": "Twój kupon wkrótce traci ważność",
     "src": "5f4d147f8b"
   },
+  "쿠폰 번호": {
+    "v": "Numer kuponu",
+    "src": "9099032d2f"
+  },
   "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
     "v": "kupon, karta podarunkowa, voucher, ważność, wygaśnięcie, przypomnienie, powiadomienie, data, rozpoznawanie tekstu, OCR",
     "src": "5a213d8a56"
@@ -11674,6 +11710,10 @@
   "쿠폰으로 보여요. %@ 만료 전에 알려 드릴게요": {
     "v": "To wygląda na kupon. Przypomnimy przed końcem ważności: %@",
     "src": "6684c0d121"
+  },
+  "쿠폰이 아니에요": {
+    "v": "To nie kupon",
+    "src": "79b91d9107"
   },
   "크게": {
     "v": "Duży",

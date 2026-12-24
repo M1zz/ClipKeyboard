@@ -7,10 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3F24DB6EAE7E2F00D195E9FA /* PhotoValueFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63374CF8FA66EA1214A156EB /* PhotoValueFinder.swift */; };
+		F3141482D89853E56C9A4C81 /* PhotoValueFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63374CF8FA66EA1214A156EB /* PhotoValueFinder.swift */; };
+		0BFC9663A6412BBAC3F2FA4C /* PhotoValuesForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E587620CA1FAFB872BC428E /* PhotoValuesForm.swift */; };
+		938E894D5B0CD516D51A8698 /* ImageDateFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4EA17CC32DACA23701D4FD9 /* ImageDateFinder.swift */; };
 		AD21AFC8732674DF604D9EE0 /* SecureMemoCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = SMC00022F0000000000000002 /* SecureMemoCrypto.swift */; };
 		0A034C2BF1372806AE4F8A44 /* SecureMemoCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = SMC00022F0000000000000002 /* SecureMemoCrypto.swift */; };
 		2582F05BB3F1C83EC0A750E5 /* CardShareForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A3DE85F73D0277A542F67FA /* CardShareForm.swift */; };
-		7D40C5386FBB63A5ADA6E3AE /* CardPhotoReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB8D94EC97EDC7EC6C092AC /* CardPhotoReader.swift */; };
+		7D40C5386FBB63A5ADA6E3AE /* PhotoReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB8D94EC97EDC7EC6C092AC /* PhotoReader.swift */; };
 		ABBAF84A99BCB147D611EBBE /* SharedSnippetRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = D95B47A5006942821271387B /* SharedSnippetRecord.swift */; };
 		59DBBB16AE5220C9E5ACB9BF /* SharedSnippetRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = D95B47A5006942821271387B /* SharedSnippetRecord.swift */; };
 		2C999F03C1F6C0D1F896653C /* SharedSnippetRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = D95B47A5006942821271387B /* SharedSnippetRecord.swift */; };
@@ -492,8 +496,10 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		63374CF8FA66EA1214A156EB /* PhotoValueFinder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoValueFinder.swift; sourceTree = "<group>"; };
+		4E587620CA1FAFB872BC428E /* PhotoValuesForm.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoValuesForm.swift; sourceTree = "<group>"; };
 		1A3DE85F73D0277A542F67FA /* CardShareForm.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CardShareForm.swift; sourceTree = "<group>"; };
-		9BB8D94EC97EDC7EC6C092AC /* CardPhotoReader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CardPhotoReader.swift; sourceTree = "<group>"; };
+		9BB8D94EC97EDC7EC6C092AC /* PhotoReader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoReader.swift; sourceTree = "<group>"; };
 		D95B47A5006942821271387B /* SharedSnippetRecord.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SharedSnippetRecord.swift; sourceTree = "<group>"; };
 		BC52DC554D98D4D0C05453B4 /* CardPhotoParser.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CardPhotoParser.swift; sourceTree = "<group>"; };
 		FCDABEB164AFA0FD310AF2C3 /* CardDetails.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CardDetails.swift; sourceTree = "<group>"; };
@@ -1023,6 +1029,7 @@
 				E78B5D6AAF30BF07A6D5DAAE /* ShortcutSuggester.swift */,
 				D95B47A5006942821271387B /* SharedSnippetRecord.swift */,
 				BC52DC554D98D4D0C05453B4 /* CardPhotoParser.swift */,
+				63374CF8FA66EA1214A156EB /* PhotoValueFinder.swift */,
 				FCDABEB164AFA0FD310AF2C3 /* CardDetails.swift */,
 			);
 			path = Shared;
@@ -1497,7 +1504,8 @@
 			children = (
 				1396EB22C5749F763307098D /* ShareViewController.swift */,
 				1A3DE85F73D0277A542F67FA /* CardShareForm.swift */,
-				9BB8D94EC97EDC7EC6C092AC /* CardPhotoReader.swift */,
+				4E587620CA1FAFB872BC428E /* PhotoValuesForm.swift */,
+				9BB8D94EC97EDC7EC6C092AC /* PhotoReader.swift */,
 				3A6331C8F171965DCD1F4345 /* Info.plist */,
 				2B0D50F9D6DDA68EB1F9AFC2 /* ClipKeyboardShareExtension.entitlements */,
 				1B652AFA4FA9C14F52776488 /* README.md */,
@@ -1885,9 +1893,12 @@
 				0FCFC953575E74E863112D19 /* ShortcutSuggester.swift in Sources */,
 				0A034C2BF1372806AE4F8A44 /* SecureMemoCrypto.swift in Sources */,
 				2582F05BB3F1C83EC0A750E5 /* CardShareForm.swift in Sources */,
-				7D40C5386FBB63A5ADA6E3AE /* CardPhotoReader.swift in Sources */,
+				7D40C5386FBB63A5ADA6E3AE /* PhotoReader.swift in Sources */,
 				59DBBB16AE5220C9E5ACB9BF /* SharedSnippetRecord.swift in Sources */,
 				94420F4B75B1BB83301C873C /* CardPhotoParser.swift in Sources */,
+				F3141482D89853E56C9A4C81 /* PhotoValueFinder.swift in Sources */,
+				0BFC9663A6412BBAC3F2FA4C /* PhotoValuesForm.swift in Sources */,
+				938E894D5B0CD516D51A8698 /* ImageDateFinder.swift in Sources */,
 				C87E03C243570776DCC37481 /* CardDetails.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -2270,6 +2281,7 @@
 				45F8BACE9FACD1B153D47FE7 /* ShortcutSuggester.swift in Sources */,
 				2C999F03C1F6C0D1F896653C /* SharedSnippetRecord.swift in Sources */,
 				403BDBDE45935F4FCBDDB312 /* CardPhotoParser.swift in Sources */,
+				3F24DB6EAE7E2F00D195E9FA /* PhotoValueFinder.swift in Sources */,
 				CCF6AA6B247A7F5618BB6D23 /* CardDetails.swift in Sources */,
 				E8460273ADF1F9EB11D24807 /* ImageDateFinder.swift in Sources */,
 				51D03F227B014CA52E5241DA /* ImageDateReminderCenter.swift in Sources */,

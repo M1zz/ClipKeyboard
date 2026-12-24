@@ -3077,6 +3077,10 @@
     "v": "Podle toho, jak aplikaci používáte, vybereme a ukážeme vhodné skupiny a texty",
     "src": "99d0651b2f"
   },
+  "고른 값만 담아요. 여러 개를 고르면 키보드에서 누를 때마다 차례로 들어가요.": {
+    "v": "Uloží se jen to, co vyberete. Když vyberete víc položek, každé klepnutí na klávesnici vloží další.",
+    "src": "8f19804afd"
+  },
   "고른 글자": {
     "v": "Vybraný text",
     "src": "a58fed252a"
@@ -3272,6 +3276,18 @@
   "그림 단축어": {
     "v": "Obrázková fráze",
     "src": "eaa36fcde2"
+  },
+  "그림도 함께 담기": {
+    "v": "Uložit i fotku",
+    "src": "5e432158fd"
+  },
+  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
+    "v": "Aplikace přečte datum platnosti na fotce a včas vám ho připomene.",
+    "src": "0a7675dde0"
+  },
+  "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
+    "v": "Uloženou fotku můžete rovnou ukázat v obchodě. Samotná fotka se nezamyká.",
+    "src": "f5dddb6cb7"
   },
   "그전까지는 일반으로 둬요. 예전 기본값이던 디지털 노마드는 앱이 출발한 자리지 쓰시는 분의 자리가 아니었어요": {
     "v": "Do té doby je nastaveno Obecné. Dřívější výchozí Digitální nomád byl místem, kde aplikace začínala, ne místem, kde jste vy",
@@ -5278,6 +5294,10 @@
     "v": "Vytvořeno",
     "src": "759e04c013"
   },
+  "만료일": {
+    "v": "Platnost do",
+    "src": "7f72b53ee8"
+  },
   "많아지면 탭으로 찾아요": {
     "v": "Až jich přibude, hledejte podle záložek",
     "src": "e9812a3b39"
@@ -5825,6 +5845,10 @@
   "바로 키보드에 올라와요. 다른 앱에서 곧장 꺼내 쓸 수 있어요.": {
     "v": "Objeví se rovnou na klávesnici a hned ji použijete v jakékoli aplikaci.",
     "src": "24a6b860e4"
+  },
+  "바코드": {
+    "v": "Čárový kód",
+    "src": "9c85312aeb"
   },
   "박도윤": {
     "v": "Sam Patel",
@@ -7012,6 +7036,10 @@
     "v": "Hodnota byla vyplněna z fotky",
     "src": "1e04e2b9d6"
   },
+  "사진에서 글자를 읽고 있어요": {
+    "v": "Čtu text z fotky",
+    "src": "371b91b10a"
+  },
   "사진에서 글자를 읽는 중…": {
     "v": "Načítám text…",
     "src": "39b27a30e2"
@@ -7039,6 +7067,10 @@
   "사진에서 읽을 수 있는 글자가 없었어요. 글자가 크고 또렷하게 나온 사진으로 다시 해보세요.": {
     "v": "Na fotce se nepodařilo přečíst žádný text. Zkuste fotku s velkým a ostrým textem.",
     "src": "7aaa621563"
+  },
+  "사진에서 찾은 값": {
+    "v": "Nalezeno na fotce",
+    "src": "5ecb316f58"
   },
   "사진에서 텍스트 추출": {
     "v": "Extrahovat text z fotky",
@@ -10249,6 +10281,10 @@
     "v": "Aplikace požádá o hodnocení jen ve vhodnou chvíli",
     "src": "117a0b6852"
   },
+  "적힌 글 모두 보기": {
+    "v": "Zobrazit celý text",
+    "src": "9740179653"
+  },
   "전": {
     "v": "před",
     "src": "353a107fd8"
@@ -11358,10 +11394,6 @@
     "v": "Zadejte všechny číslice z karty",
     "src": "22888e372f"
   },
-  "카드인지 살펴보고 있어요": {
-    "v": "Zjišťuji, zda jde o kartu",
-    "src": "84141c98e4"
-  },
   "카메라로 찍어서": {
     "v": "Vyfotit",
     "src": "021ff3562a"
@@ -11667,6 +11699,10 @@
     "v": "Platnost kupónu brzy skončí",
     "src": "5f4d147f8b"
   },
+  "쿠폰 번호": {
+    "v": "Číslo kuponu",
+    "src": "9099032d2f"
+  },
   "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
     "v": "kupón, dárkový poukaz, poukaz, platnost, expirace, připomínka, upozornění, datum, rozpoznání textu, OCR",
     "src": "5a213d8a56"
@@ -11674,6 +11710,10 @@
   "쿠폰으로 보여요. %@ 만료 전에 알려 드릴게요": {
     "v": "Vypadá to na kupón. Připomeneme vám to před koncem platnosti %@",
     "src": "6684c0d121"
+  },
+  "쿠폰이 아니에요": {
+    "v": "Není to kupon",
+    "src": "79b91d9107"
   },
   "크게": {
     "v": "Velké",

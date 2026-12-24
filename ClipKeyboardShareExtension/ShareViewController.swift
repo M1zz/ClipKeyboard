@@ -82,6 +82,10 @@ class ShareViewController: UIViewController {
             // 카드 사진은 넘기지 않는다. 확인한 값만 저장한다.
             outcome = QuickShortcutSave.saveAsShortcut(title: title, value: card.number, category: "카드번호",
                                                        steps: card.steps, protection: protection)
+        case .values(let title, let values, let category, let keepsPhoto, let protection):
+            outcome = QuickShortcutSave.saveAsShortcut(title: title, value: values.first ?? "", category: category,
+                                                       images: keepsPhoto ? sharedImages : [],
+                                                       steps: values.count > 1 ? values : [], protection: protection)
         case .shortcut(let title, let protection):
             outcome = QuickShortcutSave.saveAsShortcut(title: title, value: sharedText, category: detectedCategory,
                                                        images: sharedImages, protection: protection)
@@ -115,6 +119,9 @@ class ShareViewController: UIViewController {
 /// 저장 단추를 눌렀을 때 화면이 넘기는 것.
 enum ShareSaveRequest {
     case card(title: String, card: CardShareDraft, protection: SharedSnippetRecord.Protection)
+    /// 사진에서 고른 값(기프티콘 번호 포함). 여럿이면 차례로 넣는다.
+    case values(title: String, values: [String], category: String, keepsPhoto: Bool,
+                protection: SharedSnippetRecord.Protection)
     case shortcut(title: String, protection: SharedSnippetRecord.Protection)
     case inbox(title: String)
 }
@@ -151,7 +158,9 @@ private struct ShareSaveView: View {
     let text: String
     let images: [UIImage]
     @State var title: String
-    /// 카드로 읽기 전의 이름. 사진으로 담기로 하면 되돌린다.
+    /// 앱이 마지막으로 지어 준 이름. 지금 이름이 이것과 다르면 사람이 고친 것이라 덮지 않는다.
+    @State private var suggestedTitle: String
+    /// 사진을 읽기 전의 이름. 사진으로 담기로 하면 되돌린다.
     private let photoTitle: String
     let category: String
     let onSave: (ShareSaveRequest) -> Bool
@@ -164,6 +173,13 @@ private struct ShareSaveView: View {
 
     /// 사진에서 읽은 카드. 값이 있으면 카드 확인 화면이 된다.
     @State private var card: CardShareDraft?
+    /// 사진에서 읽은 기프티콘. 값이 있으면 쿠폰 확인 화면이 된다.
+    @State private var coupon: CouponScan?
+    /// 사진에서 찾은 값들과 그중 고른 것.
+    @State private var findings = PhotoFindings()
+    @State private var picked: Set<String> = []
+    /// 값과 함께 그림도 담는가. 기프티콘은 켜고, 고른 값은 끈 채로 시작한다.
+    @State private var keepsPhoto = false
     @State private var isReadingPhoto: Bool
     @State private var protection: SharedSnippetRecord.Protection
     /// 새면 곤란한 글인가. 그러면 잠금 스위치를 보여 준다.
@@ -175,11 +191,16 @@ private struct ShareSaveView: View {
     /// 공백·줄바꿈만 있는 글은 없는 것으로 본다(앱의 `MemoAddViewModel.hasContent` 와 같은 기준).
     private var canSave: Bool {
         if let card { return card.canSave }
-        // 카드인지 보는 동안에는 기다린다. 먼저 저장하면 카드 사진이 그림 단축어로 남는다.
-        if isReadingPhoto { return false }
+        if let coupon { return !coupon.code.trimmingCharacters(in: .whitespaces).isEmpty }
+        // 읽는 동안에도 저장할 수 있다. 그림 그대로 담으려는 사람을 붙잡지 않는다.
         return hasContent
     }
     private var hasContent: Bool { isImageShare || !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+
+    /// 고른 값들. 화면에 선 차례대로다.
+    private var pickedValues: [PhotoValue] {
+        (findings.values + findings.otherLines).filter { picked.contains($0.id) }
+    }
 
     init(text: String, images: [UIImage], initialTitle: String, category: String,
          onSave: @escaping (ShareSaveRequest) -> Bool,
@@ -187,9 +208,10 @@ private struct ShareSaveView: View {
         self.text = text
         self.images = images
         self._title = State(initialValue: initialTitle)
+        self._suggestedTitle = State(initialValue: initialTitle)
         self.photoTitle = initialTitle
         self.category = category
-        // 카드 사진 읽기는 Pro 다. 아니면 예전처럼 그림 단축어로 담는다. 여러 장이면 카드 한 장이 아니다.
+        // 사진 읽기는 Pro 다. 아니면 예전처럼 그림 단축어로 담는다. 여러 장이면 읽지 않는다.
         self._isReadingPhoto = State(initialValue: images.count == 1 && QuickShortcutSave.isProOpen)
         self.isSensitive = images.isEmpty && ShortcutSuggester.suggest(for: text).isSensitive
         self._protection = State(initialValue: images.isEmpty ? QuickShortcutSave.protection(for: text) : .init())
@@ -208,9 +230,23 @@ private struct ShareSaveView: View {
                     CardShareForm(draft: Binding(get: { self.card ?? card }, set: { self.card = $0 }),
                                   image: photo) { useAsPhoto() }
                     ProtectionSection(protection: $protection, lockAvailable: lockAvailable)
+                } else if let coupon, let photo = images.first {
+                    CouponShareForm(coupon: Binding(get: { self.coupon ?? coupon }, set: { self.coupon = $0 }),
+                                    keepsPhoto: $keepsPhoto, image: photo) { useAsPhoto() }
                 } else {
                     contentSection
-                    destinationSection
+                    if !findings.values.isEmpty || !findings.otherLines.isEmpty {
+                        PhotoValuesSection(findings: findings, picked: $picked)
+                    }
+                    if picked.isEmpty {
+                        destinationSection
+                    } else {
+                        KeepPhotoSection(keepsPhoto: $keepsPhoto)
+                        // 그림은 잠기지 않는다. 그림을 담으면서 값만 잠그면 잠갔다고 믿게 된다.
+                        if pickedValues.contains(where: \.isSensitive), !keepsPhoto {
+                            ProtectionSection(protection: $protection, lockAvailable: lockAvailable)
+                        }
+                    }
                     if isSensitive, destination == .shortcut {
                         ProtectionSection(protection: $protection, lockAvailable: lockAvailable)
                     }
@@ -218,13 +254,8 @@ private struct ShareSaveView: View {
             }
             .navigationTitle(NSLocalizedString("ClipKeyboard에 담기", comment: "Share extension title"))
             .navigationBarTitleDisplayMode(.inline)
-            .task { await readCard() }
-            // 글자 읽기가 드물게 오래 걸린다(처음 한 번 모델을 푸는 기기). 저장 단추를 끝없이 막지 않는다.
-            // 늦게라도 카드로 읽히면 확인 화면으로 바뀐다.
-            .task {
-                try? await Task.sleep(for: .seconds(6))
-                isReadingPhoto = false
-            }
+            .task { await readPhoto() }
+            .onChange(of: picked) { _, _ in pickedChanged() }
             .alert(NSLocalizedString("저장하지 못했어요", comment: "Share sheet alert title: saving the shared item failed"),
                    isPresented: $showSaveFailed) {
                 Button(NSLocalizedString("확인", comment: "Confirm")) {}
@@ -251,7 +282,7 @@ private struct ShareSaveView: View {
                 if isReadingPhoto {
                     HStack(spacing: 8) {
                         ProgressView()
-                        Text(NSLocalizedString("카드인지 살펴보고 있어요", comment: "Share sheet: progress text while checking whether the shared photo is a bank card"))
+                        Text(NSLocalizedString("사진에서 글자를 읽고 있어요", comment: "Share sheet: progress text while reading text and barcodes from the shared photo"))
                             .font(.body)
                             .foregroundColor(.secondary)
                     }
@@ -298,28 +329,59 @@ private struct ShareSaveView: View {
         }
     }
 
-    /// 사진이 카드면 확인 화면으로 바꾼다.
-    private func readCard() async {
+    /// 사진을 읽는다. 카드와 기프티콘은 확인 화면으로, 그 밖에는 찾은 값을 고르는 칸으로.
+    private func readPhoto() async {
         guard isReadingPhoto, let photo = images.first else { return }
-        let scan = await CardPhotoReader.read(photo)
+        let reading = await PhotoReader.read(photo)
         isReadingPhoto = false
-        guard let scan else { return }
-        title = scan.name.isEmpty ? NSLocalizedString("카드번호", comment: "Card Number") : ShortcutSuggester.firstLineTitle(scan.name)
-        protection = .init(locked: lockAvailable, deviceOnly: true)
-        card = CardShareDraft(scan)
+        findings = reading.findings
+        if let scan = reading.card {
+            suggestTitle(scan.name.isEmpty ? NSLocalizedString("카드번호", comment: "Card Number") : scan.name)
+            protection = .init(locked: lockAvailable, deviceOnly: true)
+            card = CardShareDraft(scan)
+        } else if let scan = findings.coupon {
+            suggestTitle(scan.name.isEmpty ? NSLocalizedString("쿠폰 번호", comment: "Share sheet field label: the number of a gift coupon read from a photo") : scan.name)
+            keepsPhoto = true
+            coupon = scan
+        }
     }
 
-    /// 카드가 아니라고 했다. 그림 단축어로 담는 화면으로 돌아간다.
+    /// 카드나 기프티콘이 아니라고 했다. 그림으로 담거나 값을 고르는 화면으로 돌아간다.
     private func useAsPhoto() {
         card = nil
-        title = photoTitle
+        coupon = nil
+        keepsPhoto = false
+        suggestTitle(photoTitle)
         protection = .init()
+    }
+
+    /// 고른 것이 바뀌었다. 이름과 잠금을 고른 값에 맞춘다.
+    private func pickedChanged() {
+        suggestTitle(pickedValues.first?.label ?? photoTitle)
+        protection.locked = lockAvailable && pickedValues.contains(where: \.isSensitive)
+    }
+
+    /// 이름을 지어 준다. 사람이 이미 고쳤으면 그대로 둔다.
+    private func suggestTitle(_ name: String) {
+        guard title == suggestedTitle else { return }
+        suggestedTitle = ShortcutSuggester.firstLineTitle(name)
+        title = suggestedTitle
     }
 
     private func save() {
         let request: ShareSaveRequest
         if let card {
             request = .card(title: title, card: card, protection: protection)
+        } else if let coupon {
+            request = .values(title: title, values: [coupon.code.trimmingCharacters(in: .whitespaces)],
+                              category: category, keepsPhoto: keepsPhoto, protection: .init())
+        } else if !picked.isEmpty {
+            let values = pickedValues.map(\.text)
+            let kind = values.count == 1 ? ShortcutSuggester.suggest(for: values[0]).category : "기본"
+            // 새면 곤란한 값이 하나라도 있고 그림을 담지 않을 때만 잠근다(화면에 스위치가 선 때와 같다).
+            let guarded = !keepsPhoto && pickedValues.contains(where: \.isSensitive)
+            request = .values(title: title, values: values, category: kind, keepsPhoto: keepsPhoto,
+                              protection: guarded ? protection : .init())
         } else if destination == .shortcut {
             request = .shortcut(title: title, protection: protection)
         } else {

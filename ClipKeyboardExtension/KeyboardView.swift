@@ -8,6 +8,7 @@
 import SwiftUI
 import UIKit
 import CryptoKit
+import UniformTypeIdentifiers
 import LeeoCore
 
 /// 지구본 키의 **손잡이**. 그림은 SwiftUI 가 그리고, 손가락은 이 투명 버튼이 받는다.
@@ -3339,7 +3340,14 @@ struct KeyboardView: View {
             print("⚠️ [KeyboardView] 이미지 로드 실패: \(memo.title)")
             return
         }
-        UIPasteboard.general.setData(data, forPasteboardType: ImageStore.pasteboardType(fileName: fileName))
+        // 글도 있으면 **한 항목에 함께** 얹는다(앱의 `finalizeCopy` 와 같다). 받는 앱이 받을 수 있는 쪽을 가져간다.
+        // 예전에는 그림만 얹어서, 기프티콘처럼 번호를 같이 담은 단축어의 번호를 키보드에서 쓸 길이 없었다.
+        // 잠근 글과 빈칸이 남은 틀은 얹지 않는다. 여기는 인증도 빈칸 채우기도 거치지 않는다.
+        var item: [String: Any] = [ImageStore.pasteboardType(fileName: fileName): data]
+        if memo.contentType == .mixed, !memo.isSecure, !memo.isTemplate, !memo.value.isEmpty {
+            item[UTType.utf8PlainText.identifier] = memo.value
+        }
+        UIPasteboard.general.items = [item]
         noteKeyboardWroteClipboard()
         KeyboardHaptics.notify(.success)
         print("✅ [KeyboardView] 이미지 클립보드 복사 완료: \(memo.title) (\(data.count) bytes)")

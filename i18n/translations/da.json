@@ -2977,6 +2977,10 @@
     "v": "Vi peger på de kategorier og formuleringer, der passer til, hvordan du bruger appen",
     "src": "99d0651b2f"
   },
+  "고른 값만 담아요. 여러 개를 고르면 키보드에서 누를 때마다 차례로 들어가요.": {
+    "v": "Kun det, du vælger, gemmes. Vælger du flere, indsætter hvert tryk på tastaturet den næste.",
+    "src": "8f19804afd"
+  },
   "고른 글자": {
     "v": "Valgt tekst",
     "src": "a58fed252a"
@@ -3164,6 +3168,18 @@
   "그림 단축어": {
     "v": "Billedfrase",
     "src": "eaa36fcde2"
+  },
+  "그림도 함께 담기": {
+    "v": "Gem også billedet",
+    "src": "5e432158fd"
+  },
+  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
+    "v": "Appen læser udløbsdatoen på billedet og minder dig om det i forvejen.",
+    "src": "0a7675dde0"
+  },
+  "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
+    "v": "Gem billedet, så du kan vise det i butikken. Selve billedet låses ikke.",
+    "src": "f5dddb6cb7"
   },
   "그전까지는 일반으로 둬요. 예전 기본값이던 디지털 노마드는 앱이 출발한 자리지 쓰시는 분의 자리가 아니었어요": {
     "v": "Indtil da er den sat til Generelt. Den gamle standard, Digital nomade, var der, hvor appen begyndte, ikke der, hvor du er",
@@ -5144,6 +5160,10 @@
     "v": "Oprettet",
     "src": "759e04c013"
   },
+  "만료일": {
+    "v": "Udløber",
+    "src": "7f72b53ee8"
+  },
   "많아지면 탭으로 찾아요": {
     "v": "Find ting via faner, når der bliver flere",
     "src": "e9812a3b39"
@@ -5675,6 +5695,10 @@
   "바로 키보드에 올라와요. 다른 앱에서 곧장 꺼내 쓸 수 있어요.": {
     "v": "Den kommer direkte på dit tastatur, klar til brug i alle apps.",
     "src": "24a6b860e4"
+  },
+  "바코드": {
+    "v": "Stregkode",
+    "src": "9c85312aeb"
   },
   "박도윤": {
     "v": "Sam Patel",
@@ -6850,6 +6874,10 @@
     "v": "Værdi indsat fra fotoet",
     "src": "1e04e2b9d6"
   },
+  "사진에서 글자를 읽고 있어요": {
+    "v": "Læser teksten på billedet",
+    "src": "371b91b10a"
+  },
   "사진에서 글자를 읽는 중…": {
     "v": "Læser tekst i fotoet…",
     "src": "39b27a30e2"
@@ -6877,6 +6905,10 @@
   "사진에서 읽을 수 있는 글자가 없었어요. 글자가 크고 또렷하게 나온 사진으로 다시 해보세요.": {
     "v": "Vi kunne ikke læse tekst i det foto. Prøv et, hvor teksten er stor og skarp.",
     "src": "7aaa621563"
+  },
+  "사진에서 찾은 값": {
+    "v": "Fundet på billedet",
+    "src": "5ecb316f58"
   },
   "사진에서 텍스트 추출": {
     "v": "Udtræk tekst fra foto",
@@ -10053,6 +10085,10 @@
     "v": "Appen beder kun om en anmeldelse på et passende tidspunkt",
     "src": "117a0b6852"
   },
+  "적힌 글 모두 보기": {
+    "v": "Vis al tekst",
+    "src": "9740179653"
+  },
   "전": {
     "v": "siden",
     "src": "353a107fd8"
@@ -11144,10 +11180,6 @@
     "v": "Skriv alle cifrene på kortet",
     "src": "22888e372f"
   },
-  "카드인지 살펴보고 있어요": {
-    "v": "Tjekker, om det er et kort",
-    "src": "84141c98e4"
-  },
   "카메라로 찍어서": {
     "v": "Tag et billede",
     "src": "021ff3562a"
@@ -11451,6 +11483,10 @@
     "v": "Din kupon udløber snart",
     "src": "5f4d147f8b"
   },
+  "쿠폰 번호": {
+    "v": "Kuponnummer",
+    "src": "9099032d2f"
+  },
   "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
     "v": "kupon, gavekort, voucher, udløb, udløbsdato, påmindelse, notifikation, dato, tekstgenkendelse, OCR",
     "src": "5a213d8a56"
@@ -11458,6 +11494,10 @@
   "쿠폰으로 보여요. %@ 만료 전에 알려 드릴게요": {
     "v": "Ser ud til at være en kupon. Du får en påmindelse, før den udløber %@",
     "src": "6684c0d121"
+  },
+  "쿠폰이 아니에요": {
+    "v": "Ikke en kupon",
+    "src": "79b91d9107"
   },
   "크게": {
     "v": "Stor",

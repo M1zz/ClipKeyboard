@@ -16217,12 +16217,6 @@
     "comment": "Card number field: shown while the number is still incomplete",
     "h": "22888e372f"
   },
-  "카드인지 살펴보고 있어요": {
-    "ko": "카드인지 살펴보고 있어요",
-    "en": "Checking if this is a card",
-    "comment": "Share sheet: progress text while checking whether the shared photo is a bank card",
-    "h": "84141c98e4"
-  },
   "카메라로 찍어서": {
     "ko": "카메라로 찍어서",
     "en": "Take a Photo",
@@ -19036,5 +19030,71 @@
     "en": "Face ID is required to access secure memos.",
     "comment": "Face ID permission (secure memos)",
     "h": "848590a8e9"
+  },
+  "사진에서 글자를 읽고 있어요": {
+    "ko": "사진에서 글자를 읽고 있어요",
+    "en": "Reading text in the photo",
+    "comment": "Share sheet: progress text while reading text and barcodes from the shared photo",
+    "h": "371b91b10a"
+  },
+  "바코드": {
+    "ko": "바코드",
+    "en": "Barcode",
+    "comment": "Label for a value read from a barcode in a photo",
+    "h": "9c85312aeb"
+  },
+  "쿠폰 번호": {
+    "ko": "쿠폰 번호",
+    "en": "Coupon number",
+    "comment": "Share sheet field label: the number of a gift coupon read from a photo",
+    "h": "9099032d2f"
+  },
+  "만료일": {
+    "ko": "만료일",
+    "en": "Expires",
+    "comment": "Share sheet label: the date a gift coupon expires",
+    "h": "7f72b53ee8"
+  },
+  "쿠폰이 아니에요": {
+    "ko": "쿠폰이 아니에요",
+    "en": "Not a coupon",
+    "comment": "Share sheet button: this photo is not a gift coupon, go back to the plain photo screen",
+    "h": "79b91d9107"
+  },
+  "적힌 글 모두 보기": {
+    "ko": "적힌 글 모두 보기",
+    "en": "Show all text",
+    "comment": "Share sheet: expand to see every line of text read from the photo",
+    "h": "9740179653"
+  },
+  "사진에서 찾은 값": {
+    "ko": "사진에서 찾은 값",
+    "en": "Found in the photo",
+    "comment": "Share sheet section header: values such as phone numbers and links found in the shared photo",
+    "h": "5ecb316f58"
+  },
+  "고른 값만 담아요. 여러 개를 고르면 키보드에서 누를 때마다 차례로 들어가요.": {
+    "ko": "고른 값만 담아요. 여러 개를 고르면 키보드에서 누를 때마다 차례로 들어가요.",
+    "en": "Only what you pick is saved. If you pick several, each tap on the keyboard enters the next one.",
+    "comment": "Share sheet footer: only the picked values are saved; when several are picked, each tap on the keyboard key enters the next one",
+    "h": "8f19804afd"
+  },
+  "그림도 함께 담기": {
+    "ko": "그림도 함께 담기",
+    "en": "Save the photo too",
+    "comment": "Share sheet toggle: also save the photo itself together with the picked values",
+    "h": "5e432158fd"
+  },
+  "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
+    "ko": "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.",
+    "en": "Keep the photo to show it at the store. The photo itself isn’t locked.",
+    "comment": "Share sheet footer: keeping the photo lets the user show it at a store; the photo itself is not locked with Face ID",
+    "h": "f5dddb6cb7"
+  },
+  "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.": {
+    "ko": "그림에 적힌 만료일을 앱이 읽어 미리 알려 줘요.",
+    "en": "The app reads the expiry date on the photo and reminds you ahead of time.",
+    "comment": "Share sheet footer: when the photo is kept, the app reads the expiry date on it and reminds the user beforehand",
+    "h": "0a7675dde0"
   }
 }

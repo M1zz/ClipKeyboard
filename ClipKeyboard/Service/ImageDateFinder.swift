@@ -27,6 +27,7 @@ enum ImageDateFinder {
     /// 쿠폰이라고 보는 말. 하나라도 있으면 쿠폰이다.
     static let couponWords: [String] = [
         "쿠폰", "기프티콘", "기프티쇼", "교환권", "상품권", "금액권", "할인권", "이용권", "식사권", "바우처",
+        "교환처", "선물하기",
         "coupon", "voucher", "gift card", "giftcard", "e-gift", "gifticon", "promo code",
         "クーポン", "ギフト券", "优惠券", "兑换券", "優惠券", "禮券", "купон"
     ]
