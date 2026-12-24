@@ -14,6 +14,208 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+Pro라면 공유한 카드 사진에서 번호를 읽어요
+기프티콘은 번호와 만료일까지 함께 담아요
+만료되기 전에 미리 알려 드려요
+기간이 지난 쿠폰은 지울지 물어봐요
+키보드 높이가 낮아지던 문제를 고쳤어요
+
+### App Store (en-US)
+
+With Pro, share a card photo to read its number
+Gift coupons save with their number and expiry
+Get a reminder before a coupon expires
+Expired coupons ask if you want to delete them
+Fixed the keyboard getting shorter over time
+
+### App Store (en-GB)
+
+With Pro, share a card photo to read its number
+Gift vouchers save with their number and expiry
+Get a reminder before a voucher expires
+Expired vouchers ask if you want to delete them
+Fixed the keyboard getting shorter over time
+
+### App Store (zh-Hans)
+
+Pro 用户分享银行卡照片即可识别卡号
+礼品券会连同券码和到期日一起保存
+到期之前会提前提醒您
+过期的券会询问是否删除
+修复了键盘高度逐渐变矮的问题
+
+### App Store (zh-Hant)
+
+Pro 用戶分享卡片照片即可辨識卡號
+禮券會連同號碼和到期日一起儲存
+到期之前會提前提醒您
+過期的禮券會詢問是否刪除
+修正了鍵盤高度逐漸變矮的問題
+
+### App Store (Russian)
+
+В Pro номер карты читается прямо с фото
+Купоны сохраняются с номером и сроком
+Напомним до того, как купон истечёт
+Спросим, удалить ли просроченный купон
+Клавиатура больше не становится ниже
+
+### App Store (ja)
+
+Proならカードの写真を共有して番号を読み取れます
+ギフト券は番号と期限をまとめて保存できます
+期限が切れる前にお知らせします
+期限切れのギフト券は削除するか確認します
+キーボードがだんだん低くなる問題を直しました
+
+### App Store (es-MX)
+
+Con Pro, comparte la foto y lee el número
+Los cupones se guardan con número y fecha
+Te avisamos antes de que venza un cupón
+Te preguntamos si borrar los cupones vencidos
+El teclado ya no pierde altura con el uso
+
+### App Store (de-DE)
+
+Mit Pro die Kartennummer aus dem Foto lesen
+Gutscheine mit Nummer und Ablaufdatum sichern
+Erinnerung, bevor ein Gutschein abläuft
+Abgelaufene Gutscheine auf Nachfrage löschen
+Die Tastatur wird nicht mehr niedriger
+
+### App Store (Thai)
+
+Pro อ่านหมายเลขจากรูปบัตรที่แชร์ได้
+บันทึกคูปองพร้อมหมายเลขและวันหมดอายุ
+แจ้งเตือนก่อนคูปองหมดอายุ
+คูปองหมดอายุแล้วจะถามว่าจะลบไหม
+แก้ปัญหาแป้นพิมพ์เตี้ยลงเรื่อย ๆ
+
+### App Store (Vietnamese)
+
+Với Pro, chia sẻ ảnh thẻ để đọc số thẻ
+Phiếu quà tặng lưu kèm mã và hạn dùng
+Nhắc bạn trước khi phiếu hết hạn
+Phiếu hết hạn sẽ hỏi bạn có muốn xóa không
+Đã sửa lỗi bàn phím bị thấp dần
+
+### App Store (fr-FR)
+
+Avec Pro, lisez le numéro sur la photo de carte
+Les bons cadeaux gardent leur code et leur date
+Un rappel avant l’expiration de vos bons
+L’app propose de supprimer les bons expirés
+Le clavier ne perd plus de hauteur
+
+### App Store (Italian)
+
+Con Pro leggi il numero dalla foto della carta
+I buoni si salvano con codice e scadenza
+Un promemoria prima che il buono scada
+Ti chiediamo se eliminare i buoni scaduti
+La tastiera non si abbassa più con l’uso
+
+### App Store (pt-BR)
+
+Com o Pro, leia o número na foto do cartão
+Cupons são salvos com número e validade
+Avisamos antes de o cupom vencer
+Perguntamos se quer apagar cupons vencidos
+O teclado não fica mais baixo com o uso
+
+### App Store (Czech)
+
+S Pro přečtete číslo karty ze sdílené fotky
+Poukazy se uloží s číslem i platností
+Upozorníme vás, než poukaz vyprší
+U prošlých poukazů se zeptáme na smazání
+Klávesnice se už postupně nesnižuje
+
+### App Store (Danish)
+
+Med Pro læses kortnummeret fra et delt foto
+Gavekort gemmes med nummer og udløbsdato
+Få besked, før et gavekort udløber
+Vi spørger, om udløbne gavekort skal slettes
+Tastaturet bliver ikke længere lavere
+
+### App Store (Greek)
+
+Με το Pro διαβάζεται ο αριθμός από φωτογραφία
+Τα κουπόνια κρατούν αριθμό και λήξη
+Υπενθύμιση πριν λήξει ένα κουπόνι
+Σας ρωτάμε αν θα διαγραφούν όσα έληξαν
+Το πληκτρολόγιο δεν χαμηλώνει πια
+
+### App Store (Finnish)
+
+Pro lukee kortin numeron jaetusta kuvasta
+Lahjakortit tallentuvat numeron ja päivän kera
+Muistutus ennen kuin lahjakortti vanhenee
+Kysymme, poistetaanko vanhentuneet kortit
+Näppäimistö ei enää madallu käytössä
+
+### App Store (Indonesian)
+
+Dengan Pro, nomor terbaca dari foto kartu
+Voucher disimpan dengan nomor dan masa berlaku
+Pengingat sebelum voucher kedaluwarsa
+Voucher kedaluwarsa akan ditanya untuk dihapus
+Keyboard tidak lagi makin pendek
+
+### App Store (Norwegian Bokmål)
+
+Med Pro leses kortnummeret fra et delt bilde
+Gavekort lagres med nummer og utløpsdato
+Få beskjed før et gavekort utløper
+Vi spør om utløpte gavekort skal slettes
+Tastaturet blir ikke lenger lavere
+
+### App Store (Dutch)
+
+Met Pro lees je het nummer van een kaartfoto
+Cadeaubonnen bewaar je met code en datum
+Een herinnering voordat een bon verloopt
+We vragen of verlopen bonnen weg mogen
+Het toetsenbord wordt niet meer lager
+
+### App Store (Polish)
+
+W Pro odczytasz numer karty ze zdjęcia
+Kupony zapisują się z numerem i terminem
+Przypomnimy, zanim kupon straci ważność
+Zapytamy, czy usunąć przeterminowane kupony
+Klawiatura nie robi się już coraz niższa
+
+### App Store (Swedish)
+
+Med Pro läses kortnumret från ett delat foto
+Presentkort sparas med nummer och utgångsdatum
+Få en påminnelse innan ett presentkort går ut
+Vi frågar om utgångna presentkort ska raderas
+Tangentbordet blir inte längre lägre
+
+### App Store (Turkish)
+
+Pro ile kart fotoğrafından numarayı okuyun
+Hediye kuponları kod ve son tarihle kaydedilir
+Kuponun süresi dolmadan hatırlatırız
+Süresi dolan kuponu silelim mi diye sorarız
+Klavyenin giderek alçalması düzeltildi
+
+### App Store (Arabic)
+
+مع Pro يُقرأ رقم البطاقة من صورتها
+تُحفظ القسائم مع رقمها وتاريخ انتهائها
+نذكّرك قبل انتهاء صلاحية القسيمة
+نسألك عن حذف القسائم المنتهية
+أصلحنا تناقص ارتفاع لوحة المفاتيح
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
