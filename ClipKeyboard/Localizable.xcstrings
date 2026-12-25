@@ -361989,7 +361989,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Notatkę zapiszesz też z widżetów na ekranie blokady i ekranie początkowym"
+            "value" : "Notatkę zapiszesz też z widżetów na ekranie blokady i ekranie głównym"
           }
         },
         "pt-BR" : {
@@ -465235,7 +465235,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Poprawiono nazwę i ikonę aplikacji na ekranie początkowym"
+            "value" : "Poprawiono nazwę i ikonę aplikacji na ekranie głównym"
           }
         },
         "pt-BR" : {
@@ -465378,7 +465378,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Karta wskazówek na ekranie początkowym znika po zamknięciu"
+            "value" : "Karta wskazówek na ekranie głównym znika po zamknięciu"
           }
         },
         "pt-BR" : {
