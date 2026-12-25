@@ -12,5 +12,5 @@
 /* Camera permission (bulk import OCR) */
 "NSCameraUsageDescription" = "Cần quyền truy cập camera để chụp thẻ hoặc tài liệu và nhận dạng văn bản.";
 
-/* Face ID permission (secure memos) */
-"NSFaceIDUsageDescription" = "Cần Face ID để truy cập các ghi chú bảo mật.";
+/* Face ID permission (secure snippets) */
+"NSFaceIDUsageDescription" = "Cần Face ID để truy cập các cụm từ bảo mật.";

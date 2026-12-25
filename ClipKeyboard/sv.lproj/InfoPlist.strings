@@ -12,5 +12,5 @@
 /* Camera permission (bulk import OCR) */
 "NSCameraUsageDescription" = "Kameraåtkomst behövs för att fotografera kort eller dokument och känna igen texten.";
 
-/* Face ID permission (secure memos) */
-"NSFaceIDUsageDescription" = "Face ID krävs för att öppna säkra anteckningar.";
+/* Face ID permission (secure snippets) */
+"NSFaceIDUsageDescription" = "Face ID krävs för att öppna skyddade fraser.";

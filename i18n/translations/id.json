@@ -574,11 +574,11 @@
     "src": "02989c7ab8"
   },
   "'클립보드 담기'를 찾아 골라요": {
-    "v": "Cari dan pilih Tangkap Papan Klip",
+    "v": "Cari dan pilih Simpan Papan Klip",
     "src": "9af4f4be32"
   },
   "'키보드'를 눌러요": {
-    "v": "Ketuk 'Keyboard'",
+    "v": "Ketuk 'Papan Ketik'",
     "src": "cbf9e6dd2b"
   },
   "'탭 단축어 검색'처럼 화면에 보이는 이름을 그대로 말해 조작합니다. 모든 버튼과 입력 필드에 읽기 가능한 이름이 지정되어 있습니다.": {
@@ -667,7 +667,7 @@
   },
   "2번 '클립키보드 켜기'만 하면 돼요": {
     "v": "Cukup lakukan langkah 2, nyalakan ClipKeyboard",
-    "src": "f4994e0a13"
+    "src": "bd337fbbb1"
   },
   "2주 뒤": {
     "v": "2 minggu lagi",
@@ -683,7 +683,7 @@
   },
   "3분까지 담아요. 누르면 동영상이 복사돼요": {
     "v": "Maksimal 3 menit. Ketuk frasa untuk menyalin video",
-    "src": "f88bc9a6e5"
+    "src": "bbfbc233fe"
   },
   "3초": {
     "v": "3 detik",
@@ -718,8 +718,12 @@
     "src": "2d4369bb61"
   },
   "@InfoPlist/ClipKeyboard/NSFaceIDUsageDescription": {
-    "v": "Face ID diperlukan untuk membuka catatan aman.",
-    "src": "848590a8e9"
+    "v": "Face ID diperlukan untuk membuka frasa aman.",
+    "src": "df9415fa07"
+  },
+  "@InfoPlist/ClipKeyboardActionExtension/CFBundleDisplayName": {
+    "v": "Simpan sebagai Frasa",
+    "src": "7cfeb7e5d7"
   },
   "ABC": {
     "v": "ABC",
@@ -759,7 +763,7 @@
   },
   "Add snippets in the main app, they'll appear here in seconds.": {
     "v": "Buat frasa di aplikasi utama, frasa akan langsung muncul di sini.",
-    "src": "d28760a38f"
+    "src": "8f085874fc"
   },
   "Add your own categories or remove ones you don't use. Defaults vary by region.": {
     "v": "Tambahkan kategori sendiri atau hapus yang tidak Anda pakai. Bawaan berbeda menurut wilayah.",
@@ -803,7 +807,7 @@
   },
   "App will split the text and let you review each memo before saving.": {
     "v": "Teks akan dipisah otomatis dan dapat Anda periksa per frasa sebelum disimpan.",
-    "src": "451b8662b9"
+    "src": "0ca4f2ca8a"
   },
   "Appearance": {
     "v": "Tampilan",
@@ -874,7 +878,7 @@
     "src": "587e1cf483"
   },
   "Capture Clipboard": {
-    "v": "Ambil Papan Klip",
+    "v": "Simpan Papan Klip",
     "src": "cbd286a598"
   },
   "Capture a quick note into ClipKeyboard.": {
@@ -939,7 +943,7 @@
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "v": "Suka dengan ClipKeyboard? Ulasan Anda sangat membantu mengembangkan aplikasi ini.",
-    "src": "33a9eb5735"
+    "src": "0a7c9823c1"
   },
   "ClipKeyboard는 모든 사용자를 위해 설계됐습니다": {
     "v": "ClipKeyboard dirancang untuk semua orang",
@@ -1015,7 +1019,7 @@
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \"VAT / Tax ID\" and masks on display.": {
     "v": "Jika Anda menyalin nomor VAT berformat PT123456789 atau EU123456789, aplikasi mengenalinya sebagai \"VAT / Nomor Pajak\" dan menyamarkannya di layar.",
-    "src": "fae339688d"
+    "src": "d9fabe52c2"
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \\": {
     "v": "Jika Anda menyalin nomor VAT berformat PT123456789 atau EU123456789, aplikasi mengenalinya sebagai \\",
@@ -1042,7 +1046,7 @@
     "src": "2c62438b63"
   },
   "Cross-border invoicing notice": {
-    "v": "Pemberitahuan faktur lintas negara",
+    "v": "Pemberitahuan invoice lintas negara",
     "src": "0c8071d551"
   },
   "Crossing borders update": {
@@ -1211,7 +1215,7 @@
   },
   "Hi {client}, happy to take this on: it falls outside our original scope ({original_scope}), so I'll send an updated quote for this add-on. Does that work?": {
     "v": "Halo {client}, dengan senang hati saya bantu. Namun pekerjaan ini di luar lingkup awal ({original_scope}), jadi saya kirim penawaran terbaru. Apakah boleh?",
-    "src": "71a8d54b00"
+    "src": "8caaf9f25b"
   },
   "Hi {client}, if you enjoyed working together, a short testimonial (2 to 3 sentences) for my site would mean a lot. No pressure at all: only if it's easy.": {
     "v": "Halo {client}, jika pengalaman bekerja sama kita menyenangkan, bolehkah saya minta testimoni singkat (2-3 kalimat) untuk situs saya? Tanpa paksaan, hanya jika Anda sempat.",
@@ -1234,8 +1238,8 @@
     "src": "621734a61f"
   },
   "Hi! Signing off for the night ({time} in {city}, GMT+{offset}). Will reply first thing tomorrow.": {
-    "v": "Halo! Saya selesai bekerja hari ini ({time} di {city}, GMT+{offset}). Besok pagi akan saya balas lebih dulu.",
-    "src": "62c2783de0"
+    "v": "Halo! Saya selesai bekerja hari ini ({city} di {city}, GMT+{offset}). Besok pagi akan saya balas lebih dulu.",
+    "src": "ab51327b35"
   },
   "Home address quick share": {
     "v": "Alamat rumah",
@@ -1280,7 +1284,7 @@
     "src": "8a721a72bc"
   },
   "Invoice #{번호} · {금액}\nDue: {기한}\nPayment: {결제 수단}": {
-    "v": "Invoice #{nomor} · {jumlah}\nTenggat: {tenggat}\nPembayaran: {metode pembayaran}",
+    "v": "Invoice #{nomor} · {jumlah}\nDue: {tenggat}\nPayment: {metode pembayaran}",
     "src": "57069d6738"
   },
   "Invoice is past due": {
@@ -1372,15 +1376,15 @@
     "src": "5cd1a41601"
   },
   "Menu bar access": {
-    "v": "Akses cepat dari bilah menu",
+    "v": "Akses cepat dari bar menu",
     "src": "4b989ddadd"
   },
   "Menu bar access · Global hotkey · iCloud sync": {
-    "v": "Akses bilah menu · Pintasan global · Sinkron iCloud",
+    "v": "Akses bar menu · Pintasan global · Sinkron iCloud",
     "src": "2ce807ff2c"
   },
   "MetricKit이 보내주는 익명 진단이에요. 콜스택·앱 버전·OS만 담기고 사용자 정보는 들어가지 않습니다.": {
-    "v": "Diagnostik anonim dari MetricKit. Hanya berisi call stack, versi app, dan OS: tanpa data pengguna.",
+    "v": "Diagnostik anonim dari MetricKit. Hanya berisi call stack, versi aplikasi, dan OS: tanpa data pengguna.",
     "src": "991e37c763"
   },
   "Monitor clipboard in background": {
@@ -1396,7 +1400,7 @@
     "src": "8807f0e7e9"
   },
   "Name: {영문 이름}\nIBAN: {IBAN}\nSWIFT/BIC: {SWIFT}": {
-    "v": "Nama: {nama lengkap}\nIBAN: {IBAN}\nSWIFT/BIC: {SWIFT}",
+    "v": "Name: {nama lengkap}\nIBAN: {IBAN}\nSWIFT/BIC: {SWIFT}",
     "src": "5a7feea065"
   },
   "Native keyboard shortcuts": {
@@ -1488,7 +1492,7 @@
     "src": "9dd687d19c"
   },
   "Once installed, look for the ClipKeyboard icon in your Mac menu bar. Sign in with the same Apple ID to sync via iCloud.": {
-    "v": "Setelah terpasang, cari ikon ClipKeyboard di bilah menu Mac Anda. Masuk dengan Apple ID yang sama agar sinkron lewat iCloud.",
+    "v": "Setelah terpasang, cari ikon ClipKeyboard di bar menu Mac Anda. Masuk dengan Apple ID yang sama agar sinkron lewat iCloud.",
     "src": "17d07b0071"
   },
   "One per line": {
@@ -1496,7 +1500,7 @@
     "src": "0f6f6968ef"
   },
   "Open App": {
-    "v": "Buka App",
+    "v": "Buka Aplikasi",
     "src": "b5c1eef13f"
   },
   "Open Inbox": {
@@ -1560,11 +1564,11 @@
     "src": "5bbd97f4c5"
   },
   "Paste behavior": {
-    "v": "Paste behavior",
+    "v": "Perilaku tempel",
     "src": "863ccf9eab"
   },
   "Paste directly after selecting": {
-    "v": "Paste directly after selecting",
+    "v": "Tempel langsung setelah memilih",
     "src": "97e51c66e8"
   },
   "Paste your notes": {
@@ -1592,7 +1596,7 @@
     "src": "93a1039ce6"
   },
   "Pin ClipKeyboard to the macOS menu bar and paste from anywhere.": {
-    "v": "Sematkan ClipKeyboard di bilah menu macOS dan tempel dari aplikasi mana pun.",
+    "v": "Sematkan ClipKeyboard di bar menu macOS dan tempel dari aplikasi mana pun.",
     "src": "b49e58ee9b"
   },
   "Please send your banking details for wire transfer.": {
@@ -1625,10 +1629,10 @@
   },
   "Plus 활성화 완료!": {
     "v": "Plus sudah aktif!",
-    "src": "439850926b"
+    "src": "2aba77e90b"
   },
   "Preferences": {
-    "v": "Preferences",
+    "v": "Preferensi",
     "src": "dc059f1f89"
   },
   "Preferences…": {
@@ -1728,7 +1732,7 @@
     "src": "6ebffa6321"
   },
   "Pro는 개수 제한 없이 만들고, iCloud 백업과 기기 사이 동기화, 생체인증 잠금을 열어요.": {
-    "v": "Pro membuat Anda bisa membuat sebanyak apa pun, dan membuka Cadangan iCloud, Sinkronisasi Antarperangkat, serta Kunci Biometrik.",
+    "v": "Dengan Pro, Anda bisa membuat tanpa batas jumlah, serta membuka cadangan iCloud, sinkronisasi antarperangkat, dan kunci biometrik.",
     "src": "36fe7a5bd2"
   },
   "Pro로 열린 기능": {
@@ -1756,7 +1760,7 @@
     "src": "93ac90fa22"
   },
   "Quick Paste Panel": {
-    "v": "Quick Paste Panel",
+    "v": "Panel Tempel Cepat",
     "src": "de691e6a77"
   },
   "Quick heads-up: I'm crossing borders today ({from} → {to}), so replies will be slower until ~{eta}. Everything is on track on my end.": {
@@ -1900,7 +1904,7 @@
     "src": "92762e1530"
   },
   "Show Onboarding": {
-    "v": "Tampilkan Orientasi",
+    "v": "Tampilkan Pengenalan",
     "src": "d667a67d04"
   },
   "Show all": {
@@ -1924,7 +1928,7 @@
     "src": "6844c9917b"
   },
   "Startup": {
-    "v": "Startup",
+    "v": "Saat Mulai",
     "src": "50a4dd818d"
   },
   "Still up?": {
@@ -1961,7 +1965,7 @@
   },
   "The quick paste panel (⌃⇧V) stays over your current app, click a memo and the text is pasted directly into the text field you were typing in, without losing focus.": {
     "v": "Panel tempel cepat (⌃⇧V) tetap di atas aplikasi Anda saat ini. Klik sebuah frasa dan teksnya langsung ditempel ke kolom teks yang sedang Anda ketik, tanpa kehilangan fokus.",
-    "src": "e8913c4712"
+    "src": "49a97876ff"
   },
   "The text to capture.": {
     "v": "Teks yang akan disimpan.",
@@ -2092,7 +2096,7 @@
     "src": "80477b3891"
   },
   "When on, pressing Enter in the menu bar popover copies AND pastes to the frontmost app. Otherwise, Enter only copies (use ⌥Enter to paste).": {
-    "v": "Saat aktif, menekan Enter di popover bilah menu akan menyalin DAN menempel ke aplikasi terdepan. Jika tidak, Enter hanya menyalin (gunakan ⌥Enter untuk menempel).",
+    "v": "Saat aktif, menekan Enter di popover bar menu akan menyalin DAN menempel ke aplikasi terdepan. Jika tidak, Enter hanya menyalin (gunakan ⌥Enter untuk menempel).",
     "src": "7bf80d4055"
   },
   "Wifi dropped: back online": {
@@ -2104,7 +2108,7 @@
     "src": "17b9595bb7"
   },
   "Wire transfers, VAT, invoicing: save once, tap forever.": {
-    "v": "Transfer, VAT, faktur: simpan sekali, cukup ketuk selamanya",
+    "v": "Transfer, VAT, invoice: simpan sekali, cukup ketuk selamanya",
     "src": "933fc1e774"
   },
   "Wise / PayPal quick share": {
@@ -2112,11 +2116,11 @@
     "src": "940e226b42"
   },
   "Wise email: you@example.com\nPayPal: you@example.com\n(Prefer Wise, faster + lower fees for {currency})": {
-    "v": "Email Wise: you@example.com\nPayPal: you@example.com\n(Pilih Wise, lebih cepat dan biayanya lebih murah untuk {mata uang})",
+    "v": "Email Wise: you@example.com\nPayPal: you@example.com\n(Pilih Wise, lebih cepat dan biayanya lebih murah untuk {currency})",
     "src": "0a5e8b74e0"
   },
   "Writing cover letters in bulk": {
-    "v": "Sedang menulis banyak surat lamaran sekaligus",
+    "v": "Sedang menulis banyak proposal sekaligus",
     "src": "dd19ab3284"
   },
   "Yesterday": {
@@ -2149,7 +2153,7 @@
   },
   "iCloud Drive가 활성화되어 있는지 확인해주세요. 설정 > [사용자 이름] > iCloud > iCloud Drive를 켜주세요.": {
     "v": "Pastikan iCloud Drive aktif. Buka Pengaturan > [Nama Anda] > iCloud, lalu aktifkan iCloud Drive.",
-    "src": "0bd69616ad"
+    "src": "f96133a4ae"
   },
   "iCloud 동기화": {
     "v": "Sinkronisasi iCloud",
@@ -2208,7 +2212,7 @@
     "src": "fdf93be9b9"
   },
   "iCloud, 내보내기, 가져오기, 파일": {
-    "v": "iCloud, ekspor, impor, berkas, cadangan",
+    "v": "iCloud, ekspor, impor, file, cadangan",
     "src": "7b9ba2ab0b"
   },
   "iCloud에 로그인되어 있지 않습니다. 설정 > [사용자 이름] > iCloud에서 로그인해주세요.": {
@@ -2237,7 +2241,7 @@
   },
   "iOS 26 에서 지구본 줄과 배경색이 갈려 보이던 것을 고쳤어요. 두 부분이 한 장으로 이어져요": {
     "v": "Di iOS 26, baris ikon globe tidak lagi terlihat berbeda warna dari latar. Keduanya kini menyatu",
-    "src": "f31d08dd06"
+    "src": "639a1546a3"
   },
   "iOS 26 이상에서 사용할 수 있어요": {
     "v": "Tersedia di iOS 26 atau lebih baru",
@@ -2256,11 +2260,11 @@
     "src": "9b7e1a951c"
   },
   "iOS 앱에서 Pro를 구매하면 macOS에서도 자동으로 활성화됩니다.": {
-    "v": "Beli Pro di app iOS dan Pro otomatis aktif di macOS juga.",
+    "v": "Beli Pro di aplikasi iOS dan Pro otomatis aktif di macOS juga.",
     "src": "bd48e18f31"
   },
   "iOS 앱에서 Pro를 구매하면 이 Mac에서도 자동으로 활성화됩니다.": {
-    "v": "Beli Pro di app iOS dan Pro otomatis aktif di Mac ini juga.",
+    "v": "Beli Pro di aplikasi iOS dan Pro otomatis aktif di Mac ini juga.",
     "src": "a3d4c6b014"
   },
   "iPhone 15 Pro 이후 모델의 왼쪽 위 버튼이에요.": {
@@ -2268,19 +2272,19 @@
     "src": "8a7a5f8f2f"
   },
   "iPhone 단축어 앱에 이 앱의 동작이 들어가 있어요. 빠른 메모 적기와 보관함 열기를 자동화에 끼우거나 Siri 로 부를 수 있습니다.": {
-    "v": "Aksi app ini tersedia di app Pintasan di iPhone. Anda bisa memasukkan Tulis Catatan Cepat atau Buka Kotak Masuk ke otomatisasi, atau memanggilnya lewat Siri.",
+    "v": "Aksi aplikasi ini tersedia di aplikasi Pintasan di iPhone. Anda bisa memasukkan Tulis Catatan Cepat atau Buka Kotak Masuk ke otomatisasi, atau memanggilnya lewat Siri.",
     "src": "92102a1e4b"
   },
   "iPhone 설정에서 ClipKeyboard 키보드를 추가하세요. 딱 한 번만 하면 됩니다.": {
-    "v": "Tambahkan papan ketik ClipKeyboard di Pengaturan iPhone. Cukup sekali saja.",
+    "v": "Tambahkan keyboard ClipKeyboard di Pengaturan iPhone. Cukup sekali saja.",
     "src": "ca029e8c22"
   },
   "iPhone의 '색상 없이 구별'이 켜져 있어서, 이 설정을 꺼도 즐겨찾기와 분류에 든 단축어에는 하트와 분류 심볼이 보여요. 색만으로는 구별하기 어렵기 때문이에요.": {
-    "v": "'Bedakan Tanpa Warna' di iPhone sedang aktif, jadi meski pengaturan ini dimatikan, Frasa di Favorit dan di Tema tetap menampilkan simbol hati dan simbol tema. Warna saja sulit untuk membedakannya.",
+    "v": "'Bedakan Tanpa Warna' di iPhone sedang aktif, jadi meski pengaturan ini dimatikan, frasa di Favorit dan di kategori tetap menampilkan simbol hati dan simbol kategori. Warna saja sulit untuk membedakannya.",
     "src": "ea60faf8a6"
   },
   "macOS 전용 단축어 앱": {
-    "v": "App Frasa untuk macOS",
+    "v": "Aplikasi Frasa untuk macOS",
     "src": "00d512e1b7"
   },
   "space": {
@@ -2301,7 +2305,7 @@
   },
   "{고객명}님, 주문하신 상품이 오늘 발송되었습니다. 송장번호는 {송장번호}이고, 보통 1~2일 안에 도착합니다. 감사합니다.": {
     "v": "Halo {Nama pelanggan}, pesanan Anda sudah dikirim hari ini. Nomor resinya {Nomor resi}, biasanya tiba dalam 1~2 hari. Terima kasih.",
-    "src": "dcd1318a37"
+    "src": "6115cf5d50"
   },
   "{금액}": {
     "v": "{jumlah}",
@@ -2384,7 +2388,7 @@
     "src": "4c7eb35030"
   },
   "• iCloud와 별개로, 데이터를 파일로 직접 보관하는 가장 확실한 방법입니다\n• 가져오기는 현재 데이터를 지우지 않고 합칩니다(같은 항목은 최신본 유지)": {
-    "v": "• Terlepas dari iCloud, ini cara paling andal untuk menyimpan data Anda sebagai berkas\n• Impor menggabungkan data tanpa menghapus data saat ini (item yang sama memakai versi terbaru)",
+    "v": "• Terlepas dari iCloud, ini cara paling andal untuk menyimpan data Anda sebagai file\n• Impor menggabungkan data tanpa menghapus data saat ini (item yang sama memakai versi terbaru)",
     "src": "a5e5c4905c"
   },
   "• 백업 데이터는 iCloud에 안전하게 저장됩니다": {
@@ -2496,7 +2500,7 @@
     "src": "39a950aacd"
   },
   "가져올 글자 위를 손가락으로 쓸어 보세요. 두 손가락으로 벌리면 확대됩니다.": {
-    "v": "Geser jari di atas teks yang diinginkan. Cubit dengan dua jari untuk memperbesar.",
+    "v": "Usapkan jari di atas teks yang diinginkan. Renggangkan dua jari untuk memperbesar.",
     "src": "c5d9194284"
   },
   "가져올 단축어가 없어요": {
@@ -2629,7 +2633,7 @@
   },
   "강조된 칸만 채우면 나머지 문장은 그대로 완성돼요. 자주 쓰는 양식을 빠르게 입력하세요.": {
     "v": "Isi saja kolom yang disorot, sisa teksnya selesai dengan sendirinya. Masukkan format yang sering Anda pakai dengan cepat.",
-    "src": "3e6e29e035"
+    "src": "317f5c0472"
   },
   "같은 iCloud 계정의 iPhone과 Mac 사이에서 단축어를 자동으로 동기화합니다. Pro 또는 두 대째 상품으로 열리며, 실험적 기능이라 먼저 두 기기에서 잘 맞는지 확인해 보세요. 보안 단축어는 암호화된 채로 동기화됩니다.": {
     "v": "Menyinkronkan frasa secara otomatis antara iPhone dan Mac dengan akun iCloud yang sama. Terbuka dengan Pro atau paket Dua perangkat. Fitur ini masih eksperimental, jadi coba dulu di kedua perangkat. Frasa aman tetap terenkripsi saat disinkronkan.",
@@ -2853,7 +2857,7 @@
   },
   "고른 색은 키보드에서도 같이 써요. 갈래(카테고리) 색은 따로예요, 그건 \"무슨 종류인지\"를 말하는 색이라 그대로 둡니다.": {
     "v": "Warna yang Anda pilih juga dipakai di keyboard. Warna kategori terpisah, karena menunjukkan \"jenis apa ini\", jadi tidak diubah.",
-    "src": "f12d1b09b0"
+    "src": "f976ca510f"
   },
   "고름": {
     "v": "Merata",
@@ -2872,8 +2876,8 @@
     "src": "1499570ccd"
   },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
-    "v": "Ketuk \"Simpan sebagai Pintasan\" di daftar aksi lembar bagikan, dan langsung tersimpan tanpa membuka layar",
-    "src": "ff8f17e855"
+    "v": "Ketuk \"Simpan sebagai Frasa\" di daftar aksi lembar bagikan, dan langsung tersimpan tanpa membuka layar",
+    "src": "e008a1d3ab"
   },
   "공유하기": {
     "v": "Bagikan",
@@ -2961,11 +2965,11 @@
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 복사되고, 위아래로 쓸어 더 보기를 고르면 편집과 삭제를 할 수 있어요.": {
     "v": "Frasa Anda tersusun di bawahnya. Ketuk dua kali untuk menyalin, atau geser ke atas atau bawah lalu pilih Lainnya untuk mengedit atau menghapus.",
-    "src": "6e6877902e"
+    "src": "ee74325cf9"
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 편집과 삭제 메뉴가 열리고, 위아래로 쓸어 복사를 고르면 복사돼요.": {
     "v": "Frasa Anda tersusun di bawahnya. Ketuk dua kali untuk membuka menu edit dan hapus, atau geser ke atas atau bawah lalu pilih Salin.",
-    "src": "315b62d8db"
+    "src": "265a885e38"
   },
   "그 이름은 쓸 수 없어요. 이미 있거나 기본 탭과 같은 이름이에요.": {
     "v": "Nama itu tidak bisa dipakai. Sudah ada atau sama dengan tab bawaan.",
@@ -3293,7 +3297,7 @@
   },
   "기존에 쓰던 단축어를 불러오는 방법이 있습니다. iCloud 백업에서 복원할 수 있어요.": {
     "v": "Ada cara untuk memulihkan Frasa yang pernah Anda pakai. Anda bisa memulihkannya dari cadangan iCloud.",
-    "src": "25858c7c0b"
+    "src": "469801380e"
   },
   "기호": {
     "v": "Simbol",
@@ -3573,7 +3577,7 @@
   },
   "내용을 이어 더하면 스택이 돼요. 키보드에서 순서대로 입력됩니다.": {
     "v": "Tambah langkah lagi agar menjadi tumpukan. Langkahnya diketik berurutan dari keyboard.",
-    "src": "cbede5816d"
+    "src": "2f2d3537dd"
   },
   "내용을 입력하세요": {
     "v": "Masukkan isi",
@@ -3609,7 +3613,7 @@
   },
   "넣고 나서 매번 같은 자리를 고치시면 그 자리를 빈칸으로 만들지 물어봐요. 매번 같은 값으로 고치시면 저장해 둔 글을 그 값으로 바꿀지 물어봐요": {
     "v": "Jika Anda selalu mengubah bagian yang sama, kami tanya apakah bagian itu dijadikan kolom isian. Jika selalu diubah ke nilai yang sama, kami tawarkan memperbarui teks tersimpan",
-    "src": "cf9eec3a12"
+    "src": "008b8dd478"
   },
   "넣고 나서 매번 같은 자리만 바꾸시네요. 그 자리를 빈칸으로 만들까요?": {
     "v": "Anda selalu mengubah bagian yang sama. Jadikan kolom isian?",
@@ -3856,11 +3860,11 @@
     "src": "c1b76984d5"
   },
   "다른 앱에서 복사하면 여기 보여요": {
-    "v": "Salin sesuatu di app lain dan akan tampil di sini",
+    "v": "Salin sesuatu di aplikasi lain dan akan tampil di sini",
     "src": "20d42fe0e7"
   },
   "다른 앱에서 복사한 글이 임시함에 들어오는지 보기": {
-    "v": "Cek apakah teks yang disalin di app lain masuk ke Perlu Dipilah",
+    "v": "Cek apakah teks yang disalin di aplikasi lain masuk ke Perlu Dipilah",
     "src": "f631ac9ee5"
   },
   "다른 앱에서 붙여넣기": {
@@ -3868,7 +3872,7 @@
     "src": "43186426db"
   },
   "다른 앱에서 지구본 한 번": {
-    "v": "Ketuk ikon globe di app mana pun",
+    "v": "Ketuk ikon globe di aplikasi mana pun",
     "src": "360d6cba38"
   },
   "다른 앱에서 지구본을 누르면 이 키보드가 떠요": {
@@ -3880,15 +3884,15 @@
     "src": "d2d4003f73"
   },
   "다른 앱에서 키보드가 올라온 모습 그대로 보여줘요. 언제든 설정 > 첫 화면에서 목록으로 되돌릴 수 있어요.": {
-    "v": "Tampil persis seperti keyboard di aplikasi lain. Anda bisa kembali ke daftar kapan saja di Pengaturan › Layar awal.",
-    "src": "cb7bbc6371"
+    "v": "Tampil persis seperti keyboard di aplikasi lain. Anda bisa kembali ke daftar kapan saja di Pengaturan > Layar awal.",
+    "src": "5233ac5ce4"
   },
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Persis seperti tampilan keyboard di aplikasi lain. Ketuk untuk langsung mencobanya.",
     "src": "8a71491838"
   },
   "다른 앱에서 키보드를 바꿔 단축어를 눌러 바로 넣어 보기": {
-    "v": "Di app lain, beralih ke keyboard ini dan ketuk frasa untuk memasukkannya",
+    "v": "Di aplikasi lain, beralih ke keyboard ini dan ketuk frasa untuk memasukkannya",
     "src": "4558e6db86"
   },
   "다른 이름도 눌러 보세요": {
@@ -4145,10 +4149,10 @@
   },
   "단축어 마트에서 쓸 만한 문구를 골라 담을 수 있어요": {
     "v": "Pilih frasa siap pakai dari Mart Frasa",
-    "src": "c3f16946f5"
+    "src": "1538a611e1"
   },
   "단축어 마트와 카테고리 제안이 쓰임새에 맞는 것부터 나와요": {
-    "v": "Saran Pasar Frasa dan kategori menampilkan yang paling cocok untuk Anda lebih dulu",
+    "v": "Saran Mart Frasa dan kategori menampilkan yang paling cocok untuk Anda lebih dulu",
     "src": "17281b3ffc"
   },
   "단축어 만들기": {
@@ -4169,7 +4173,7 @@
   },
   "단축어 목록 화면에만 나타나요. 키보드는 그대로예요. '동작 줄이기'나 저전력 모드에서는 움직이는 것들이 쉬어요.": {
     "v": "Hanya muncul di daftar frasa. Keyboard tetap sama. Gerakan berhenti saat Kurangi Gerakan atau Mode Daya Rendah aktif.",
-    "src": "a7e2c56a00"
+    "src": "385fe0c881"
   },
   "단축어 목록에서 한 번 탭하면 카테고리·제목·내용을 읽어줍니다. 이중 탭하면 클립보드에 복사됩니다.\n\n위아래로 쓸어 넘기면 '즐겨찾기 추가', '삭제' 같은 추가 액션을 선택할 수 있습니다.": {
     "v": "Ketuk sekali frasa di daftar untuk mendengar kategori, judul, dan isinya. Ketuk dua kali untuk menyalin ke papan klip.\n\nGeser ke atas atau bawah untuk memilih aksi lain seperti 'Tambah ke favorit' atau 'Hapus'.",
@@ -4205,7 +4209,7 @@
   },
   "단축어 스킨": {
     "v": "Skin Frasa",
-    "src": "b40aedf213"
+    "src": "42a3f089b7"
   },
   "단축어 안에 {커서} 를 적어 두면, 넣은 뒤 커서가 그 자리에 섭니다. 뒷말을 이어 쓸 때 손이 덜 갑니다.": {
     "v": "Tulis {kursor} di dalam frasa, maka kursor berhenti di situ setelah frasa dimasukkan. Lebih mudah saat Anda lanjut menulis.",
@@ -4365,7 +4369,7 @@
   },
   "단축어를 만들 때 내용 칸의 파란 버튼 줄을 접었어요. 쓸 때 채우는 칸을 누르면 펼쳐지고, 한 번 펼치면 그대로 남아요": {
     "v": "Baris tombol biru di kolom isi kini dilipat. Ketuk baris kolom isian untuk membukanya, dan akan tetap terbuka",
-    "src": "5f67d90724"
+    "src": "f0baff96f3"
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "v": "Saat membuat frasa, ketuk Pindai teks, ambil foto, lalu usap bagian yang Anda perlukan dengan jari. Hanya teks itu yang masuk sebagai nilai: misalnya hanya nomor rekening dari buku tabungan, atau hanya nomor telepon dari kartu nama.",
@@ -4373,7 +4377,7 @@
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "v": "Memperbaiki aplikasi yang tertutup sendiri saat Anda menghapus langkah lanjutan ketika membuat frasa",
-    "src": "0a44ffa1ef"
+    "src": "fe057ee661"
   },
   "단축어를 만들다 저장하지 않고 나가면 여기에 자동으로 보관돼요.": {
     "v": "Jika Anda keluar saat membuat frasa tanpa menyimpan, frasa itu disimpan di sini secara otomatis.",
@@ -4448,11 +4452,11 @@
     "src": "9bcf7460e5"
   },
   "담을 글이 없어요. 먼저 글을 복사해 주세요.": {
-    "v": "Tidak ada yang bisa ditangkap. Salin teks dulu.",
+    "v": "Tidak ada yang bisa disimpan. Salin teks dulu.",
     "src": "c44bc79ce2"
   },
   "담지 못했어요. 잠시 뒤 다시 해 주세요.": {
-    "v": "Gagal menangkap. Coba lagi sebentar lagi.",
+    "v": "Gagal menyimpan. Coba lagi sebentar lagi.",
     "src": "d0ca351c51"
   },
   "답장 5개 넣어 두기": {
@@ -4552,7 +4556,7 @@
     "src": "b029663445"
   },
   "데이터가 성공적으로 복구되었습니다. 앱을 재시작하여 변경사항을 확인하세요.": {
-    "v": "Data berhasil dipulihkan. Mulai ulang app untuk melihat perubahannya.",
+    "v": "Data berhasil dipulihkan. Mulai ulang aplikasi untuk melihat perubahannya.",
     "src": "38f657018b"
   },
   "데이터를 iCloud에 안전하게 백업하세요": {
@@ -4568,7 +4572,7 @@
     "src": "2b8a741ff6"
   },
   "데이터를 준비하는 중 문제가 발생했습니다. 앱을 재시작하고 다시 시도해주세요.": {
-    "v": "Terjadi kesalahan saat menyiapkan data. Mulai ulang app lalu coba lagi.",
+    "v": "Terjadi kesalahan saat menyiapkan data. Mulai ulang aplikasi lalu coba lagi.",
     "src": "d6c5127e68"
   },
   "데이터를 파일 하나로 내보내고 가져올 수 있어요. 사진까지 함께 담겨요": {
@@ -4676,7 +4680,7 @@
     "src": "a991700699"
   },
   "동영상이 커서 키보드에서는 복사할 수 없어요. 앱에서 눌러 복사해 주세요": {
-    "v": "Video terlalu besar untuk disalin dari keyboard. Ketuk di app untuk menyalin",
+    "v": "Video terlalu besar untuk disalin dari keyboard. Ketuk di aplikasi untuk menyalin",
     "src": "9504625a98"
   },
   "동일한 PIN을 한 번 더 입력하세요.": {
@@ -4705,7 +4709,7 @@
   },
   "되돌리기, 복구, 지운 단축어": {
     "v": "urungkan, pulihkan, frasa terhapus, riwayat",
-    "src": "81cc973e65"
+    "src": "9ec632b48a"
   },
   "되돌릴 시점": {
     "v": "Titik pemulihan",
@@ -4927,7 +4931,7 @@
   },
   "만드는 건 쉬운데 꺼내 쓰는 게 어려운 거예요. 찾기와 순서를 봐야 해요.": {
     "v": "Membuatnya mudah, mengambilnya yang sulit. Perhatikan pencarian dan urutan.",
-    "src": "e2f7a105f7"
+    "src": "d1e8303602"
   },
   "만드는 법은 나중에 알아도 돼요. 먼저 눌러서 어떤 물건인지부터 보세요.": {
     "v": "Cara membuat sendiri bisa nanti. Ketuk satu dulu dan lihat fungsinya.",
@@ -4938,7 +4942,7 @@
     "src": "9a08b594f0"
   },
   "만든 단축어는 결제하지 않아도 계속 써요": {
-    "v": "Pintasan yang sudah dibuat tetap bisa dipakai tanpa bayar",
+    "v": "Frasa yang sudah dibuat tetap bisa dipakai tanpa bayar",
     "src": "0c7057a722"
   },
   "만든 단축어는 계속 무료로 넣을 수 있어요": {
@@ -4967,7 +4971,7 @@
   },
   "만들다 만 단축어만 임시저장, 열어만 봐도 쌓이던 문제 정리": {
     "v": "Hanya frasa yang benar-benar diubah disimpan sebagai draf, tidak lagi menumpuk",
-    "src": "9a225093b7"
+    "src": "957395f15d"
   },
   "만들어만 두고 안 쓰는 비율. 높으면 가치 전달이 덜 된 거예요.": {
     "v": "Rasio yang dibuat tapi tidak dipakai. Jika tinggi, nilainya belum tersampaikan.",
@@ -5038,7 +5042,7 @@
     "src": "3b3ef667b1"
   },
   "맥, 메뉴 막대": {
-    "v": "Mac, bilah menu",
+    "v": "Mac, bar menu",
     "src": "dbf4f07cee"
   },
   "맥에서 단축어 순서를 끌어다 바꾸고, 그 순서를 아이폰·키보드까지 동기화": {
@@ -5074,7 +5078,7 @@
     "src": "bdaf65bee7"
   },
   "메뉴바 아이콘: 🛶": {
-    "v": "Ikon bilah menu: 🛶",
+    "v": "Ikon bar menu: 🛶",
     "src": "7409cde120"
   },
   "메모": {
@@ -5255,7 +5259,7 @@
   },
   "목록에서 두 손가락으로 톡 치면 고르는 화면이 열려요. 카드를 꾹 누른 판에도 같은 길이 있어요": {
     "v": "Ketuk dua jari pada daftar untuk membuka mode pilih. Jalur yang sama ada di panel tekan lama",
-    "src": "524c7319e5"
+    "src": "d1ab3ed11e"
   },
   "목록에서 옆으로 넘기면 분류가 바뀌어요": {
     "v": "Geser ke samping di daftar untuk berganti kategori",
@@ -5291,7 +5295,7 @@
   },
   "무료 단축어 %d칸 남았어요. Pro로 무제한": {
     "v": "Sisa %d slot frasa gratis, beralih ke Pro untuk tanpa batas",
-    "src": "d879333325"
+    "src": "33d0a3ba02"
   },
   "무료 버전에서는 최근 %d개의 클립보드 기록만 저장됩니다.": {
     "v": "Versi gratis hanya menyimpan %d item papan klip terakhir.",
@@ -5422,15 +5426,15 @@
     "src": "dfa4b93279"
   },
   "문지르기 어려우면 읽은 줄을 목록에서 고를 수도 있어요": {
-    "v": "Jika menggeser sulit dilakukan, Anda bisa memilih dari daftar baris yang terbaca",
+    "v": "Jika mengusap sulit dilakukan, Anda bisa memilih dari daftar baris yang terbaca",
     "src": "e9211b1947"
   },
   "문지르는 대신 읽은 줄을 목록에서 고릅니다": {
-    "v": "Pilih dari daftar baris yang terbaca, bukan menggeser",
+    "v": "Pilih dari daftar baris yang terbaca, bukan mengusap",
     "src": "e7633c8a85"
   },
   "문질러 담기": {
-    "v": "Geser untuk Memilih",
+    "v": "Usap untuk Memilih",
     "src": "b54d0ad88b"
   },
   "묻기": {
@@ -5534,7 +5538,7 @@
     "src": "4ee1a6ee8e"
   },
   "방금 복사한 글이 있으면 키보드 맨 위에 띄워, 누르면 바로 들어가요. 전체 접근을 켜야 보여요.": {
-    "v": "Jika Anda baru menyalin sesuatu, itu muncul di atas papan ketik. Ketuk untuk menempel. Perlu akses penuh.",
+    "v": "Jika Anda baru menyalin sesuatu, itu muncul di atas keyboard. Ketuk untuk menempel. Perlu akses penuh.",
     "src": "9db195b10e"
   },
   "방금 복사한 글이 키보드 '최근'에 바로 담겨요. 저장할지 묻지 않고, 담긴 글은 %d일 뒤 저절로 지워져요.": {
@@ -5655,7 +5659,7 @@
   },
   "백업하기": {
     "v": "Cadangkan",
-    "src": "67082aa267"
+    "src": "892f8fc90b"
   },
   "백업할 내용 없음": {
     "v": "Tidak Ada yang Dicadangkan",
@@ -5690,7 +5694,7 @@
     "src": "75e443393c"
   },
   "버튼 한 번으로 담기": {
-    "v": "Tangkap dengan Satu Tekan",
+    "v": "Simpan dengan Sekali Tekan",
     "src": "215cd32f05"
   },
   "번역": {
@@ -5774,7 +5778,7 @@
     "src": "e65679ed25"
   },
   "병음이나 주음을 치면 자판 위에 한자 후보가 떠요. 긴 문장도 한 번에 바꿔요.": {
-    "v": "Ketik Pinyin atau Zhuyin, kandidat kanji muncul di atas tuts. Kalimat panjang pun bisa diubah sekaligus.",
+    "v": "Ketik Pinyin atau Zhuyin, kandidat hanzi muncul di atas tombol. Kalimat panjang pun bisa diubah sekaligus.",
     "src": "0f85937d63"
   },
   "보관된 원본": {
@@ -5830,7 +5834,7 @@
     "src": "8205e1634c"
   },
   "보내기를 누르면 메일 앱이 열려요. 메일에서 한 번 더 보내야 전달돼요. iCloud에 로그인하면 앱에서 바로 보내져요.": {
-    "v": "Mengetuk Kirim akan membuka app Mail, dan kamu perlu mengirim lagi dari sana. Masuk ke iCloud untuk mengirim langsung dari app.",
+    "v": "Mengetuk Kirim akan membuka aplikasi Mail, dan Anda perlu mengirim lagi dari sana. Masuk ke iCloud untuk mengirim langsung dari aplikasi.",
     "src": "ade455e417"
   },
   "보내면 말풍선이 돼요": {
@@ -5855,7 +5859,7 @@
   },
   "보안 PIN 삭제": {
     "v": "Hapus PIN Keamanan",
-    "src": "135ffb2861"
+    "src": "63b1150c7f"
   },
   "보안 PIN 설정": {
     "v": "Atur PIN Keamanan",
@@ -5935,7 +5939,7 @@
   },
   "보이스오버를 쓰실 때는 두 손가락 탭이 열리지 않아요. 그 몸짓은 읽기를 멈추는 데 이미 쓰이니까요": {
     "v": "Saat memakai VoiceOver, ketukan dua jari tidak membukanya, karena gerakan itu sudah dipakai untuk menjeda suara",
-    "src": "486cf6505b"
+    "src": "589f11209c"
   },
   "보통": {
     "v": "Sedang",
@@ -6002,7 +6006,7 @@
     "src": "cc8acc4959"
   },
   "복사됨 · 다른 앱에 붙여넣기 하세요": {
-    "v": "Disalin · tempel di app lain",
+    "v": "Disalin · tempel di aplikasi lain",
     "src": "d718cf55cb"
   },
   "복사됨!": {
@@ -6059,7 +6063,7 @@
   },
   "복사한 글로 단축어를 만들까요?": {
     "v": "Buat Frasa dari teks yang Anda salin?",
-    "src": "08ab6d55a6"
+    "src": "cf4a96356f"
   },
   "복사한 글로 만들기": {
     "v": "Pakai teks yang disalin",
@@ -6099,7 +6103,7 @@
   },
   "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
     "v": "Mengenali apakah yang Anda salin berupa email, tautan, atau rekening bank, memberi nama Frasa, dan merapikan isinya.",
-    "src": "966d56ddb3"
+    "src": "3a0e71ed26"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Yang Anda salin tersimpan otomatis",
@@ -6127,7 +6131,7 @@
   },
   "복사할 때 값이 저절로 저장되지 않아요. 한 번 쓰고 말 값으로 목록이 차던 것을 고쳤어요": {
     "v": "Menyalin tidak lagi menyimpan nilai dengan sendirinya, jadi nilai sekali pakai tidak memenuhi daftar",
-    "src": "03998369ee"
+    "src": "b8e1063ff1"
   },
   "복사해 두고 꺼내 쓰는 것, 이게 전부예요": {
     "v": "Salin, simpan, pakai. Itu saja",
@@ -6262,7 +6266,7 @@
     "src": "5d0bbd5f51"
   },
   "붙여넣기 옆에서 숫자 판으로 건너갑니다. 카드번호나 금액 몇 자를 넣으려고 키보드를 바꾸지 않아도 됩니다": {
-    "v": "Beralih ke tombol angka, tepat di sebelah tempel. Tak perlu ganti keyboard hanya untuk mengetik nomor kartu atau jumlah.",
+    "v": "Beralih ke papan angka, tepat di sebelah tempel. Tak perlu ganti keyboard hanya untuk mengetik nomor kartu atau jumlah.",
     "src": "e3389bc711"
   },
   "붙여넣기 키": {
@@ -6274,27 +6278,27 @@
     "src": "040f8c82f6"
   },
   "붙여넣기 팝업 없애는 방법": {
-    "v": "Cara menghentikan popup izin tempel",
+    "v": "Cara menghentikan pop-up izin tempel",
     "src": "6faacb1a67"
   },
   "붙여넣기 팝업이 자꾸 뜨나요?": {
-    "v": "Popup tempel terus muncul?",
+    "v": "Pop-up tempel terus muncul?",
     "src": "7b344c6011"
   },
   "붙여넣기 허용 팝업을 며칠 써 보신 뒤로 미뤘어요. 설치하자마자 묻지 않아요": {
     "v": "Izin tempel kini muncul setelah beberapa hari, tidak langsung setelah instal",
-    "src": "3bbbacb324"
+    "src": "bd289c4114"
   },
   "붙여넣기 허용을 한 번에, 클립보드 화면에서 iOS 설정으로 바로 이동": {
     "v": "Izinkan tempel sekali ketuk, langsung ke opsi tempel di Pengaturan iOS",
-    "src": "8364808060"
+    "src": "7a76c187dd"
   },
   "붙여넣기를 허용해 주세요": {
     "v": "Mohon izinkan tempel",
     "src": "6fb55e2113"
   },
   "붙여넣기를 허용해야 담을 수 있어요.": {
-    "v": "Izinkan menempel agar bisa ditangkap.",
+    "v": "Izinkan menempel agar bisa disimpan.",
     "src": "d420129e41"
   },
   "붙여넣어 담는 일이 잦네요": {
@@ -6487,7 +6491,7 @@
   },
   "빗대는 줄을 누르면 다른 것으로 바뀌어요. 영화 한 편이 안 와닿으면 30km 달리기, 드라마 4편, 커피 7잔으로요": {
     "v": "Ketuk baris perbandingan untuk menggantinya. Jika satu film kurang terasa, coba lari 30km, 4 episode drama, atau 7 cangkir kopi",
-    "src": "7a761cdf08"
+    "src": "47d9bb7d2a"
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Ketuk frasa yang bersinar",
@@ -6611,7 +6615,7 @@
   },
   "사용자가 직접 저장한 개수예요(온보딩 샘플 4개는 빼고 세요). 무료 한도(10개) 앞뒤를 촘촘히 끊었고, 9개는 따로 세요. 한 칸 남은 사람이라 할인 제안이 닿는 무리이고, 1~3개에 몰려 있으면 만들다 마는 거예요.": {
     "v": "Hanya menghitung yang disimpan sendiri oleh pengguna (4 contoh onboarding tidak dihitung). Kelompoknya dirapatkan di sekitar batas gratis 10, dan 9 dihitung sendiri: mereka tinggal selisih satu slot, kelompok yang bisa dijangkau tawaran diskon. Menumpuk di 1~3 berarti orang mulai lalu berhenti.",
-    "src": "2b219c8d9c"
+    "src": "262ef7fa73"
   },
   "사이 글자": {
     "v": "Karakter pemisah",
@@ -6635,7 +6639,7 @@
   },
   "사진 속 글자를 값으로 바로 넣을 수 있어요. 읽은 줄에서 필요한 것만 고르면 돼요": {
     "v": "Isi nilai langsung dari teks di foto. Cukup pilih baris yang Anda perlukan",
-    "src": "10d981a6a2"
+    "src": "d50accf8e9"
   },
   "사진 속 글자만 읽어 와요. 사진은 저장되지 않아요": {
     "v": "Hanya teks di foto yang diambil. Foto tidak disimpan",
@@ -6651,7 +6655,7 @@
   },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Impor teks dari foto atau kamera, foto kartu hanya mengambil nomor dan masa berlaku",
-    "src": "1aaeaf6685"
+    "src": "1953db957c"
   },
   "사진과 같은지 확인해 주세요": {
     "v": "Periksa apakah sesuai dengan foto",
@@ -6715,7 +6719,7 @@
   },
   "사진을 그대로 담아요. 누르면 사진이 복사돼요": {
     "v": "Menyimpan foto itu sendiri. Ketuk frasa untuk menyalin gambar",
-    "src": "6d3e8572d8"
+    "src": "2638794477"
   },
   "사진을 찍고 필요한 글자 위를 손가락으로 문지르면 그 부분만 값으로 들어와요. 통장 사진에서 계좌번호만 집어 올 수 있어요": {
     "v": "Ambil foto lalu usap teks yang Anda perlukan. Hanya bagian itu yang menjadi nilai, misalnya nomor rekening dari foto buku tabungan",
@@ -6818,8 +6822,8 @@
     "src": "ad7a7d7c7b"
   },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
-    "v": "Coba pulihkan dulu sebelum membuat yang baru. Menyimpan sekarang bisa menimpa berkas yang tidak terbaca.",
-    "src": "3ab760f536"
+    "v": "Coba pulihkan dulu sebelum membuat yang baru. Menyimpan sekarang bisa menimpa file yang tidak terbaca.",
+    "src": "28ff158304"
   },
   "새 단축어를 작성하거나 텍스트를 가져옵니다": {
     "v": "Tulis frasa baru atau impor teks.",
@@ -6875,7 +6879,7 @@
   },
   "새 페르소나의 추천 카테고리가 추가됩니다. 기존 카테고리는 유지됩니다.": {
     "v": "Persona baru akan menambahkan kategori yang direkomendasikan. Kategori yang ada tetap dipertahankan.",
-    "src": "8e74949d38"
+    "src": "7dd3c3b5bd"
   },
   "새로 만들기는 무료로 단축어 %1$d개, 템플릿 %2$d개, 스택 %3$d개, 이미지 단축어 %4$d개까지예요.": {
     "v": "Pembuatan baru gratis hingga %1$d frasa, %2$d templat, %3$d tumpukan, dan %4$d frasa gambar.",
@@ -6926,7 +6930,7 @@
     "src": "d8320c11e8"
   },
   "색에만 의존하지 않고 단축어를 구분하고 싶다면, 앱 설정 → 디스플레이 → 단축어 표시에서 '단축어 구분 표시'를 켜세요. 단축어 타입(템플릿·스택·보안) 아이콘·테두리와 즐겨찾기·카테고리 심볼이 함께 표시됩니다.": {
-    "v": "Untuk membedakan frasa tanpa bergantung pada warna saja, aktifkan 'Tampilkan penanda visual' di Pengaturan app → Tampilan → Tampilan frasa. Ikon dan bingkai tipe frasa (Templat/Tumpukan/Aman) serta simbol favorit dan kategori akan muncul.",
+    "v": "Untuk membedakan frasa tanpa bergantung pada warna saja, aktifkan 'Tampilkan penanda visual' di Pengaturan aplikasi → Tampilan → Tampilan frasa. Ikon dan bingkai tipe frasa (Templat/Tumpukan/Aman) serta simbol favorit dan kategori akan muncul.",
     "src": "807fe45653"
   },
   "색이 없어서 어디를 눌러야 하는지가 오히려 또렷해요. 갈래 색과 헷갈리지 않습니다.": {
@@ -6938,7 +6942,7 @@
     "src": "f69d0f1f79"
   },
   "샘플 단축어와 클립보드 기록을 채워 앱을 바로 체험해 봅니다. 켜는 순간 내 데이터는 안전하게 보관되고, 끄면 그대로 돌아옵니다.": {
-    "v": "Mengisi app dengan frasa contoh dan riwayat papan klip agar Anda bisa langsung mencobanya. Data Anda disimpan dengan aman saat ini diaktifkan, dan kembali seperti semula saat dimatikan.",
+    "v": "Mengisi aplikasi dengan frasa contoh dan riwayat papan klip agar Anda bisa langsung mencobanya. Data Anda disimpan dengan aman saat ini diaktifkan, dan kembali seperti semula saat dimatikan.",
     "src": "3275286eb0"
   },
   "샘플: 수정해서 사용하세요": {
@@ -7042,7 +7046,7 @@
     "src": "8cbbd63aa7"
   },
   "선택한 사용 패턴에 맞는 카테고리예요. 탭하면 만들어서 단축어를 한곳에 모을 수 있어요.": {
-    "v": "Kategori ini sesuai dengan cara Anda memakai app. Ketuk untuk membuatnya dan kumpulkan frasa Anda di satu tempat.",
+    "v": "Kategori ini sesuai dengan cara Anda memakai aplikasi. Ketuk untuk membuatnya dan kumpulkan frasa Anda di satu tempat.",
     "src": "57a4504040"
   },
   "선택한 시점의 데이터로 복원됩니다. 현재 데이터는 교체됩니다.": {
@@ -7055,7 +7059,7 @@
   },
   "설정 > [사용자 이름] > iCloud에서 로그인할 수 있습니다.": {
     "v": "Anda bisa masuk lewat Pengaturan > [Nama Pengguna] > iCloud.",
-    "src": "cafc41d516"
+    "src": "fd00460be8"
   },
   "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요.": {
     "v": "Ketik pintasan dari Pengaturan > Umum > Papan Ketik > Penggantian Teks lalu tekan spasi untuk menggantinya dengan frasa. Tekan hapus tepat setelahnya untuk membatalkan.",
@@ -7066,27 +7070,27 @@
     "src": "0b99e39c78"
   },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
-    "v": "Pilih layar awal (daftar frasa atau tampilan papan ketik) di Pengaturan > Layar awal, atau beralih langsung dari bilah alat",
-    "src": "97bb0d9bbe"
+    "v": "Pilih layar awal (daftar frasa atau tampilan keyboard) di Pengaturan > Layar awal, atau beralih langsung dari bilah alat",
+    "src": "1552924f13"
   },
   "설정 > 키보드 > 키보드 레이아웃에서 '최근' 탭을 끌 수 있어요.": {
-    "v": "Anda bisa mematikan tab Terbaru di Pengaturan > Papan Ketik > Tata letak papan ketik.",
+    "v": "Anda bisa mematikan tab Terbaru di Pengaturan > Keyboard > Tata Letak Keyboard.",
     "src": "8a319a45fb"
   },
   "설정 > 키보드에서 '전체 접근 허용'을 켜주세요": {
     "v": "Nyalakan 'Izinkan Akses Penuh' di Pengaturan > Papan Ketik",
-    "src": "3b70406a30"
+    "src": "f178d1a4c6"
   },
   "설정 → ClipKeyboard → '다른 앱에서 붙여넣기'를 '허용'으로 바꾸면 복사한 내용이 팝업 없이 바로 정리돼요.": {
-    "v": "Buka Pengaturan → ClipKeyboard → 'Tempel dari App Lain' lalu pilih 'Izinkan' agar teks yang disalin langsung tertata tanpa popup.",
+    "v": "Buka Pengaturan → ClipKeyboard → 'Tempel dari App Lain' lalu pilih 'Izinkan' agar teks yang disalin langsung tertata tanpa pop-up.",
     "src": "1fbaafbf1f"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 바꾸면 팝업 없이 바로 정리돼요.": {
-    "v": "Di Pengaturan → ClipKeyboard → Tempel dari App Lain → Izinkan, teks yang disalin langsung tertata: tanpa popup.",
-    "src": "5487be8894"
+    "v": "Di Pengaturan → ClipKeyboard → Tempel dari App Lain → Izinkan, teks yang disalin langsung tertata: tanpa pop-up.",
+    "src": "d29b40fc3d"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 설정하면 팝업이 더 이상 뜨지 않습니다.": {
-    "v": "Buka Pengaturan → ClipKeyboard → Tempel dari App Lain → Izinkan agar popup tidak muncul lagi.",
+    "v": "Buka Pengaturan → ClipKeyboard → Tempel dari App Lain → Izinkan agar pop-up tidak muncul lagi.",
     "src": "9c3aaaa819"
   },
   "설정 → 디스플레이 및 밝기 → 다크": {
@@ -7126,7 +7130,7 @@
     "src": "64252656f2"
   },
   "설정 앱에서 '동작 버튼'을 열어요": {
-    "v": "Buka Tombol Aksi di app Pengaturan",
+    "v": "Buka Tombol Aksi di aplikasi Pengaturan",
     "src": "05f9b57848"
   },
   "설정 앱에서 일반 ▸ 키보드 ▸ 키보드 ▸ 새로운 키보드 추가를 눌러요": {
@@ -7154,7 +7158,7 @@
     "src": "d5192660bf"
   },
   "설정 화면까지 전부 영어로 볼 수 있어요": {
-    "v": "Seluruh app, termasuk pengaturan, bisa dipakai dalam bahasa Inggris",
+    "v": "Seluruh aplikasi, termasuk pengaturan, bisa dipakai dalam bahasa Inggris",
     "src": "794e51d877"
   },
   "설정됨": {
@@ -7162,11 +7166,11 @@
     "src": "ecf6e35f24"
   },
   "설정에 '함께 쓰는 앱'이 생겼어요. 이어 쓰면 좋은 앱들을 장면으로 소개해요": {
-    "v": "Pengaturan kini punya 'App yang dipakai bersama', berisi app yang cocok dipasangkan, ditampilkan sebagai suasana sehari-hari",
+    "v": "Pengaturan kini punya 'Aplikasi yang cocok dipakai bersama', berisi aplikasi yang cocok dipasangkan, ditampilkan sebagai suasana sehari-hari",
     "src": "61b3d0a7b8"
   },
   "설정에서 '키보드'를 누르세요": {
-    "v": "Di Pengaturan, ketuk Keyboard",
+    "v": "Di Pengaturan, ketuk Papan Ketik",
     "src": "d4678e94b0"
   },
   "설정에서 보기": {
@@ -7174,7 +7178,7 @@
     "src": "2467463ac1"
   },
   "설정에서 언어를 고를 수 있어요. 고르는 즉시 바뀌고, 키보드는 다음에 열 때부터 따라와요": {
-    "v": "Pilih bahasa di Pengaturan. Langsung berubah, dan papan ketik menyusul saat dibuka berikutnya",
+    "v": "Pilih bahasa di Pengaturan. Langsung berubah, dan keyboard menyusul saat dibuka berikutnya",
     "src": "fbd49c84f0"
   },
   "설정에서 이렇게 하세요": {
@@ -7182,15 +7186,15 @@
     "src": "e8291faee7"
   },
   "설정에서 키 컬러를 고를 수 있어요. 일곱 가지 중에 고르면 앱과 키보드가 함께 그 색으로 바뀌어요": {
-    "v": "Pengaturan kini punya Warna tombol. Pilih dari tujuh warna, dan app serta papan ketik ikut berganti",
+    "v": "Pengaturan kini punya Warna aksen. Pilih dari tujuh warna, dan aplikasi serta keyboard ikut berganti",
     "src": "a661409c67"
   },
   "설정에서 키보드 연습하기를 뺐어요. 바로 위 키보드 설정 가이드가 같은 일을 하고 있었어요": {
-    "v": "Latihan papan ketik dihapus dari Pengaturan. Panduan pengaturan papan ketik tepat di atasnya sudah berfungsi sama",
+    "v": "Latihan keyboard dihapus dari Pengaturan. Panduan pengaturan keyboard tepat di atasnya sudah berfungsi sama",
     "src": "fbc4432156"
   },
   "설정에서 키보드를 켬": {
-    "v": "Papan ketik dinyalakan di Pengaturan",
+    "v": "Keyboard dinyalakan di Pengaturan",
     "src": "fac8ee9d9f"
   },
   "설정으로 이동": {
@@ -7294,7 +7298,7 @@
     "src": "2ea8ca9c8f"
   },
   "손가락으로 문질러 고릅니다. 문지르기 어려우면 오른쪽 위 줄로 고르기를 쓰세요.": {
-    "v": "Geser dengan jari untuk memilih. Jika sulit menggeser, gunakan Pilih per baris di kanan atas.",
+    "v": "Usap dengan jari untuk memilih. Jika sulit mengusap, gunakan Pilih per baris di kanan atas.",
     "src": "b4daa83b6a"
   },
   "손쉬운 사용": {
@@ -7370,23 +7374,23 @@
     "src": "e2fefe00c0"
   },
   "숫자 입력 (키보드에서 숫자패드 표시)": {
-    "v": "Input angka (menampilkan numpad di keyboard)",
+    "v": "Input angka (menampilkan papan angka di keyboard)",
     "src": "eed39cf0ac"
   },
   "숫자 판": {
-    "v": "Numpad",
+    "v": "Papan angka",
     "src": "3c6e50c1d7"
   },
   "숫자 판 키": {
-    "v": "Tombol numpad",
+    "v": "Tombol papan angka",
     "src": "e3c5a426b4"
   },
   "숫자 판, 보내기, 지우기, 전체 삭제 키를 펼칩니다": {
-    "v": "Menampilkan tombol numpad, kirim, hapus, dan hapus semua",
+    "v": "Menampilkan tombol papan angka, kirim, hapus, dan hapus semua",
     "src": "da15387b89"
   },
   "숫자 판, 지우기, 전체 삭제 키를 펼칩니다": {
-    "v": "Menampilkan tombol angka, hapus, dan hapus semua",
+    "v": "Menampilkan tombol papan angka, hapus, dan hapus semua",
     "src": "fc5aa3822b"
   },
   "숫자 하나가 어긋났어요. 카드에 적힌 번호와 다시 맞춰보세요.": {
@@ -7458,7 +7462,7 @@
     "src": "a37ee0d437"
   },
   "시스템 텍스트 크기를 키우면 단축어 제목·내용 미리보기·배지가 함께 커집니다. 앱 내 글꼴 크기 슬라이더로 키보드만 별도 조정도 가능합니다.": {
-    "v": "Jika ukuran teks sistem diperbesar, judul frasa, pratinjau isi, dan lencana ikut membesar. Anda juga bisa mengatur keyboard secara terpisah dengan penggeser ukuran font di app.",
+    "v": "Jika ukuran teks sistem diperbesar, judul frasa, pratinjau isi, dan lencana ikut membesar. Anda juga bisa mengatur keyboard secara terpisah dengan penggeser ukuran font di aplikasi.",
     "src": "7ec19c76e3"
   },
   "시스템과 같게": {
@@ -7654,15 +7658,15 @@
     "src": "4e24331461"
   },
   "아래 키보드가 바로 따라 바뀝니다. 나중에 설정에서 언제든 다시 바꿀 수 있어요.": {
-    "v": "Papan ketik di bawah langsung ikut berubah. Anda bisa mengubahnya lagi kapan saja di Pengaturan.",
+    "v": "Keyboard di bawah langsung ikut berubah. Anda bisa mengubahnya lagi kapan saja di Pengaturan.",
     "src": "1b81c2526e"
   },
   "아래 키보드에서 단축어를 눌러 보세요.": {
-    "v": "Ketuk frasa di papan ketik di bawah.",
+    "v": "Ketuk frasa di keyboard di bawah.",
     "src": "0636f72364"
   },
   "아래 키보드에서 단축어를 눌러 보세요. 길게 누르면 복사돼요.": {
-    "v": "Ketuk frasa di papan ketik di bawah. Tekan lama untuk menyalin.",
+    "v": "Ketuk frasa di keyboard di bawah. Tekan lama untuk menyalin.",
     "src": "c6945f2575"
   },
   "아래에서 '자동'을 고르시면 앱이 다시 알아서 맞춰요.": {
@@ -7711,7 +7715,7 @@
   },
   "아이폰에서 바꾼 순서도 맥의 모든 화면에 그대로 반영": {
     "v": "Urutan yang diatur di iPhone juga tampil di semua layar Mac",
-    "src": "f16491ac93"
+    "src": "78701b3f51"
   },
   "아이폰의 Pro와는 따로예요. Mac 앱은 한 번 사면 모든 기능이 열리고, 더 결제할 것이 없어요.": {
     "v": "Ini terpisah dari Pro di iPhone. Beli aplikasi Mac sekali, semua fitur langsung terbuka, tanpa biaya tambahan.",
@@ -7847,7 +7851,7 @@
   },
   "안녕하세요, {고객명}님. 주문번호 {주문번호} 교환 · 환불 요청 확인했습니다. 상품을 받은 뒤 2~3일 안에 처리해 드릴게요. 불편을 드려 죄송합니다.": {
     "v": "Halo {Nama pelanggan}, permintaan tukar atau pengembalian dana untuk pesanan {Nomor pesanan} sudah saya terima. Akan diproses dalam 2~3 hari setelah barang tiba kembali. Mohon maaf atas ketidaknyamanannya.",
-    "src": "cf8985c17c"
+    "src": "39c34dcd4b"
   },
   "안녕하세요, {수업명} 과제 제출합니다.\n학번: {학번}\n이름: {이름}\n첨부 파일 확인 부탁드립니다.": {
     "v": "Selamat siang, saya mengumpulkan tugas {mata kuliah}.\nNIM: {NIM}\nNama: {nama}\nMohon cek file terlampir.",
@@ -7903,7 +7907,7 @@
   },
   "앞뒤를 남기고 가운데만 줄여요. 앞이 비슷한 이름끼리도 구분돼요.": {
     "v": "Bagian awal dan akhir dipertahankan, bagian tengah dipersingkat, sehingga nama yang awalnya mirip tetap bisa dibedakan.",
-    "src": "74ec2e9cd2"
+    "src": "6e50c08324"
   },
   "앞에 세운 안내": {
     "v": "Petunjuk di depan",
@@ -7926,11 +7930,11 @@
     "src": "fe54a157a1"
   },
   "앱 실행 시 '붙여넣기 허용' 팝업이 뜬 경우, 아래 경로로 설정을 변경할 수 있습니다.": {
-    "v": "Jika pop-up 'Izinkan Tempel' muncul saat membuka app, Anda bisa mengubah pengaturannya lewat jalur di bawah.",
+    "v": "Jika pop-up 'Izinkan Tempel' muncul saat membuka aplikasi, Anda bisa mengubah pengaturannya lewat jalur di bawah.",
     "src": "f6bd74633b"
   },
   "앱 안 키보드 미리보기에서 글이 한 글자씩 흘러 들어가요": {
-    "v": "Di pratinjau dalam app, teks mengetik sendiri satu karakter demi satu",
+    "v": "Di pratinjau dalam aplikasi, teks mengetik sendiri satu karakter demi satu",
     "src": "af3721f47c"
   },
   "앱 안내 다시 듣기": {
@@ -7938,7 +7942,7 @@
     "src": "c11d632622"
   },
   "앱 안에서는 Face ID로 열립니다. 키보드에서만 번호를 묻는 이유는, iOS가 키보드에 Face ID를 열어 주지 않기 때문이에요.": {
-    "v": "Di dalam app, Anda membukanya dengan Face ID. Keyboard meminta nomor karena iOS tidak memberi keyboard akses ke Face ID.",
+    "v": "Di dalam aplikasi, Anda membukanya dengan Face ID. Keyboard meminta nomor karena iOS tidak memberi keyboard akses ke Face ID.",
     "src": "77a7fc6b11"
   },
   "앱 언어, 한국어, 영어": {
@@ -7946,27 +7950,27 @@
     "src": "76ea65d8a3"
   },
   "앱 이름 없이 Siri에게": {
-    "v": "Tanya Siri tanpa menyebut nama app",
+    "v": "Tanya Siri tanpa menyebut nama aplikasi",
     "src": "ea23c16175"
   },
   "앱 정보": {
-    "v": "Info App",
+    "v": "Info Aplikasi",
     "src": "d2f2fec867"
   },
   "앱 테마": {
-    "v": "Tema app",
+    "v": "Tema aplikasi",
     "src": "2fecaaedd4"
   },
   "앱에서 값 추가": {
-    "v": "Tambah nilai di app",
+    "v": "Tambah nilai di aplikasi",
     "src": "1ffb79bc22"
   },
   "앱에서 보안 PIN을 먼저 설정하세요": {
-    "v": "Atur PIN aman di app terlebih dahulu",
+    "v": "Atur PIN Keamanan di aplikasi terlebih dahulu",
     "src": "62a3e0422a"
   },
   "앱에서 탭하면 값 목록에서 골라 복사, 키보드에선 2/3 분할로 값을 하나씩 입력": {
-    "v": "Ketuk di app untuk memilih nilai dari daftar. Di keyboard, tampilan terbagi 2/3 memasukkan nilai satu per satu",
+    "v": "Ketuk di aplikasi untuk memilih nilai dari daftar. Di keyboard, tampilan terbagi 2/3 memasukkan nilai satu per satu",
     "src": "b858ffcd9a"
   },
   "앱은 쓰는 만큼 기능을 하나씩 꺼내 보여요. 켜면 아직 꺼내지 않은 기능도 처음부터 화면에 둬요.": {
@@ -7978,15 +7982,15 @@
     "src": "003f6f3717"
   },
   "앱을 다시 열 때 잠깐 멈추던 것을 고쳤어요. 맥에서 복사한 것을 가져오느라 기다리던 자리를 화면 밖으로 옮겼어요": {
-    "v": "Perbaikan jeda singkat saat membuka kembali app. Menunggu isi papan klip dari Mac kini tidak lagi menghambat tampilan layar",
-    "src": "c32d803c2a"
+    "v": "Perbaikan jeda singkat saat membuka kembali aplikasi. Menunggu isi papan klip dari Mac kini tidak lagi menghambat tampilan layar",
+    "src": "cf06f657f6"
   },
   "앱을 연 설치": {
-    "v": "Instalasi yang membuka app",
+    "v": "Instalasi yang membuka aplikasi",
     "src": "b69ef57777"
   },
   "앱을 연 횟수": {
-    "v": "Jumlah app dibuka",
+    "v": "Jumlah aplikasi dibuka",
     "src": "a2144ee186"
   },
   "앱을 열고 고른 단축어의 값을 복사합니다.": {
@@ -7994,27 +7998,27 @@
     "src": "0e182bf08a"
   },
   "앱을 열다가 멈추던 것을 고쳤어요. iCloud 준비가 첫 화면을 그리는 일과 같은 줄에 서 있었어요": {
-    "v": "Perbaikan app macet saat dibuka. Persiapan iCloud tidak lagi antre bersama penggambaran layar pertama",
+    "v": "Perbaikan aplikasi macet saat dibuka. Persiapan iCloud tidak lagi antre bersama penggambaran layar pertama",
     "src": "17250f554d"
   },
   "앱을 열다가 멈추던 문제를 고쳤어요. iCloud 준비를 첫 화면 그리는 일에서 떼어 놓았어요": {
-    "v": "Perbaikan app membeku saat dibuka. Persiapan iCloud tidak lagi menahan layar pertama.",
+    "v": "Perbaikan aplikasi membeku saat dibuka. Persiapan iCloud tidak lagi menahan layar pertama.",
     "src": "e93289c28f"
   },
   "앱을 열면 키보드가 올라온 모습 그대로, 눌러서 바로 써 볼 수 있어요": {
-    "v": "Buka app dan lihat keyboard persis seperti tampilannya di tempat lain, ketuk untuk langsung mencobanya",
-    "src": "3ceb147461"
+    "v": "Buka aplikasi dan lihat keyboard persis seperti tampilannya di tempat lain, ketuk untuk langsung mencobanya",
+    "src": "1bd01614ff"
   },
   "앱을 열면 키보드가 올라온 모습이 그대로 보여요": {
-    "v": "Buka app dan Anda akan melihat keyboard persis seperti tampilannya di tempat lain",
+    "v": "Buka aplikasi dan Anda akan melihat keyboard persis seperti tampilannya di tempat lain",
     "src": "282a67625c"
   },
   "앱을 열어 전체 접근 허용을 켜는 법을 봅니다": {
-    "v": "Membuka app untuk menunjukkan cara mengaktifkan Akses Penuh",
+    "v": "Membuka aplikasi untuk menunjukkan cara mengaktifkan Akses Penuh",
     "src": "17a89c693d"
   },
   "앱을 켤 때 단축어가 위에서 내려오거나 흔들리던 것을 없앴어요": {
-    "v": "Frasa tidak lagi turun atau bergoyang saat app dibuka",
+    "v": "Frasa tidak lagi turun atau bergoyang saat aplikasi dibuka",
     "src": "3e208a2bde"
   },
   "앱의 iCloud 백업과 다른 기기에 싣지 않아요": {
@@ -8026,7 +8030,7 @@
     "src": "c8bfe65f7e"
   },
   "앱의 판단이 틀렸을 때만 고르세요.": {
-    "v": "Pilih hanya jika penilaian app salah.",
+    "v": "Pilih hanya jika penilaian aplikasi salah.",
     "src": "e2a5f4f4c5"
   },
   "앱이 모은 복사 기록과 키보드에서 저장한 글이 한곳에 모여요. 누르면 바로 입력되고, 길게 누르면 복사돼요.": {
@@ -8038,15 +8042,15 @@
     "src": "2d5af79ef1"
   },
   "앱이 빨라졌어요. 켤 때 멎던 구간이 없어지고, 첫 10초에 쓰는 시간이 절반으로 줄었어요": {
-    "v": "App jadi lebih cepat. Jeda saat dibuka sudah hilang dan beban kerja di sepuluh detik pertama berkurang setengahnya",
+    "v": "Aplikasi jadi lebih cepat. Jeda saat dibuka sudah hilang dan beban kerja di sepuluh detik pertama berkurang setengahnya",
     "src": "18644cb962"
   },
   "앱이 알아서 채우는 이름이라 쓸 수 없어요. 다른 이름으로 적어 주세요.": {
-    "v": "Nama itu diisi otomatis oleh app, jadi tidak bisa dipakai. Gunakan nama lain.",
+    "v": "Nama itu diisi otomatis oleh aplikasi, jadi tidak bisa dipakai. Gunakan nama lain.",
     "src": "6a76be78a0"
   },
   "앱이 처음에 만들어 둔 카테고리예요. 쓰시는 대로 이름을 정해 주세요.": {
-    "v": "Kategori ini dibuat oleh app. Beri nama sesuai cara Anda memakainya.",
+    "v": "Kategori ini dibuat oleh aplikasi. Beri nama sesuai cara Anda memakainya.",
     "src": "00f79a61d8"
   },
   "약 %d분": {
@@ -8078,11 +8082,11 @@
     "src": "3950396e54"
   },
   "어떤 단축어를 알려 드릴까요?": {
-    "v": "Frasa mana yang kamu mau?",
+    "v": "Frasa mana yang Anda inginkan?",
     "src": "c32047b016"
   },
   "어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.": {
-    "v": "Menghitung, hanya di perangkat ini, pintasan mana yang Anda masukkan setelah sebuah kata, lalu menampilkannya di samping tombol pintasan saat Anda mengetik kata itu lagi. Ketikan tidak disimpan. Jika dimatikan, yang sudah dipelajari dihapus.",
+    "v": "Menghitung, hanya di perangkat ini, frasa mana yang Anda masukkan setelah sebuah kata, lalu menampilkannya di samping tombol frasa saat Anda mengetik kata itu lagi. Ketikan tidak disimpan. Jika dimatikan, yang sudah dipelajari dihapus.",
     "src": "aa1f5813cb"
   },
   "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.": {
@@ -8094,7 +8098,7 @@
     "src": "a26f1a2ba4"
   },
   "어떤 앱에서든 글을 고르고 공유에서 ClipKeyboard 를 누르면 단축어가 됩니다. 앱을 열지 않아도 돼요.": {
-    "v": "Pilih teks di app mana pun, ketuk Bagikan, pilih ClipKeyboard, dan teks itu menjadi frasa. Tidak perlu membuka app.",
+    "v": "Pilih teks di aplikasi mana pun, ketuk Bagikan, pilih ClipKeyboard, dan teks itu menjadi frasa. Tidak perlu membuka aplikasi.",
     "src": "dab67cc7cb"
   },
   "어떻게 사용하실 예정인가요?": {
@@ -8806,7 +8810,7 @@
     "src": "259ccf35b2"
   },
   "이 앱은 아이폰 키보드에서 쓰는 앱이라 Mac에서는 단축어를 넣을 수 없어요. Mac용 탭클립키보드는 메뉴 막대와 단축키로 어느 앱에서나 바로 붙여넣어요.": {
-    "v": "App ini bekerja lewat papan ketik iPhone, jadi tidak bisa mengetik frasa Anda di Mac. ClipKeyboard untuk Mac menempelkannya ke app mana pun lewat bilah menu atau pintasan keyboard.",
+    "v": "Aplikasi ini bekerja lewat keyboard iPhone, jadi tidak bisa mengetik frasa Anda di Mac. ClipKeyboard untuk Mac menempelkannya ke aplikasi mana pun lewat bar menu atau pintasan keyboard.",
     "src": "2e5ad98226"
   },
   "이 앱을 쓰느라 든 시간": {
@@ -8999,7 +9003,7 @@
   },
   "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 제어로 부를 수 있어요": {
     "v": "Tombol tanpa label kini punya nama untuk VoiceOver dan Kontrol Suara",
-    "src": "a2fc667de4"
+    "src": "2c2f9b5d76"
   },
   "이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.": {
     "v": "Nama ini ditentukan iOS. Teks yang Anda ketik dan frasa Anda tidak dikirim ke mana pun. Semuanya tetap di perangkat ini.",
@@ -9023,7 +9027,7 @@
   },
   "이미 %d분을 아꼈어요. Pro로 무제한으로 계속": {
     "v": "Anda sudah menghemat %d menit, lanjut tanpa batas dengan Pro",
-    "src": "e36e909b40"
+    "src": "10cf10dc3f"
   },
   "이미 ClipKeyboard로 %d분을 아꼈어요. Pro로 무제한으로 계속 아끼세요.": {
     "v": "Anda sudah menghemat %d menit dengan ClipKeyboard. Beralih ke Pro agar terus hemat tanpa batas.",
@@ -9079,7 +9083,7 @@
   },
   "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
     "v": "Jika Frasa gambar berupa kupon, Anda diingatkan 3 hari dan 1 hari sebelum kedaluwarsa. Gambar lain yang memuat tanggal diingatkan sehari sebelumnya. Teks hanya dibaca di perangkat ini.",
-    "src": "63c242ca7b"
+    "src": "ae44c5156b"
   },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Ketuk frasa gambar untuk melihat apa yang disalin",
@@ -9091,7 +9095,7 @@
   },
   "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
     "v": "Membaca tanggal kedaluwarsa kupon atau tanggal lain pada Frasa gambar, lalu mengingatkan Anda sebelum hari itu.",
-    "src": "1d30a0b7e8"
+    "src": "17937d7785"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "v": "Sudut membulat pada tombol frasa gambar kini ikut merespons ketukan",
@@ -9548,7 +9552,7 @@
     "src": "1c5683872d"
   },
   "자주 넣는 단축어 꺼내 주기": {
-    "v": "Sarankan pintasan yang sering dipakai",
+    "v": "Sarankan frasa yang sering dipakai",
     "src": "40ce387124"
   },
   "자주 넣은 글": {
@@ -9593,7 +9597,7 @@
   },
   "자주 쓰는 이메일 (선택 사항)": {
     "v": "Email yang sering dipakai (opsional)",
-    "src": "6a87e208ab"
+    "src": "fee7e03d4b"
   },
   "자주 쓰는 정보를 먼저 등록해드릴게요.": {
     "v": "Mari mulai dengan menyimpan info yang sering Anda pakai.",
@@ -9601,7 +9605,7 @@
   },
   "자주 쓰는 카테고리를 미리 만들어 드릴게요. 나중에 자유롭게 바꿀 수 있어요.": {
     "v": "Kami akan menyiapkan kategori yang umum dipakai. Anda bisa mengubahnya kapan saja.",
-    "src": "558a5fc53e"
+    "src": "abcafe7702"
   },
   "자주 씀: %@": {
     "v": "Sering dipakai: %@",
@@ -9648,7 +9652,7 @@
     "src": "00c157a5f2"
   },
   "자판의 언어 키로 언어를 바꿔요. 순서는 입력 언어에서 정해요": {
-    "v": "Ganti bahasa dengan tombol bahasa. Atur urutannya di Bahasa Pengetikan",
+    "v": "Ganti bahasa dengan tombol bahasa. Atur urutannya di Bahasa Input",
     "src": "87f235ee07"
   },
   "작게": {
@@ -9749,7 +9753,7 @@
   },
   "저장된 보안 PIN을 삭제합니다": {
     "v": "Hapus PIN keamanan yang tersimpan",
-    "src": "9f05558b66"
+    "src": "3feefde4ff"
   },
   "저장된 클립보드 항목이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.": {
     "v": "Semua item Papan Klip yang tersimpan akan dihapus. Tindakan ini tidak dapat dibatalkan.",
@@ -9773,7 +9777,7 @@
   },
   "저장하는 도중 앱이 닫혀도 원본이 깨지지 않아요": {
     "v": "Data Anda tetap utuh meski aplikasi tertutup saat menyimpan",
-    "src": "f57839b480"
+    "src": "328fc62c26"
   },
   "저장하면 키보드가 이 모습이 돼요. 키를 눌러 뺄 것을 빼고, 제목·자물쇠는 목록에서 손보세요.": {
     "v": "Beginilah tampilan keyboard Anda. Ketuk tombol untuk mengecualikannya; ubah judul dan kunci di daftar.",
@@ -9793,7 +9797,7 @@
   },
   "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
     "v": "Memberi tahu isi frasa tersimpan dan meneruskannya sebagai teks.",
-    "src": "c3e17d960f"
+    "src": "6fa98c0cbe"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "v": "Menyalin nilai Frasa yang tersimpan ke Papan Klip.",
@@ -10000,7 +10004,7 @@
     "src": "2a7cf909ec"
   },
   "정리 기능을 실제로 쓰는 비율이에요.": {
-    "v": "Persentase yang benar-benar memakai fitur pengaturan.",
+    "v": "Persentase yang benar-benar memakai fitur penataan.",
     "src": "210a60ada5"
   },
   "정리할 것이 없어요": {
@@ -10008,8 +10012,8 @@
     "src": "1c4ea1521c"
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
-    "v": "Merapikan tidak akan menghapus Frasa. Jika Anda menghapus kategori, Frasa di dalamnya dipindahkan ke tab Dasar.",
-    "src": "1b17ee9358"
+    "v": "Merapikan tidak akan menghapus Frasa. Jika Anda menghapus kategori, Frasa di dalamnya dipindahkan ke tab Umum.",
+    "src": "ec4d65c4d5"
   },
   "정말 백업할까요?": {
     "v": "Tetap cadangkan?",
@@ -10077,7 +10081,7 @@
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사돼요. 제어센터에 '값 복사' 버튼을 추가해 보세요": {
     "v": "Pusat Kontrol dan Widget kini menyalin tanpa membuka aplikasi. Coba tambahkan tombol Salin Nilai",
-    "src": "afa3f54f90"
+    "src": "6e0d62a4d7"
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사해요": {
     "v": "Salin dari Pusat Kontrol dan Widget tanpa membuka aplikasi",
@@ -10452,7 +10456,7 @@
     "src": "a8e5d9833f"
   },
   "차량번호": {
-    "v": "Plat Kendaraan",
+    "v": "Pelat Nomor",
     "src": "966342687f"
   },
   "차분한 파랑이에요. 갈래 칩의 파랑과 나란히 서니 헷갈릴 수 있어요.": {
@@ -10493,7 +10497,7 @@
   },
   "채우는 칸만 펼치고 나머지는 한 줄로 접어요. 빈칸이 여럿이어도 굴리지 않고 다 보입니다. 끄면 전부 펼쳐요.": {
     "v": "Hanya kolom isian yang sedang diisi yang terbuka, sisanya dilipat jadi satu baris. Beberapa kolom tetap muat tanpa menggulir. Matikan untuk membuka semuanya.",
-    "src": "2b64b3b33b"
+    "src": "0135618e20"
   },
   "채우는 칸이 뭔지 같은 문장을 값만 바꿔 두 줄로 보여줘요. { } 기호는 어디서도 안 보여요": {
     "v": "Lihat fungsi kolom isian: kalimat yang sama ditampilkan dua kali dengan nilai berbeda, tanpa { } di mana pun",
@@ -10620,12 +10624,12 @@
     "src": "5c6acbd13a"
   },
   "체크 도장은 언제나 연두예요. 축하 카드의 도장만 혼자 키 컬러를 따라가고 있었어요": {
-    "v": "Stempel centang selalu hijau muda. Hanya stempel di kartu perayaan yang masih mengikuti warna utama",
-    "src": "0e6c9a5266"
+    "v": "Stempel centang selalu hijau muda. Hanya stempel di kartu perayaan yang masih mengikuti warna aksen",
+    "src": "61f6c51dd9"
   },
   "체크 표시는 언제나 연두예요. 골랐다는 말은 원래 자기 색을 갖고 있어서, 키 컬러를 따라가지 않아요": {
-    "v": "Tanda centang selalu hijau muda. Memilih punya warnanya sendiri, jadi tidak lagi mengikuti warna utama Anda",
-    "src": "380d35ba66"
+    "v": "Tanda centang selalu hijau muda. Memilih punya warnanya sendiri, jadi tidak lagi mengikuti warna aksen Anda",
+    "src": "98dd57fc8f"
   },
   "체크섬을 통과했어요.": {
     "v": "Checksum lolos.",
@@ -10789,7 +10793,7 @@
   },
   "출근 보고": {
     "v": "Laporan pagi",
-    "src": "ebbdafaa53"
+    "src": "70ab2f87d9"
   },
   "출력 예시": {
     "v": "Contoh hasil",
@@ -10829,7 +10833,7 @@
   },
   "친구들에게 알리기 영상에서 큰 자리에 아낀 시간 대신 그걸 빗댄 것이 서요. 12.5km 달리기, 드라마 8편, 책 3권, 마라톤 4번처럼요": {
     "v": "Video bagikan kini menampilkan padanan waktu yang Anda hemat di tulisan besar, bukan waktunya: lari 12,5 km, 8 episode drama, 3 buku, 4 maraton",
-    "src": "f535197f88"
+    "src": "4afd615656"
   },
   "친구들에게 알리기를 누르면 영상을 먼저 보고 나서 보낼 수 있어요": {
     "v": "Beri tahu teman kini menampilkan videonya dulu, jadi Anda bisa memutuskan sebelum mengirim.",
@@ -10897,7 +10901,7 @@
   },
   "카드에 살며시 보여줄 한 줄, 비우면 자동 요약": {
     "v": "Satu baris yang tampil halus di kartu, kosongkan untuk ringkasan otomatis",
-    "src": "471cda0a06"
+    "src": "7901f5c7d1"
   },
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "v": "Masukkan semua angka yang tertera pada kartu",
@@ -11072,7 +11076,7 @@
     "src": "1e6e35cd9a"
   },
   "칸마다 따로 셉니다. 켰는데 안 떴다면 아직 안 불러냈거나 전체 접근 없이 써서 흔적이 안 남은 거예요. 꺼내 쓴 설치는 키보드든 앱 안 복사든 실제로 쓴 사람이에요. 새 지표를 안 보낸 옛 기록 %d개는 뺐어요.": {
-    "v": "Setiap langkah dihitung sendiri. Jika diaktifkan tapi tidak muncul, berarti belum ditampilkan, atau dipakai tanpa Akses Penuh sehingga tidak ada jejak. Frasa terpakai mencakup siapa pun yang benar-benar memakainya, lewat keyboard atau salin di app. %d catatan lama tanpa metrik baru tidak disertakan.",
+    "v": "Setiap langkah dihitung sendiri. Jika diaktifkan tapi tidak muncul, berarti belum ditampilkan, atau dipakai tanpa Akses Penuh sehingga tidak ada jejak. Frasa terpakai mencakup siapa pun yang benar-benar memakainya, lewat keyboard atau salin di aplikasi. %d catatan lama tanpa metrik baru tidak disertakan.",
     "src": "b626346872"
   },
   "칸에 맞는 단축어 먼저": {
@@ -11128,8 +11132,8 @@
     "src": "17fa569c64"
   },
   "켜면 앱에서 단축어를 눌렀을 때 복사하지 않고 편집 · 삭제 메뉴를 열어요. 복사는 길게 눌러서 해요. 키보드는 그대로예요.": {
-    "v": "Jika aktif, mengetuk Frasa di aplikasi tidak menyalinnya, tetapi membuka menu ubah dan hapus. Tekan lama untuk menyalin. Papan ketik tetap sama.",
-    "src": "2ed3bdc2e7"
+    "v": "Jika aktif, mengetuk Frasa di aplikasi tidak menyalinnya, tetapi membuka menu ubah dan hapus. Tekan lama untuk menyalin. Keyboard tetap sama.",
+    "src": "22920c6ff0"
   },
   "켜셨다면 키보드를 한 번 띄우면 바로 '켜짐'으로 바뀌어요. iOS가 키보드가 뜰 때만 알려 줘서요.": {
     "v": "Jika sudah Anda aktifkan, munculkan keyboard sekali dan status berubah jadi Aktif. iOS hanya memberi tahu saat keyboard terbuka.",
@@ -11272,7 +11276,7 @@
     "src": "c019883740"
   },
   "클립보드 담기": {
-    "v": "Tangkap Papan Klip",
+    "v": "Simpan Papan Klip",
     "src": "a9914dba0c"
   },
   "클립보드 사용": {
@@ -11300,8 +11304,8 @@
     "src": "573f1175e9"
   },
   "클립보드는 설정 > 내 데이터로, 사용 기록은 탭으로 자리를 바꿨어요": {
-    "v": "Papan klip pindah ke Pengaturan › Data saya, dan Penggunaan kini menjadi tab.",
-    "src": "8743e35ef0"
+    "v": "Papan klip pindah ke Pengaturan > Data saya, dan Riwayat pemakaian kini menjadi tab.",
+    "src": "e59165761a"
   },
   "클립보드에 복사": {
     "v": "Salin ke Papan Klip",
@@ -11336,7 +11340,7 @@
     "src": "dbb33b166d"
   },
   "클립키보드 하나만 남기면 지구본은 빠지지만, 맨 아래 띠는 남아요. 이모지를 쓰려면 이모티콘 키보드는 남겨 두세요.": {
-    "v": "Jika hanya ClipKeyboard yang tersisa, globe akan hilang, tetapi bilah di paling bawah tetap ada. Untuk memakai emoji, biarkan papan ketik Emoji tetap ada.",
+    "v": "Jika hanya ClipKeyboard yang tersisa, globe akan hilang, tetapi bilah di paling bawah tetap ada. Untuk memakai emoji, biarkan keyboard Emoji tetap ada.",
     "src": "5148e9e15c"
   },
   "클립키보드로 벌써 %d시간을 아꼈어요": {
@@ -11349,7 +11353,7 @@
   },
   "클립키보드예요. 자주 쓰는 글을 단축어로 담아 두고 키보드에서 바로 넣는 앱이에요. 화면 맨 위에는 지금 보는 카테고리 이름이 있고, 두 번 탭하면 다른 카테고리를 고를 수 있어요. 오른쪽 위 추가 단추로 새 단축어를 만들어요.": {
     "v": "Ini ClipKeyboard. Simpan teks yang sering Anda pakai sebagai frasa, lalu sisipkan langsung dari keyboard. Di bagian atas layar ada nama kategori yang sedang Anda lihat. Ketuk dua kali untuk memilih kategori lain. Gunakan tombol Tambah di kanan atas untuk membuat frasa baru.",
-    "src": "7ca620198a"
+    "src": "9c4b8ed31b"
   },
   "키 개수·높이·글자 크기·색을 취향대로 바꿀 수 있어요. 한 화면에 여덟 개를 띄우는 사람도 있습니다.": {
     "v": "Jumlah, tinggi, ukuran teks, dan warna tombol bisa Anda atur sendiri. Ada yang memuat delapan tombol dalam satu layar.",
@@ -11360,7 +11364,7 @@
     "src": "d57baead37"
   },
   "키 컬러": {
-    "v": "Warna tombol",
+    "v": "Warna aksen",
     "src": "15eaab3734"
   },
   "키 크기와 개수": {
@@ -11397,7 +11401,7 @@
   },
   "키보드 검색에서 한글이 흩어지던 문제 수정, 이제 정확히 조합돼 찾아져요": {
     "v": "Memperbaiki huruf Korea yang terpisah di pencarian keyboard, kini tersusun dan ditemukan dengan benar",
-    "src": "38763963ab"
+    "src": "7a96e40eab"
   },
   "키보드 검색창에 한글을 칠 때 글자가 깨지던 것을 고쳤어요": {
     "v": "Memperbaiki huruf Korea yang terpecah di kolom pencarian keyboard",
@@ -11452,7 +11456,7 @@
     "src": "a814060f7e"
   },
   "키보드 목록에서 ClipKeyboard를 탭한 후, '전체 접근 허용'을 켜주세요.\n앱에 저장한 단축어를 키보드가 꺼내 오려면 필요해요. 치시는 글자는 기기 밖으로 보내지 않아요.": {
-    "v": "Ketuk ClipKeyboard di daftar keyboard, lalu aktifkan 'Izinkan Akses Penuh'.\nIni diperlukan agar keyboard bisa mengambil frasa yang tersimpan di app. Apa yang Anda ketik tidak pernah keluar dari perangkat.",
+    "v": "Ketuk ClipKeyboard di daftar keyboard, lalu aktifkan 'Izinkan Akses Penuh'.\nIni diperlukan agar keyboard bisa mengambil frasa yang tersimpan di aplikasi. Apa yang Anda ketik tidak pernah keluar dari perangkat.",
     "src": "c58bbb62f3"
   },
   "키보드 미리보기": {
@@ -11492,7 +11496,7 @@
     "src": "e0268e2ed3"
   },
   "키보드 안에서 문구 순서를 바꿔요. 순서를 고치려고 앱까지 다녀와야 하면 대개 안 고치니까요": {
-    "v": "Ubah urutan frasa langsung dari keyboard. Kalau mengubah urutan harus kembali ke app dulu, kebanyakan orang tidak akan mengubahnya",
+    "v": "Ubah urutan frasa langsung dari keyboard. Kalau mengubah urutan harus kembali ke aplikasi dulu, kebanyakan orang tidak akan mengubahnya",
     "src": "89239cc1dd"
   },
   "키보드 연습": {
@@ -11508,7 +11512,7 @@
     "src": "ace3023374"
   },
   "키보드 위줄에 보내기 키가 생겼어요. 단축어를 넣고 키보드를 바꾸러 나갈 일이 없습니다. 키 이름은 앱이 정해요, 메시지 앱에서는 보내기로 보입니다.": {
-    "v": "Kini ada tombol kirim di baris atas keyboard. Masukkan frasa dan kirim tanpa berganti keyboard. Nama tombol ditentukan tiap app, jadi di app pesan tampil sebagai Kirim.",
+    "v": "Kini ada tombol kirim di baris atas keyboard. Masukkan frasa dan kirim tanpa berganti keyboard. Nama tombol ditentukan tiap aplikasi, jadi di aplikasi pesan tampil sebagai Kirim.",
     "src": "49705f7fce"
   },
   "키보드 입력 횟수": {
@@ -11624,7 +11628,7 @@
     "src": "4a2de17028"
   },
   "키보드를 켠 비율이 이 앱에서 가장 중요한 숫자예요. 앱만 깔고 키보드를 안 켰다면 핵심 가치를 아직 못 받은 거예요.": {
-    "v": "Persentase pengguna yang mengaktifkan keyboard adalah angka terpenting di app ini. Jika app sudah terpasang tapi keyboard belum aktif, manfaat utamanya belum terasa.",
+    "v": "Persentase pengguna yang mengaktifkan keyboard adalah angka terpenting di aplikasi ini. Jika aplikasi sudah terpasang tapi keyboard belum aktif, manfaat utamanya belum terasa.",
     "src": "a70dc47775"
   },
   "키보드를 켠 사용자": {
@@ -11768,7 +11772,7 @@
     "src": "3b7a557c90"
   },
   "키컬러를 주황으로 바꿔 눌러야 할 곳이 분명해졌어요": {
-    "v": "Warna tombol kini oranye, sehingga bagian yang perlu diketuk lebih jelas",
+    "v": "Warna aksen kini oranye, sehingga bagian yang perlu diketuk lebih jelas",
     "src": "ee60172a3c"
   },
   "타임존": {
@@ -11796,8 +11800,8 @@
     "src": "dae48e35e6"
   },
   "탭을 숨긴 카테고리의 단축어가 어디에도 보이지 않던 문제를 고쳤어요. 갈 수 있는 탭이 없으면 기본 탭에 모여요": {
-    "v": "Memperbaiki frasa di kategori tersembunyi yang tidak tampil di mana pun. Frasa tanpa tab sendiri kini terkumpul di tab Dasar",
-    "src": "9c508e6139"
+    "v": "Memperbaiki frasa di kategori tersembunyi yang tidak tampil di mana pun. Frasa tanpa tab sendiri kini terkumpul di tab Umum",
+    "src": "19502808be"
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Ketuk tab sekali lagi untuk beralih antara daftar frasa dan tampilan keyboard.",
@@ -12128,7 +12132,7 @@
     "src": "73e5429e64"
   },
   "페르소나를 처음이 아니라 써 보고 나서 여쭤봐요. 단축어를 두 개 만드셨거나 카테고리를 하나 만드셨을 때 한 번만요": {
-    "v": "Kami menanyakan persona setelah Anda mencoba aplikasinya, bukan di layar pertama. Hanya sekali, setelah dua frasa atau satu tema dibuat",
+    "v": "Kami menanyakan persona setelah Anda mencoba aplikasinya, bukan di layar pertama. Hanya sekali, setelah dua frasa atau satu kategori dibuat",
     "src": "6f8d643d93"
   },
   "페이월 노출": {
@@ -12285,7 +12289,7 @@
   },
   "하나만 계속 쓰는 사람": {
     "v": "Satu frasa, sering dipakai",
-    "src": "4e5d7ccdf5"
+    "src": "b8bcdd82cc"
   },
   "하나만 쓰는": {
     "v": "Satu andalan",
@@ -12408,7 +12412,7 @@
     "src": "25835e8f86"
   },
   "한 번에 정리하기": {
-    "v": "Impor sekaligus",
+    "v": "Impor massal",
     "src": "1cabd5dc33"
   },
   "한 번에 최소 2분": {
@@ -12453,7 +12457,7 @@
   },
   "한꺼번에 가져올 때 저장하기 전에 키보드 모습으로 보여줘요. 키를 눌러 뺄 것만 빼면 돼요": {
     "v": "Impor massal kini ditampilkan sebagai keyboard sebelum disimpan, ketuk tombol untuk mengecualikan",
-    "src": "57b22ef807"
+    "src": "5b106062b0"
   },
   "한꺼번에 가져옴": {
     "v": "Diimpor sekaligus",
@@ -12476,7 +12480,7 @@
     "src": "98b11404fa"
   },
   "한자 사전은 앱의 키보드 설정에서 받아요": {
-    "v": "Unduh kamus konversi di pengaturan keyboard app",
+    "v": "Unduh kamus konversi di pengaturan keyboard aplikasi",
     "src": "a98b852c20"
   },
   "함께 쓰는 값들을 골라 하나로 묶으면 키 하나가 돼요. 주황색 숫자는 그 키가 몇 단계인지예요.": {
@@ -12521,7 +12525,7 @@
   },
   "현재 데이터를 iCloud에 백업합니다": {
     "v": "Cadangkan data saat ini ke iCloud",
-    "src": "724c3b0ae1"
+    "src": "c4b21fd222"
   },
   "현재 선택됨": {
     "v": "Sedang dipilih",
@@ -12540,7 +12544,7 @@
     "src": "6006a50459"
   },
   "홈 버튼이 없는 iPhone에서는 홈 막대와 겹치지 않게 iOS가 키보드 아래에 늘 띠를 비워 둬요. 키보드를 하나만 남기고 받아쓰기를 꺼도 남고, 접는 설정은 없어요. 어느 키보드든 이 띠 위에 올라가요. 그래서 이 자리를 쓰게 두는 편이 나아요.": {
-    "v": "Di iPhone tanpa tombol Home, iOS selalu menyisakan bilah di bawah papan ketik agar tidak tumpang tindih dengan bilah Home. Bilah ini tetap ada meski hanya satu papan ketik dan dikte dimatikan, dan tidak ada pengaturan untuk menyembunyikannya. Semua papan ketik berada di atasnya, jadi lebih baik ruang itu dimanfaatkan.",
+    "v": "Di iPhone tanpa tombol Home, iOS selalu menyisakan bilah di bawah keyboard agar tidak tumpang tindih dengan bilah Home. Bilah ini tetap ada meski hanya satu keyboard dan dikte dimatikan, dan tidak ada pengaturan untuk menyembunyikannya. Semua keyboard berada di atasnya, jadi lebih baik ruang itu dimanfaatkan.",
     "src": "a8a5c40b7b"
   },
   "홈 화면 앱 이름과 아이콘을 바로잡았어요": {

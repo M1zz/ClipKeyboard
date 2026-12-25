@@ -12,5 +12,5 @@
 /* Camera permission (bulk import OCR) */
 "NSCameraUsageDescription" = "Cameratoegang is nodig om kaarten of documenten te scannen en de tekst te herkennen.";
 
-/* Face ID permission (secure memos) */
-"NSFaceIDUsageDescription" = "Face ID is nodig om beveiligde notities te openen.";
+/* Face ID permission (secure snippets) */
+"NSFaceIDUsageDescription" = "Face ID is nodig om beveiligde fragmenten te openen.";

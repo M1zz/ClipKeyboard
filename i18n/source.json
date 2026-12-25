@@ -701,6 +701,12 @@
     "comment": "Category suggestion tip title: category name, memo count",
     "h": "b3308dbf7b"
   },
+  "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
+    "ko": "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?",
+    "en": "“%@” has expired and can no longer be used. Delete it?",
+    "comment": "Alert message: this snippet has expired and can no longer be used; ask whether to delete it. %@ is its title",
+    "h": "865518f9cc"
+  },
   "'%@' 단축어로 저장했어요": {
     "ko": "'%@' 단축어로 저장했어요",
     "en": "Saved as snippet: %@",
@@ -991,9 +997,9 @@
   },
   "2번 '클립키보드 켜기'만 하면 돼요": {
     "ko": "2번 '클립키보드 켜기'만 하면 돼요",
-    "en": "Just do step 2, turn on ClipKeyboard",
+    "en": "Just do step 2: turn on ClipKeyboard",
     "comment": "Keyboard lesson: not on yet subline",
-    "h": "f4994e0a13"
+    "h": "bd337fbbb1"
   },
   "2주 뒤": {
     "ko": "2주 뒤",
@@ -1015,9 +1021,9 @@
   },
   "3분까지 담아요. 누르면 동영상이 복사돼요": {
     "ko": "3분까지 담아요. 누르면 동영상이 복사돼요",
-    "en": "Up to 3 minutes. Tapping the shortcut copies the video",
+    "en": "Up to 3 minutes. Tapping the snippet copies the video",
     "comment": "Attach video row caption",
-    "h": "f88bc9a6e5"
+    "h": "bbfbc233fe"
   },
   "3초": {
     "ko": "3초",
@@ -1117,9 +1123,9 @@
   },
   "Add snippets in the main app, they'll appear here in seconds.": {
     "ko": "앱에서 단축어를 만들면 여기에 바로 나타납니다.",
-    "en": "Add snippets in the main app, they'll appear here in seconds.",
+    "en": "Add snippets in the main app and they'll appear here in seconds.",
     "comment": "Empty hint: zero memos",
-    "h": "d28760a38f"
+    "h": "8f085874fc"
   },
   "Add your own categories or remove ones you don't use. Defaults vary by region.": {
     "ko": "내 카테고리를 추가하거나 사용하지 않는 항목을 삭제할 수 있어요. 기본값은 지역에 따라 달라집니다.",
@@ -1183,9 +1189,9 @@
   },
   "App will split the text and let you review each memo before saving.": {
     "ko": "텍스트를 자동 분할하여 저장 전에 항목별로 확인할 수 있어요.",
-    "en": "App will split the text and let you review each snippet before saving.",
+    "en": "The app splits the text and lets you review each snippet before saving.",
     "comment": "Bulk import: paste footer",
-    "h": "451b8662b9"
+    "h": "0ca4f2ca8a"
   },
   "Appearance": {
     "ko": "외관",
@@ -1387,9 +1393,9 @@
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "ko": "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.",
-    "en": "Did you like ClipKeyboard? Your review greatly helps improve the app.",
+    "en": "Enjoying ClipKeyboard? Your review really helps improve the app.",
     "comment": "Review description",
-    "h": "33a9eb5735"
+    "h": "0a7c9823c1"
   },
   "ClipKeyboard는 모든 사용자를 위해 설계됐습니다": {
     "ko": "ClipKeyboard는 모든 사용자를 위해 설계됐습니다",
@@ -1501,9 +1507,9 @@
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \"VAT / Tax ID\" and masks on display.": {
     "ko": "PT123456789 또는 EU123456789 형식의 VAT 번호를 복사하면 앱이 \"VAT / 세금번호\"로 인식하고 화면에서는 마스킹 처리합니다.",
-    "en": "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \"VAT / Tax ID\" and masks on display.",
+    "en": "Copy a VAT number in the format PT123456789 or EU123456789 and the app recognizes it as \"VAT / Tax ID\" and masks it on screen.",
     "comment": "Smart clipboard hint: VAT recognition",
-    "h": "fae339688d"
+    "h": "d9fabe52c2"
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \\": {
     "ko": "PT123456789 또는 EU123456789 형식의 VAT 번호를 복사하면 앱이 \\",
@@ -1795,9 +1801,9 @@
   },
   "Hi {client}, happy to take this on: it falls outside our original scope ({original_scope}), so I'll send an updated quote for this add-on. Does that work?": {
     "ko": "안녕하세요 {client}님, 기꺼이 도와드리겠습니다. 다만 원래 스코프({original_scope})를 벗어나는 작업이라 업데이트된 견적을 보내드리겠습니다. 괜찮을까요?",
-    "en": "Hi {client}, happy to take this on: it falls outside our original scope ({original_scope}), so I'll send an updated quote for this add-on. Does that work?",
+    "en": "Hi {client}, happy to take this on. It falls outside our original scope ({original_scope}), so I'll send an updated quote for this add-on. Does that work?",
     "comment": "Example: scope pushback",
-    "h": "71a8d54b00"
+    "h": "8caaf9f25b"
   },
   "Hi {client}, if you enjoyed working together, a short testimonial (2 to 3 sentences) for my site would mean a lot. No pressure at all: only if it's easy.": {
     "ko": "안녕하세요 {client}님, 함께 작업한 경험이 좋으셨다면 제 사이트에 올릴 짧은 추천사(2-3문장) 부탁드려도 될까요. 부담 가지지 마시고, 간단히 가능하실 때만요.",
@@ -1831,9 +1837,9 @@
   },
   "Hi! Signing off for the night ({time} in {city}, GMT+{offset}). Will reply first thing tomorrow.": {
     "ko": "안녕하세요! 오늘 일과 마치겠습니다 ({city} 기준 {time}, GMT+{offset}). 내일 오전 첫 일과로 답장 드리겠습니다.",
-    "en": "Hi! Signing off for the night ({time} in {city}, GMT+{offset}). Will reply first thing tomorrow.",
+    "en": "Hi! Signing off for the night ({city} in {city}, GMT+{offset}). Will reply first thing tomorrow.",
     "comment": "Example: sign off",
-    "h": "62c2783de0"
+    "h": "ab51327b35"
   },
   "Home address quick share": {
     "ko": "집 주소",
@@ -2413,9 +2419,9 @@
   },
   "Plus 활성화 완료!": {
     "ko": "Plus 활성화 완료!",
-    "en": "Plus is active!",
+    "en": "Plus Activated!",
     "comment": "Plus activated",
-    "h": "439850926b"
+    "h": "2aba77e90b"
   },
   "Preferences": {
     "ko": "Preferences",
@@ -2917,9 +2923,9 @@
   },
   "The quick paste panel (⌃⇧V) stays over your current app, click a memo and the text is pasted directly into the text field you were typing in, without losing focus.": {
     "ko": "The quick paste panel (⌃⇧V) stays over your current app, click a memo and the text is pasted directly into the text field you were typing in, without losing focus.",
-    "en": "The quick paste panel (⌃⇧V) stays over your current app, click a snippet and the text is pasted directly into the text field you were typing in, without losing focus.",
+    "en": "The quick paste panel (⌃⇧V) stays over your current app. Click a snippet and the text is pasted directly into the text field you were typing in, without losing focus.",
     "comment": "Auto-registered",
-    "h": "e8913c4712"
+    "h": "49a97876ff"
   },
   "The text to capture.": {
     "ko": "담을 텍스트입니다.",
@@ -3199,9 +3205,9 @@
   },
   "iCloud Drive가 활성화되어 있는지 확인해주세요. 설정 > [사용자 이름] > iCloud > iCloud Drive를 켜주세요.": {
     "ko": "iCloud Drive가 활성화되어 있는지 확인해주세요. 설정 > [사용자 이름] > iCloud > iCloud Drive를 켜주세요.",
-    "en": "Please make sure iCloud Drive is enabled. Go to Settings > [Your Name] > iCloud > Turn on iCloud Drive.",
+    "en": "Please make sure iCloud Drive is enabled. Go to Settings > [Your Name] > iCloud and turn on iCloud Drive.",
     "comment": "iCloud permission error message",
-    "h": "0bd69616ad"
+    "h": "f96133a4ae"
   },
   "iCloud 동기화": {
     "ko": "iCloud 동기화",
@@ -3331,9 +3337,9 @@
   },
   "iOS 26 에서 지구본 줄과 배경색이 갈려 보이던 것을 고쳤어요. 두 부분이 한 장으로 이어져요": {
     "ko": "iOS 26 에서 지구본 줄과 배경색이 갈려 보이던 것을 고쳤어요. 두 부분이 한 장으로 이어져요",
-    "en": "On iOS 26 the globe row no longer reads as a different colour. The two parts are one surface",
+    "en": "On iOS 26 the globe row no longer reads as a different color. The two parts are one surface",
     "comment": "Changelog 5.0.6 ios26 chrome",
-    "h": "f31d08dd06"
+    "h": "639a1546a3"
   },
   "iOS 26 이상에서 사용할 수 있어요": {
     "ko": "iOS 26 이상에서 사용할 수 있어요",
@@ -3427,9 +3433,9 @@
   },
   "{고객명}님, 주문하신 상품이 오늘 발송되었습니다. 송장번호는 {송장번호}이고, 보통 1~2일 안에 도착합니다. 감사합니다.": {
     "ko": "{고객명}님, 주문하신 상품이 오늘 발송되었습니다. 송장번호는 {송장번호}이고, 보통 1~2일 안에 도착합니다. 감사합니다.",
-    "en": "Hi {Customer name}, your order shipped today. The tracking number is {Tracking number}, and it usually arrives within 1~2 days. Thank you.",
+    "en": "Hi {Customer name}, your order shipped today. The tracking number is {Tracking number}, and it usually arrives within 1-2 days. Thank you.",
     "comment": "Reply starter pack: body of the shipping notice template. Keep the {placeholders}",
-    "h": "dcd1318a37"
+    "h": "6115cf5d50"
   },
   "{금액}": {
     "ko": "{금액}",
@@ -3919,9 +3925,9 @@
   },
   "강조된 칸만 채우면 나머지 문장은 그대로 완성돼요. 자주 쓰는 양식을 빠르게 입력하세요.": {
     "ko": "강조된 칸만 채우면 나머지 문장은 그대로 완성돼요. 자주 쓰는 양식을 빠르게 입력하세요.",
-    "en": "Just fill in the highlighted slots, the rest of the text completes itself. Enter your go-to formats in a flash.",
+    "en": "Just fill in the highlighted blanks and the rest of the text completes itself. Enter your go-to formats in a flash.",
     "comment": "Template info tip message",
-    "h": "3e6e29e035"
+    "h": "317f5c0472"
   },
   "같은 iCloud 계정의 iPhone과 Mac 사이에서 단축어를 자동으로 동기화합니다. Pro 또는 두 대째 상품으로 열리며, 실험적 기능이라 먼저 두 기기에서 잘 맞는지 확인해 보세요. 보안 단축어는 암호화된 채로 동기화됩니다.": {
     "ko": "같은 iCloud 계정의 iPhone과 Mac 사이에서 단축어를 자동으로 동기화합니다. Pro 또는 두 대째 상품으로 열리며, 실험적 기능이라 먼저 두 기기에서 잘 맞는지 확인해 보세요. 보안 단축어는 암호화된 채로 동기화됩니다.",
@@ -4229,6 +4235,12 @@
     "comment": "Changelog 5.0.0 persona",
     "h": "99d0651b2f"
   },
+  "고른 값만 담아요. 여러 개를 고르면 키보드에서 누를 때마다 차례로 들어가요.": {
+    "ko": "고른 값만 담아요. 여러 개를 고르면 키보드에서 누를 때마다 차례로 들어가요.",
+    "en": "Only what you pick is saved. If you pick several, each tap on the keyboard enters the next one.",
+    "comment": "Share sheet footer: only the picked values are saved; when several are picked, each tap on the keyboard key enters the next one",
+    "h": "8f19804afd"
+  },
   "고른 글자": {
     "ko": "고른 글자",
     "en": "Picked text",
@@ -4249,9 +4261,9 @@
   },
   "고른 색은 키보드에서도 같이 써요. 갈래(카테고리) 색은 따로예요, 그건 \"무슨 종류인지\"를 말하는 색이라 그대로 둡니다.": {
     "ko": "고른 색은 키보드에서도 같이 써요. 갈래(카테고리) 색은 따로예요, 그건 \"무슨 종류인지\"를 말하는 색이라 그대로 둡니다.",
-    "en": "The color you pick is used on the keyboard too. Category colors are separate, they say \"what kind of thing this is\", so they stay as they are.",
+    "en": "The color you pick is used on the keyboard too. Category colors are separate: they say \"what kind of thing this is\", so they stay as they are.",
     "comment": "Key color section footer",
-    "h": "f12d1b09b0"
+    "h": "f976ca510f"
   },
   "고름": {
     "ko": "고름",
@@ -4279,9 +4291,9 @@
   },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
     "ko": "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요",
-    "en": "Tap \"Save as Shortcut\" in the share sheet's action list and it's saved in one go, no screen",
+    "en": "Tap \"Save as Snippet\" in the share sheet's action list and it's saved in one go, no screen",
     "comment": "Changelog 4.4.5 item 7",
-    "h": "ff8f17e855"
+    "h": "e008a1d3ab"
   },
   "공유하기": {
     "ko": "공유하기",
@@ -4411,15 +4423,15 @@
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 복사되고, 위아래로 쓸어 더 보기를 고르면 편집과 삭제를 할 수 있어요.": {
     "ko": "그 아래로 단축어가 이어져요. 두 번 탭하면 복사되고, 위아래로 쓸어 더 보기를 고르면 편집과 삭제를 할 수 있어요.",
-    "en": "Your phrases are listed below. Double tap one to copy it, or swipe up or down to choose More to edit or delete it.",
+    "en": "Your snippets are listed below. Double tap one to copy it, or swipe up or down to choose More to edit or delete it.",
     "comment": "VoiceOver-only spoken app guide, part 2: double tap a phrase to copy it, the More action opens edit and delete",
-    "h": "6e6877902e"
+    "h": "ee74325cf9"
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 편집과 삭제 메뉴가 열리고, 위아래로 쓸어 복사를 고르면 복사돼요.": {
     "ko": "그 아래로 단축어가 이어져요. 두 번 탭하면 편집과 삭제 메뉴가 열리고, 위아래로 쓸어 복사를 고르면 복사돼요.",
-    "en": "Your phrases are listed below. Double tap one to open the edit and delete menu, or swipe up or down to choose Copy.",
+    "en": "Your snippets are listed below. Double tap one to open the edit and delete menu, or swipe up or down to choose Copy.",
     "comment": "VoiceOver-only spoken app guide, part 2 when the user swapped tap and long press: double tap opens the menu, the Copy action copies",
-    "h": "315b62d8db"
+    "h": "265a885e38"
   },
   "그 이름은 쓸 수 없어요. 이미 있거나 기본 탭과 같은 이름이에요.": {
     "ko": "그 이름은 쓸 수 없어요. 이미 있거나 기본 탭과 같은 이름이에요.",
@@ -4492,6 +4504,18 @@
     "en": "Image snippet",
     "comment": "Fold result pane: an image snippet was copied",
     "h": "eaa36fcde2"
+  },
+  "그림도 함께 담기": {
+    "ko": "그림도 함께 담기",
+    "en": "Save the photo too",
+    "comment": "Share sheet toggle: also save the photo itself together with the picked values",
+    "h": "5e432158fd"
+  },
+  "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
+    "ko": "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.",
+    "en": "Keep the photo to show it at the store. The photo itself isn’t locked.",
+    "comment": "Share sheet footer: keeping the photo lets the user show it at a store; the photo itself is not locked with Face ID",
+    "h": "f5dddb6cb7"
   },
   "그전까지는 일반으로 둬요. 예전 기본값이던 디지털 노마드는 앱이 출발한 자리지 쓰시는 분의 자리가 아니었어요": {
     "ko": "그전까지는 일반으로 둬요. 예전 기본값이던 디지털 노마드는 앱이 출발한 자리지 쓰시는 분의 자리가 아니었어요",
@@ -4625,11 +4649,35 @@
     "comment": "Chart bucket unit picker label",
     "h": "fedfe7a907"
   },
+  "기간 지남": {
+    "ko": "기간 지남",
+    "en": "Expired",
+    "comment": "Badge: the snippet's expiry date has passed, such as an expired gift coupon",
+    "h": "bf78b12c41"
+  },
   "기간별 추이": {
     "ko": "기간별 추이",
     "en": "Trend over time",
     "comment": "Usage stats section: trend over time",
     "h": "d144242ed0"
+  },
+  "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?": {
+    "ko": "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?",
+    "en": "Expired items that can no longer be used: %d. Delete them all?",
+    "comment": "Alert message: number of expired snippets that can no longer be used; ask whether to delete them all",
+    "h": "86d318bb0d"
+  },
+  "기간이 지나서 쓸 수 없어요": {
+    "ko": "기간이 지나서 쓸 수 없어요",
+    "en": "Expired, so it can’t be used",
+    "comment": "Notice when tapping a snippet whose expiry date has passed, such as an expired gift coupon",
+    "h": "6456907702"
+  },
+  "기간이 지났어요": {
+    "ko": "기간이 지났어요",
+    "en": "Expired",
+    "comment": "Alert title: a snippet with an expiry date, such as a gift coupon, has expired",
+    "h": "93f34d48a9"
   },
   "기계식": {
     "ko": "기계식",
@@ -4873,9 +4921,9 @@
   },
   "기존에 쓰던 단축어를 불러오는 방법이 있습니다. iCloud 백업에서 복원할 수 있어요.": {
     "ko": "기존에 쓰던 단축어를 불러오는 방법이 있습니다. iCloud 백업에서 복원할 수 있어요.",
-    "en": "There's a way to bring back the snippets you used before, you can restore them from your iCloud backup.",
+    "en": "There's a way to bring back the snippets you used before: you can restore them from your iCloud backup.",
     "comment": "Restore hint message",
-    "h": "25858c7c0b"
+    "h": "469801380e"
   },
   "기호": {
     "ko": "기호",
@@ -5093,6 +5141,12 @@
     "comment": "Changelog 5.0.6 date format",
     "h": "b88031789a"
   },
+  "남겨두기": {
+    "ko": "남겨두기",
+    "en": "Keep",
+    "comment": "Alert button: keep the expired snippet instead of deleting it",
+    "h": "b800b597c9"
+  },
   "남에게 보여주기 싫은 건 잠글 수 있어요": {
     "ko": "남에게 보여주기 싫은 건 잠글 수 있어요",
     "en": "You can lock the ones you'd rather not show",
@@ -5287,9 +5341,9 @@
   },
   "내용을 이어 더하면 스택이 돼요. 키보드에서 순서대로 입력됩니다.": {
     "ko": "내용을 이어 더하면 스택이 돼요. 키보드에서 순서대로 입력됩니다.",
-    "en": "Add more steps to make it a stack, they're entered in order from the keyboard.",
+    "en": "Add more steps to make it a stack. They're entered in order from the keyboard.",
     "comment": "Continuation/combo explanation",
-    "h": "cbede5816d"
+    "h": "2f2d3537dd"
   },
   "내용을 입력하세요": {
     "ko": "내용을 입력하세요",
@@ -5341,9 +5395,9 @@
   },
   "넣고 나서 매번 같은 자리를 고치시면 그 자리를 빈칸으로 만들지 물어봐요. 매번 같은 값으로 고치시면 저장해 둔 글을 그 값으로 바꿀지 물어봐요": {
     "ko": "넣고 나서 매번 같은 자리를 고치시면 그 자리를 빈칸으로 만들지 물어봐요. 매번 같은 값으로 고치시면 저장해 둔 글을 그 값으로 바꿀지 물어봐요",
-    "en": "Keep correcting the same spot and we ask whether it should be a fill in blank. Correct it to the same value every time and we offer to update the saved text instead",
+    "en": "Keep correcting the same spot and we ask whether it should be a fill-in blank. Correct it to the same value every time and we offer to update the saved text instead",
     "comment": "Changelog 5.0.3 edit pattern",
-    "h": "cf9eec3a12"
+    "h": "008b8dd478"
   },
   "넣고 나서 매번 같은 자리만 바꾸시네요. 그 자리를 빈칸으로 만들까요?": {
     "ko": "넣고 나서 매번 같은 자리만 바꾸시네요. 그 자리를 빈칸으로 만들까요?",
@@ -5749,9 +5803,9 @@
   },
   "다른 앱에서 키보드가 올라온 모습 그대로 보여줘요. 언제든 설정 > 첫 화면에서 목록으로 되돌릴 수 있어요.": {
     "ko": "다른 앱에서 키보드가 올라온 모습 그대로 보여줘요. 언제든 설정 > 첫 화면에서 목록으로 되돌릴 수 있어요.",
-    "en": "It shows exactly how the keyboard looks in other apps. You can switch back to the list anytime in Settings › First screen.",
+    "en": "It shows exactly how the keyboard looks in other apps. You can switch back to the list anytime in Settings > First screen.",
     "comment": "Keyboard stage offer message",
-    "h": "cb7bbc6371"
+    "h": "5233ac5ce4"
   },
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "ko": "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.",
@@ -6145,9 +6199,9 @@
   },
   "단축어 마트에서 쓸 만한 문구를 골라 담을 수 있어요": {
     "ko": "단축어 마트에서 쓸 만한 문구를 골라 담을 수 있어요",
-    "en": "Pick ready made snippets from the shortcut mart",
+    "en": "Pick ready-made snippets from the Shortcut Mart",
     "comment": "Changelog 4.4.4 item 3",
-    "h": "c3f16946f5"
+    "h": "1538a611e1"
   },
   "단축어 마트와 카테고리 제안이 쓰임새에 맞는 것부터 나와요": {
     "ko": "단축어 마트와 카테고리 제안이 쓰임새에 맞는 것부터 나와요",
@@ -6181,9 +6235,9 @@
   },
   "단축어 목록 화면에만 나타나요. 키보드는 그대로예요. '동작 줄이기'나 저전력 모드에서는 움직이는 것들이 쉬어요.": {
     "ko": "단축어 목록 화면에만 나타나요. 키보드는 그대로예요. '동작 줄이기'나 저전력 모드에서는 움직이는 것들이 쉬어요.",
-    "en": "Only on the snippet list, your keyboard stays the same. Moving things rest under Reduce Motion or Low Power Mode.",
+    "en": "Only on the snippet list. Your keyboard stays the same. Moving things rest under Reduce Motion or Low Power Mode.",
     "comment": "Living skin section footer",
-    "h": "a7e2c56a00"
+    "h": "385fe0c881"
   },
   "단축어 목록에서 한 번 탭하면 카테고리·제목·내용을 읽어줍니다. 이중 탭하면 클립보드에 복사됩니다.\n\n위아래로 쓸어 넘기면 '즐겨찾기 추가', '삭제' 같은 추가 액션을 선택할 수 있습니다.": {
     "ko": "단축어 목록에서 한 번 탭하면 카테고리·제목·내용을 읽어줍니다. 이중 탭하면 클립보드에 복사됩니다.\n\n위아래로 쓸어 넘기면 '즐겨찾기 추가', '삭제' 같은 추가 액션을 선택할 수 있습니다.",
@@ -6235,9 +6289,9 @@
   },
   "단축어 스킨": {
     "ko": "단축어 스킨",
-    "en": "Shortcut Skin",
+    "en": "Snippet Skin",
     "comment": "Section: shortcut card skin",
-    "h": "b40aedf213"
+    "h": "42a3f089b7"
   },
   "단축어 안에 {커서} 를 적어 두면, 넣은 뒤 커서가 그 자리에 섭니다. 뒷말을 이어 쓸 때 손이 덜 갑니다.": {
     "ko": "단축어 안에 {커서} 를 적어 두면, 넣은 뒤 커서가 그 자리에 섭니다. 뒷말을 이어 쓸 때 손이 덜 갑니다.",
@@ -6475,9 +6529,9 @@
   },
   "단축어를 만들 때 내용 칸의 파란 버튼 줄을 접었어요. 쓸 때 채우는 칸을 누르면 펼쳐지고, 한 번 펼치면 그대로 남아요": {
     "ko": "단축어를 만들 때 내용 칸의 파란 버튼 줄을 접었어요. 쓸 때 채우는 칸을 누르면 펼쳐지고, 한 번 펼치면 그대로 남아요",
-    "en": "The row of blue buttons in the content field is folded away. Tap the fill in field row to open it, and it stays open",
+    "en": "The row of blue buttons in the content field is folded away. Tap the Fill-in field row to open it, and it stays open",
     "comment": "Changelog 5.0.3 token bar drawer",
-    "h": "5f67d90724"
+    "h": "f0baff96f3"
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "ko": "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.",
@@ -6487,9 +6541,9 @@
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "ko": "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요",
-    "en": "Fixed the app dying when you removed a follow up step while making a snippet",
+    "en": "Fixed a crash when you removed a follow-up step while making a snippet",
     "comment": "Changelog 5.0.5 continuation crash",
-    "h": "0a44ffa1ef"
+    "h": "fe057ee661"
   },
   "단축어를 만들다 저장하지 않고 나가면 여기에 자동으로 보관돼요.": {
     "ko": "단축어를 만들다 저장하지 않고 나가면 여기에 자동으로 보관돼요.",
@@ -6985,9 +7039,9 @@
   },
   "되돌리기, 복구, 지운 단축어": {
     "ko": "되돌리기, 복구, 지운 단축어",
-    "en": "undo, restore, deleted phrases",
+    "en": "undo, restore, deleted snippets",
     "comment": "Settings search keywords for the change history where edits and deletions can be undone. Comma-separated words a user of this language would type to find it; translate into natural search words, not literally",
-    "h": "81cc973e65"
+    "h": "9ec632b48a"
   },
   "되돌릴 시점": {
     "ko": "되돌릴 시점",
@@ -7315,9 +7369,9 @@
   },
   "만드는 건 쉬운데 꺼내 쓰는 게 어려운 거예요. 찾기와 순서를 봐야 해요.": {
     "ko": "만드는 건 쉬운데 꺼내 쓰는 게 어려운 거예요. 찾기와 순서를 봐야 해요.",
-    "en": "Making is easy for them, retrieving is not. Look at search and ordering.",
+    "en": "Making is easy for them; retrieving is not. Look at search and ordering.",
     "comment": "Segment hint: hoarder",
-    "h": "e2f7a105f7"
+    "h": "d1e8303602"
   },
   "만드는 법은 나중에 알아도 돼요. 먼저 눌러서 어떤 물건인지부터 보세요.": {
     "ko": "만드는 법은 나중에 알아도 돼요. 먼저 눌러서 어떤 물건인지부터 보세요.",
@@ -7375,9 +7429,9 @@
   },
   "만들다 만 단축어만 임시저장, 열어만 봐도 쌓이던 문제 정리": {
     "ko": "만들다 만 단축어만 임시저장, 열어만 봐도 쌓이던 문제 정리",
-    "en": "Drafts only save when you actually made changes, no more draft pile-up",
+    "en": "Drafts only save when you actually made changes. No more draft pile-up",
     "comment": "Changelog 4.3.8 item 3",
-    "h": "9a225093b7"
+    "h": "957395f15d"
   },
   "만들어만 두고 안 쓰는 비율. 높으면 가치 전달이 덜 된 거예요.": {
     "ko": "만들어만 두고 안 쓰는 비율. 높으면 가치 전달이 덜 된 거예요.",
@@ -7402,6 +7456,18 @@
     "en": "Created",
     "comment": "User level: created but unused",
     "h": "759e04c013"
+  },
+  "만료일": {
+    "ko": "만료일",
+    "en": "Expires",
+    "comment": "Share sheet label: the date a gift coupon expires",
+    "h": "7f72b53ee8"
+  },
+  "만료일 바꾸기": {
+    "ko": "만료일 바꾸기",
+    "en": "Change Date",
+    "comment": "Alert button: open the editor to change the expiry date of an expired snippet",
+    "h": "4a27778e6b"
   },
   "많아지면 탭으로 찾아요": {
     "ko": "많아지면 탭으로 찾아요",
@@ -7795,9 +7861,9 @@
   },
   "목록에서 두 손가락으로 톡 치면 고르는 화면이 열려요. 카드를 꾹 누른 판에도 같은 길이 있어요": {
     "ko": "목록에서 두 손가락으로 톡 치면 고르는 화면이 열려요. 카드를 꾹 누른 판에도 같은 길이 있어요",
-    "en": "A two finger tap on the list opens select mode. The same path sits in the press and hold panel",
+    "en": "A two-finger tap on the list opens select mode. The same path sits in the press-and-hold panel",
     "comment": "Changelog 5.0.7 two finger tap",
-    "h": "524c7319e5"
+    "h": "d1ab3ed11e"
   },
   "목록에서 옆으로 넘기면 분류가 바뀌어요": {
     "ko": "목록에서 옆으로 넘기면 분류가 바뀌어요",
@@ -7849,9 +7915,9 @@
   },
   "무료 단축어 %d칸 남았어요. Pro로 무제한": {
     "ko": "무료 단축어 %d칸 남았어요. Pro로 무제한",
-    "en": "%d free snippet slots left, go Pro for unlimited",
+    "en": "%d free snippet slots left. Go Pro for unlimited",
     "comment": "Pro nudge: slots left",
-    "h": "d879333325"
+    "h": "33d0a3ba02"
   },
   "무료 버전에서는 최근 %d개의 클립보드 기록만 저장됩니다.": {
     "ko": "무료 버전에서는 최근 %d개의 클립보드 기록만 저장됩니다.",
@@ -8165,6 +8231,12 @@
     "comment": "Share destination explanation: shortcut",
     "h": "24a6b860e4"
   },
+  "바코드": {
+    "ko": "바코드",
+    "en": "Barcode",
+    "comment": "Label for a value read from a barcode in a photo",
+    "h": "9c85312aeb"
+  },
   "박도윤": {
     "ko": "박도윤",
     "en": "Sam Patel",
@@ -8389,9 +8461,9 @@
   },
   "백업하기": {
     "ko": "백업하기",
-    "en": "Backup",
+    "en": "Back Up",
     "comment": "Backup button label",
-    "h": "67082aa267"
+    "h": "892f8fc90b"
   },
   "백업할 내용 없음": {
     "ko": "백업할 내용 없음",
@@ -8689,9 +8761,9 @@
   },
   "보안 PIN 삭제": {
     "ko": "보안 PIN 삭제",
-    "en": "Delete security PIN",
+    "en": "Delete Secure PIN",
     "comment": "Delete PIN confirm title",
-    "h": "135ffb2861"
+    "h": "63b1150c7f"
   },
   "보안 PIN 설정": {
     "ko": "보안 PIN 설정",
@@ -8809,9 +8881,9 @@
   },
   "보이스오버를 쓰실 때는 두 손가락 탭이 열리지 않아요. 그 몸짓은 읽기를 멈추는 데 이미 쓰이니까요": {
     "ko": "보이스오버를 쓰실 때는 두 손가락 탭이 열리지 않아요. 그 몸짓은 읽기를 멈추는 데 이미 쓰이니까요",
-    "en": "With VoiceOver the two finger tap does not open it, since that gesture already pauses speech",
+    "en": "With VoiceOver the two-finger tap does not open it, since that gesture already pauses speech",
     "comment": "Changelog 5.0.7 voiceover",
-    "h": "486cf6505b"
+    "h": "589f11209c"
   },
   "보통": {
     "ko": "보통",
@@ -8995,9 +9067,9 @@
   },
   "복사한 글로 단축어를 만들까요?": {
     "ko": "복사한 글로 단축어를 만들까요?",
-    "en": "Make a Snippet from what you copied?",
+    "en": "Make a snippet from what you copied?",
     "comment": "Alert title when tapping + while the clipboard holds text that is not a shortcut yet",
-    "h": "08ab6d55a6"
+    "h": "cf4a96356f"
   },
   "복사한 글로 만들기": {
     "ko": "복사한 글로 만들기",
@@ -9055,9 +9127,9 @@
   },
   "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
     "ko": "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.",
-    "en": "Sees whether you copied an email, a link or a bank account, names the Snippet for you and tidies the value.",
+    "en": "Sees whether you copied an email, a link or a bank account, names the snippet for you and tidies the value.",
     "comment": "Roadmap item detail: recognizes email, link, bank account in copied text, names the shortcut and cleans the value",
-    "h": "966d56ddb3"
+    "h": "3a0e71ed26"
   },
   "복사한 글이 저절로 남아요": {
     "ko": "복사한 글이 저절로 남아요",
@@ -9097,9 +9169,9 @@
   },
   "복사할 때 값이 저절로 저장되지 않아요. 한 번 쓰고 말 값으로 목록이 차던 것을 고쳤어요": {
     "ko": "복사할 때 값이 저절로 저장되지 않아요. 한 번 쓰고 말 값으로 목록이 차던 것을 고쳤어요",
-    "en": "Copying no longer saves values on its own, so one time values stop filling the list",
+    "en": "Copying no longer saves values on its own, so one-time values stop filling the list",
     "comment": "Changelog 5.0.7 no auto save",
-    "h": "03998369ee"
+    "h": "b8e1063ff1"
   },
   "복사해 두고 꺼내 쓰는 것, 이게 전부예요": {
     "ko": "복사해 두고 꺼내 쓰는 것, 이게 전부예요",
@@ -9331,15 +9403,15 @@
   },
   "붙여넣기 허용 팝업을 며칠 써 보신 뒤로 미뤘어요. 설치하자마자 묻지 않아요": {
     "ko": "붙여넣기 허용 팝업을 며칠 써 보신 뒤로 미뤘어요. 설치하자마자 묻지 않아요",
-    "en": "The paste permission prompt now waits a few days, it no longer greets you right after install",
+    "en": "The paste permission prompt now waits a few days. It no longer greets you right after install",
     "comment": "Changelog 4.4.4 item 6",
-    "h": "3bbbacb324"
+    "h": "bd289c4114"
   },
   "붙여넣기 허용을 한 번에, 클립보드 화면에서 iOS 설정으로 바로 이동": {
     "ko": "붙여넣기 허용을 한 번에, 클립보드 화면에서 iOS 설정으로 바로 이동",
-    "en": "Allow paste in one tap, jump straight to the iOS Settings paste option",
+    "en": "Allow paste in one tap: jump straight to the iOS Settings paste option",
     "comment": "Changelog 4.3.7 item 3",
-    "h": "8364808060"
+    "h": "7a76c187dd"
   },
   "붙여넣기를 허용해 주세요": {
     "ko": "붙여넣기를 허용해 주세요",
@@ -9637,9 +9709,9 @@
   },
   "빗대는 줄을 누르면 다른 것으로 바뀌어요. 영화 한 편이 안 와닿으면 30km 달리기, 드라마 4편, 커피 7잔으로요": {
     "ko": "빗대는 줄을 누르면 다른 것으로 바뀌어요. 영화 한 편이 안 와닿으면 30km 달리기, 드라마 4편, 커피 7잔으로요",
-    "en": "Tap the comparison line to change it. If a movie does not land, try 30km of running, 4 episodes, or 7 cups of coffee",
+    "en": "Tap the comparison line to change it. If a movie does not land, try a 30 km run, 4 episodes, or 7 cups of coffee",
     "comment": "Changelog 5.0.4 tap to cycle",
-    "h": "7a761cdf08"
+    "h": "47d9bb7d2a"
   },
   "빛나는 단축어를 눌러 보세요": {
     "ko": "빛나는 단축어를 눌러 보세요",
@@ -9823,9 +9895,9 @@
   },
   "사용자가 직접 저장한 개수예요(온보딩 샘플 4개는 빼고 세요). 무료 한도(10개) 앞뒤를 촘촘히 끊었고, 9개는 따로 세요. 한 칸 남은 사람이라 할인 제안이 닿는 무리이고, 1~3개에 몰려 있으면 만들다 마는 거예요.": {
     "ko": "사용자가 직접 저장한 개수예요(온보딩 샘플 4개는 빼고 세요). 무료 한도(10개) 앞뒤를 촘촘히 끊었고, 9개는 따로 세요. 한 칸 남은 사람이라 할인 제안이 닿는 무리이고, 1~3개에 몰려 있으면 만들다 마는 거예요.",
-    "en": "Counts only what users saved themselves (the 4 onboarding samples are excluded). The buckets are tight around the free limit of 10, and 9 is counted on its own: those are one slot away, the group a discount offer can reach. A pile-up at 1~3 means people start and stop.",
+    "en": "Counts only what users saved themselves (the 4 onboarding samples are excluded). The buckets are tight around the free limit of 10, and 9 is counted on its own: those are one slot away, the group a discount offer can reach. A pile-up at 1-3 means people start and stop.",
     "comment": "",
-    "h": "2b219c8d9c"
+    "h": "262ef7fa73"
   },
   "사이 글자": {
     "ko": "사이 글자",
@@ -9859,15 +9931,21 @@
   },
   "사진 속 글자를 값으로 바로 넣을 수 있어요. 읽은 줄에서 필요한 것만 고르면 돼요": {
     "ko": "사진 속 글자를 값으로 바로 넣을 수 있어요. 읽은 줄에서 필요한 것만 고르면 돼요",
-    "en": "Fill a value straight from text in a photo, just pick the line you need",
+    "en": "Fill a value straight from text in a photo. Just pick the line you need",
     "comment": "Changelog 4.4.5 item 2",
-    "h": "10d981a6a2"
+    "h": "d50accf8e9"
   },
   "사진 속 글자만 읽어 와요. 사진은 저장되지 않아요": {
     "ko": "사진 속 글자만 읽어 와요. 사진은 저장되지 않아요",
     "en": "Takes only the text from a photo. The photo is not saved",
     "comment": "Scan text into the value row caption",
     "h": "b083f97f3b"
+  },
+  "사진 속 번호와 글자를 골라 담는 것은 Pro에서 할 수 있어요.": {
+    "ko": "사진 속 번호와 글자를 골라 담는 것은 Pro에서 할 수 있어요.",
+    "en": "Picking numbers and text out of a photo is a Pro feature.",
+    "comment": "Share sheet note: picking numbers and text out of a shared photo is a Pro feature",
+    "h": "14c34f6efb"
   },
   "사진 찍어서 만들기": {
     "ko": "사진 찍어서 만들기",
@@ -9877,9 +9955,9 @@
   },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "ko": "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만",
-    "en": "Import text from photos or the camera, card photos extract just the number and expiry date",
+    "en": "Import text from photos or the camera. Card photos give just the number and expiry date",
     "comment": "Changelog 4.3.9 item 4",
-    "h": "1aaeaf6685"
+    "h": "1953db957c"
   },
   "사진과 같은지 확인해 주세요": {
     "ko": "사진과 같은지 확인해 주세요",
@@ -9899,11 +9977,23 @@
     "comment": "Filled value from photo toast",
     "h": "1e04e2b9d6"
   },
+  "사진에서 글자를 읽고 있어요": {
+    "ko": "사진에서 글자를 읽고 있어요",
+    "en": "Reading text in the photo",
+    "comment": "Share sheet: progress text while reading text and barcodes from the shared photo",
+    "h": "371b91b10a"
+  },
   "사진에서 글자를 읽는 중…": {
     "ko": "사진에서 글자를 읽는 중…",
     "en": "Reading the text…",
     "comment": "Recognizing text in photo",
     "h": "39b27a30e2"
+  },
+  "사진에서 글자를 찾지 못했어요. 그림으로 담을 수 있어요.": {
+    "ko": "사진에서 글자를 찾지 못했어요. 그림으로 담을 수 있어요.",
+    "en": "No text found in this photo. You can still save it as an image.",
+    "comment": "Share sheet note: no text was found in the shared photo; it can still be saved as an image",
+    "h": "18b949adcb"
   },
   "사진에서 배경 고르기": {
     "ko": "사진에서 배경 고르기",
@@ -9941,6 +10031,12 @@
     "comment": "No text found in photo alert message",
     "h": "7aaa621563"
   },
+  "사진에서 찾은 값": {
+    "ko": "사진에서 찾은 값",
+    "en": "Found in the photo",
+    "comment": "Share sheet section header: values such as phone numbers and links found in the shared photo",
+    "h": "5ecb316f58"
+  },
   "사진에서 텍스트 추출": {
     "ko": "사진에서 텍스트 추출",
     "en": "Extract Text from Photo",
@@ -9955,9 +10051,9 @@
   },
   "사진을 그대로 담아요. 누르면 사진이 복사돼요": {
     "ko": "사진을 그대로 담아요. 누르면 사진이 복사돼요",
-    "en": "Keeps the photo itself. Tapping the shortcut copies the image",
+    "en": "Keeps the photo itself. Tapping the snippet copies the image",
     "comment": "Attach image row caption",
-    "h": "6d3e8572d8"
+    "h": "2638794477"
   },
   "사진을 찍고 필요한 글자 위를 손가락으로 문지르면 그 부분만 값으로 들어와요. 통장 사진에서 계좌번호만 집어 올 수 있어요": {
     "ko": "사진을 찍고 필요한 글자 위를 손가락으로 문지르면 그 부분만 값으로 들어와요. 통장 사진에서 계좌번호만 집어 올 수 있어요",
@@ -10111,9 +10207,9 @@
   },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "ko": "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.",
-    "en": "Please try restoring before creating anything new, saving now may overwrite the file we couldn't read.",
+    "en": "Please try restoring before creating anything new. Saving now may overwrite the file we couldn't read.",
     "comment": "Data recovery warning",
-    "h": "3ab760f536"
+    "h": "28ff158304"
   },
   "새 단축어를 작성하거나 텍스트를 가져옵니다": {
     "ko": "새 단축어를 작성하거나 텍스트를 가져옵니다",
@@ -10195,9 +10291,9 @@
   },
   "새 페르소나의 추천 카테고리가 추가됩니다. 기존 카테고리는 유지됩니다.": {
     "ko": "새 페르소나의 추천 카테고리가 추가됩니다. 기존 카테고리는 유지됩니다.",
-    "en": "New persona will add its recommended categories. Existing categories are kept.",
+    "en": "The new persona adds its recommended categories. Existing categories are kept.",
     "comment": "Persona settings subtitle",
-    "h": "8e74949d38"
+    "h": "7dd3c3b5bd"
   },
   "새로 만들기는 무료로 단축어 %1$d개, 템플릿 %2$d개, 스택 %3$d개, 이미지 단축어 %4$d개까지예요.": {
     "ko": "새로 만들기는 무료로 단축어 %1$d개, 템플릿 %2$d개, 스택 %3$d개, 이미지 단축어 %4$d개까지예요.",
@@ -10465,9 +10561,9 @@
   },
   "설정 > [사용자 이름] > iCloud에서 로그인할 수 있습니다.": {
     "ko": "설정 > [사용자 이름] > iCloud에서 로그인할 수 있습니다.",
-    "en": "You can sign in from Settings > [User Name] > iCloud.",
+    "en": "You can sign in from Settings > [Your Name] > iCloud.",
     "comment": "iCloud login instruction",
-    "h": "cafc41d516"
+    "h": "fd00460be8"
   },
   "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요.": {
     "ko": "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요.",
@@ -10477,9 +10573,9 @@
   },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
     "ko": "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)",
-    "en": "Choose your first screen (snippet list or keyboard view) in Settings › First screen, or switch instantly from the toolbar",
+    "en": "Choose your first screen (snippet list or keyboard view) in Settings > First screen, or switch instantly from the toolbar",
     "comment": "Changelog 4.4.4 item 2",
-    "h": "97bb0d9bbe"
+    "h": "1552924f13"
   },
   "설정 > 키보드 > 키보드 레이아웃에서 '최근' 탭을 끌 수 있어요.": {
     "ko": "설정 > 키보드 > 키보드 레이아웃에서 '최근' 탭을 끌 수 있어요.",
@@ -10489,9 +10585,9 @@
   },
   "설정 > 키보드에서 '전체 접근 허용'을 켜주세요": {
     "ko": "설정 > 키보드에서 '전체 접근 허용'을 켜주세요",
-    "en": "Turn on 'Allow Full Access' in Settings › Keyboard",
+    "en": "Turn on 'Allow Full Access' in Settings > Keyboard",
     "comment": "Full Access required toast",
-    "h": "3b70406a30"
+    "h": "f178d1a4c6"
   },
   "설정 → ClipKeyboard → '다른 앱에서 붙여넣기'를 '허용'으로 바꾸면 복사한 내용이 팝업 없이 바로 정리돼요.": {
     "ko": "설정 → ClipKeyboard → '다른 앱에서 붙여넣기'를 '허용'으로 바꾸면 복사한 내용이 팝업 없이 바로 정리돼요.",
@@ -10501,9 +10597,9 @@
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 바꾸면 팝업 없이 바로 정리돼요.": {
     "ko": "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 바꾸면 팝업 없이 바로 정리돼요.",
-    "en": "In Settings → ClipKeyboard → Paste from Other Apps → Allow, and copied text is organized instantly: no popup.",
+    "en": "Set Settings → ClipKeyboard → Paste from Other Apps to Allow and copied text is organized instantly, with no popup.",
     "comment": "Paste permission main tip body",
-    "h": "5487be8894"
+    "h": "d29b40fc3d"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 설정하면 팝업이 더 이상 뜨지 않습니다.": {
     "ko": "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 설정하면 팝업이 더 이상 뜨지 않습니다.",
@@ -11443,9 +11539,9 @@
   },
   "아이폰에서 바꾼 순서도 맥의 모든 화면에 그대로 반영": {
     "ko": "아이폰에서 바꾼 순서도 맥의 모든 화면에 그대로 반영",
-    "en": "Orders set on iPhone reflect across every Mac surface",
+    "en": "The order you set on iPhone shows up everywhere on the Mac",
     "comment": "Changelog 4.4.0 item 2",
-    "h": "f16491ac93"
+    "h": "78701b3f51"
   },
   "아이폰의 Pro와는 따로예요. Mac 앱은 한 번 사면 모든 기능이 열리고, 더 결제할 것이 없어요.": {
     "ko": "아이폰의 Pro와는 따로예요. Mac 앱은 한 번 사면 모든 기능이 열리고, 더 결제할 것이 없어요.",
@@ -11647,9 +11743,9 @@
   },
   "안녕하세요, {고객명}님. 주문번호 {주문번호} 교환 · 환불 요청 확인했습니다. 상품을 받은 뒤 2~3일 안에 처리해 드릴게요. 불편을 드려 죄송합니다.": {
     "ko": "안녕하세요, {고객명}님. 주문번호 {주문번호} 교환 · 환불 요청 확인했습니다. 상품을 받은 뒤 2~3일 안에 처리해 드릴게요. 불편을 드려 죄송합니다.",
-    "en": "Hello {Customer name}, I've received your exchange or refund request for order {Order number}. It will be processed within 2~3 days of the item arriving back. Sorry for the inconvenience.",
+    "en": "Hello {Customer name}, I've received your exchange or refund request for order {Order number}. It will be processed within 2-3 days of the item arriving back. Sorry for the inconvenience.",
     "comment": "Reply starter pack: body of the exchange/refund template. Keep the {placeholders}",
-    "h": "cf8985c17c"
+    "h": "39c34dcd4b"
   },
   "안녕하세요, {수업명} 과제 제출합니다.\n학번: {학번}\n이름: {이름}\n첨부 파일 확인 부탁드립니다.": {
     "ko": "안녕하세요, {수업명} 과제 제출합니다.\n학번: {학번}\n이름: {이름}\n첨부 파일 확인 부탁드립니다.",
@@ -11705,6 +11801,12 @@
     "comment": "Share moment: open share sheet",
     "h": "4d885eaa68"
   },
+  "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.": {
+    "ko": "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.",
+    "en": "With notifications on, you’re reminded 3 days and 1 day before. Once expired, it can’t be used and you’re asked whether to delete it.",
+    "comment": "Expiry date description: with notifications on, reminders come 3 days and 1 day before; after the date the snippet can no longer be used and the app asks whether to delete it",
+    "h": "b6c41ac43d"
+  },
   "알아본 모양: %@": {
     "ko": "알아본 모양: %@",
     "en": "Recognized as: %@",
@@ -11725,9 +11827,9 @@
   },
   "앞뒤를 남기고 가운데만 줄여요. 앞이 비슷한 이름끼리도 구분돼요.": {
     "ko": "앞뒤를 남기고 가운데만 줄여요. 앞이 비슷한 이름끼리도 구분돼요.",
-    "en": "Keeps the start and the end, shortening the middle, so names that start alike stay tellable apart.",
+    "en": "Keeps the start and the end and shortens the middle, so names that start alike are still easy to tell apart.",
     "comment": "Key label truncation description: middle",
-    "h": "74ec2e9cd2"
+    "h": "6e50c08324"
   },
   "앞에 세운 안내": {
     "ko": "앞에 세운 안내",
@@ -11839,9 +11941,9 @@
   },
   "앱을 다시 열 때 잠깐 멈추던 것을 고쳤어요. 맥에서 복사한 것을 가져오느라 기다리던 자리를 화면 밖으로 옮겼어요": {
     "ko": "앱을 다시 열 때 잠깐 멈추던 것을 고쳤어요. 맥에서 복사한 것을 가져오느라 기다리던 자리를 화면 밖으로 옮겼어요",
-    "en": "Fixed a brief freeze when reopening the app. Waiting for clipboard content copied on your Mac now happens off the screen's path",
+    "en": "Fixed a brief freeze when reopening the app. Waiting for clipboard content copied on your Mac now happens in the background",
     "comment": "Changelog 5.0.2 pasteboard hang",
-    "h": "c32d803c2a"
+    "h": "cf06f657f6"
   },
   "앱을 연 설치": {
     "ko": "앱을 연 설치",
@@ -11875,9 +11977,9 @@
   },
   "앱을 열면 키보드가 올라온 모습 그대로, 눌러서 바로 써 볼 수 있어요": {
     "ko": "앱을 열면 키보드가 올라온 모습 그대로, 눌러서 바로 써 볼 수 있어요",
-    "en": "Open the app and see the keyboard exactly as it appears elsewhere, tap to try it right away",
+    "en": "Open the app and see the keyboard exactly as it appears elsewhere. Tap to try it right away",
     "comment": "Changelog 4.4.4 item 1",
-    "h": "3ceb147461"
+    "h": "1bd01614ff"
   },
   "앱을 열면 키보드가 올라온 모습이 그대로 보여요": {
     "ko": "앱을 열면 키보드가 올라온 모습이 그대로 보여요",
@@ -13368,10 +13470,10 @@
     "h": "be86093563"
   },
   "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 제어로 부를 수 있어요": {
-    "ko": "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 제어로 부를 수 있어요",
+    "ko": "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 명령로 부를 수 있어요",
     "en": "Unlabeled buttons now have names for VoiceOver and Voice Control",
     "comment": "Changelog 5.0.0 a11y labels",
-    "h": "a2fc667de4"
+    "h": "2c2f9b5d76"
   },
   "이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.": {
     "ko": "이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.",
@@ -13405,9 +13507,9 @@
   },
   "이미 %d분을 아꼈어요. Pro로 무제한으로 계속": {
     "ko": "이미 %d분을 아꼈어요. Pro로 무제한으로 계속",
-    "en": "You've already saved %d minutes, go Pro for unlimited",
+    "en": "You've already saved %d minutes. Go Pro for unlimited",
     "comment": "Pro nudge: time saved",
-    "h": "e36e909b40"
+    "h": "10cf10dc3f"
   },
   "이미 ClipKeyboard로 %d분을 아꼈어요. Pro로 무제한으로 계속 아끼세요.": {
     "ko": "이미 ClipKeyboard로 %d분을 아꼈어요. Pro로 무제한으로 계속 아끼세요.",
@@ -13489,9 +13591,9 @@
   },
   "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
     "ko": "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.",
-    "en": "If an image Snippet is a coupon, you get a reminder 3 days and 1 day before it expires. Other images with a date get one the day before. Text is read only on this device.",
+    "en": "If an image snippet is a coupon, you get a reminder 3 days and 1 day before it expires. Other images with a date get one the day before. Text is read only on this device.",
     "comment": "Footer for the image date reminder toggle: coupons get reminders 3 days and 1 day before expiry, other images with a date get one the day before; text recognition stays on device",
-    "h": "63c242ca7b"
+    "h": "ae44c5156b"
   },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "ko": "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요",
@@ -13507,9 +13609,9 @@
   },
   "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
     "ko": "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.",
-    "en": "Reads the coupon expiry or date written in an image Snippet and reminds you before that day.",
+    "en": "Reads the coupon expiry or date written in an image snippet and reminds you before that day.",
     "comment": "Roadmap item detail: dates are read from image shortcuts on device and a reminder is sent before that date",
-    "h": "1d30a0b7e8"
+    "h": "17937d7785"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "ko": "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요",
@@ -14257,9 +14359,9 @@
   },
   "자주 쓰는 이메일 (선택 사항)": {
     "ko": "자주 쓰는 이메일 (선택 사항)",
-    "en": "Frequent Email (optional)",
+    "en": "Frequently used email (optional)",
     "comment": "General quick add: email label",
-    "h": "6a87e208ab"
+    "h": "fee7e03d4b"
   },
   "자주 쓰는 정보를 먼저 등록해드릴게요.": {
     "ko": "자주 쓰는 정보를 먼저 등록해드릴게요.",
@@ -14269,9 +14371,9 @@
   },
   "자주 쓰는 카테고리를 미리 만들어 드릴게요. 나중에 자유롭게 바꿀 수 있어요.": {
     "ko": "자주 쓰는 카테고리를 미리 만들어 드릴게요. 나중에 자유롭게 바꿀 수 있어요.",
-    "en": "We will preset commonly-used categories for you. You can change them anytime.",
+    "en": "We'll set up commonly used categories for you. You can change them anytime.",
     "comment": "Persona onboarding subtitle",
-    "h": "558a5fc53e"
+    "h": "abcafe7702"
   },
   "자주 씀: %@": {
     "ko": "자주 씀: %@",
@@ -14491,9 +14593,9 @@
   },
   "저장된 보안 PIN을 삭제합니다": {
     "ko": "저장된 보안 PIN을 삭제합니다",
-    "en": "Delete the saved security PIN",
+    "en": "Delete the saved secure PIN",
     "comment": "Delete PIN hint",
-    "h": "9f05558b66"
+    "h": "3feefde4ff"
   },
   "저장된 클립보드 항목이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.": {
     "ko": "저장된 클립보드 항목이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.",
@@ -14527,9 +14629,9 @@
   },
   "저장하는 도중 앱이 닫혀도 원본이 깨지지 않아요": {
     "ko": "저장하는 도중 앱이 닫혀도 원본이 깨지지 않아요",
-    "en": "Your data stays whole even if the app closes mid save",
+    "en": "Your data stays whole even if the app closes mid-save",
     "comment": "Changelog 4.3.4 item 3",
-    "h": "f57839b480"
+    "h": "328fc62c26"
   },
   "저장하면 키보드가 이 모습이 돼요. 키를 눌러 뺄 것을 빼고, 제목·자물쇠는 목록에서 손보세요.": {
     "ko": "저장하면 키보드가 이 모습이 돼요. 키를 눌러 뺄 것을 빼고, 제목·자물쇠는 목록에서 손보세요.",
@@ -14557,9 +14659,9 @@
   },
   "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
     "ko": "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.",
-    "en": "Tells you a saved snippet and passes it on as text.",
+    "en": "Tells you a saved snippet’s value and passes it on as text.",
     "comment": "Siri: get snippet value description",
-    "h": "c3e17d960f"
+    "h": "6fa98c0cbe"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "ko": "저장한 단축어의 값을 클립보드에 복사합니다.",
@@ -14620,6 +14722,12 @@
     "en": "The app asks for a review only at a fitting moment",
     "comment": "Changelog 3.0.4 item 2",
     "h": "117a0b6852"
+  },
+  "적힌 글 모두 보기": {
+    "ko": "적힌 글 모두 보기",
+    "en": "Show all text",
+    "comment": "Share sheet: expand to see every line of text read from the photo",
+    "h": "9740179653"
   },
   "전": {
     "ko": "전",
@@ -14875,9 +14983,9 @@
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
     "ko": "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.",
-    "en": "Tidying up never deletes snippets. When you remove a category, the snippets inside move to the Basic tab.",
+    "en": "Tidying up never deletes snippets. When you remove a category, the snippets inside move to the General tab.",
     "comment": "",
-    "h": "1b17ee9358"
+    "h": "ec4d65c4d5"
   },
   "정말 백업할까요?": {
     "ko": "정말 백업할까요?",
@@ -14977,9 +15085,9 @@
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사돼요. 제어센터에 '값 복사' 버튼을 추가해 보세요": {
     "ko": "제어센터와 위젯에서 앱을 열지 않고 바로 복사돼요. 제어센터에 '값 복사' 버튼을 추가해 보세요",
-    "en": "Control Center and widgets now copy without opening the app, try adding the Copy Value button",
+    "en": "Control Center and widgets now copy without opening the app. Try adding the Copy Value button",
     "comment": "Changelog 4.4.5 item 5",
-    "h": "afa3f54f90"
+    "h": "6e0d62a4d7"
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사해요": {
     "ko": "제어센터와 위젯에서 앱을 열지 않고 바로 복사해요",
@@ -15601,9 +15709,9 @@
   },
   "채우는 칸만 펼치고 나머지는 한 줄로 접어요. 빈칸이 여럿이어도 굴리지 않고 다 보입니다. 끄면 전부 펼쳐요.": {
     "ko": "채우는 칸만 펼치고 나머지는 한 줄로 접어요. 빈칸이 여럿이어도 굴리지 않고 다 보입니다. 끄면 전부 펼쳐요.",
-    "en": "Only the blank you are filling opens, the rest fold into one line. Several blanks fit without scrolling. Turn it off to open them all.",
+    "en": "Only the blank you are filling opens; the rest fold into one line. Several blanks fit without scrolling. Turn it off to open them all.",
     "comment": "Compact placeholder filling footer",
-    "h": "2b64b3b33b"
+    "h": "0135618e20"
   },
   "채우는 칸이 뭔지 같은 문장을 값만 바꿔 두 줄로 보여줘요. { } 기호는 어디서도 안 보여요": {
     "ko": "채우는 칸이 뭔지 같은 문장을 값만 바꿔 두 줄로 보여줘요. { } 기호는 어디서도 안 보여요",
@@ -15793,15 +15901,15 @@
   },
   "체크 도장은 언제나 연두예요. 축하 카드의 도장만 혼자 키 컬러를 따라가고 있었어요": {
     "ko": "체크 도장은 언제나 연두예요. 축하 카드의 도장만 혼자 키 컬러를 따라가고 있었어요",
-    "en": "The check seal is always yellow green. The one on the celebration card was the only place still following the key color",
+    "en": "The check seal is always yellow-green. The one on the celebration card was the only place still following the key color",
     "comment": "Changelog 5.0.4 green seal",
-    "h": "0e6c9a5266"
+    "h": "61f6c51dd9"
   },
   "체크 표시는 언제나 연두예요. 골랐다는 말은 원래 자기 색을 갖고 있어서, 키 컬러를 따라가지 않아요": {
     "ko": "체크 표시는 언제나 연두예요. 골랐다는 말은 원래 자기 색을 갖고 있어서, 키 컬러를 따라가지 않아요",
-    "en": "Checkmarks are always yellow green. Saying yes has a color of its own, so it no longer follows your key color",
+    "en": "Checkmarks are always yellow-green. Saying yes has a color of its own, so it no longer follows your key color",
     "comment": "Changelog 5.0.3 check green",
-    "h": "380d35ba66"
+    "h": "98dd57fc8f"
   },
   "체크섬을 통과했어요.": {
     "ko": "체크섬을 통과했어요.",
@@ -16045,9 +16153,9 @@
   },
   "출근 보고": {
     "ko": "출근 보고",
-    "en": "Morning check in",
+    "en": "Morning check-in",
     "comment": "Feature lesson stack: sample stack name",
-    "h": "ebbdafaa53"
+    "h": "70ab2f87d9"
   },
   "출력 예시": {
     "ko": "출력 예시",
@@ -16105,9 +16213,9 @@
   },
   "친구들에게 알리기 영상에서 큰 자리에 아낀 시간 대신 그걸 빗댄 것이 서요. 12.5km 달리기, 드라마 8편, 책 3권, 마라톤 4번처럼요": {
     "ko": "친구들에게 알리기 영상에서 큰 자리에 아낀 시간 대신 그걸 빗댄 것이 서요. 12.5km 달리기, 드라마 8편, 책 3권, 마라톤 4번처럼요",
-    "en": "The share video now puts what your saved time equals in the big type instead of the time itself: 12.5km of running, 8 episodes, 3 books, 4 marathons",
+    "en": "The share video now puts what your saved time equals in the big type instead of the time itself: a 12.5 km run, 8 episodes, 3 books, 4 marathons",
     "comment": "Changelog 5.0.4 share video equivalents",
-    "h": "f535197f88"
+    "h": "4afd615656"
   },
   "친구들에게 알리기를 누르면 영상을 먼저 보고 나서 보낼 수 있어요": {
     "ko": "친구들에게 알리기를 누르면 영상을 먼저 보고 나서 보낼 수 있어요",
@@ -16207,9 +16315,9 @@
   },
   "카드에 살며시 보여줄 한 줄, 비우면 자동 요약": {
     "ko": "카드에 살며시 보여줄 한 줄, 비우면 자동 요약",
-    "en": "A line to gently show on the card, auto summary if empty",
+    "en": "A line to gently show on the card (auto summary if empty)",
     "comment": "Custom hint field placeholder",
-    "h": "471cda0a06"
+    "h": "7901f5c7d1"
   },
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "ko": "카드에 적힌 숫자를 모두 입력해 주세요",
@@ -16555,9 +16663,9 @@
   },
   "켜면 앱에서 단축어를 눌렀을 때 복사하지 않고 편집 · 삭제 메뉴를 열어요. 복사는 길게 눌러서 해요. 키보드는 그대로예요.": {
     "ko": "켜면 앱에서 단축어를 눌렀을 때 복사하지 않고 편집 · 삭제 메뉴를 열어요. 복사는 길게 눌러서 해요. 키보드는 그대로예요.",
-    "en": "When on, tapping a Snippet in the app opens its edit and delete menu instead of copying it. Long-press to copy. The keyboard stays the same.",
+    "en": "When on, tapping a snippet in the app opens its edit and delete menu instead of copying it. Long-press to copy. The keyboard stays the same.",
     "comment": "Footer for the tap-opens-menu toggle: with it on, tapping a Phrase in the app opens the edit/delete menu instead of copying, long press copies, and the keyboard is unchanged",
-    "h": "2ed3bdc2e7"
+    "h": "22920c6ff0"
   },
   "켜셨다면 키보드를 한 번 띄우면 바로 '켜짐'으로 바뀌어요. iOS가 키보드가 뜰 때만 알려 줘서요.": {
     "ko": "켜셨다면 키보드를 한 번 띄우면 바로 '켜짐'으로 바뀌어요. iOS가 키보드가 뜰 때만 알려 줘서요.",
@@ -16667,6 +16775,12 @@
     "comment": "Local notification title: a coupon saved as an image shortcut expires soon",
     "h": "5f4d147f8b"
   },
+  "쿠폰 번호": {
+    "ko": "쿠폰 번호",
+    "en": "Coupon number",
+    "comment": "Share sheet field label: the number of a gift coupon read from a photo",
+    "h": "9099032d2f"
+  },
   "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
     "ko": "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식",
     "en": "coupon, gift card, voucher, expiry, expiration, reminder, notification, date, text recognition, OCR",
@@ -16678,6 +16792,12 @@
     "en": "Looks like a coupon. We will remind you before it expires on %@",
     "comment": "Toast after reading an image shortcut: it looks like a coupon, a reminder is set before the expiry date. %@ is the date",
     "h": "6684c0d121"
+  },
+  "쿠폰이 아니에요": {
+    "ko": "쿠폰이 아니에요",
+    "en": "Not a coupon",
+    "comment": "Share sheet button: this photo is not a gift coupon, go back to the plain photo screen",
+    "h": "79b91d9107"
   },
   "크게": {
     "ko": "크게",
@@ -16801,9 +16921,9 @@
   },
   "클립보드는 설정 > 내 데이터로, 사용 기록은 탭으로 자리를 바꿨어요": {
     "ko": "클립보드는 설정 > 내 데이터로, 사용 기록은 탭으로 자리를 바꿨어요",
-    "en": "The clipboard moved to Settings › My data, and Usage became a tab.",
+    "en": "The clipboard moved to Settings > My data, and Usage became a tab.",
     "comment": "Changelog 4.4.7 item 7",
-    "h": "8743e35ef0"
+    "h": "e59165761a"
   },
   "클립보드에 복사": {
     "ko": "클립보드에 복사",
@@ -16873,9 +16993,9 @@
   },
   "클립키보드예요. 자주 쓰는 글을 단축어로 담아 두고 키보드에서 바로 넣는 앱이에요. 화면 맨 위에는 지금 보는 카테고리 이름이 있고, 두 번 탭하면 다른 카테고리를 고를 수 있어요. 오른쪽 위 추가 단추로 새 단축어를 만들어요.": {
     "ko": "클립키보드예요. 자주 쓰는 글을 단축어로 담아 두고 키보드에서 바로 넣는 앱이에요. 화면 맨 위에는 지금 보는 카테고리 이름이 있고, 두 번 탭하면 다른 카테고리를 고를 수 있어요. 오른쪽 위 추가 단추로 새 단축어를 만들어요.",
-    "en": "This is ClipKeyboard. Save text you use often as phrases, then insert them right from the keyboard. At the top of the screen is the name of the category you are viewing. Double tap it to choose another category. Use the Add button at the top right to make a new phrase.",
+    "en": "This is ClipKeyboard. Save text you use often as snippets, then insert them right from the keyboard. At the top of the screen is the name of the category you are viewing. Double tap it to choose another category. Use the Add button at the top right to make a new snippet.",
     "comment": "VoiceOver-only spoken app guide, part 1: what the app is and the top of the list screen. Spoken, never shown. Keep it natural for listening",
-    "h": "7ca620198a"
+    "h": "9c4b8ed31b"
   },
   "키 개수·높이·글자 크기·색을 취향대로 바꿀 수 있어요. 한 화면에 여덟 개를 띄우는 사람도 있습니다.": {
     "ko": "키 개수·높이·글자 크기·색을 취향대로 바꿀 수 있어요. 한 화면에 여덟 개를 띄우는 사람도 있습니다.",
@@ -16945,9 +17065,9 @@
   },
   "키보드 검색에서 한글이 흩어지던 문제 수정, 이제 정확히 조합돼 찾아져요": {
     "ko": "키보드 검색에서 한글이 흩어지던 문제 수정, 이제 정확히 조합돼 찾아져요",
-    "en": "Fixed Korean scattering in keyboard search, it now composes and matches correctly",
+    "en": "Fixed Korean scattering in keyboard search. It now composes and matches correctly",
     "comment": "Changelog 4.4.0 item 3",
-    "h": "38763963ab"
+    "h": "7a96e40eab"
   },
   "키보드 검색창에 한글을 칠 때 글자가 깨지던 것을 고쳤어요": {
     "ko": "키보드 검색창에 한글을 칠 때 글자가 깨지던 것을 고쳤어요",
@@ -17545,9 +17665,9 @@
   },
   "탭을 숨긴 카테고리의 단축어가 어디에도 보이지 않던 문제를 고쳤어요. 갈 수 있는 탭이 없으면 기본 탭에 모여요": {
     "ko": "탭을 숨긴 카테고리의 단축어가 어디에도 보이지 않던 문제를 고쳤어요. 갈 수 있는 탭이 없으면 기본 탭에 모여요",
-    "en": "Fixed snippets in a hidden category showing up nowhere. Anything without a tab of its own now collects in the Basic tab.",
+    "en": "Fixed snippets in a hidden category showing up nowhere. Anything without a tab of its own now collects in the General tab.",
     "comment": "Changelog 4.4.7 item 3",
-    "h": "9c508e6139"
+    "h": "19502808be"
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "ko": "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요",
@@ -18277,9 +18397,9 @@
   },
   "하나만 계속 쓰는 사람": {
     "ko": "하나만 계속 쓰는 사람",
-    "en": "One shortcut, used a lot",
+    "en": "One snippet, used a lot",
     "comment": "User segment: one shortcut, used a lot",
-    "h": "4e5d7ccdf5"
+    "h": "b8bcdd82cc"
   },
   "하나만 쓰는": {
     "ko": "하나만 쓰는",
@@ -18529,9 +18649,9 @@
   },
   "한꺼번에 가져올 때 저장하기 전에 키보드 모습으로 보여줘요. 키를 눌러 뺄 것만 빼면 돼요": {
     "ko": "한꺼번에 가져올 때 저장하기 전에 키보드 모습으로 보여줘요. 키를 눌러 뺄 것만 빼면 돼요",
-    "en": "Batch imports now preview as your keyboard before saving, tap a key to leave it out",
+    "en": "Batch imports now preview as your keyboard before saving. Tap a key to leave it out",
     "comment": "Changelog 4.4.5 item 1",
-    "h": "57b22ef807"
+    "h": "5b106062b0"
   },
   "한꺼번에 가져옴": {
     "ko": "한꺼번에 가져옴",
@@ -18631,9 +18751,9 @@
   },
   "현재 데이터를 iCloud에 백업합니다": {
     "ko": "현재 데이터를 iCloud에 백업합니다",
-    "en": "Backup current data to iCloud",
+    "en": "Back up current data to iCloud",
     "comment": "Backup button description",
-    "h": "724c3b0ae1"
+    "h": "c4b21fd222"
   },
   "현재 선택됨": {
     "ko": "현재 선택됨",
@@ -19026,129 +19146,15 @@
     "h": "2d4369bb61"
   },
   "@InfoPlist/ClipKeyboard/NSFaceIDUsageDescription": {
-    "ko": "보안 메모에 접근하기 위해 Face ID가 필요합니다.",
-    "en": "Face ID is required to access secure memos.",
-    "comment": "Face ID permission (secure memos)",
-    "h": "848590a8e9"
+    "ko": "보안 단축어를 열려면 Face ID가 필요합니다.",
+    "en": "Face ID is required to access secure snippets.",
+    "comment": "Face ID permission (secure snippets)",
+    "h": "df9415fa07"
   },
-  "사진에서 글자를 읽고 있어요": {
-    "ko": "사진에서 글자를 읽고 있어요",
-    "en": "Reading text in the photo",
-    "comment": "Share sheet: progress text while reading text and barcodes from the shared photo",
-    "h": "371b91b10a"
-  },
-  "바코드": {
-    "ko": "바코드",
-    "en": "Barcode",
-    "comment": "Label for a value read from a barcode in a photo",
-    "h": "9c85312aeb"
-  },
-  "쿠폰 번호": {
-    "ko": "쿠폰 번호",
-    "en": "Coupon number",
-    "comment": "Share sheet field label: the number of a gift coupon read from a photo",
-    "h": "9099032d2f"
-  },
-  "만료일": {
-    "ko": "만료일",
-    "en": "Expires",
-    "comment": "Share sheet label: the date a gift coupon expires",
-    "h": "7f72b53ee8"
-  },
-  "쿠폰이 아니에요": {
-    "ko": "쿠폰이 아니에요",
-    "en": "Not a coupon",
-    "comment": "Share sheet button: this photo is not a gift coupon, go back to the plain photo screen",
-    "h": "79b91d9107"
-  },
-  "적힌 글 모두 보기": {
-    "ko": "적힌 글 모두 보기",
-    "en": "Show all text",
-    "comment": "Share sheet: expand to see every line of text read from the photo",
-    "h": "9740179653"
-  },
-  "사진에서 찾은 값": {
-    "ko": "사진에서 찾은 값",
-    "en": "Found in the photo",
-    "comment": "Share sheet section header: values such as phone numbers and links found in the shared photo",
-    "h": "5ecb316f58"
-  },
-  "고른 값만 담아요. 여러 개를 고르면 키보드에서 누를 때마다 차례로 들어가요.": {
-    "ko": "고른 값만 담아요. 여러 개를 고르면 키보드에서 누를 때마다 차례로 들어가요.",
-    "en": "Only what you pick is saved. If you pick several, each tap on the keyboard enters the next one.",
-    "comment": "Share sheet footer: only the picked values are saved; when several are picked, each tap on the keyboard key enters the next one",
-    "h": "8f19804afd"
-  },
-  "그림도 함께 담기": {
-    "ko": "그림도 함께 담기",
-    "en": "Save the photo too",
-    "comment": "Share sheet toggle: also save the photo itself together with the picked values",
-    "h": "5e432158fd"
-  },
-  "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.": {
-    "ko": "그림을 담으면 매장에서 바로 보여 줄 수 있어요. 그림은 잠기지 않아요.",
-    "en": "Keep the photo to show it at the store. The photo itself isn’t locked.",
-    "comment": "Share sheet footer: keeping the photo lets the user show it at a store; the photo itself is not locked with Face ID",
-    "h": "f5dddb6cb7"
-  },
-  "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.": {
-    "ko": "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.",
-    "en": "With notifications on, you’re reminded 3 days and 1 day before. Once expired, it can’t be used and you’re asked whether to delete it.",
-    "comment": "Expiry date description: with notifications on, reminders come 3 days and 1 day before; after the date the snippet can no longer be used and the app asks whether to delete it",
-    "h": "b6c41ac43d"
-  },
-  "기간 지남": {
-    "ko": "기간 지남",
-    "en": "Expired",
-    "comment": "Badge: the snippet's expiry date has passed, such as an expired gift coupon",
-    "h": "bf78b12c41"
-  },
-  "기간이 지나서 쓸 수 없어요": {
-    "ko": "기간이 지나서 쓸 수 없어요",
-    "en": "Expired, so it can’t be used",
-    "comment": "Notice when tapping a snippet whose expiry date has passed, such as an expired gift coupon",
-    "h": "6456907702"
-  },
-  "기간이 지났어요": {
-    "ko": "기간이 지났어요",
-    "en": "Expired",
-    "comment": "Alert title: a snippet with an expiry date, such as a gift coupon, has expired",
-    "h": "93f34d48a9"
-  },
-  "만료일 바꾸기": {
-    "ko": "만료일 바꾸기",
-    "en": "Change Date",
-    "comment": "Alert button: open the editor to change the expiry date of an expired snippet",
-    "h": "4a27778e6b"
-  },
-  "남겨두기": {
-    "ko": "남겨두기",
-    "en": "Keep",
-    "comment": "Alert button: keep the expired snippet instead of deleting it",
-    "h": "b800b597c9"
-  },
-  "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
-    "ko": "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?",
-    "en": "“%@” has expired and can no longer be used. Delete it?",
-    "comment": "Alert message: this snippet has expired and can no longer be used; ask whether to delete it. %@ is its title",
-    "h": "865518f9cc"
-  },
-  "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?": {
-    "ko": "기간이 끝나 쓸 수 없는 단축어가 %d개 있어요. 모두 지울까요?",
-    "en": "Expired items that can no longer be used: %d. Delete them all?",
-    "comment": "Alert message: number of expired snippets that can no longer be used; ask whether to delete them all",
-    "h": "86d318bb0d"
-  },
-  "사진 속 번호와 글자를 골라 담는 것은 Pro에서 할 수 있어요.": {
-    "ko": "사진 속 번호와 글자를 골라 담는 것은 Pro에서 할 수 있어요.",
-    "en": "Picking numbers and text out of a photo is a Pro feature.",
-    "comment": "Share sheet note: picking numbers and text out of a shared photo is a Pro feature",
-    "h": "14c34f6efb"
-  },
-  "사진에서 글자를 찾지 못했어요. 그림으로 담을 수 있어요.": {
-    "ko": "사진에서 글자를 찾지 못했어요. 그림으로 담을 수 있어요.",
-    "en": "No text found in this photo. You can still save it as an image.",
-    "comment": "Share sheet note: no text was found in the shared photo; it can still be saved as an image",
-    "h": "18b949adcb"
+  "@InfoPlist/ClipKeyboardActionExtension/CFBundleDisplayName": {
+    "ko": "단축어로 저장",
+    "en": "Save as Snippet",
+    "comment": "Action extension display name",
+    "h": "7cfeb7e5d7"
   }
 }

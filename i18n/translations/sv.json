@@ -1,6 +1,6 @@
 {
   "\"Where are you based?\" answer": {
-    "v": "Svar på \"Var bor du?\"",
+    "v": "Svar på ”Var bor du?”",
     "src": "78e9bf2648"
   },
   "%1$@ 값이 든 단축어 %2$d개": {
@@ -64,7 +64,7 @@
     "src": "bfed5cd3e1"
   },
   "%1$d개를 '%2$@'(으)로 옮겼어요": {
-    "v": "Flyttade %1$d till '%2$@'",
+    "v": "Flyttade %1$d till ”%2$@”",
     "src": "c5c55fef28"
   },
   "%1$d건 · 설치 %2$d곳": {
@@ -573,7 +573,7 @@
     "src": "cf22b4198e"
   },
   "'%1$@' 낱말이 든 단축어 %2$d개": {
-    "v": "%2$d fraser med ordet '%1$@'",
+    "v": "%2$d fraser med ordet ”%1$@”",
     "src": "f6dbc64bba"
   },
   "'%1$@' 뒤에 '%2$@' 묶기": {
@@ -581,19 +581,19 @@
     "src": "4a961d65e7"
   },
   "'%@' 값을 수정하세요.": {
-    "v": "Redigera värdet '%@'.",
+    "v": "Redigera värdet ”%@”.",
     "src": "4e3139e3c0"
   },
   "'%@' 검색 결과가 없어요": {
-    "v": "Inga resultat för '%@'",
+    "v": "Inga resultat för ”%@”",
     "src": "e3147687a8"
   },
   "'%@' 단축어 만들기": {
-    "v": "Skapa frasen '%@'",
+    "v": "Skapa frasen ”%@”",
     "src": "4745253186"
   },
   "'%@' 단축어가 %d개 있어요": {
-    "v": "'%1$@' har %2$d fraser",
+    "v": "”%1$@” har %2$d fraser",
     "src": "b3308dbf7b"
   },
   "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
@@ -601,15 +601,15 @@
     "src": "865518f9cc"
   },
   "'%@' 단축어로 저장했어요": {
-    "v": "Sparad som frasen '%@'",
+    "v": "Sparad som frasen ”%@”",
     "src": "2c6683eb63"
   },
   "'%@' 빈칸을 지울까요?": {
-    "v": "Ta bort ifyllnadsfältet '%@'?",
+    "v": "Ta bort ifyllnadsfältet ”%@”?",
     "src": "3c6f711025"
   },
   "'%@' 이름을 바꿀까요?": {
-    "v": "Vill du byta namn på '%@'?",
+    "v": "Vill du byta namn på ”%@”?",
     "src": "45b5da2213"
   },
   "'%@' 추가": {
@@ -685,7 +685,7 @@
     "src": "8f11e92ee4"
   },
   "'전체 접근 허용'을 켜고 '허용'을 눌러요": {
-    "v": "Slå på 'Tillåt full åtkomst' och tryck på 'Tillåt'",
+    "v": "Slå på ”Tillåt full åtkomst” och tryck på ”Tillåt”",
     "src": "bca0b956af"
   },
   "'전체 접근 허용'을 켜주세요": {
@@ -705,7 +705,7 @@
     "src": "9af4f4be32"
   },
   "'키보드'를 눌러요": {
-    "v": "Tryck på 'Tangentbord'",
+    "v": "Tryck på ”Tangentbord”",
     "src": "cbf9e6dd2b"
   },
   "'탭 단축어 검색'처럼 화면에 보이는 이름을 그대로 말해 조작합니다. 모든 버튼과 입력 필드에 읽기 가능한 이름이 지정되어 있습니다.": {
@@ -797,7 +797,7 @@
   },
   "2번 '클립키보드 켜기'만 하면 돼요": {
     "v": "Det räcker med steg 2, slå på ClipKeyboard",
-    "src": "f4994e0a13"
+    "src": "bd337fbbb1"
   },
   "2주 뒤": {
     "v": "Om 2 veckor",
@@ -813,7 +813,7 @@
   },
   "3분까지 담아요. 누르면 동영상이 복사돼요": {
     "v": "Upp till 3 minuter. Tryck på frasen så kopieras videon",
-    "src": "f88bc9a6e5"
+    "src": "bbfbc233fe"
   },
   "3초": {
     "v": "3 sekunder",
@@ -848,8 +848,12 @@
     "src": "2d4369bb61"
   },
   "@InfoPlist/ClipKeyboard/NSFaceIDUsageDescription": {
-    "v": "Face ID krävs för att öppna säkra anteckningar.",
-    "src": "848590a8e9"
+    "v": "Face ID krävs för att öppna skyddade fraser.",
+    "src": "df9415fa07"
+  },
+  "@InfoPlist/ClipKeyboardActionExtension/CFBundleDisplayName": {
+    "v": "Spara som fras",
+    "src": "7cfeb7e5d7"
   },
   "ABC": {
     "v": "ABC",
@@ -868,11 +872,11 @@
     "src": "091b9f1c53"
   },
   "Accessibility permission granted": {
-    "v": "Behörighet för tillgänglighet har getts",
+    "v": "Behörighet för hjälpmedel har getts",
     "src": "1b46296441"
   },
   "Accessibility permission required for direct paste.": {
-    "v": "Direkt inklistring kräver behörighet för tillgänglighet.",
+    "v": "Direkt inklistring kräver behörighet för hjälpmedel.",
     "src": "f931dfc15c"
   },
   "Add": {
@@ -889,7 +893,7 @@
   },
   "Add snippets in the main app, they'll appear here in seconds.": {
     "v": "Skapa fraser i huvudappen, så visas de här inom några sekunder.",
-    "src": "d28760a38f"
+    "src": "8f085874fc"
   },
   "Add your own categories or remove ones you don't use. Defaults vary by region.": {
     "v": "Lägg till egna kategorier eller ta bort sådana du inte använder. Standardvalen varierar mellan regioner.",
@@ -933,7 +937,7 @@
   },
   "App will split the text and let you review each memo before saving.": {
     "v": "Appen delar upp texten så att du kan granska varje fras innan du sparar.",
-    "src": "451b8662b9"
+    "src": "0ca4f2ca8a"
   },
   "Appearance": {
     "v": "Utseende",
@@ -1004,7 +1008,7 @@
     "src": "587e1cf483"
   },
   "Capture Clipboard": {
-    "v": "Fånga urklipp",
+    "v": "Spara urklipp",
     "src": "cbd286a598"
   },
   "Capture a quick note into ClipKeyboard.": {
@@ -1060,7 +1064,7 @@
     "src": "a757307740"
   },
   "ClipKeyboard needs Accessibility permission to register global shortcuts. Grant access in System Settings → Privacy & Security → Accessibility.": {
-    "v": "ClipKeyboard behöver behörighet för hjälpmedel för att registrera globala genvägar. Ge åtkomst i Systeminställningar → Integritet och säkerhet → Hjälpmedel.",
+    "v": "ClipKeyboard behöver behörighet för hjälpmedel för att registrera globala kortkommandon. Ge åtkomst i Systeminställningar → Integritet och säkerhet → Hjälpmedel.",
     "src": "0248a71c60"
   },
   "ClipKeyboard 앱을 한 번 연 뒤 다시 공유해 주세요.": {
@@ -1069,7 +1073,7 @@
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "v": "Gillar du ClipKeyboard? Din recension hjälper oss att förbättra appen.",
-    "src": "33a9eb5735"
+    "src": "0a7c9823c1"
   },
   "ClipKeyboard는 모든 사용자를 위해 설계됐습니다": {
     "v": "ClipKeyboard är gjort för alla",
@@ -1100,7 +1104,7 @@
     "src": "4d9c09d5e8"
   },
   "Combo '%@' 생성됨": {
-    "v": "Kombo '%@' har skapats",
+    "v": "Kombo ”%@” har skapats",
     "src": "80c5ab5187"
   },
   "Combo 생성": {
@@ -1124,7 +1128,7 @@
     "src": "026fb11309"
   },
   "Copied Stripe URLs are auto-tagged as \"URL\". Pull them up anytime from the clipboard history.": {
-    "v": "Kopierade Stripe-URL:er taggas automatiskt som \"URL\". Du hittar dem när som helst i urklippshistoriken.",
+    "v": "Kopierade Stripe-URL:er taggas automatiskt som ”URL”. Du hittar dem när som helst i urklippshistoriken.",
     "src": "9207d22ab1"
   },
   "Copied Stripe URLs are auto-tagged as \\": {
@@ -1144,8 +1148,8 @@
     "src": "db83e51b77"
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \"VAT / Tax ID\" and masks on display.": {
-    "v": "Kopierar du ett VAT-nummer i formatet PT123456789 eller EU123456789 känner appen igen det som \"VAT / Skattenummer\" och maskerar det på skärmen.",
-    "src": "fae339688d"
+    "v": "Kopierar du ett VAT-nummer i formatet PT123456789 eller EU123456789 känner appen igen det som ”VAT / Skattenummer” och maskerar det på skärmen.",
+    "src": "d9fabe52c2"
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \\": {
     "v": "Kopierar du ett VAT-nummer i formatet PT123456789 eller EU123456789 känner appen igen det som \\",
@@ -1156,7 +1160,7 @@
     "src": "4172ebda9e"
   },
   "Copy any IBAN: the app auto-tags it as \"IBAN\". Find it later under the IBAN filter without searching.": {
-    "v": "Kopiera en IBAN så taggar appen den automatiskt som \"IBAN\". Hitta den sedan under IBAN-filtret utan att söka.",
+    "v": "Kopiera en IBAN så taggar appen den automatiskt som ”IBAN”. Hitta den sedan under IBAN-filtret utan att söka.",
     "src": "9aa8984689"
   },
   "Copy any IBAN: the app auto-tags it as \\": {
@@ -1292,11 +1296,11 @@
     "src": "0eb1d8a87e"
   },
   "Global Shortcuts": {
-    "v": "Globala genvägar",
+    "v": "Globala kortkommandon",
     "src": "b7511a79ac"
   },
   "Global hotkey": {
-    "v": "Global snabbtangent",
+    "v": "Globalt kortkommando",
     "src": "765dff92c4"
   },
   "Gmail: new client onboarding": {
@@ -1320,7 +1324,7 @@
     "src": "bbaa5279b7"
   },
   "Group project kickoff": {
-    "v": "Start av gruppprojekt",
+    "v": "Start av grupprojekt",
     "src": "e4ed14be7c"
   },
   "Hi team, wifi at my co-working just dropped. Back online now from a backup spot. Ready to continue whenever you are.": {
@@ -1341,7 +1345,7 @@
   },
   "Hi {client}, happy to take this on: it falls outside our original scope ({original_scope}), so I'll send an updated quote for this add-on. Does that work?": {
     "v": "Hej {client}, jag hjälper gärna till. Uppgiften ligger utanför vårt ursprungliga omfång ({original_scope}), så jag skickar en uppdaterad offert. Passar det?",
-    "src": "71a8d54b00"
+    "src": "8caaf9f25b"
   },
   "Hi {client}, if you enjoyed working together, a short testimonial (2 to 3 sentences) for my site would mean a lot. No pressure at all: only if it's easy.": {
     "v": "Hej {client}, om du var nöjd med vårt samarbete vore jag tacksam för ett kort omdöme (2 till 3 meningar) till min webbplats. Ingen brådska: bara om det passar.",
@@ -1364,8 +1368,8 @@
     "src": "621734a61f"
   },
   "Hi! Signing off for the night ({time} in {city}, GMT+{offset}). Will reply first thing tomorrow.": {
-    "v": "Hej! Jag avslutar arbetsdagen nu ({time} i {city}, GMT+{offset}). Jag svarar först av allt i morgon bitti.",
-    "src": "62c2783de0"
+    "v": "Hej! Jag avslutar arbetsdagen nu ({city} i {city}, GMT+{offset}). Jag svarar först av allt i morgon bitti.",
+    "src": "ab51327b35"
   },
   "Home address quick share": {
     "v": "Hemadress",
@@ -1471,7 +1475,7 @@
     "src": "94691692e8"
   },
   "Mac 앱이 완전히 새로워졌어요. 단축키 하나로 어디서든 문구를 꺼내 써요": {
-    "v": "Mac-appen är helt ny. Med en genväg hämtar du fram dina fraser var som helst",
+    "v": "Mac-appen är helt ny. Med ett kortkommando hämtar du fram dina fraser var som helst",
     "src": "a9581bc99c"
   },
   "Mac에서는 탭클립키보드를 받아 주세요": {
@@ -1507,7 +1511,7 @@
     "src": "4b989ddadd"
   },
   "Menu bar access · Global hotkey · iCloud sync": {
-    "v": "Åtkomst från menyraden · Global genväg · iCloud-synk",
+    "v": "Åtkomst från menyraden · Globalt kortkommando · iCloud-synk",
     "src": "2ce807ff2c"
   },
   "MetricKit이 보내주는 익명 진단이에요. 콜스택·앱 버전·OS만 담기고 사용자 정보는 들어가지 않습니다.": {
@@ -1531,7 +1535,7 @@
     "src": "5a7feea065"
   },
   "Native keyboard shortcuts": {
-    "v": "Inbyggda tangentbordsgenvägar",
+    "v": "Inbyggda kortkommandon",
     "src": "09a36f2ee8"
   },
   "New": {
@@ -1571,7 +1575,7 @@
     "src": "5deb0db3dd"
   },
   "No matches for \"%@\"": {
-    "v": "Inga träffar för \"%@\"",
+    "v": "Inga träffar för ”%@”",
     "src": "b2f561e6bd"
   },
   "No matches for \\": {
@@ -1651,7 +1655,7 @@
     "src": "92725b3a14"
   },
   "Open the app to add values for '%@' in placeholder settings": {
-    "v": "Öppna appen, gå till ifyllnadsfält och lägg till värden för '%@'",
+    "v": "Öppna appen, gå till ifyllnadsfält och lägg till värden för ”%@”",
     "src": "4d31915ced"
   },
   "Open the main app to upgrade.": {
@@ -1687,7 +1691,7 @@
     "src": "4fb2e63688"
   },
   "Paper": {
-    "v": "Papper",
+    "v": "Paper",
     "src": "5bbd97f4c5"
   },
   "Paste behavior": {
@@ -1715,7 +1719,7 @@
     "src": "e6a7be94be"
   },
   "Per-platform shortcuts": {
-    "v": "Genvägssvar per plattform",
+    "v": "Snabbsvar per plattform",
     "src": "12e9b8d9e9"
   },
   "Phone": {
@@ -1756,7 +1760,7 @@
   },
   "Plus 활성화 완료!": {
     "v": "Plus är aktiverat!",
-    "src": "439850926b"
+    "src": "2aba77e90b"
   },
   "Preferences": {
     "v": "Inställningar",
@@ -1887,7 +1891,7 @@
     "src": "93ac90fa22"
   },
   "Quick Paste Panel": {
-    "v": "Quick Paste Panel",
+    "v": "Panel för snabb inklistring",
     "src": "de691e6a77"
   },
   "Quick heads-up: I'm crossing borders today ({from} → {to}), so replies will be slower until ~{eta}. Everything is on track on my end.": {
@@ -1903,7 +1907,7 @@
     "src": "8c1b33ae4e"
   },
   "Quickly capture anything from the Share Sheet, Shortcuts, or Control Center. Decide later whether to keep it as a keyboard memo.": {
-    "v": "Spara vad som helst snabbt från delningsbladet, Genvägar eller Kontrollcenter. Du kan bestämma senare om det ska bli en Fras i tangentbordet.",
+    "v": "Spara vad som helst snabbt från delningsbladet, Genvägar eller Kontrollcenter. Du kan bestämma senare om det ska bli en fras i tangentbordet.",
     "src": "b7c02d344f"
   },
   "Quickly capture text into your ClipKeyboard inbox to decide later whether to keep it as a keyboard memo.": {
@@ -2033,7 +2037,7 @@
     "src": "1226995e6c"
   },
   "Shortcuts": {
-    "v": "Genvägar",
+    "v": "Kortkommandon",
     "src": "92762e1530"
   },
   "Show Onboarding": {
@@ -2098,7 +2102,7 @@
   },
   "The quick paste panel (⌃⇧V) stays over your current app, click a memo and the text is pasted directly into the text field you were typing in, without losing focus.": {
     "v": "Panelen för snabb inklistring (⌃⇧V) ligger kvar över din aktuella app. Klicka på en fras så klistras texten in direkt i textfältet du skrev i, utan att fokus tappas.",
-    "src": "e8913c4712"
+    "src": "49a97876ff"
   },
   "The text to capture.": {
     "v": "Texten som ska sparas.",
@@ -2205,7 +2209,7 @@
     "src": "d2fb1df472"
   },
   "VoiceOver: 단축어 행에서 한 번 탭 → 읽기 확인. 이중 탭 → '복사됨' 알림 확인.": {
-    "v": "VoiceOver: Tryck en gång på en frasrad → kontrollera att texten läses upp. Tryck två gånger → kontrollera aviseringen 'Kopierat'.",
+    "v": "VoiceOver: Tryck en gång på en frasrad → kontrollera att texten läses upp. Tryck två gånger → kontrollera aviseringen ”Kopierat”.",
     "src": "166c97ee6e"
   },
   "VoiceOver로 더 편하게": {
@@ -2249,7 +2253,7 @@
     "src": "940e226b42"
   },
   "Wise email: you@example.com\nPayPal: you@example.com\n(Prefer Wise, faster + lower fees for {currency})": {
-    "v": "Wise e-post: you@example.com\nPayPal: you@example.com\n(Helst Wise, snabbare och lägre avgifter för {valuta})",
+    "v": "Wise e-post: you@example.com\nPayPal: you@example.com\n(Helst Wise, snabbare och lägre avgifter för {currency})",
     "src": "0a5e8b74e0"
   },
   "Writing cover letters in bulk": {
@@ -2286,7 +2290,7 @@
   },
   "iCloud Drive가 활성화되어 있는지 확인해주세요. 설정 > [사용자 이름] > iCloud > iCloud Drive를 켜주세요.": {
     "v": "Kontrollera att iCloud Drive är aktiverat. Gå till Inställningar > [ditt namn] > iCloud och slå på iCloud Drive.",
-    "src": "0bd69616ad"
+    "src": "f96133a4ae"
   },
   "iCloud 동기화": {
     "v": "iCloud-synk",
@@ -2374,7 +2378,7 @@
   },
   "iOS 26 에서 지구본 줄과 배경색이 갈려 보이던 것을 고쳤어요. 두 부분이 한 장으로 이어져요": {
     "v": "På iOS 26 ser globraden inte längre ut som en annan färg. De två delarna är en enda yta",
-    "src": "f31d08dd06"
+    "src": "639a1546a3"
   },
   "iOS 26 이상에서 사용할 수 있어요": {
     "v": "Finns på iOS 26 eller senare",
@@ -2385,11 +2389,11 @@
     "src": "ee5bf0cf7a"
   },
   "iOS 설정 > 일반 > 키보드에서 추가할 수 있어요": {
-    "v": "Du kan lägga till det i iOS Inställningar > Allmänt > Tangentbord",
+    "v": "Du kan lägga till det under Inställningar > Allmänt > Tangentbord i iOS",
     "src": "008b354ec6"
   },
   "iOS 설정에서 Apple Intelligence를 켜주세요": {
-    "v": "Slå på Apple Intelligence i iOS Inställningar",
+    "v": "Slå på Apple Intelligence i Inställningar i iOS",
     "src": "9b7e1a951c"
   },
   "iOS 앱에서 Pro를 구매하면 macOS에서도 자동으로 활성화됩니다.": {
@@ -2409,7 +2413,7 @@
     "src": "92102a1e4b"
   },
   "iPhone 설정에서 ClipKeyboard 키보드를 추가하세요. 딱 한 번만 하면 됩니다.": {
-    "v": "Lägg till tangentbordet ClipKeyboard i iPhone Inställningar. Du behöver bara göra det en gång.",
+    "v": "Lägg till tangentbordet ClipKeyboard i Inställningar på din iPhone. Du behöver bara göra det en gång.",
     "src": "ca029e8c22"
   },
   "iPhone의 '색상 없이 구별'이 켜져 있어서, 이 설정을 꺼도 즐겨찾기와 분류에 든 단축어에는 하트와 분류 심볼이 보여요. 색만으로는 구별하기 어렵기 때문이에요.": {
@@ -2437,8 +2441,8 @@
     "src": "46728dca4f"
   },
   "{고객명}님, 주문하신 상품이 오늘 발송되었습니다. 송장번호는 {송장번호}이고, 보통 1~2일 안에 도착합니다. 감사합니다.": {
-    "v": "Hej {Customer name}, din beställning skickades idag. Spårningsnumret är {Tracking number} och paketet brukar komma fram inom 1~2 dagar. Tack.",
-    "src": "dcd1318a37"
+    "v": "Hej {Kundnamn}, din beställning skickades idag. Spårningsnumret är {Spårningsnummer} och paketet brukar komma fram inom 1-2 dagar. Tack.",
+    "src": "6115cf5d50"
   },
   "{금액}": {
     "v": "{belopp}",
@@ -2501,7 +2505,7 @@
     "src": "5090c5a115"
   },
   "{클립보드} 를 적어 두면 그 자리에 방금 복사한 것이 들어가요. \"운송장 번호는 {클립보드} 입니다\" 처럼요.": {
-    "v": "Skriv {urklipp} så hamnar det du nyss kopierade där. Till exempel \"Ditt spårningsnummer är {urklipp}\".",
+    "v": "Skriv {urklipp} så hamnar det du nyss kopierade där. Till exempel ”Ditt spårningsnummer är {urklipp}”.",
     "src": "a9018a584a"
   },
   "{학과} {학번} {이름}": {
@@ -2648,15 +2652,15 @@
     "src": "b134af45a9"
   },
   "갈래를 옆으로 넘기다 마지막 갈래로 튀던 것을 고쳤어요": {
-    "v": "Åtgärdade ett fel där svepning mellan teman hoppade till det sista",
+    "v": "Åtgärdade ett fel där svepning mellan kategorier hoppade till den sista",
     "src": "41a18705e5"
   },
   "갈래를 하나만 쓰셔도 지구본이 사라지지 않아요": {
-    "v": "Jordgloben försvinner inte, även om du bara använder ett tema",
+    "v": "Globtangenten försvinner inte, även om du bara använder en kategori",
     "src": "eec9762c58"
   },
   "갈래마다 아이콘이 붙어 목록에서 찾기 쉬워졌어요": {
-    "v": "Varje tema har en ikon, så det är lättare att hitta i listan",
+    "v": "Varje kategori har en ikon, så den är lättare att hitta i listan",
     "src": "4760e56062"
   },
   "값": {
@@ -2775,10 +2779,10 @@
   },
   "강조된 칸만 채우면 나머지 문장은 그대로 완성돼요. 자주 쓰는 양식을 빠르게 입력하세요.": {
     "v": "Fyll bara i de markerade ifyllnadsfälten, så blir resten av texten klar. Skriv in dina vanliga formulär snabbt.",
-    "src": "3e6e29e035"
+    "src": "317f5c0472"
   },
   "같은 iCloud 계정의 iPhone과 Mac 사이에서 단축어를 자동으로 동기화합니다. Pro 또는 두 대째 상품으로 열리며, 실험적 기능이라 먼저 두 기기에서 잘 맞는지 확인해 보세요. 보안 단축어는 암호화된 채로 동기화됩니다.": {
-    "v": "Synkar fraser automatiskt mellan iPhone och Mac med samma iCloud-konto. Låses upp med Pro eller Två enheter. Funktionen är experimentell, så kontrollera först att den fungerar på båda enheterna. Säkra fraser synkas krypterade.",
+    "v": "Synkar fraser automatiskt mellan iPhone och Mac med samma iCloud-konto. Låses upp med Pro eller Två enheter. Funktionen är experimentell, så kontrollera först att den fungerar på båda enheterna. Skyddade fraser synkas krypterade.",
     "src": "62def30970"
   },
   "같은 iCloud 계정의 다른 기기에서도 같은 단축어를 쓸 수 있습니다.": {
@@ -2998,8 +3002,8 @@
     "src": "c7b4fd7a1a"
   },
   "고른 색은 키보드에서도 같이 써요. 갈래(카테고리) 색은 따로예요, 그건 \"무슨 종류인지\"를 말하는 색이라 그대로 둡니다.": {
-    "v": "Färgen du väljer används också på tangentbordet. Kategorifärgerna är separata, de visar \"vilken sorts sak det är\", så de lämnas som de är.",
-    "src": "f12d1b09b0"
+    "v": "Färgen du väljer används också på tangentbordet. Kategorifärgerna är separata, de visar ”vilken sorts sak det är”, så de lämnas som de är.",
+    "src": "f976ca510f"
   },
   "고름": {
     "v": "Jämn",
@@ -3018,8 +3022,8 @@
     "src": "1499570ccd"
   },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
-    "v": "Tryck på \"Spara som genväg\" i delningsbladets åtgärdslista så sparas det direkt, utan skärm",
-    "src": "ff8f17e855"
+    "v": "Tryck på ”Spara som fras” i delningsbladets åtgärdslista så sparas det direkt, utan skärm",
+    "src": "e008a1d3ab"
   },
   "공유하기": {
     "v": "Dela",
@@ -3116,11 +3120,11 @@
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 복사되고, 위아래로 쓸어 더 보기를 고르면 편집과 삭제를 할 수 있어요.": {
     "v": "Dina fraser listas under. Tryck två gånger för att kopiera, eller svep uppåt eller nedåt och välj Mer för att redigera eller radera.",
-    "src": "6e6877902e"
+    "src": "ee74325cf9"
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 편집과 삭제 메뉴가 열리고, 위아래로 쓸어 복사를 고르면 복사돼요.": {
     "v": "Dina fraser listas under. Tryck två gånger för att öppna menyn för redigering och radering, eller svep uppåt eller nedåt och välj Kopiera.",
-    "src": "315b62d8db"
+    "src": "265a885e38"
   },
   "그 이름은 쓸 수 없어요. 이미 있거나 기본 탭과 같은 이름이에요.": {
     "v": "Det namnet går inte att använda. Det finns redan eller är samma som en inbyggd flik.",
@@ -3414,7 +3418,7 @@
     "src": "4cf8d2489c"
   },
   "기본은 심볼·테두리 없이 제목만 깔끔하게 보여요. 이 설정을 켜면 단축어 타입(템플릿·스택·보안) 아이콘과 심볼, 카드·키보드 칸의 구분 테두리까지 함께 표시돼요.": {
-    "v": "Som standard visar korten bara titeln: inga symboler eller ramar. Slå på detta för att visa ikoner för frastyp (mall, stapel, säker), symboler och avgränsande ramar på kort och tangentbordsrutor.",
+    "v": "Som standard visar korten bara titeln: inga symboler eller ramar. Slå på detta för att visa ikoner för frastyp (mall, stapel, skyddad), symboler och avgränsande ramar på kort och tangentbordsrutor.",
     "src": "65b0f782ba"
   },
   "기존 단축어 가져오기": {
@@ -3451,7 +3455,7 @@
   },
   "기존에 쓰던 단축어를 불러오는 방법이 있습니다. iCloud 백업에서 복원할 수 있어요.": {
     "v": "Det finns ett sätt att få tillbaka fraserna du använde tidigare: du kan återställa dem från din iCloud-säkerhetskopia.",
-    "src": "25858c7c0b"
+    "src": "469801380e"
   },
   "기호": {
     "v": "Symboler",
@@ -3731,7 +3735,7 @@
   },
   "내용을 이어 더하면 스택이 돼요. 키보드에서 순서대로 입력됩니다.": {
     "v": "Lägg till fler steg så blir det en stapel. De skrivs in i ordning från tangentbordet.",
-    "src": "cbede5816d"
+    "src": "2f2d3537dd"
   },
   "내용을 입력하세요": {
     "v": "Ange innehåll",
@@ -3742,7 +3746,7 @@
     "src": "c85ae14422"
   },
   "내일 7시 강남역 2번 출구": {
-    "v": "Imorgon 19, norra ingången",
+    "v": "I morgon kl. 19, norra ingången",
     "src": "cbfd880c6e"
   },
   "내일부터 무료 플랜이에요": {
@@ -3767,7 +3771,7 @@
   },
   "넣고 나서 매번 같은 자리를 고치시면 그 자리를 빈칸으로 만들지 물어봐요. 매번 같은 값으로 고치시면 저장해 둔 글을 그 값으로 바꿀지 물어봐요": {
     "v": "Rättar du samma ställe varje gång frågar vi om det ska bli ett ifyllnadsfält. Rättar du till samma värde varje gång erbjuder vi i stället att uppdatera den sparade texten",
-    "src": "cf9eec3a12"
+    "src": "008b8dd478"
   },
   "넣고 나서 매번 같은 자리만 바꾸시네요. 그 자리를 빈칸으로 만들까요?": {
     "v": "Du ändrar samma ställe varje gång. Vill du göra det till ett ifyllnadsfält?",
@@ -3825,7 +3829,7 @@
     "src": "c8a6079a2f"
   },
   "누가 \"계좌 알려주세요\" 할 때": {
-    "v": "När någon frågar \"Vad är ditt kontonummer?\"",
+    "v": "När någon frågar ”Vad är ditt kontonummer?”",
     "src": "b391c1214c"
   },
   "누르면 그 빈칸이 들어가고, 예전에 넣어 둔 값도 함께 따라와요": {
@@ -4029,11 +4033,11 @@
     "src": "43186426db"
   },
   "다른 앱에서 지구본 한 번": {
-    "v": "Tryck på jordklotet i valfri app",
+    "v": "Tryck på globtangenten i valfri app",
     "src": "360d6cba38"
   },
   "다른 앱에서 지구본을 누르면 이 키보드가 떠요": {
-    "v": "Tryck på jordklotet i en app så visas det här tangentbordet",
+    "v": "Tryck på globtangenten i en app så visas det här tangentbordet",
     "src": "0da9272aca"
   },
   "다른 앱에서 찾아오던 시간을 실제로 재 본 크기로 올렸어요. 은행 앱을 여는 건 28초에 끝나는 일이 아니었어요": {
@@ -4042,7 +4046,7 @@
   },
   "다른 앱에서 키보드가 올라온 모습 그대로 보여줘요. 언제든 설정 > 첫 화면에서 목록으로 되돌릴 수 있어요.": {
     "v": "Visar tangentbordet precis som i andra appar. Du kan byta tillbaka till listan när som helst i Inställningar › Startskärm.",
-    "src": "cb7bbc6371"
+    "src": "5233ac5ce4"
   },
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Precis som tangentbordet ser ut i andra appar. Tryck för att prova direkt.",
@@ -4306,7 +4310,7 @@
     "src": "555a6e8532"
   },
   "단축어 높이는 문구가 적힌 키, 조작 키는 맨 윗줄의 지우기·보내기·지구본이에요. 키보드 전체 높이는 맨 위에서 정합니다.": {
-    "v": "Frashöjd gäller tangenterna med din text. Reglagen (radera, skicka och jordglob) ligger i översta raden. Tangentbordets totala höjd ställer du in högst upp.",
+    "v": "Frashöjd gäller tangenterna med din text. Reglagen (radera, skicka och glob) ligger i översta raden. Tangentbordets totala höjd ställer du in högst upp.",
     "src": "67cec9a8c4"
   },
   "단축어 둘로 예순 번 썼다. 정리 기능이 빠진다.": {
@@ -4327,10 +4331,10 @@
   },
   "단축어 마트에서 쓸 만한 문구를 골라 담을 수 있어요": {
     "v": "Välj färdiga fraser från Frasbutiken",
-    "src": "c3f16946f5"
+    "src": "1538a611e1"
   },
   "단축어 마트와 카테고리 제안이 쓰임새에 맞는 것부터 나와요": {
-    "v": "Frasmarknad och kategoriförslag visar det som passar dig först",
+    "v": "Frasbutiken och kategoriförslag visar det som passar dig först",
     "src": "17281b3ffc"
   },
   "단축어 만들기": {
@@ -4350,11 +4354,11 @@
     "src": "99e6af8f25"
   },
   "단축어 목록 화면에만 나타나요. 키보드는 그대로예요. '동작 줄이기'나 저전력 모드에서는 움직이는 것들이 쉬어요.": {
-    "v": "Visas bara i fraslistan. Tangentbordet förblir som det är. Med 'Minska rörelse' eller Strömsparläge står det som rör sig stilla.",
-    "src": "a7e2c56a00"
+    "v": "Visas bara i fraslistan. Tangentbordet förblir som det är. Med ”Minska rörelse” eller Strömsparläge står det som rör sig stilla.",
+    "src": "385fe0c881"
   },
   "단축어 목록에서 한 번 탭하면 카테고리·제목·내용을 읽어줍니다. 이중 탭하면 클립보드에 복사됩니다.\n\n위아래로 쓸어 넘기면 '즐겨찾기 추가', '삭제' 같은 추가 액션을 선택할 수 있습니다.": {
-    "v": "Tryck en gång på en fras i listan för att höra kategori, titel och innehåll. Tryck två gånger för att kopiera till urklipp.\n\nSvep uppåt eller nedåt för att välja fler åtgärder, som 'Lägg till i favoriter' eller 'Radera'.",
+    "v": "Tryck en gång på en fras i listan för att höra kategori, titel och innehåll. Tryck två gånger för att kopiera till urklipp.\n\nSvep uppåt eller nedåt för att välja fler åtgärder, som ”Lägg till i favoriter” eller ”Radera”.",
     "src": "e8e86546d9"
   },
   "단축어 무제한": {
@@ -4387,7 +4391,7 @@
   },
   "단축어 스킨": {
     "v": "Frasutseende",
-    "src": "b40aedf213"
+    "src": "42a3f089b7"
   },
   "단축어 안에 {커서} 를 적어 두면, 넣은 뒤 커서가 그 자리에 섭니다. 뒷말을 이어 쓸 때 손이 덜 갑니다.": {
     "v": "Skriv {markör} i en fras, så stannar markören där efter att frasen har lagts in. Då slipper du flytta den när du skriver vidare.",
@@ -4559,7 +4563,7 @@
   },
   "단축어를 만들 때 내용 칸의 파란 버튼 줄을 접었어요. 쓸 때 채우는 칸을 누르면 펼쳐지고, 한 번 펼치면 그대로 남아요": {
     "v": "Raden med blå knappar i innehållsfältet är nu hopfälld. Tryck på raden med ifyllnadsfält för att fälla ut den, så förblir den utfälld",
-    "src": "5f67d90724"
+    "src": "f0baff96f3"
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "v": "När du skapar en fras trycker du på Skanna in text, tar ett foto och drar fingret över den del du behöver. Bara den texten hamnar i värdet: till exempel bara kontonumret från en bankbok eller bara telefonnumret från ett visitkort.",
@@ -4567,7 +4571,7 @@
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "v": "Åtgärdade att appen kraschade när man tog bort ett efterföljande steg medan man skapade en fras",
-    "src": "0a44ffa1ef"
+    "src": "fe057ee661"
   },
   "단축어를 만들다 저장하지 않고 나가면 여기에 자동으로 보관돼요.": {
     "v": "Om du lämnar en fras utan att spara medan du skapar den sparas den här automatiskt.",
@@ -4586,7 +4590,7 @@
     "src": "7ec27bbf12"
   },
   "단축어를 보안으로 두면 Face ID 를 통과해야 열려요. 폰을 잠깐 빌려줘도 그것만은 안 보입니다.": {
-    "v": "Markera en fras som säker så krävs Face ID för att öppna den. Om du lånar ut telefonen förblir just den dold.",
+    "v": "Markera en fras som skyddad så krävs Face ID för att öppna den. Om du lånar ut telefonen förblir just den dold.",
     "src": "062bc36cd1"
   },
   "단축어를 분류할 카테고리 이름을 입력하세요.": {
@@ -4694,7 +4698,7 @@
     "src": "e55d918d00"
   },
   "더 자세한 내용은 App Store의 '새로운 기능'에서 볼 수 있어요.": {
-    "v": "Mer information finns under \"Nyheter\" i App Store.",
+    "v": "Mer information finns under ”Nyheter” i App Store.",
     "src": "63f465bb55"
   },
   "더 큰 텍스트": {
@@ -4899,7 +4903,7 @@
   },
   "되돌리기, 복구, 지운 단축어": {
     "v": "ångra, återställ, raderade fraser",
-    "src": "81cc973e65"
+    "src": "9ec632b48a"
   },
   "되돌릴 시점": {
     "v": "Återställningspunkter",
@@ -5122,7 +5126,7 @@
   },
   "만드는 건 쉬운데 꺼내 쓰는 게 어려운 거예요. 찾기와 순서를 봐야 해요.": {
     "v": "Att skapa är lätt, att hitta fram är svårt. Titta på sökning och ordning.",
-    "src": "e2f7a105f7"
+    "src": "d1e8303602"
   },
   "만드는 법은 나중에 알아도 돼요. 먼저 눌러서 어떤 물건인지부터 보세요.": {
     "v": "Hur man skapar egna kan vänta. Tryck på en först och se vad den gör.",
@@ -5133,7 +5137,7 @@
     "src": "9a08b594f0"
   },
   "만든 단축어는 결제하지 않아도 계속 써요": {
-    "v": "Kortkommandon du skapat fungerar även utan att betala",
+    "v": "Fraser du har skapat fungerar även utan att betala",
     "src": "0c7057a722"
   },
   "만든 단축어는 계속 무료로 넣을 수 있어요": {
@@ -5162,7 +5166,7 @@
   },
   "만들다 만 단축어만 임시저장, 열어만 봐도 쌓이던 문제 정리": {
     "v": "Utkast sparas bara om du faktiskt har ändrat något, inga fler hopade utkast",
-    "src": "9a225093b7"
+    "src": "957395f15d"
   },
   "만들어만 두고 안 쓰는 비율. 높으면 가치 전달이 덜 된 거예요.": {
     "v": "Andel skapade men aldrig använda. Hög andel betyder att värdet inte når fram.",
@@ -5313,11 +5317,11 @@
     "src": "83aaab5a2b"
   },
   "메시지를 쓰다가 지구본을 누르면": {
-    "v": "Tryck på jordklotet när du skriver ett meddelande",
+    "v": "Tryck på globtangenten när du skriver ett meddelande",
     "src": "d9e4463eb3"
   },
   "메시지를 쓰다가 지구본을 누르면 담아 둔 단축어가 키보드에 서 있어요. 누르면 바로 들어가요.": {
-    "v": "När du skriver ett meddelande och trycker på jordklotet finns dina sparade fraser direkt på tangentbordet. Tryck på en så läggs den in.",
+    "v": "När du skriver ett meddelande och trycker på globtangenten finns dina sparade fraser direkt på tangentbordet. Tryck på en så läggs den in.",
     "src": "2bcb827fc0"
   },
   "메일 쓰기": {
@@ -5450,10 +5454,10 @@
   },
   "목록에서 두 손가락으로 톡 치면 고르는 화면이 열려요. 카드를 꾹 누른 판에도 같은 길이 있어요": {
     "v": "Tryck med två fingrar i listan för att öppna valläget. Samma väg finns i panelen när du håller ned ett kort",
-    "src": "524c7319e5"
+    "src": "d1ab3ed11e"
   },
   "목록에서 옆으로 넘기면 분류가 바뀌어요": {
-    "v": "Svep i sidled i listan för att byta tema",
+    "v": "Svep i sidled i listan för att byta kategori",
     "src": "126bbfce33"
   },
   "목록에서 제목 아래 내용이 한 줄 보이고, 민감한 값은 가려져요": {
@@ -5492,7 +5496,7 @@
       "one": "%d gratis fras kvar, välj Pro för obegränsat",
       "other": "%d gratis fraser kvar, välj Pro för obegränsat"
     },
-    "src": "d879333325"
+    "src": "33d0a3ba02"
   },
   "무료 버전에서는 최근 %d개의 클립보드 기록만 저장됩니다.": {
     "v": {
@@ -5877,7 +5881,7 @@
   },
   "백업하기": {
     "v": "Säkerhetskopiera",
-    "src": "67082aa267"
+    "src": "892f8fc90b"
   },
   "백업할 내용 없음": {
     "v": "Inget att säkerhetskopiera",
@@ -6077,7 +6081,7 @@
   },
   "보안 PIN 삭제": {
     "v": "Ta bort säkerhets-PIN",
-    "src": "135ffb2861"
+    "src": "63b1150c7f"
   },
   "보안 PIN 설정": {
     "v": "Ställ in säkerhets-PIN",
@@ -6092,7 +6096,7 @@
     "src": "217a482daa"
   },
   "보안 단축어": {
-    "v": "Säker fras",
+    "v": "Skyddad fras",
     "src": "d66d121067"
   },
   "보안 단축어 PIN": {
@@ -6112,7 +6116,7 @@
     "src": "5263aaf2b9"
   },
   "보안 단축어라 값은 보이지 않아요": {
-    "v": "Säker fras, så värdet förblir dolt",
+    "v": "Skyddad fras, så värdet förblir dolt",
     "src": "9b105a42a7"
   },
   "보안 단축어로 설정": {
@@ -6157,7 +6161,7 @@
   },
   "보이스오버를 쓰실 때는 두 손가락 탭이 열리지 않아요. 그 몸짓은 읽기를 멈추는 데 이미 쓰이니까요": {
     "v": "Med VoiceOver öppnas den inte med tvåfingerstryck, eftersom den rörelsen redan pausar uppläsningen",
-    "src": "486cf6505b"
+    "src": "589f11209c"
   },
   "보통": {
     "v": "Medel",
@@ -6280,8 +6284,8 @@
     "src": "b3866934a5"
   },
   "복사한 글로 단축어를 만들까요?": {
-    "v": "Skapa en Fras av det du kopierade?",
-    "src": "08ab6d55a6"
+    "v": "Skapa en fras av det du kopierade?",
+    "src": "cf4a96356f"
   },
   "복사한 글로 만들기": {
     "v": "Använd kopierad text",
@@ -6323,8 +6327,8 @@
     "src": "3a3d50e79e"
   },
   "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
-    "v": "Ser om du kopierade en e-postadress, en länk eller ett bankkonto, ger Frasen ett namn och rensar upp värdet.",
-    "src": "966d56ddb3"
+    "v": "Ser om du kopierade en e-postadress, en länk eller ett bankkonto, ger frasen ett namn och rensar upp värdet.",
+    "src": "3a0e71ed26"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Det du kopierar sparas åt dig",
@@ -6355,7 +6359,7 @@
   },
   "복사할 때 값이 저절로 저장되지 않아요. 한 번 쓰고 말 값으로 목록이 차던 것을 고쳤어요": {
     "v": "Kopiering sparar inte längre värden av sig själv, så engångsvärden fyller inte listan",
-    "src": "03998369ee"
+    "src": "b8e1063ff1"
   },
   "복사해 두고 꺼내 쓰는 것, 이게 전부예요": {
     "v": "Kopiera, spara, använd. Så enkelt är det",
@@ -6514,11 +6518,11 @@
   },
   "붙여넣기 허용 팝업을 며칠 써 보신 뒤로 미뤘어요. 설치하자마자 묻지 않아요": {
     "v": "Tillåtelsen för inklistring frågas nu först efter några dagar, inte direkt efter installation",
-    "src": "3bbbacb324"
+    "src": "bd289c4114"
   },
   "붙여넣기 허용을 한 번에, 클립보드 화면에서 iOS 설정으로 바로 이동": {
     "v": "Tillåt inklistring med ett tryck: gå direkt från Urklipp till inställningen i iOS",
-    "src": "8364808060"
+    "src": "7a76c187dd"
   },
   "붙여넣기를 허용해 주세요": {
     "v": "Tillåt inklistring",
@@ -6589,7 +6593,7 @@
     "src": "21779afac7"
   },
   "비밀번호·PIN·인증서는 가져올 때부터 자동으로 암호화되는 보안 단축어로": {
-    "v": "Lösenord, PIN-koder och certifikat importeras som krypterade säkra fraser från början",
+    "v": "Lösenord, PIN-koder och certifikat importeras som krypterade skyddade fraser från början",
     "src": "b9021309d7"
   },
   "비어 있는 카테고리": {
@@ -6643,7 +6647,7 @@
     "src": "931d7644c6"
   },
   "빈칸 '%@'": {
-    "v": "Ifyllnadsfält '%@'",
+    "v": "Ifyllnadsfält ”%@”",
     "src": "e4d3e6e717"
   },
   "빈칸 값 설정": {
@@ -6723,8 +6727,8 @@
     "src": "6b6a1334d8"
   },
   "빗대는 줄을 누르면 다른 것으로 바뀌어요. 영화 한 편이 안 와닿으면 30km 달리기, 드라마 4편, 커피 7잔으로요": {
-    "v": "Tryck på jämförelsen för att byta den. Säger en film dig inget, prova 30km löpning, 4 avsnitt eller 7 koppar kaffe",
-    "src": "7a761cdf08"
+    "v": "Tryck på jämförelsen för att byta den. Säger en film dig inget, prova 30 km löpning, 4 avsnitt eller 7 koppar kaffe",
+    "src": "47d9bb7d2a"
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Tryck på den lysande frasen",
@@ -6847,8 +6851,8 @@
     "src": "9e89b363a1"
   },
   "사용자가 직접 저장한 개수예요(온보딩 샘플 4개는 빼고 세요). 무료 한도(10개) 앞뒤를 촘촘히 끊었고, 9개는 따로 세요. 한 칸 남은 사람이라 할인 제안이 닿는 무리이고, 1~3개에 몰려 있으면 만들다 마는 거예요.": {
-    "v": "Visar bara det användarna sparat själva (de 4 exemplen från introduktionen räknas inte). Grupperna är tätt runt gränsen på 10 i gratisversionen, och 9 räknas för sig: de har en plats kvar, och det är dem ett rabatterbjudande når. Många på 1~3 betyder att folk börjar men slutar.",
-    "src": "2b219c8d9c"
+    "v": "Visar bara det användarna sparat själva (de 4 exemplen från introduktionen räknas inte). Grupperna är tätt runt gränsen på 10 i gratisversionen, och 9 räknas för sig: de har en plats kvar, och det är dem ett rabatterbjudande når. Många på 1-3 betyder att folk börjar men slutar.",
+    "src": "262ef7fa73"
   },
   "사이 글자": {
     "v": "Skiljetecken",
@@ -6872,7 +6876,7 @@
   },
   "사진 속 글자를 값으로 바로 넣을 수 있어요. 읽은 줄에서 필요한 것만 고르면 돼요": {
     "v": "Fyll i ett värde direkt från text i ett foto. Välj bara den rad du behöver",
-    "src": "10d981a6a2"
+    "src": "d50accf8e9"
   },
   "사진 속 글자만 읽어 와요. 사진은 저장되지 않아요": {
     "v": "Läser bara texten från ett foto. Fotot sparas inte",
@@ -6888,7 +6892,7 @@
   },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Importera text från foton eller kameran. Kortfoton läser bara av nummer och giltighetstid",
-    "src": "1aaeaf6685"
+    "src": "1953db957c"
   },
   "사진과 같은지 확인해 주세요": {
     "v": "Kontrollera att det stämmer med bilden",
@@ -6952,7 +6956,7 @@
   },
   "사진을 그대로 담아요. 누르면 사진이 복사돼요": {
     "v": "Behåller själva fotot. När du trycker på frasen kopieras bilden",
-    "src": "6d3e8572d8"
+    "src": "2638794477"
   },
   "사진을 찍고 필요한 글자 위를 손가락으로 문지르면 그 부분만 값으로 들어와요. 통장 사진에서 계좌번호만 집어 올 수 있어요": {
     "v": "Ta ett foto och dra fingret över texten du behöver. Bara den delen blir värdet, till exempel enbart kontonumret från ett foto av kontobok",
@@ -7056,7 +7060,7 @@
   },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "v": "Försök att återställa innan du skapar något nytt. Om du sparar nu kan filen som inte gick att läsa skrivas över.",
-    "src": "3ab760f536"
+    "src": "28ff158304"
   },
   "새 단축어를 작성하거나 텍스트를 가져옵니다": {
     "v": "Skriv en ny fras eller importera text.",
@@ -7112,7 +7116,7 @@
   },
   "새 페르소나의 추천 카테고리가 추가됩니다. 기존 카테고리는 유지됩니다.": {
     "v": "Ny persona lägger till sina rekommenderade kategorier. Befintliga kategorier behålls.",
-    "src": "8e74949d38"
+    "src": "7dd3c3b5bd"
   },
   "새로 만들기는 무료로 단축어 %1$d개, 템플릿 %2$d개, 스택 %3$d개, 이미지 단축어 %4$d개까지예요.": {
     "v": "Nya är gratis upp till %1$d fraser, %2$d mallar, %3$d staplar och %4$d bildfraser.",
@@ -7151,7 +7155,7 @@
     "src": "e9b46c7e81"
   },
   "색상 없이 구별": {
-    "v": "Skilj utan färg",
+    "v": "Differentiera utan färg",
     "src": "5555a78e6a"
   },
   "색상 초기화": {
@@ -7163,7 +7167,7 @@
     "src": "d8320c11e8"
   },
   "색에만 의존하지 않고 단축어를 구분하고 싶다면, 앱 설정 → 디스플레이 → 단축어 표시에서 '단축어 구분 표시'를 켜세요. 단축어 타입(템플릿·스택·보안) 아이콘·테두리와 즐겨찾기·카테고리 심볼이 함께 표시됩니다.": {
-    "v": "Vill du skilja fraser åt utan att bara förlita dig på färg, slå på 'Visa visuella ledtrådar' i appens Inställningar → Skärm → Visning av fraser. Ikoner och ramar för frastyp (Mall/Stapel/Skyddad) samt symboler för favoriter och kategorier visas då.",
+    "v": "Vill du skilja fraser åt utan att bara förlita dig på färg, slå på ”Visa visuella ledtrådar” i appens Inställningar → Skärm → Visning av fraser. Ikoner och ramar för frastyp (Mall/Stapel/Skyddad) samt symboler för favoriter och kategorier visas då.",
     "src": "807fe45653"
   },
   "색이 없어서 어디를 눌러야 하는지가 오히려 또렷해요. 갈래 색과 헷갈리지 않습니다.": {
@@ -7214,7 +7218,7 @@
     "src": "abaa967139"
   },
   "서드파티 키보드 목록에서 'ClipKeyboard'를 찾아 탭하세요.": {
-    "v": "Hitta och tryck på 'ClipKeyboard' i listan över tangentbord från tredje part.",
+    "v": "Hitta och tryck på ”ClipKeyboard” i listan över tangentbord från tredje part.",
     "src": "f41733e33f"
   },
   "서로 다른 값 두 개가 들어갔어요": {
@@ -7298,7 +7302,7 @@
   },
   "설정 > [사용자 이름] > iCloud에서 로그인할 수 있습니다.": {
     "v": "Du kan logga in under Inställningar > [Användarnamn] > iCloud.",
-    "src": "cafc41d516"
+    "src": "fd00460be8"
   },
   "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요.": {
     "v": "Skriv en kortkod från Inställningar > Allmänt > Tangentbord > Textersättning och tryck på mellanslag för att byta till frasen. Tryck på radera direkt efteråt för att ångra.",
@@ -7310,23 +7314,23 @@
   },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
     "v": "Välj startskärm (fraslista eller tangentbord) under Inställningar > Startskärm, eller växla direkt i verktygsfältet",
-    "src": "97bb0d9bbe"
+    "src": "1552924f13"
   },
   "설정 > 키보드 > 키보드 레이아웃에서 '최근' 탭을 끌 수 있어요.": {
     "v": "Du kan stänga av fliken Senaste under Inställningar > Tangentbord > Tangentbordslayout.",
     "src": "8a319a45fb"
   },
   "설정 > 키보드에서 '전체 접근 허용'을 켜주세요": {
-    "v": "Aktivera 'Tillåt full åtkomst' under Inställningar > Tangentbord",
-    "src": "3b70406a30"
+    "v": "Aktivera ”Tillåt full åtkomst” under Inställningar > Tangentbord",
+    "src": "f178d1a4c6"
   },
   "설정 → ClipKeyboard → '다른 앱에서 붙여넣기'를 '허용'으로 바꾸면 복사한 내용이 팝업 없이 바로 정리돼요.": {
-    "v": "Gå till Inställningar → ClipKeyboard → 'Klistra in från andra appar' och välj 'Tillåt', så ordnas kopierad text direkt utan popup.",
+    "v": "Gå till Inställningar → ClipKeyboard → ”Klistra in från andra appar” och välj ”Tillåt”, så ordnas kopierad text direkt utan popup.",
     "src": "1fbaafbf1f"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 바꾸면 팝업 없이 바로 정리돼요.": {
     "v": "Ställ in Inställningar → ClipKeyboard → Klistra in från andra appar → Tillåt, så ordnas kopierad text direkt: ingen popup.",
-    "src": "5487be8894"
+    "src": "d29b40fc3d"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 설정하면 팝업이 더 이상 뜨지 않습니다.": {
     "v": "Gå till Inställningar → ClipKeyboard → Klistra in från andra appar → Tillåt, så visas inte popupen längre.",
@@ -7341,19 +7345,19 @@
     "src": "dffa43b358"
   },
   "설정 → 손쉬운 사용 → VoiceOver": {
-    "v": "Inställningar → Tillgänglighet → VoiceOver",
+    "v": "Inställningar → Hjälpmedel → VoiceOver",
     "src": "a2221788d7"
   },
   "설정 → 손쉬운 사용 → 동작 → 동작 줄이기": {
-    "v": "Inställningar → Tillgänglighet → Rörelse → Reducera rörelser",
+    "v": "Inställningar → Hjälpmedel → Rörelse → Minska rörelse",
     "src": "7fb9c1353d"
   },
   "설정 → 손쉬운 사용 → 디스플레이 및 텍스트 크기 → 색상 없이 구별": {
-    "v": "Inställningar → Tillgänglighet → Skärm och textstorlek → Särskilj utan färg",
+    "v": "Inställningar → Hjälpmedel → Skärm och textstorlek → Differentiera utan färg",
     "src": "29badbe31c"
   },
   "설정 → 손쉬운 사용 → 음성 명령": {
-    "v": "Inställningar → Tillgänglighet → Röststyrning",
+    "v": "Inställningar → Hjälpmedel → Röststyrning",
     "src": "3cb49a494d"
   },
   "설정 → 일반 → 키보드 → 키보드": {
@@ -7405,7 +7409,7 @@
     "src": "ecf6e35f24"
   },
   "설정에 '함께 쓰는 앱'이 생겼어요. 이어 쓰면 좋은 앱들을 장면으로 소개해요": {
-    "v": "Inställningar har nu 'Appar som fungerar tillsammans', där appar som passar ihop visas som vardagsscener",
+    "v": "Inställningar har nu ”Appar som fungerar tillsammans”, där appar som passar ihop visas som vardagsscener",
     "src": "61b3d0a7b8"
   },
   "설정에서 '키보드'를 누르세요": {
@@ -7425,7 +7429,7 @@
     "src": "e8291faee7"
   },
   "설정에서 키 컬러를 고를 수 있어요. 일곱 가지 중에 고르면 앱과 키보드가 함께 그 색으로 바뀌어요": {
-    "v": "Inställningar har nu Tangentfärg. Välj bland sju, så byter appen och tangentbordet till den färgen",
+    "v": "Inställningar har nu Accentfärg. Välj bland sju, så byter appen och tangentbordet till den färgen",
     "src": "a661409c67"
   },
   "설정에서 키보드 연습하기를 뺐어요. 바로 위 키보드 설정 가이드가 같은 일을 하고 있었어요": {
@@ -7688,7 +7692,7 @@
     "src": "f0aab83939"
   },
   "시각·운동·청각 보조 기능을 함께 지원합니다. 아래 기능들은 iPhone 설정 → 손쉬운 사용에서 켤 수 있습니다.": {
-    "v": "Stöd finns för hjälpmedel för syn, motorik och hörsel. Du slår på dem i iPhone Inställningar → Hjälpmedel.",
+    "v": "Stöd finns för hjälpmedel för syn, motorik och hörsel. Du slår på dem under Inställningar → Hjälpmedel på din iPhone.",
     "src": "17b2ce9004"
   },
   "시간": {
@@ -7966,7 +7970,7 @@
   },
   "아이폰에서 바꾼 순서도 맥의 모든 화면에 그대로 반영": {
     "v": "Ordning du ställer in på iPhone gäller i alla vyer på Mac",
-    "src": "f16491ac93"
+    "src": "78701b3f51"
   },
   "아이폰의 Pro와는 따로예요. Mac 앱은 한 번 사면 모든 기능이 열리고, 더 결제할 것이 없어요.": {
     "v": "Den är skild från Pro på iPhone. Köp Mac-appen en gång så ingår alla funktioner, och du betalar inget mer.",
@@ -8104,8 +8108,8 @@
     "src": "82575412e5"
   },
   "안녕하세요, {고객명}님. 주문번호 {주문번호} 교환 · 환불 요청 확인했습니다. 상품을 받은 뒤 2~3일 안에 처리해 드릴게요. 불편을 드려 죄송합니다.": {
-    "v": "Hej {Customer name}, jag har tagit emot din begäran om byte eller återbetalning för beställning {Order number}. Den hanteras inom 2~3 dagar efter att varan har kommit tillbaka. Ursäkta besväret.",
-    "src": "cf8985c17c"
+    "v": "Hej {Kundnamn}, jag har tagit emot din begäran om byte eller återbetalning för beställning {Beställningsnummer}. Den hanteras inom 2-3 dagar efter att varan har kommit tillbaka. Ursäkta besväret.",
+    "src": "39c34dcd4b"
   },
   "안녕하세요, {수업명} 과제 제출합니다.\n학번: {학번}\n이름: {이름}\n첨부 파일 확인 부탁드립니다.": {
     "v": "Hej! Här kommer min inlämning i {kurs}.\nStudent-ID: {student-id}\nNamn: {namn}\nFilen finns bifogad.",
@@ -8161,7 +8165,7 @@
   },
   "앞뒤를 남기고 가운데만 줄여요. 앞이 비슷한 이름끼리도 구분돼요.": {
     "v": "Behåller början och slutet och kortar ned mitten, så namn som börjar likadant går att skilja åt.",
-    "src": "74ec2e9cd2"
+    "src": "6e50c08324"
   },
   "앞에 세운 안내": {
     "v": "Inledande instruktion",
@@ -8184,7 +8188,7 @@
     "src": "fe54a157a1"
   },
   "앱 실행 시 '붙여넣기 허용' 팝업이 뜬 경우, 아래 경로로 설정을 변경할 수 있습니다.": {
-    "v": "Om du ser popupen 'Tillåt klistra in' när du öppnar appen kan du ändra inställningen via sökvägen nedan.",
+    "v": "Om du ser popupen ”Tillåt klistra in” när du öppnar appen kan du ändra inställningen via sökvägen nedan.",
     "src": "f6bd74633b"
   },
   "앱 안 키보드 미리보기에서 글이 한 글자씩 흘러 들어가요": {
@@ -8237,7 +8241,7 @@
   },
   "앱을 다시 열 때 잠깐 멈추던 것을 고쳤어요. 맥에서 복사한 것을 가져오느라 기다리던 자리를 화면 밖으로 옮겼어요": {
     "v": "Vi har lagat en kort frysning när appen öppnas igen. Väntan på det du kopierat på din Mac sker nu utanför skärmens väg",
-    "src": "c32d803c2a"
+    "src": "cf06f657f6"
   },
   "앱을 연 설치": {
     "v": "Installationer som öppnade appen",
@@ -8261,7 +8265,7 @@
   },
   "앱을 열면 키보드가 올라온 모습 그대로, 눌러서 바로 써 볼 수 있어요": {
     "v": "Öppna appen så ser du tangentbordet precis som det ser ut på andra ställen. Tryck för att prova direkt",
-    "src": "3ceb147461"
+    "src": "1bd01614ff"
   },
   "앱을 열면 키보드가 올라온 모습이 그대로 보여요": {
     "v": "Öppna appen så ser du tangentbordet precis som det ser ut på andra ställen",
@@ -8343,7 +8347,7 @@
     "src": "c32047b016"
   },
   "어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.": {
-    "v": "Räknar, bara på den här enheten, vilket kortkommando du infogar efter ett ord och visar det bredvid kortkommandoknappen när du skriver ordet igen. Det du skriver sparas inte. Stänger du av raderas det inlärda.",
+    "v": "Räknar, bara på den här enheten, vilken fras du infogar efter ett ord och visar den bredvid frasknappen när du skriver ordet igen. Det du skriver sparas inte. Stänger du av raderas det inlärda.",
     "src": "aa1f5813cb"
   },
   "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.": {
@@ -8443,7 +8447,7 @@
     "src": "52323df69c"
   },
   "여기를 누르고 지구본으로 클립키보드 고르기": {
-    "v": "Tryck här och välj ClipKeyboard med jordklotstangenten",
+    "v": "Tryck här och välj ClipKeyboard med globtangenten",
     "src": "eb37f448da"
   },
   "여기를 누르세요": {
@@ -8655,7 +8659,7 @@
     "src": "75a6fb80a0"
   },
   "예) “입금액 {금액}원” → 단축어를 쓸 때 금액만 새로 넣어 재사용해요. 그냥 ‘금액’이라고 쓰면 글자 그대로 고정됩니다.": {
-    "v": "T.ex. “Insättning {belopp}” → återanvänd frasen och fyll i ett nytt belopp varje gång. Vanlig text som ‘belopp’ ligger fast.",
+    "v": "T.ex. ”Insättning {belopp}” → återanvänd frasen och fyll i ett nytt belopp varje gång. Vanlig text som ”belopp” ligger fast.",
     "src": "e8fcf11de2"
   },
   "예: 010-1234-5678": {
@@ -8783,7 +8787,7 @@
     "src": "3479073abf"
   },
   "옮기고 나면 이 카테고리 탭은 숨겨져요. 단축어는 그대로 있어요.": {
-    "v": "Efter flytten döljs den här kategoriflikens. Dina fraser finns kvar.",
+    "v": "Efter flytten döljs den här kategorifliken. Dina fraser finns kvar.",
     "src": "94d29b7093"
   },
   "옮기기": {
@@ -8823,11 +8827,11 @@
     "src": "6108e99eba"
   },
   "요금제": {
-    "v": "Abonnemang",
+    "v": "Planer",
     "src": "4cdbb06e2c"
   },
   "요금제와 응원": {
-    "v": "Abonnemang och stöd",
+    "v": "Planer och stöd",
     "src": "5dba5e34ea"
   },
   "요일": {
@@ -8931,7 +8935,7 @@
     "src": "223ccee328"
   },
   "음성 명령: '탭 단축어 검색' 또는 '확인 탭' 말하기 → 반응 확인.": {
-    "v": "Röststyrning: Säg \"Tryck Frassökning\" eller \"Tryck OK\" → kontrollera att appen svarar.",
+    "v": "Röststyrning: Säg ”Tryck Frassökning” eller ”Tryck OK” → kontrollera att appen svarar.",
     "src": "bd7b37f028"
   },
   "음식": {
@@ -9010,7 +9014,7 @@
     "src": "47ccc575d9"
   },
   "이 단축어에 템플릿이 연결돼 있어요. 빈칸을 채우면 단축어 내용과 합쳐서 복사돼요. 아래 '입력될 결과'에서 미리 볼 수 있어요.": {
-    "v": "Den här frasen har en mall kopplad. Fyll i ifyllnadsfälten så kopieras resultatet tillsammans med frasen. Du ser det i förväg under 'Resultat som skrivs in'.",
+    "v": "Den här frasen har en mall kopplad. Fyll i ifyllnadsfälten så kopieras resultatet tillsammans med frasen. Du ser det i förväg under ”Resultat som infogas”.",
     "src": "c1011140f7"
   },
   "이 동영상은 읽을 수 없어요": {
@@ -9070,7 +9074,7 @@
     "src": "259ccf35b2"
   },
   "이 앱은 아이폰 키보드에서 쓰는 앱이라 Mac에서는 단축어를 넣을 수 없어요. Mac용 탭클립키보드는 메뉴 막대와 단축키로 어느 앱에서나 바로 붙여넣어요.": {
-    "v": "Appen fungerar via tangentbordet på iPhone, så den kan inte skriva in dina fraser på en Mac. ClipKeyboard för Mac klistrar in dem i valfri app från menyraden eller med en kortkommando.",
+    "v": "Appen fungerar via tangentbordet på iPhone, så den kan inte skriva in dina fraser på en Mac. ClipKeyboard för Mac klistrar in dem i valfri app från menyraden eller med ett kortkommando.",
     "src": "2e5ad98226"
   },
   "이 앱을 쓰느라 든 시간": {
@@ -9263,7 +9267,7 @@
   },
   "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 제어로 부를 수 있어요": {
     "v": "Knappar utan namn har nu namn för VoiceOver och Röststyrning",
-    "src": "a2fc667de4"
+    "src": "2c2f9b5d76"
   },
   "이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.": {
     "v": "Namnet kommer från iOS. Det du skriver och dina fraser skickas aldrig någonstans. De finns kvar på den här enheten.",
@@ -9290,7 +9294,7 @@
       "one": "Du har redan sparat %d minut. Skaffa Pro för obegränsad användning",
       "other": "Du har redan sparat %d minuter. Skaffa Pro för obegränsad användning"
     },
-    "src": "e36e909b40"
+    "src": "10cf10dc3f"
   },
   "이미 ClipKeyboard로 %d분을 아꼈어요. Pro로 무제한으로 계속 아끼세요.": {
     "v": {
@@ -9349,7 +9353,7 @@
   },
   "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
     "v": "Om en bildfras är en kupong får du en påminnelse 3 dagar och 1 dag före utgångsdatumet. Andra bilder med ett datum får en dagen innan. Text läses bara på den här enheten.",
-    "src": "63c242ca7b"
+    "src": "ae44c5156b"
   },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Tryck på en bildfras så ser du vad som kopierades",
@@ -9361,7 +9365,7 @@
   },
   "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
     "v": "Läser kupongens utgångsdatum eller ett datum som står i en bildfras och påminner dig före den dagen.",
-    "src": "1d30a0b7e8"
+    "src": "17937d7785"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "v": "Nu reagerar även de rundade hörnen på en bildfras vid tryck",
@@ -9638,7 +9642,7 @@
     "src": "d15cae856c"
   },
   "임시 저장에 담았어요. 앱에서 이어 만들 수 있어요.": {
-    "v": "Sparat i Att sortera. Slutför i appen.",
+    "v": "Sparat i Utkast. Slutför i appen.",
     "src": "fbadc38f97"
   },
   "임시 항목": {
@@ -9812,11 +9816,11 @@
     "src": "e35ce33f54"
   },
   "자물쇠가 켜진 항목은 보안 단축어로 암호화되어 저장됩니다.": {
-    "v": "Objekt med låset på krypteras och sparas som säkra fraser.",
+    "v": "Objekt med låset på krypteras och sparas som skyddade fraser.",
     "src": "79ce831bf6"
   },
   "자물쇠가 켜진 항목은 보안 단축어로 암호화되어 저장됩니다. 항목을 길게 누르면 위 항목과 스택으로 묶거나 풀 수 있어요.": {
-    "v": "Objekt med låset på krypteras och sparas som säkra fraser. Håll ned ett objekt för att slå ihop det med objektet ovanför till en stapel, eller dela upp en stapel.",
+    "v": "Objekt med låset på krypteras och sparas som skyddade fraser. Håll ned ett objekt för att slå ihop det med objektet ovanför till en stapel, eller dela upp en stapel.",
     "src": "32c8576a89"
   },
   "자세히": {
@@ -9828,7 +9832,7 @@
     "src": "1c5683872d"
   },
   "자주 넣는 단축어 꺼내 주기": {
-    "v": "Föreslå kortkommandon du ofta använder",
+    "v": "Föreslå fraser du ofta infogar",
     "src": "40ce387124"
   },
   "자주 넣은 글": {
@@ -9873,7 +9877,7 @@
   },
   "자주 쓰는 이메일 (선택 사항)": {
     "v": "Vanlig e-postadress (valfritt)",
-    "src": "6a87e208ab"
+    "src": "fee7e03d4b"
   },
   "자주 쓰는 정보를 먼저 등록해드릴게요.": {
     "v": "Vi börjar med att spara den information du ofta använder.",
@@ -9881,7 +9885,7 @@
   },
   "자주 쓰는 카테고리를 미리 만들어 드릴게요. 나중에 자유롭게 바꿀 수 있어요.": {
     "v": "Vi skapar några vanliga kategorier åt dig. Du kan ändra dem när som helst.",
-    "src": "558a5fc53e"
+    "src": "abcafe7702"
   },
   "자주 씀: %@": {
     "v": "Ofta använd: %@",
@@ -9947,7 +9951,7 @@
     "src": "b784a1b96b"
   },
   "잠가서 담았어요. 앱에서 이어 만들 수 있어요.": {
-    "v": "Sparad i Att sortera, låst. Gör klart den i appen.",
+    "v": "Sparad i Utkast, låst. Gör klart den i appen.",
     "src": "1c4c0aca53"
   },
   "잠근 단축어도 값을 골라서 넣어요": {
@@ -10032,7 +10036,7 @@
   },
   "저장된 보안 PIN을 삭제합니다": {
     "v": "Radera den sparade PIN-koden",
-    "src": "9f05558b66"
+    "src": "3feefde4ff"
   },
   "저장된 클립보드 항목이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.": {
     "v": "Alla sparade urklippsobjekt raderas. Det går inte att ångra.",
@@ -10056,7 +10060,7 @@
   },
   "저장하는 도중 앱이 닫혀도 원본이 깨지지 않아요": {
     "v": "Dina data förblir hela även om appen stängs under sparandet",
-    "src": "f57839b480"
+    "src": "328fc62c26"
   },
   "저장하면 키보드가 이 모습이 돼요. 키를 눌러 뺄 것을 빼고, 제목·자물쇠는 목록에서 손보세요.": {
     "v": "Så här ser ditt tangentbord ut. Tryck på en tangent för att utesluta den. Redigera titlar och lås i listan.",
@@ -10076,7 +10080,7 @@
   },
   "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
     "v": "Berättar innehållet i en sparad fras och skickar det vidare som text.",
-    "src": "c3e17d960f"
+    "src": "6fa98c0cbe"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "v": "Kopierar en sparad fras till urklipp.",
@@ -10142,11 +10146,11 @@
     "src": "9fb056bb28"
   },
   "전역 단축키": {
-    "v": "Global genväg",
+    "v": "Globalt kortkommando",
     "src": "87f3861940"
   },
   "전역 단축키: ⌃⌥K": {
-    "v": "Global genväg: ⌃⌥K",
+    "v": "Globalt kortkommando: ⌃⌥K",
     "src": "ac4fd7b8d2"
   },
   "전체": {
@@ -10266,7 +10270,7 @@
     "src": "b200839e7d"
   },
   "접힘": {
-    "v": "Hhopfälld",
+    "v": "Hopfälld",
     "src": "5229621c8b"
   },
   "정규식으로 알아보기 어렵던 것을 기기 안의 AI가 다시 분류해요": {
@@ -10294,8 +10298,8 @@
     "src": "1c4ea1521c"
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
-    "v": "Att städda upp tar aldrig bort dina fraser. När du tar bort en kategori flyttas fraserna i den till fliken Grundläggande.",
-    "src": "1b17ee9358"
+    "v": "Att städa upp tar aldrig bort dina fraser. När du tar bort en kategori flyttas fraserna i den till fliken Grundläggande.",
+    "src": "ec4d65c4d5"
   },
   "정말 백업할까요?": {
     "v": "Säkerhetskopiera ändå?",
@@ -10363,7 +10367,7 @@
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사돼요. 제어센터에 '값 복사' 버튼을 추가해 보세요": {
     "v": "Kontrollcenter och widgetar kopierar nu utan att öppna appen. Prova att lägga till knappen Kopiera värde",
-    "src": "afa3f54f90"
+    "src": "6e0d62a4d7"
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사해요": {
     "v": "Kopiera från Kontrollcenter och widgetar utan att öppna appen",
@@ -10390,7 +10394,7 @@
     "src": "552adc2dee"
   },
   "조장이 되어 회의 공지를 올릴 때": {
-    "v": "När du är teamledare och ska lägga upp en mötesaviserng",
+    "v": "När du är teamledare och ska lägga upp en möteskallelse",
     "src": "d242bc67c8"
   },
   "종류별로 모아 보는 카테고리를 준비해 뒀어요": {
@@ -10525,7 +10529,7 @@
     "src": "9733c6d9bf"
   },
   "즐겨찾기 추가 시 나타나는 하트 애니메이션이 '동작 줄이기' 설정을 자동으로 따릅니다. 켜져 있으면 이동·스케일 없이 페이드만 사용합니다.": {
-    "v": "Hjärtanimationen när du lägger till i favoriter följer inställningen 'Minska rörelse'. När den är på används bara en toning, utan rörelse eller skalning.",
+    "v": "Hjärtanimationen när du lägger till i favoriter följer inställningen ”Minska rörelse”. När den är på används bara en toning, utan rörelse eller skalning.",
     "src": "aebb6843be"
   },
   "즐겨찾기 탭 표시": {
@@ -10541,15 +10545,15 @@
     "src": "85e08dc3f4"
   },
   "지구본": {
-    "v": "Jordglob",
+    "v": "Globtangent",
     "src": "5dd4005834"
   },
   "지구본을 길게 누르면 이모지 키보드로 바로 갈 수 있어요. 다른 키보드를 함께 써도 됩니다": {
-    "v": "Håll in jordklotet för att gå direkt till emojitangentbordet, även med andra tangentbord installerade",
+    "v": "Håll in globtangenten för att gå direkt till emojitangentbordet, även med andra tangentbord installerade",
     "src": "6bef60d0d6"
   },
   "지구본을 눌러 클립키보드로 바꾸고, 카드를 누르세요": {
-    "v": "Tryck på jordklotet för att byta till ClipKeyboard och tryck sedan på ett kort",
+    "v": "Tryck på globtangenten för att byta till ClipKeyboard och tryck sedan på ett kort",
     "src": "b34e4b6be0"
   },
   "지금 Pro로 업그레이드하면 평생 사용": {
@@ -10677,7 +10681,7 @@
     "src": "399213516f"
   },
   "지원 섹션에 '접수된 피드백' 메뉴가 나타납니다.": {
-    "v": "Menyn 'Mottagen feedback' visas under Support.",
+    "v": "Menyn ”Mottagen feedback” visas under Support.",
     "src": "827a32d558"
   },
   "지하철 %@ 갈 수 있는 시간이에요": {
@@ -10797,7 +10801,7 @@
   },
   "채우는 칸만 펼치고 나머지는 한 줄로 접어요. 빈칸이 여럿이어도 굴리지 않고 다 보입니다. 끄면 전부 펼쳐요.": {
     "v": "Bara fältet du fyller i är öppet, resten viks ihop till en rad. Flera ifyllnadsfält ryms utan att du behöver rulla. Stäng av för att visa alla.",
-    "src": "2b64b3b33b"
+    "src": "0135618e20"
   },
   "채우는 칸이 뭔지 같은 문장을 값만 바꿔 두 줄로 보여줘요. { } 기호는 어디서도 안 보여요": {
     "v": "Se vad ett ifyllnadsfält gör: samma mening två gånger, med olika värden, och utan { } någonstans",
@@ -10927,12 +10931,12 @@
     "src": "5c6acbd13a"
   },
   "체크 도장은 언제나 연두예요. 축하 카드의 도장만 혼자 키 컬러를 따라가고 있었어요": {
-    "v": "Bockstämpeln är alltid gulgrön. Det var bara stämpeln på gratulationskortet som fortfarande följde nyckelfärgen",
-    "src": "0e6c9a5266"
+    "v": "Bockstämpeln är alltid gulgrön. Det var bara stämpeln på gratulationskortet som fortfarande följde accentfärgen",
+    "src": "61f6c51dd9"
   },
   "체크 표시는 언제나 연두예요. 골랐다는 말은 원래 자기 색을 갖고 있어서, 키 컬러를 따라가지 않아요": {
-    "v": "Bockar är alltid gulgröna. Ett val har en egen färg, så den följer inte längre din nyckelfärg",
-    "src": "380d35ba66"
+    "v": "Bockar är alltid gulgröna. Ett val har en egen färg, så den följer inte längre din accentfärg",
+    "src": "98dd57fc8f"
   },
   "체크섬을 통과했어요.": {
     "v": "Kontrollsumman godkändes.",
@@ -11102,7 +11106,7 @@
   },
   "출근 보고": {
     "v": "Morgonrapport",
-    "src": "ebbdafaa53"
+    "src": "70ab2f87d9"
   },
   "출력 예시": {
     "v": "Förhandsgranskning",
@@ -11142,7 +11146,7 @@
   },
   "친구들에게 알리기 영상에서 큰 자리에 아낀 시간 대신 그걸 빗댄 것이 서요. 12.5km 달리기, 드라마 8편, 책 3권, 마라톤 4번처럼요": {
     "v": "I delningsvideon visar den stora texten nu vad din sparade tid motsvarar i stället för själva tiden: 12,5 km löpning, 8 avsnitt, 3 böcker, 4 maraton",
-    "src": "f535197f88"
+    "src": "4afd615656"
   },
   "친구들에게 알리기를 누르면 영상을 먼저 보고 나서 보낼 수 있어요": {
     "v": "Berätta för vänner visar nu videon först, så att du kan bestämma innan du skickar.",
@@ -11210,7 +11214,7 @@
   },
   "카드에 살며시 보여줄 한 줄, 비우면 자동 요약": {
     "v": "En rad som visas diskret på kortet, tom ger automatisk sammanfattning",
-    "src": "471cda0a06"
+    "src": "7901f5c7d1"
   },
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "v": "Ange alla siffror på kortet",
@@ -11233,7 +11237,7 @@
     "src": "3ddd12f865"
   },
   "카테고리 '%@'": {
-    "v": "Kategori '%@'",
+    "v": "Kategori ”%@”",
     "src": "1bf4ebf5c3"
   },
   "카테고리 고르기": {
@@ -11261,7 +11265,7 @@
     "src": "1b7ad2e7be"
   },
   "카테고리 색은 항상 표시돼요. 이 설정을 켜면 단축어 타입(템플릿·콤보·보안) 아이콘과 테두리, 심볼까지 함께 표시해 더 자세히 구분할 수 있어요. iOS '색상 없이 구별' 접근성 설정을 켜면 자동으로 표시됩니다.": {
-    "v": "Kategorifärger visas alltid. Slå på det här för att även visa ikoner, ramar och symboler för frastyp (mall/kombo/skyddad) så att de går att skilja åt bättre. Det slås på automatiskt när iOS 'Särskilj utan färg' är på.",
+    "v": "Kategorifärger visas alltid. Slå på det här för att även visa ikoner, ramar och symboler för frastyp (mall/kombo/skyddad) så att de går att skilja åt bättre. Det slås på automatiskt när iOS ”Differentiera utan färg” är på.",
     "src": "3f94e9394b"
   },
   "카테고리 심볼": {
@@ -11377,7 +11381,7 @@
     "src": "77c25f7781"
   },
   "카톡 · 문자 · 메일 어디서든 지구본 한 번": {
-    "v": "Meddelanden, e-post, var som helst. Tryck bara på jordklotet",
+    "v": "Meddelanden, e-post, var som helst. Tryck bara på globtangenten",
     "src": "a387edb1ec"
   },
   "칸 안에 내용 보이기": {
@@ -11444,8 +11448,8 @@
     "src": "17fa569c64"
   },
   "켜면 앱에서 단축어를 눌렀을 때 복사하지 않고 편집 · 삭제 메뉴를 열어요. 복사는 길게 눌러서 해요. 키보드는 그대로예요.": {
-    "v": "När det här är på öppnar ett tryck på en Fras i appen menyn för att redigera och radera i stället för att kopiera. Tryck länge för att kopiera. Tangentbordet är som vanligt.",
-    "src": "2ed3bdc2e7"
+    "v": "När det här är på öppnar ett tryck på en fras i appen menyn för att redigera och radera i stället för att kopiera. Tryck länge för att kopiera. Tangentbordet är som vanligt.",
+    "src": "22920c6ff0"
   },
   "켜셨다면 키보드를 한 번 띄우면 바로 '켜짐'으로 바뀌어요. iOS가 키보드가 뜰 때만 알려 줘서요.": {
     "v": "Har du slagit på det, visa tangentbordet en gång så ändras det till På. iOS meddelar oss bara när tangentbordet öppnas.",
@@ -11488,7 +11492,7 @@
     "src": "750d93f803"
   },
   "콤보가 쉬워졌어요. 값을 이어 붙이고 보안 콤보로 암호화 저장까지": {
-    "v": "Kombon blev enklare: kedja ihop värden, nu med krypterade säkra kombon",
+    "v": "Kombon blev enklare: kedja ihop värden, nu med krypterade skyddade kombon",
     "src": "66b1f91b08"
   },
   "콤보는 3개까지, 클립보드 기록은 50개까지 늘렸어요": {
@@ -11508,7 +11512,7 @@
     "src": "14685ca83c"
   },
   "콤보를 키보드에서 값 하나씩 골라 넣을 수 있어요": {
-    "v": "Hämta ett värde i taget från ett kombo i tangentbordet",
+    "v": "Hämta ett värde i taget från en kombo i tangentbordet",
     "src": "2c5dba2c04"
   },
   "쿠폰 만료 미리 알림": {
@@ -11620,7 +11624,7 @@
   },
   "클립보드는 설정 > 내 데이터로, 사용 기록은 탭으로 자리를 바꿨어요": {
     "v": "Urklipp finns nu under Inställningar › Min data, och Användning blev en flik.",
-    "src": "8743e35ef0"
+    "src": "e59165761a"
   },
   "클립보드에 복사": {
     "v": "Kopiera till urklipp",
@@ -11671,7 +11675,7 @@
   },
   "클립키보드예요. 자주 쓰는 글을 단축어로 담아 두고 키보드에서 바로 넣는 앱이에요. 화면 맨 위에는 지금 보는 카테고리 이름이 있고, 두 번 탭하면 다른 카테고리를 고를 수 있어요. 오른쪽 위 추가 단추로 새 단축어를 만들어요.": {
     "v": "Det här är ClipKeyboard. Spara text du ofta använder som fraser och infoga dem direkt från tangentbordet. Högst upp på skärmen står namnet på kategorin du tittar på. Tryck två gånger på det för att välja en annan kategori. Använd knappen Lägg till uppe till höger för att skapa en ny fras.",
-    "src": "7ca620198a"
+    "src": "9c4b8ed31b"
   },
   "키 개수·높이·글자 크기·색을 취향대로 바꿀 수 있어요. 한 화면에 여덟 개를 띄우는 사람도 있습니다.": {
     "v": "Antal tangenter, höjd, textstorlek och färger kan du ställa in som du vill. Vissa får plats med åtta tangenter på en skärm.",
@@ -11682,7 +11686,7 @@
     "src": "d57baead37"
   },
   "키 컬러": {
-    "v": "Tangentfärg",
+    "v": "Accentfärg",
     "src": "15eaab3734"
   },
   "키 크기와 개수": {
@@ -11719,7 +11723,7 @@
   },
   "키보드 검색에서 한글이 흩어지던 문제 수정, 이제 정확히 조합돼 찾아져요": {
     "v": "Korrigerade att koreanska tecken splittrades i tangentbordssökningen, nu sätts de ihop och hittas rätt",
-    "src": "38763963ab"
+    "src": "7a96e40eab"
   },
   "키보드 검색창에 한글을 칠 때 글자가 깨지던 것을 고쳤어요": {
     "v": "Korrigerade att koreanska tecken gick sönder i tangentbordets sökfält",
@@ -11774,7 +11778,7 @@
     "src": "a814060f7e"
   },
   "키보드 목록에서 ClipKeyboard를 탭한 후, '전체 접근 허용'을 켜주세요.\n앱에 저장한 단축어를 키보드가 꺼내 오려면 필요해요. 치시는 글자는 기기 밖으로 보내지 않아요.": {
-    "v": "Tryck på ClipKeyboard i tangentbordslistan och slå sedan på 'Tillåt full åtkomst'.\nTangentbordet behöver det för att nå fraserna som sparats i appen. Det du skriver lämnar aldrig enheten.",
+    "v": "Tryck på ClipKeyboard i tangentbordslistan och slå sedan på ”Tillåt full åtkomst”.\nTangentbordet behöver det för att nå fraserna som sparats i appen. Det du skriver lämnar aldrig enheten.",
     "src": "c58bbb62f3"
   },
   "키보드 미리보기": {
@@ -12099,7 +12103,7 @@
     "src": "3b7a557c90"
   },
   "키컬러를 주황으로 바꿔 눌러야 할 곳이 분명해졌어요": {
-    "v": "Tangentfärgen är nu orange, så det syns tydligt vad du ska trycka på",
+    "v": "Accentfärgen är nu orange, så det syns tydligt vad du ska trycka på",
     "src": "ee60172a3c"
   },
   "타임존": {
@@ -12128,7 +12132,7 @@
   },
   "탭을 숨긴 카테고리의 단축어가 어디에도 보이지 않던 문제를 고쳤어요. 갈 수 있는 탭이 없으면 기본 탭에 모여요": {
     "v": "Åtgärdade att fraser i en dold kategori inte syntes någonstans. Fraser utan egen flik samlas nu i fliken Grundläggande",
-    "src": "9c508e6139"
+    "src": "19502808be"
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Tryck på fliken igen för att växla mellan fraslistan och tangentbordet.",
@@ -12295,7 +12299,7 @@
     "src": "303d4aba2b"
   },
   "템플릿 → 있는 걸 템플릿으로 바꾸기 → 콤보까지 차례로 익혀요(\"나중에\"를 고르면 다시 묻지 않아요)": {
-    "v": "Mall, göra om en befintlig fras till mall, sedan kombo: ett steg i taget (väljer du \"Senare\" frågar vi inte igen)",
+    "v": "Mall, göra om en befintlig fras till mall, sedan kombo: ett steg i taget (väljer du ”Senare” frågar vi inte igen)",
     "src": "03b7adf5f2"
   },
   "템플릿 개수 제한": {
@@ -12459,7 +12463,7 @@
     "src": "73e5429e64"
   },
   "페르소나를 처음이 아니라 써 보고 나서 여쭤봐요. 단축어를 두 개 만드셨거나 카테고리를 하나 만드셨을 때 한 번만요": {
-    "v": "Vi frågar om din persona först när du har provat appen, inte på första skärmen. Bara en gång, efter två fraser eller ett tema",
+    "v": "Vi frågar om din persona först när du har provat appen, inte på första skärmen. Bara en gång, efter två fraser eller en kategori",
     "src": "6f8d643d93"
   },
   "페이월 노출": {
@@ -12487,7 +12491,7 @@
     "src": "f8728bc878"
   },
   "펼침": {
-    "v": "Utvecklad",
+    "v": "Utfälld",
     "src": "55f42c078f"
   },
   "평균 몇 개를 만드는지예요.": {
@@ -12616,7 +12620,7 @@
   },
   "하나만 계속 쓰는 사람": {
     "v": "En fras, används ofta",
-    "src": "4e5d7ccdf5"
+    "src": "b8bcdd82cc"
   },
   "하나만 쓰는": {
     "v": "Bara en",
@@ -12707,7 +12711,7 @@
     "src": "94e2032acf"
   },
   "한 단축어에 여러 값: \"내용 더 넣기\"로 담고, 기존 단축어에서 값 가져오기도 가능": {
-    "v": "Flera värden i en fras: spara dem med \"Lägg till mer innehåll\", eller hämta värden från fraser du redan har",
+    "v": "Flera värden i en fras: spara dem med ”Lägg till mer innehåll”, eller hämta värden från fraser du redan har",
     "src": "0321cda730"
   },
   "한 달 동안 안 썼다. 먼저 말을 거는 자리가 전부 꺼진다.": {
@@ -12747,7 +12751,7 @@
     "src": "0cf520aa8d"
   },
   "한 사람은 한 무리에만 들어가요(합이 전체와 같아요). 위에서부터 걸리는 첫 무리로 정해져요. '만들고 안 쓴 사람'이 크면 키보드를 켜는 데까지 못 간 거고, '쌓아만 두는 사람'이 크면 만드는 것보다 꺼내 쓰는 게 어려운 거예요.": {
-    "v": "Varje person hamnar i exakt en grupp (summan blir totalen), enligt den första regeln som stämmer uppifrån. Många i \"skapat men aldrig använt\" betyder att folk inte når tangentbordet. Många i \"samlare\" betyder att det är svårare att hämta än att skapa.",
+    "v": "Varje person hamnar i exakt en grupp (summan blir totalen), enligt den första regeln som stämmer uppifrån. Många i ”skapat men aldrig använt” betyder att folk inte når tangentbordet. Många i ”samlare” betyder att det är svårare att hämta än att skapa.",
     "src": "65f0506867"
   },
   "한 시간을 벌었어요": {
@@ -12784,7 +12788,7 @@
   },
   "한꺼번에 가져올 때 저장하기 전에 키보드 모습으로 보여줘요. 키를 눌러 뺄 것만 빼면 돼요": {
     "v": "Vid massimport visas nu en förhandsvisning som tangentbord innan du sparar. Tryck på en tangent för att utesluta den",
-    "src": "57b22ef807"
+    "src": "5b106062b0"
   },
   "한꺼번에 가져옴": {
     "v": "Massimporterad",
@@ -12852,7 +12856,7 @@
   },
   "현재 데이터를 iCloud에 백업합니다": {
     "v": "Säkerhetskopiera nuvarande data till iCloud",
-    "src": "724c3b0ae1"
+    "src": "c4b21fd222"
   },
   "현재 선택됨": {
     "v": "Valt just nu",
@@ -12891,7 +12895,7 @@
     "src": "3ba292333c"
   },
   "화면 색조에서 옅게 섞여 있던 노란 기를 걷어냈어요. 삭제·저장·주의를 알리는 빨강·초록·노랑과 갈래 색은 그대로예요": {
-    "v": "Den svaga gula tonen i färgskalan är borta. Rött, grönt och gult för radera, spara och varningar finns kvar, liksom temafärgerna",
+    "v": "Den svaga gula tonen i färgskalan är borta. Rött, grönt och gult för radera, spara och varningar finns kvar, liksom kategorifärgerna",
     "src": "5a3d1b741d"
   },
   "화면 오른쪽 위에서 쓸어내려 제어 센터를 열어요": {

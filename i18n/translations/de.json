@@ -570,7 +570,7 @@
     "src": "cf22b4198e"
   },
   "'%1$@' 낱말이 든 단축어 %2$d개": {
-    "v": "%2$d Textbausteine mit dem Wort '%1$@'",
+    "v": "%2$d Textbausteine mit dem Wort „%1$@“",
     "src": "f6dbc64bba"
   },
   "'%1$@' 뒤에 '%2$@' 묶기": {
@@ -578,19 +578,19 @@
     "src": "4a961d65e7"
   },
   "'%@' 값을 수정하세요.": {
-    "v": "Ändere den Wert von '%@'.",
+    "v": "Ändere den Wert von „%@“.",
     "src": "4e3139e3c0"
   },
   "'%@' 검색 결과가 없어요": {
-    "v": "Keine Ergebnisse für '%@'",
+    "v": "Keine Ergebnisse für „%@“",
     "src": "e3147687a8"
   },
   "'%@' 단축어 만들기": {
-    "v": "Textbaustein '%@' erstellen",
+    "v": "Textbaustein „%@“ erstellen",
     "src": "4745253186"
   },
   "'%@' 단축어가 %d개 있어요": {
-    "v": "'%1$@': %2$d Textbausteine",
+    "v": "„%1$@“: %2$d Textbausteine",
     "src": "b3308dbf7b"
   },
   "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
@@ -598,11 +598,11 @@
     "src": "865518f9cc"
   },
   "'%@' 단축어로 저장했어요": {
-    "v": "Als Textbaustein '%@' gespeichert",
+    "v": "Als Textbaustein „%@“ gespeichert",
     "src": "2c6683eb63"
   },
   "'%@' 빈칸을 지울까요?": {
-    "v": "Ausfüllfeld '%@' löschen?",
+    "v": "Ausfüllfeld „%@“ löschen?",
     "src": "3c6f711025"
   },
   "'%@' 이름을 바꿀까요?": {
@@ -610,59 +610,59 @@
     "src": "45b5da2213"
   },
   "'%@' 추가": {
-    "v": "Zu '%@' hinzufügen",
+    "v": "Zu „%@“ hinzufügen",
     "src": "9082a3d837"
   },
   "'%@' 카테고리 삭제": {
-    "v": "Kategorie '%@' löschen",
+    "v": "Kategorie „%@“ löschen",
     "src": "c72caddb6c"
   },
   "'%@' 카테고리를 만들어 한 곳에 모아드릴까요?": {
-    "v": "Kategorie '%@' anlegen, um alles an einem Ort zu sammeln?",
+    "v": "Kategorie „%@“ anlegen, um alles an einem Ort zu sammeln?",
     "src": "aada03d00f"
   },
   "'%@' 카테고리를 삭제하시겠습니까? 단축어는 유지됩니다.": {
-    "v": "Kategorie '%@' löschen? Deine Textbausteine bleiben erhalten.",
+    "v": "Kategorie „%@“ löschen? Deine Textbausteine bleiben erhalten.",
     "src": "53835b256a"
   },
   "'%@' 카테고리에 단축어 추가": {
-    "v": "Textbaustein zur Kategorie '%@' hinzufügen",
+    "v": "Textbaustein zur Kategorie „%@“ hinzufügen",
     "src": "e7fcaef543"
   },
   "'%@' 탭만": {
-    "v": "Nur Tab '%@'",
+    "v": "Nur Tab „%@“",
     "src": "f9b620c371"
   },
   "'%@'에 단축어가 없습니다": {
-    "v": "Keine Textbausteine in '%@'",
+    "v": "Keine Textbausteine in „%@“",
     "src": "b72a3fe750"
   },
   "'%@'에 해당하는 단축어가 없습니다": {
-    "v": "Keine Textbausteine passend zu '%@'",
+    "v": "Keine Textbausteine passend zu „%@“",
     "src": "a7d43ca55d"
   },
   "'%@'에서 옮기거나 지울 카드를 고르세요": {
-    "v": "Wähle die Karten in '%@' zum Verschieben oder Löschen",
+    "v": "Wähle die Karten in „%@“ zum Verschieben oder Löschen",
     "src": "1dd22a7e84"
   },
   "'%@'은 자동으로 채워져요": {
-    "v": "'%@' wird automatisch ausgefüllt",
+    "v": "„%@“ wird automatisch ausgefüllt",
     "src": "dd363129ee"
   },
   "'%@'을(를) 삭제하시겠습니까?": {
-    "v": "'%@' löschen?",
+    "v": "„%@“ löschen?",
     "src": "682e4f531b"
   },
   "'%@'을(를) 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.": {
-    "v": "'%@' wirklich löschen? Das kann nicht rückgängig gemacht werden.",
+    "v": "„%@“ wirklich löschen? Das kann nicht rückgängig gemacht werden.",
     "src": "7681a813d1"
   },
   "'%@'의 카드를 끌어 순서를 바꾸세요": {
-    "v": "Ziehe die Karten in '%@', um sie neu zu ordnen",
+    "v": "Ziehe die Karten in „%@“, um sie neu zu ordnen",
     "src": "2e39d1933b"
   },
   "'+' 버튼을 탭하면 iMessage, Mail 또는 기타 앱에서 쉽게 접근할 수 있는 문구나 일반 텍스트를 추가할 수 있습니다.": {
-    "v": "Tippe auf '+', um Formulierungen oder Text hinzuzufügen, die du in iMessage, Mail und anderen Apps schnell zur Hand hast.",
+    "v": "Tippe auf „+“, um Formulierungen oder Text hinzuzufügen, die du in iMessage, Mail und anderen Apps schnell zur Hand hast.",
     "src": "17ce5e4733"
   },
   "'개인'도 눌러 보세요": {
@@ -678,15 +678,15 @@
     "src": "14ee490ed6"
   },
   "'전체 접근 허용' 토글 켜기 ✓": {
-    "v": "'Vollzugriff erlauben' einschalten ✓",
+    "v": "„Vollen Zugriff erlauben“ einschalten ✓",
     "src": "8f11e92ee4"
   },
   "'전체 접근 허용'을 켜고 '허용'을 눌러요": {
-    "v": "Aktiviere „Vollzugriff erlauben“ und tippe auf „Erlauben“",
+    "v": "Aktiviere „Vollen Zugriff erlauben“ und tippe auf „Erlauben“",
     "src": "bca0b956af"
   },
   "'전체 접근 허용'을 켜주세요": {
-    "v": "Schalte 'Vollzugriff erlauben' ein",
+    "v": "Schalte „Vollen Zugriff erlauben“ ein",
     "src": "ced0ad12fc"
   },
   "'최근' 에 복사한 때를 이렇게 보여 줘요: %@": {
@@ -706,7 +706,7 @@
     "src": "cbf9e6dd2b"
   },
   "'탭 단축어 검색'처럼 화면에 보이는 이름을 그대로 말해 조작합니다. 모든 버튼과 입력 필드에 읽기 가능한 이름이 지정되어 있습니다.": {
-    "v": "Sprich den Namen, den du auf dem Bildschirm siehst, z. B. 'Tippe Snippet-Suche', um die App zu steuern. Alle Tasten und Eingabefelder haben lesbare Namen.",
+    "v": "Sprich den Namen, den du auf dem Bildschirm siehst, z. B. „Tippe auf Textbaustein-Suche“, um die App zu steuern. Alle Tasten und Eingabefelder haben lesbare Namen.",
     "src": "54273b3f9a"
   },
   "(권장)": {
@@ -765,7 +765,7 @@
     "src": "de99815961"
   },
   "1년마다 %@씩 자동으로 갱신돼요. 갱신 24시간 전까지 설정 > Apple 계정 > 구독에서 해지할 수 있어요.": {
-    "v": "Verlängert sich jährlich automatisch für %@. Bis 24 Stunden vor der Verlängerung kannst du in Einstellungen > Apple-Account > Abos kündigen.",
+    "v": "Verlängert sich jährlich automatisch für %@. Bis 24 Stunden vor der Verlängerung kannst du in Einstellungen > Apple Account > Abos kündigen.",
     "src": "d720d2bf58"
   },
   "1분·5분·한 시간처럼 눈에 잡히는 만큼 아끼면 알려드려요": {
@@ -794,7 +794,7 @@
   },
   "2번 '클립키보드 켜기'만 하면 돼요": {
     "v": "Du musst nur Schritt 2 machen: ClipKeyboard einschalten",
-    "src": "f4994e0a13"
+    "src": "bd337fbbb1"
   },
   "2주 뒤": {
     "v": "In 2 Wochen",
@@ -810,7 +810,7 @@
   },
   "3분까지 담아요. 누르면 동영상이 복사돼요": {
     "v": "Bis zu 3 Minuten. Tippen kopiert das Video",
-    "src": "f88bc9a6e5"
+    "src": "bbfbc233fe"
   },
   "3초": {
     "v": "3 Sekunden",
@@ -845,8 +845,12 @@
     "src": "2d4369bb61"
   },
   "@InfoPlist/ClipKeyboard/NSFaceIDUsageDescription": {
-    "v": "Für den Zugriff auf gesicherte Notizen wird Face ID benötigt.",
-    "src": "848590a8e9"
+    "v": "Für den Zugriff auf geschützte Textbausteine wird Face ID benötigt.",
+    "src": "df9415fa07"
+  },
+  "@InfoPlist/ClipKeyboardActionExtension/CFBundleDisplayName": {
+    "v": "Als Textbaustein sichern",
+    "src": "7cfeb7e5d7"
   },
   "ABC": {
     "v": "ABC",
@@ -886,7 +890,7 @@
   },
   "Add snippets in the main app, they'll appear here in seconds.": {
     "v": "Erstelle Textbausteine in der App, dann erscheinen sie gleich hier.",
-    "src": "d28760a38f"
+    "src": "8f085874fc"
   },
   "Add your own categories or remove ones you don't use. Defaults vary by region.": {
     "v": "Füge eigene Kategorien hinzu oder entferne nicht benötigte. Die Standardwerte hängen von der Region ab.",
@@ -930,7 +934,7 @@
   },
   "App will split the text and let you review each memo before saving.": {
     "v": "Der Text wird automatisch aufgeteilt. Du kannst jeden Textbaustein vor dem Sichern prüfen.",
-    "src": "451b8662b9"
+    "src": "0ca4f2ca8a"
   },
   "Appearance": {
     "v": "Darstellung",
@@ -1001,7 +1005,7 @@
     "src": "587e1cf483"
   },
   "Capture Clipboard": {
-    "v": "Zwischenablage erfassen",
+    "v": "Zwischenablage sichern",
     "src": "cbd286a598"
   },
   "Capture a quick note into ClipKeyboard.": {
@@ -1057,7 +1061,7 @@
     "src": "a757307740"
   },
   "ClipKeyboard needs Accessibility permission to register global shortcuts. Grant access in System Settings → Privacy & Security → Accessibility.": {
-    "v": "ClipKeyboard braucht die Berechtigung für Bedienungshilfen, um globale Kurzbefehle zu registrieren. Erlaube den Zugriff unter Systemeinstellungen → Datenschutz & Sicherheit → Bedienungshilfen.",
+    "v": "ClipKeyboard braucht die Berechtigung für Bedienungshilfen, um globale Tastenkürzel zu registrieren. Erlaube den Zugriff unter Systemeinstellungen → Datenschutz & Sicherheit → Bedienungshilfen.",
     "src": "0248a71c60"
   },
   "ClipKeyboard 앱을 한 번 연 뒤 다시 공유해 주세요.": {
@@ -1066,7 +1070,7 @@
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "v": "Gefällt dir ClipKeyboard? Deine Bewertung hilft, die App weiterzuentwickeln.",
-    "src": "33a9eb5735"
+    "src": "0a7c9823c1"
   },
   "ClipKeyboard는 모든 사용자를 위해 설계됐습니다": {
     "v": "ClipKeyboard ist für alle gemacht",
@@ -1097,7 +1101,7 @@
     "src": "4d9c09d5e8"
   },
   "Combo '%@' 생성됨": {
-    "v": "Kombo '%@' erstellt",
+    "v": "Kombo „%@“ erstellt",
     "src": "80c5ab5187"
   },
   "Combo 생성": {
@@ -1121,11 +1125,11 @@
     "src": "026fb11309"
   },
   "Copied Stripe URLs are auto-tagged as \"URL\". Pull them up anytime from the clipboard history.": {
-    "v": "Kopierte Stripe URLs werden automatisch als \"URL\" markiert. Du findest sie jederzeit im Verlauf der Zwischenablage.",
+    "v": "Kopierte Stripe-URLs werden automatisch als „URL“ markiert. Du findest sie jederzeit im Verlauf der Zwischenablage.",
     "src": "9207d22ab1"
   },
   "Copied Stripe URLs are auto-tagged as \\": {
-    "v": "Kopierte Stripe URLs werden automatisch als \\",
+    "v": "Kopierte Stripe-URLs werden automatisch als \\\\",
     "src": "c5492aeae8"
   },
   "Copy": {
@@ -1141,8 +1145,8 @@
     "src": "db83e51b77"
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \"VAT / Tax ID\" and masks on display.": {
-    "v": "Kopierst du eine VAT-Nummer im Format PT123456789 oder EU123456789, erkennt die App sie als \"VAT / Steuernummer\" und blendet sie in der Anzeige aus.",
-    "src": "fae339688d"
+    "v": "Kopierst du eine VAT-Nummer im Format PT123456789 oder EU123456789, erkennt die App sie als „VAT / Steuernummer“ und blendet sie in der Anzeige aus.",
+    "src": "d9fabe52c2"
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \\": {
     "v": "Kopierst du eine VAT-Nummer im Format PT123456789 oder EU123456789, erkennt die App sie als \\",
@@ -1153,7 +1157,7 @@
     "src": "4172ebda9e"
   },
   "Copy any IBAN: the app auto-tags it as \"IBAN\". Find it later under the IBAN filter without searching.": {
-    "v": "Kopierst du eine IBAN, markiert die App sie automatisch als \"IBAN\". Du findest sie später im IBAN-Filter ohne Suche.",
+    "v": "Kopierst du eine IBAN, markiert die App sie automatisch als „IBAN“. Du findest sie später im IBAN-Filter ohne Suche.",
     "src": "9aa8984689"
   },
   "Copy any IBAN: the app auto-tags it as \\": {
@@ -1289,7 +1293,7 @@
     "src": "0eb1d8a87e"
   },
   "Global Shortcuts": {
-    "v": "Globale Kurzbefehle",
+    "v": "Globale Tastenkürzel",
     "src": "b7511a79ac"
   },
   "Global hotkey": {
@@ -1313,7 +1317,7 @@
     "src": "44725acaef"
   },
   "Grant Access…": {
-    "v": "Zugriff erlauben…",
+    "v": "Zugriff erlauben …",
     "src": "bbaa5279b7"
   },
   "Group project kickoff": {
@@ -1338,7 +1342,7 @@
   },
   "Hi {client}, happy to take this on: it falls outside our original scope ({original_scope}), so I'll send an updated quote for this add-on. Does that work?": {
     "v": "Hallo {client}, ich übernehme das gern. Es liegt außerhalb des ursprünglichen Umfangs ({original_scope}), daher schicke ich dir ein aktualisiertes Angebot. Passt das für dich?",
-    "src": "71a8d54b00"
+    "src": "8caaf9f25b"
   },
   "Hi {client}, if you enjoyed working together, a short testimonial (2 to 3 sentences) for my site would mean a lot. No pressure at all: only if it's easy.": {
     "v": "Hallo {client}, falls die Zusammenarbeit gut für dich war: Ich würde mich über eine kurze Empfehlung (2 bis 3 Sätze) für meine Website freuen. Kein Druck, nur wenn es einfach passt.",
@@ -1361,8 +1365,8 @@
     "src": "621734a61f"
   },
   "Hi! Signing off for the night ({time} in {city}, GMT+{offset}). Will reply first thing tomorrow.": {
-    "v": "Hallo! Ich mache für heute Feierabend ({time} in {city}, GMT+{offset}). Ich melde mich morgen als Erstes.",
-    "src": "62c2783de0"
+    "v": "Hallo! Ich mache für heute Feierabend ({city} in {city}, GMT+{offset}). Ich melde mich morgen als Erstes.",
+    "src": "ab51327b35"
   },
   "Home address quick share": {
     "v": "Privatadresse",
@@ -1504,11 +1508,11 @@
     "src": "4b989ddadd"
   },
   "Menu bar access · Global hotkey · iCloud sync": {
-    "v": "Menüleiste · Globaler Kurzbefehl · iCloud-Sync",
+    "v": "Menüleiste · Globales Tastenkürzel · iCloud-Sync",
     "src": "2ce807ff2c"
   },
   "MetricKit이 보내주는 익명 진단이에요. 콜스택·앱 버전·OS만 담기고 사용자 정보는 들어가지 않습니다.": {
-    "v": "Anonyme Diagnosedaten von MetricKit. Enthalten sind nur Call Stack, App-Version und OS: keine Nutzerdaten.",
+    "v": "Anonyme Diagnosedaten von MetricKit. Enthalten sind nur Call Stack, App-Version und OS, keine Nutzerdaten.",
     "src": "991e37c763"
   },
   "Monitor clipboard in background": {
@@ -1528,7 +1532,7 @@
     "src": "5a7feea065"
   },
   "Native keyboard shortcuts": {
-    "v": "Native Tastaturkurzbefehle",
+    "v": "Native Tastenkürzel",
     "src": "09a36f2ee8"
   },
   "New": {
@@ -1568,7 +1572,7 @@
     "src": "5deb0db3dd"
   },
   "No matches for \"%@\"": {
-    "v": "Keine Treffer für \"%@\"",
+    "v": "Keine Treffer für „%@“",
     "src": "b2f561e6bd"
   },
   "No matches for \\": {
@@ -1648,7 +1652,7 @@
     "src": "92725b3a14"
   },
   "Open the app to add values for '%@' in placeholder settings": {
-    "v": "Öffne die App und füge in den Einstellungen für Ausfüllfelder Werte für '%@' hinzu",
+    "v": "Öffne die App und füge in den Einstellungen für Ausfüllfelder Werte für „%@“ hinzu",
     "src": "4d31915ced"
   },
   "Open the main app to upgrade.": {
@@ -1684,7 +1688,7 @@
     "src": "4fb2e63688"
   },
   "Paper": {
-    "v": "Papier",
+    "v": "Paper",
     "src": "5bbd97f4c5"
   },
   "Paste behavior": {
@@ -1753,14 +1757,14 @@
   },
   "Plus 활성화 완료!": {
     "v": "Plus ist aktiv!",
-    "src": "439850926b"
+    "src": "2aba77e90b"
   },
   "Preferences": {
     "v": "Einstellungen",
     "src": "dc059f1f89"
   },
   "Preferences…": {
-    "v": "Einstellungen…",
+    "v": "Einstellungen …",
     "src": "7c93a42c6c"
   },
   "Press ⌃⌥K from any app to open your snippet list instantly.": {
@@ -2030,7 +2034,7 @@
     "src": "1226995e6c"
   },
   "Shortcuts": {
-    "v": "Kurzbefehle",
+    "v": "Tastenkürzel",
     "src": "92762e1530"
   },
   "Show Onboarding": {
@@ -2095,7 +2099,7 @@
   },
   "The quick paste panel (⌃⇧V) stays over your current app, click a memo and the text is pasted directly into the text field you were typing in, without losing focus.": {
     "v": "Das Schnelleinfüge-Fenster (⌃⇧V) bleibt über deiner aktuellen App. Klicke auf einen Textbaustein, und der Text wird direkt in das Textfeld eingefügt, in dem du gerade schreibst, ohne den Fokus zu verlieren.",
-    "src": "e8913c4712"
+    "src": "49a97876ff"
   },
   "The text to capture.": {
     "v": "Der Text, der gesichert werden soll.",
@@ -2150,7 +2154,7 @@
     "src": "59a3d9b014"
   },
   "Type to filter…": {
-    "v": "Tippen zum Filtern…",
+    "v": "Tippen zum Filtern …",
     "src": "c6b8ec4325"
   },
   "URL": {
@@ -2202,7 +2206,7 @@
     "src": "d2fb1df472"
   },
   "VoiceOver: 단축어 행에서 한 번 탭 → 읽기 확인. 이중 탭 → '복사됨' 알림 확인.": {
-    "v": "VoiceOver: Einmal auf eine Textbaustein-Zeile tippen → Vorlesen prüfen. Doppeltippen → Hinweis 'Kopiert' prüfen.",
+    "v": "VoiceOver: Einmal auf eine Textbaustein-Zeile tippen → Vorlesen prüfen. Doppeltippen → Hinweis „Kopiert“ prüfen.",
     "src": "166c97ee6e"
   },
   "VoiceOver로 더 편하게": {
@@ -2226,7 +2230,7 @@
     "src": "80477b3891"
   },
   "When on, pressing Enter in the menu bar popover copies AND pastes to the frontmost app. Otherwise, Enter only copies (use ⌥Enter to paste).": {
-    "v": "Wenn aktiviert, kopiert die Eingabetaste im Menüleisten-Popover UND fügt in die vorderste App ein. Sonst kopiert Enter nur (mit ⌥Enter einfügen).",
+    "v": "Wenn aktiviert, kopiert die Eingabetaste im Menüleisten-Popover UND fügt in die vorderste App ein. Sonst kopiert die Eingabetaste nur (mit ⌥Eingabetaste einfügen).",
     "src": "7bf80d4055"
   },
   "Wifi dropped: back online": {
@@ -2246,7 +2250,7 @@
     "src": "940e226b42"
   },
   "Wise email: you@example.com\nPayPal: you@example.com\n(Prefer Wise, faster + lower fees for {currency})": {
-    "v": "Wise-E-Mail: you@example.com\nPayPal: you@example.com\n(Wise bevorzugt, schneller und günstiger für {Währung})",
+    "v": "Wise-E-Mail: you@example.com\nPayPal: you@example.com\n(Wise bevorzugt, schneller und günstiger für {currency})",
     "src": "0a5e8b74e0"
   },
   "Writing cover letters in bulk": {
@@ -2283,7 +2287,7 @@
   },
   "iCloud Drive가 활성화되어 있는지 확인해주세요. 설정 > [사용자 이름] > iCloud > iCloud Drive를 켜주세요.": {
     "v": "Bitte prüfe, ob iCloud Drive aktiviert ist. Aktiviere es unter Einstellungen > [Dein Name] > iCloud > iCloud Drive.",
-    "src": "0bd69616ad"
+    "src": "f96133a4ae"
   },
   "iCloud 동기화": {
     "v": "iCloud-Sync",
@@ -2371,7 +2375,7 @@
   },
   "iOS 26 에서 지구본 줄과 배경색이 갈려 보이던 것을 고쳤어요. 두 부분이 한 장으로 이어져요": {
     "v": "Unter iOS 26 wirkt die Globus-Zeile nicht mehr wie in einer anderen Farbe. Beide Teile sind jetzt eine Fläche",
-    "src": "f31d08dd06"
+    "src": "639a1546a3"
   },
   "iOS 26 이상에서 사용할 수 있어요": {
     "v": "Verfügbar ab iOS 26",
@@ -2410,7 +2414,7 @@
     "src": "ca029e8c22"
   },
   "iPhone의 '색상 없이 구별'이 켜져 있어서, 이 설정을 꺼도 즐겨찾기와 분류에 든 단축어에는 하트와 분류 심볼이 보여요. 색만으로는 구별하기 어렵기 때문이에요.": {
-    "v": "Auf deinem iPhone ist „Ohne Farbe unterscheiden“ aktiv. Darum zeigen Favoriten und Textbausteine in einem Thema weiterhin ein Herz und ein Themensymbol, auch wenn du diese Einstellung ausschaltest. Farbe allein ist schwer zu unterscheiden.",
+    "v": "Auf deinem iPhone ist „Ohne Farbe unterscheiden“ aktiv. Darum zeigen Favoriten und Textbausteine in einer Kategorie weiterhin ein Herz und ein Kategoriesymbol, auch wenn du diese Einstellung ausschaltest. Farbe allein ist schwer zu unterscheiden.",
     "src": "ea60faf8a6"
   },
   "macOS 전용 단축어 앱": {
@@ -2434,8 +2438,8 @@
     "src": "46728dca4f"
   },
   "{고객명}님, 주문하신 상품이 오늘 발송되었습니다. 송장번호는 {송장번호}이고, 보통 1~2일 안에 도착합니다. 감사합니다.": {
-    "v": "Hallo {Kundenname}, Ihre Bestellung wurde heute versendet. Die Sendungsnummer lautet {Sendungsnummer}. Sie kommt meist innerhalb von 1~2 Tagen an. Vielen Dank.",
-    "src": "dcd1318a37"
+    "v": "Hallo {Kundenname}, Ihre Bestellung wurde heute versendet. Die Sendungsnummer lautet {Sendungsnummer}. Sie kommt meist innerhalb von 1-2 Tagen an. Vielen Dank.",
+    "src": "6115cf5d50"
   },
   "{금액}": {
     "v": "{Betrag}",
@@ -2498,7 +2502,7 @@
     "src": "5090c5a115"
   },
   "{클립보드} 를 적어 두면 그 자리에 방금 복사한 것이 들어가요. \"운송장 번호는 {클립보드} 입니다\" 처럼요.": {
-    "v": "Schreib {Zwischenablage}, dann steht dort das zuletzt Kopierte. Zum Beispiel: \"Die Sendungsnummer ist {Zwischenablage}\".",
+    "v": "Schreib {Zwischenablage}, dann steht dort das zuletzt Kopierte. Zum Beispiel: „Die Sendungsnummer ist {Zwischenablage}“.",
     "src": "a9018a584a"
   },
   "{학과} {학번} {이름}": {
@@ -2772,10 +2776,10 @@
   },
   "강조된 칸만 채우면 나머지 문장은 그대로 완성돼요. 자주 쓰는 양식을 빠르게 입력하세요.": {
     "v": "Fülle nur die markierten Ausfüllfelder aus, der Rest des Textes ergänzt sich von selbst. So gibst du oft genutzte Formulare schnell ein.",
-    "src": "3e6e29e035"
+    "src": "317f5c0472"
   },
   "같은 iCloud 계정의 iPhone과 Mac 사이에서 단축어를 자동으로 동기화합니다. Pro 또는 두 대째 상품으로 열리며, 실험적 기능이라 먼저 두 기기에서 잘 맞는지 확인해 보세요. 보안 단축어는 암호화된 채로 동기화됩니다.": {
-    "v": "Synchronisiert Textbausteine automatisch zwischen iPhone und Mac mit derselben iCloud-Apple-ID. Verfügbar mit Pro oder Zwei Geräte. Die Funktion ist experimentell, prüfe daher zuerst, ob sie auf beiden Geräten gut klappt. Geschützte Textbausteine bleiben beim Synchronisieren verschlüsselt.",
+    "v": "Synchronisiert Textbausteine automatisch zwischen iPhone und Mac mit demselben iCloud-Account. Verfügbar mit Pro oder Zwei Geräte. Die Funktion ist experimentell, prüfe daher zuerst, ob sie auf beiden Geräten gut klappt. Geschützte Textbausteine bleiben beim Synchronisieren verschlüsselt.",
     "src": "62def30970"
   },
   "같은 iCloud 계정의 다른 기기에서도 같은 단축어를 쓸 수 있습니다.": {
@@ -2871,11 +2875,11 @@
     "src": "83babf66d2"
   },
   "검색 중": {
-    "v": "Suche läuft…",
+    "v": "Suche läuft …",
     "src": "07616c5508"
   },
   "검색...": {
-    "v": "Suchen...",
+    "v": "Suchen …",
     "src": "432dd5fc23"
   },
   "검색어 지우기": {
@@ -2996,7 +3000,7 @@
   },
   "고른 색은 키보드에서도 같이 써요. 갈래(카테고리) 색은 따로예요, 그건 \"무슨 종류인지\"를 말하는 색이라 그대로 둡니다.": {
     "v": "Die gewählte Farbe gilt auch auf der Tastatur. Gruppenfarben (Kategorien) sind getrennt, sie zeigen „welche Art“ etwas ist und bleiben deshalb, wie sie sind.",
-    "src": "f12d1b09b0"
+    "src": "f976ca510f"
   },
   "고름": {
     "v": "Gleichmäßig",
@@ -3016,7 +3020,7 @@
   },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
     "v": "Tippe im Teilen-Menü in der Aktionsliste auf „Als Textbaustein sichern“, dann wird er ohne Bildschirm direkt gesichert",
-    "src": "ff8f17e855"
+    "src": "e008a1d3ab"
   },
   "공유하기": {
     "v": "Teilen",
@@ -3113,11 +3117,11 @@
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 복사되고, 위아래로 쓸어 더 보기를 고르면 편집과 삭제를 할 수 있어요.": {
     "v": "Darunter folgen deine Textbausteine. Tippe zweimal, um einen zu kopieren, oder wische nach oben oder unten und wähle Mehr, um ihn zu bearbeiten oder zu löschen.",
-    "src": "6e6877902e"
+    "src": "ee74325cf9"
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 편집과 삭제 메뉴가 열리고, 위아래로 쓸어 복사를 고르면 복사돼요.": {
     "v": "Darunter folgen deine Textbausteine. Tippe zweimal, um das Menü zum Bearbeiten und Löschen zu öffnen, oder wische nach oben oder unten und wähle Kopieren.",
-    "src": "315b62d8db"
+    "src": "265a885e38"
   },
   "그 이름은 쓸 수 없어요. 이미 있거나 기본 탭과 같은 이름이에요.": {
     "v": "Diesen Namen kannst du nicht verwenden. Er existiert schon oder entspricht einem festen Tab.",
@@ -3179,7 +3183,7 @@
     "src": "f5dddb6cb7"
   },
   "그전까지는 일반으로 둬요. 예전 기본값이던 디지털 노마드는 앱이 출발한 자리지 쓰시는 분의 자리가 아니었어요": {
-    "v": "Bis dahin bleibt es auf Allgemein. Der frühere Standard, Digital Nomad, war der Startpunkt dieser App, nicht dein Platz",
+    "v": "Bis dahin bleibt es auf Allgemein. Der frühere Standard, Digitaler Nomade, war der Startpunkt dieser App, nicht dein Platz",
     "src": "aa7579c8f3"
   },
   "그중 키보드 없이 앱에서만": {
@@ -3299,7 +3303,7 @@
     "src": "fa5258122e"
   },
   "기기 간 동기화 정식판": {
-    "v": "Geräteübergreifender Sync, nicht mehr Beta",
+    "v": "Geräteabgleich, nicht mehr Beta",
     "src": "9f80d61173"
   },
   "기기 간 동기화(베타) 수정, 전송이 확정된 뒤에만 완료 처리해 누락을 막아요": {
@@ -3403,7 +3407,7 @@
     "src": "2df8a231d2"
   },
   "기본값은 아이폰이 쓰는 그 파랑이에요. 예전 주황은 테라코타로, 색을 아예 빼고 싶으면 먹으로 고르면 돼요": {
-    "v": "Standard ist das Blau, das auch das iPhone nutzt. Für das alte Orange wähle Terrakotta, ganz ohne Farbe Tinte",
+    "v": "Standard ist das Blau, das auch das iPhone nutzt. Für das alte Orange wähle Terrakotta, ganz ohne Farbe Tusche",
     "src": "05785bce0b"
   },
   "기본색": {
@@ -3447,8 +3451,8 @@
     "src": "afbf291892"
   },
   "기존에 쓰던 단축어를 불러오는 방법이 있습니다. iCloud 백업에서 복원할 수 있어요.": {
-    "v": "Du kannst deine früheren Textbausteine zurückholen. Stelle sie aus dem iCloud Backup wieder her.",
-    "src": "25858c7c0b"
+    "v": "Du kannst deine früheren Textbausteine zurückholen. Stelle sie aus dem iCloud-Backup wieder her.",
+    "src": "469801380e"
   },
   "기호": {
     "v": "Symbole",
@@ -3728,7 +3732,7 @@
   },
   "내용을 이어 더하면 스택이 돼요. 키보드에서 순서대로 입력됩니다.": {
     "v": "Füge weitere Schritte hinzu, dann wird es ein Stapel. Sie werden der Reihe nach über die Tastatur eingegeben.",
-    "src": "cbede5816d"
+    "src": "2f2d3537dd"
   },
   "내용을 입력하세요": {
     "v": "Inhalt eingeben",
@@ -3764,7 +3768,7 @@
   },
   "넣고 나서 매번 같은 자리를 고치시면 그 자리를 빈칸으로 만들지 물어봐요. 매번 같은 값으로 고치시면 저장해 둔 글을 그 값으로 바꿀지 물어봐요": {
     "v": "Korrigierst du nach dem Einfügen immer dieselbe Stelle, fragen wir, ob daraus ein Ausfüllfeld werden soll. Korrigierst du sie jedes Mal auf denselben Wert, bieten wir an, den gespeicherten Text stattdessen zu ändern",
-    "src": "cf9eec3a12"
+    "src": "008b8dd478"
   },
   "넣고 나서 매번 같은 자리만 바꾸시네요. 그 자리를 빈칸으로 만들까요?": {
     "v": "Du änderst jedes Mal dieselbe Stelle. Soll daraus ein Ausfüllfeld werden?",
@@ -3834,7 +3838,7 @@
     "src": "3fda5da517"
   },
   "누를 때마다 '붙여넣기 허용?'이 떠요": {
-    "v": "Bei jedem Mal erscheint „Einfügen erlauben?“",
+    "v": "Bei jedem Mal erscheint „Einsetzen erlauben?“",
     "src": "4c8bae2eca"
   },
   "누를 때마다 다음 값이 들어가는 키 하나로 묶을 수 있어요": {
@@ -4039,7 +4043,7 @@
   },
   "다른 앱에서 키보드가 올라온 모습 그대로 보여줘요. 언제든 설정 > 첫 화면에서 목록으로 되돌릴 수 있어요.": {
     "v": "Zeigt die Tastatur genau so, wie sie in anderen Apps erscheint. Unter Einstellungen > Startseite kannst du jederzeit zur Liste zurückwechseln.",
-    "src": "cb7bbc6371"
+    "src": "5233ac5ce4"
   },
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Genau so, wie die Tastatur in anderen Apps aussieht. Tippe darauf, um sie gleich auszuprobieren.",
@@ -4291,7 +4295,7 @@
     "src": "9dd8d37782"
   },
   "단축어 넣고 쓰던 키보드로": {
-    "v": "Nach dem Snippet zurück zur Tastatur",
+    "v": "Nach dem Textbaustein zurück zur Tastatur",
     "src": "ffec1ddb5e"
   },
   "단축어 넣기는 지금도 돼요. 켜면 아래 기능이 더 열려요.": {
@@ -4311,23 +4315,23 @@
     "src": "6b09455231"
   },
   "단축어 마트": {
-    "v": "Snippet-Markt",
+    "v": "Textbaustein-Markt",
     "src": "5c1dd91046"
   },
   "단축어 마트가 생겼어요. 상황을 고르고 빈칸만 내 것으로 채우면 바로 키보드에 들어가요": {
-    "v": "Es gibt jetzt einen Snippet-Markt. Such dir eine Situation aus, füll nur deine Angaben aus, und schon ist es auf deiner Tastatur",
+    "v": "Es gibt jetzt einen Textbaustein-Markt. Such dir eine Situation aus, füll nur deine Angaben aus, und schon ist es auf deiner Tastatur",
     "src": "3c0df6ca93"
   },
   "단축어 마트에서 고르기": {
-    "v": "Aus dem Snippet-Markt wählen",
+    "v": "Aus dem Textbaustein-Markt wählen",
     "src": "75d85d0032"
   },
   "단축어 마트에서 쓸 만한 문구를 골라 담을 수 있어요": {
-    "v": "Wähle im Snippet-Markt passende Textbausteine aus",
-    "src": "c3f16946f5"
+    "v": "Wähle im Textbaustein-Markt passende Textbausteine aus",
+    "src": "1538a611e1"
   },
   "단축어 마트와 카테고리 제안이 쓰임새에 맞는 것부터 나와요": {
-    "v": "Snippet-Markt und Kategorievorschläge zeigen zuerst, was zu dir passt",
+    "v": "Textbaustein-Markt und Kategorievorschläge zeigen zuerst, was zu dir passt",
     "src": "17281b3ffc"
   },
   "단축어 만들기": {
@@ -4348,7 +4352,7 @@
   },
   "단축어 목록 화면에만 나타나요. 키보드는 그대로예요. '동작 줄이기'나 저전력 모드에서는 움직이는 것들이 쉬어요.": {
     "v": "Erscheint nur in der Textbaustein-Liste. Deine Tastatur bleibt gleich. Bei „Bewegung reduzieren“ oder im Stromsparmodus ruhen bewegte Elemente.",
-    "src": "a7e2c56a00"
+    "src": "385fe0c881"
   },
   "단축어 목록에서 한 번 탭하면 카테고리·제목·내용을 읽어줍니다. 이중 탭하면 클립보드에 복사됩니다.\n\n위아래로 쓸어 넘기면 '즐겨찾기 추가', '삭제' 같은 추가 액션을 선택할 수 있습니다.": {
     "v": "Tippe in der Liste einmal auf einen Textbaustein, um Kategorie, Titel und Inhalt vorgelesen zu bekommen. Doppeltippen kopiert in die Zwischenablage.\n\nWische nach oben oder unten, um weitere Aktionen wie „Zu Favoriten“ oder „Löschen“ zu wählen.",
@@ -4384,7 +4388,7 @@
   },
   "단축어 스킨": {
     "v": "Textbaustein-Design",
-    "src": "b40aedf213"
+    "src": "42a3f089b7"
   },
   "단축어 안에 {커서} 를 적어 두면, 넣은 뒤 커서가 그 자리에 섭니다. 뒷말을 이어 쓸 때 손이 덜 갑니다.": {
     "v": "Schreibst du {Cursor} in einen Textbaustein, bleibt der Cursor nach dem Einfügen genau dort stehen. So musst du beim Weiterschreiben weniger tippen.",
@@ -4547,7 +4551,7 @@
     "src": "0c5a7d535d"
   },
   "단축어를 넣으면 키보드 목록의 다음 키보드로 넘어가요. 보통 쓰던 키보드예요. 이 키보드로 글을 친 뒤에는 넘어가지 않아요.": {
-    "v": "Nach dem Einfügen eines Snippets wechselt die Tastatur zur nächsten in deiner Liste, meist zu der, die du vorher genutzt hast. Hast du mit dieser Tastatur getippt, bleibt sie aktiv.",
+    "v": "Nach dem Einfügen eines Textbausteins wechselt die Tastatur zur nächsten in deiner Liste, meist zu der, die du vorher genutzt hast. Hast du mit dieser Tastatur getippt, bleibt sie aktiv.",
     "src": "c6a685cb72"
   },
   "단축어를 넣은 뒤 키보드를 바꾸지 않고 바로 보냅니다": {
@@ -4556,7 +4560,7 @@
   },
   "단축어를 만들 때 내용 칸의 파란 버튼 줄을 접었어요. 쓸 때 채우는 칸을 누르면 펼쳐지고, 한 번 펼치면 그대로 남아요": {
     "v": "Die blaue Tastenreihe im Inhaltsfeld ist eingeklappt. Tippe auf die Ausfüllfeld-Zeile, um sie zu öffnen. Sie bleibt dann offen",
-    "src": "5f67d90724"
+    "src": "f0baff96f3"
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "v": "Tippe beim Erstellen eines Textbausteins auf „Text per Scan einfügen“, mache ein Foto und wische mit dem Finger über die Stelle, die du brauchst. Nur dieser Text wird als Wert übernommen: etwa die Kontonummer von einem Kontoauszug oder die Telefonnummer von einer Visitenkarte.",
@@ -4564,7 +4568,7 @@
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "v": "Absturz behoben, wenn man beim Erstellen eines Textbausteins einen Folgeschritt entfernt hat",
-    "src": "0a44ffa1ef"
+    "src": "fe057ee661"
   },
   "단축어를 만들다 저장하지 않고 나가면 여기에 자동으로 보관돼요.": {
     "v": "Wenn du beim Erstellen eines Textbausteins ohne Speichern beendest, wird er hier automatisch aufbewahrt.",
@@ -4835,7 +4839,7 @@
     "src": "d9933f809a"
   },
   "동영상 단축어": {
-    "v": "Video-Snippet",
+    "v": "Video-Textbaustein",
     "src": "65a45ba898"
   },
   "동영상 복사됨 · 붙여넣기 하세요": {
@@ -4859,7 +4863,7 @@
     "src": "dd72445b76"
   },
   "동영상을 준비하는 중…": {
-    "v": "Video wird vorbereitet…",
+    "v": "Video wird vorbereitet …",
     "src": "b159a7f8d0"
   },
   "동영상이 너무 커요. 더 짧은 동영상을 골라 주세요": {
@@ -4875,7 +4879,7 @@
     "src": "91d07fe859"
   },
   "동작 버튼에 걸기": {
-    "v": "Action Button einrichten",
+    "v": "Aktionstaste einrichten",
     "src": "1a855ca800"
   },
   "동작 줄이기": {
@@ -4896,7 +4900,7 @@
   },
   "되돌리기, 복구, 지운 단축어": {
     "v": "Rückgängig, Wiederherstellen, Gelöschte Textbausteine",
-    "src": "81cc973e65"
+    "src": "9ec632b48a"
   },
   "되돌릴 시점": {
     "v": "Frühere Stände",
@@ -5119,7 +5123,7 @@
   },
   "만드는 건 쉬운데 꺼내 쓰는 게 어려운 거예요. 찾기와 순서를 봐야 해요.": {
     "v": "Erstellen fällt leicht, Wiederfinden schwer. Achte auf Suche und Reihenfolge.",
-    "src": "e2f7a105f7"
+    "src": "d1e8303602"
   },
   "만드는 법은 나중에 알아도 돼요. 먼저 눌러서 어떤 물건인지부터 보세요.": {
     "v": "Eigene Textbausteine kannst du später anlegen. Tippe erst einen an und sieh, was er macht.",
@@ -5158,8 +5162,8 @@
     "src": "e13e45628a"
   },
   "만들다 만 단축어만 임시저장, 열어만 봐도 쌓이던 문제 정리": {
-    "v": "Nur Textbausteine mit echten Änderungen werden als Entwurf gesichert, kein Entwurfsstapel mehr",
-    "src": "9a225093b7"
+    "v": "Nur Textbausteine mit echten Änderungen werden als Entwurf gesichert, bloßes Öffnen erzeugt keine Entwürfe mehr",
+    "src": "957395f15d"
   },
   "만들어만 두고 안 쓰는 비율. 높으면 가치 전달이 덜 된 거예요.": {
     "v": "Anteil erstellter, aber nie genutzter Textbausteine. Ist er hoch, kommt der Nutzen nicht an.",
@@ -5218,7 +5222,7 @@
     "src": "0f58b7a209"
   },
   "매달 %@씩 자동으로 갱신돼요. 갱신 24시간 전까지 설정 > Apple 계정 > 구독에서 해지할 수 있어요.": {
-    "v": "Verlängert sich monatlich automatisch für %@. Bis 24 Stunden vor der Verlängerung kannst du in Einstellungen > Apple-Account > Abos kündigen.",
+    "v": "Verlängert sich monatlich automatisch für %@. Bis 24 Stunden vor der Verlängerung kannst du in Einstellungen > Apple Account > Abos kündigen.",
     "src": "0132f370b1"
   },
   "매일 쓰는 것": {
@@ -5447,7 +5451,7 @@
   },
   "목록에서 두 손가락으로 톡 치면 고르는 화면이 열려요. 카드를 꾹 누른 판에도 같은 길이 있어요": {
     "v": "Tippst du mit zwei Fingern auf die Liste, öffnet sich die Auswahl. Derselbe Weg steckt im Menü beim langen Drücken",
-    "src": "524c7319e5"
+    "src": "d1ab3ed11e"
   },
   "목록에서 옆으로 넘기면 분류가 바뀌어요": {
     "v": "Wische in der Liste zur Seite, um die Kategorie zu wechseln",
@@ -5489,19 +5493,19 @@
       "one": "Noch %d Gratis-Platz frei. Unbegrenzt mit Pro",
       "other": "Noch %d Gratis-Plätze frei. Unbegrenzt mit Pro"
     },
-    "src": "d879333325"
+    "src": "33d0a3ba02"
   },
   "무료 버전에서는 최근 %d개의 클립보드 기록만 저장됩니다.": {
     "v": {
-      "one": "In der Gratis-Version wird nur der letzte %d Zwischenablage-Eintrag gespeichert.",
-      "other": "In der Gratis-Version werden nur die letzten %d Zwischenablage-Einträge gespeichert."
+      "one": "In der kostenlosen Version wird nur der letzte %d Zwischenablage-Eintrag gespeichert.",
+      "other": "In der kostenlosen Version werden nur die letzten %d Zwischenablage-Einträge gespeichert."
     },
     "src": "81051e846d"
   },
   "무료 버전에서는 최대 %d개의 단축어를 저장할 수 있습니다.": {
     "v": {
-      "one": "In der Gratis-Version kannst du bis zu %d Textbaustein speichern.",
-      "other": "In der Gratis-Version kannst du bis zu %d Textbausteine speichern."
+      "one": "In der kostenlosen Version kannst du bis zu %d Textbaustein speichern.",
+      "other": "In der kostenlosen Version kannst du bis zu %d Textbausteine speichern."
     },
     "src": "0a910c350f"
   },
@@ -5598,7 +5602,7 @@
     "src": "b491b12a64"
   },
   "무제한 단축어, iCloud 백업 등": {
-    "v": "Unbegrenzte Textbausteine, iCloud Backup und mehr",
+    "v": "Unbegrenzte Textbausteine, iCloud-Backup und mehr",
     "src": "08528517e4"
   },
   "묶기": {
@@ -5710,7 +5714,7 @@
     "src": "295214406d"
   },
   "바로 쓸 수 있는 단축어": {
-    "v": "Snippets zum Loslegen",
+    "v": "Textbausteine zum Loslegen",
     "src": "c9d3dc50c7"
   },
   "바로 키보드에 올라와요. 다른 앱에서 곧장 꺼내 쓸 수 있어요.": {
@@ -5750,7 +5754,7 @@
     "src": "4ee1a6ee8e"
   },
   "방금 복사한 글이 있으면 키보드 맨 위에 띄워, 누르면 바로 들어가요. 전체 접근을 켜야 보여요.": {
-    "v": "Wenn du gerade etwas kopiert hast, erscheint es oben auf der Tastatur. Tippe darauf, um es einzusetzen. Erfordert vollen Zugriff.",
+    "v": "Wenn du gerade etwas kopiert hast, erscheint es oben auf der Tastatur. Tippe darauf, um es einzufügen. Erfordert Vollzugriff.",
     "src": "9db195b10e"
   },
   "방금 복사한 글이 키보드 '최근'에 바로 담겨요. 저장할지 묻지 않고, 담긴 글은 %d일 뒤 저절로 지워져요.": {
@@ -5861,7 +5865,7 @@
     "src": "11c9e0fbd2"
   },
   "백업 중...": {
-    "v": "Backup läuft...",
+    "v": "Backup läuft …",
     "src": "789e8af8db"
   },
   "백업 화면 열기": {
@@ -5874,7 +5878,7 @@
   },
   "백업하기": {
     "v": "Sichern",
-    "src": "67082aa267"
+    "src": "892f8fc90b"
   },
   "백업할 내용 없음": {
     "v": "Nichts zu sichern",
@@ -5929,7 +5933,7 @@
     "src": "a618d9e3d7"
   },
   "번역 중…": {
-    "v": "Wird übersetzt…",
+    "v": "Wird übersetzt …",
     "src": "82e6fb4e56"
   },
   "번역이 Apple Intelligence 없이도 동작해요. 쓸 수 있는 언어도 늘었어요": {
@@ -6074,7 +6078,7 @@
   },
   "보안 PIN 삭제": {
     "v": "Sicherheits-PIN löschen",
-    "src": "135ffb2861"
+    "src": "63b1150c7f"
   },
   "보안 PIN 설정": {
     "v": "Sicherheits-PIN festlegen",
@@ -6154,7 +6158,7 @@
   },
   "보이스오버를 쓰실 때는 두 손가락 탭이 열리지 않아요. 그 몸짓은 읽기를 멈추는 데 이미 쓰이니까요": {
     "v": "Mit VoiceOver öffnet sich das Menü nicht per Tippen mit zwei Fingern, denn diese Geste stoppt schon das Vorlesen",
-    "src": "486cf6505b"
+    "src": "589f11209c"
   },
   "보통": {
     "v": "Mittel",
@@ -6181,7 +6185,7 @@
     "src": "67425d30be"
   },
   "복구 중...": {
-    "v": "Wird wiederhergestellt...",
+    "v": "Wird wiederhergestellt …",
     "src": "fac964e4eb"
   },
   "복구가 어려우면 이 파일명과 함께 문의해 주세요.": {
@@ -6209,11 +6213,11 @@
     "src": "fe0b870843"
   },
   "복사/붙여넣기 시 매번 팝업이 표시됩니다.": {
-    "v": "Beim Kopieren und Einsetzen erscheint jedes Mal ein Hinweis.",
+    "v": "Beim Kopieren und Einfügen erscheint jedes Mal ein Hinweis.",
     "src": "4e5542c177"
   },
   "복사·붙여넣기 하지 않아도 된 시간": {
-    "v": "Zeit, die du nicht mit Kopieren und Einsetzen verbracht hast",
+    "v": "Zeit, die du nicht mit Kopieren und Einfügen verbracht hast",
     "src": "ee48cd603f"
   },
   "복사됨": {
@@ -6221,7 +6225,7 @@
     "src": "cc8acc4959"
   },
   "복사됨 · 다른 앱에 붙여넣기 하세요": {
-    "v": "Kopiert · In einer anderen App einsetzen",
+    "v": "Kopiert · In einer anderen App einfügen",
     "src": "d718cf55cb"
   },
   "복사됨!": {
@@ -6249,7 +6253,7 @@
     "src": "7e9c587668"
   },
   "복사한 것을 넣는 키를 위줄에 세웁니다. 길게 누르면 필요한 부분만 고를 수 있어요": {
-    "v": "Legt die Einsetzen-Taste in die obere Reihe. Gedrückt halten, um nur den nötigen Teil zu wählen.",
+    "v": "Legt die Einfügetaste in die obere Reihe. Gedrückt halten, um nur den nötigen Teil zu wählen.",
     "src": "9d21e1a941"
   },
   "복사한 것을 넣습니다. 길게 누르면 필요한 부분만 고를 수 있습니다": {
@@ -6265,11 +6269,11 @@
     "src": "1bd0da77e3"
   },
   "복사한 글 바로 붙여넣기": {
-    "v": "Kopierten Text schnell einsetzen",
+    "v": "Kopierten Text schnell einfügen",
     "src": "7035810699"
   },
   "복사한 글 붙여넣기: %@": {
-    "v": "Kopierten Text einsetzen: %@",
+    "v": "Kopierten Text einfügen: %@",
     "src": "6408a1d6bf"
   },
   "복사한 글, 만들다 만 단축어, 빠른 메모가 여기 모여요. 단축어로 만들 것을 골라 보세요.": {
@@ -6278,7 +6282,7 @@
   },
   "복사한 글로 단축어를 만들까요?": {
     "v": "Textbaustein aus dem kopierten Text erstellen?",
-    "src": "08ab6d55a6"
+    "src": "cf4a96356f"
   },
   "복사한 글로 만들기": {
     "v": "Kopierten Text verwenden",
@@ -6321,7 +6325,7 @@
   },
   "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
     "v": "Erkennt, ob du eine E-Mail, einen Link oder eine Kontonummer kopiert hast, benennt den Textbaustein und bereinigt den Wert.",
-    "src": "966d56ddb3"
+    "src": "3a0e71ed26"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Kopiertes bleibt automatisch erhalten",
@@ -6339,11 +6343,11 @@
     "src": "7534e7952e"
   },
   "복사한 이미지 붙여넣기": {
-    "v": "Kopiertes Bild einsetzen",
+    "v": "Kopiertes Bild einfügen",
     "src": "88eb0df6ad"
   },
   "복사한 텍스트를 어디에 붙여넣을지 예측해서 메일 쓰기, 메시지 보내기, 웹 검색 같은 단축 액션을 제안해요.": {
-    "v": "Sagt voraus, wohin du kopierten Text einsetzt, und schlägt Kurzaktionen vor, etwa eine Mail schreiben, eine Nachricht senden oder im Web suchen.",
+    "v": "Sagt voraus, wohin du kopierten Text einfügst, und schlägt Kurzaktionen vor, etwa eine Mail schreiben, eine Nachricht senden oder im Web suchen.",
     "src": "4e35a1e276"
   },
   "복사할 값 고르기": {
@@ -6352,7 +6356,7 @@
   },
   "복사할 때 값이 저절로 저장되지 않아요. 한 번 쓰고 말 값으로 목록이 차던 것을 고쳤어요": {
     "v": "Beim Kopieren werden Werte nicht mehr von selbst gespeichert. Einmalige Werte füllen die Liste nicht mehr",
-    "src": "03998369ee"
+    "src": "b8e1063ff1"
   },
   "복사해 두고 꺼내 쓰는 것, 이게 전부예요": {
     "v": "Kopieren, aufbewahren, nutzen. Mehr ist es nicht",
@@ -6450,15 +6454,15 @@
     "src": "2e96f73f13"
   },
   "불러오는 중...": {
-    "v": "Wird geladen...",
+    "v": "Wird geladen …",
     "src": "96b341ab27"
   },
   "불러오는 중…": {
-    "v": "Wird geladen…",
+    "v": "Wird geladen …",
     "src": "9555f53212"
   },
   "불러오는 중… 설치 %lld · 이벤트 %lld (%lld페이지)": {
-    "v": "Wird geladen… %1$lld Installationen · %2$lld Ereignisse (Seite %3$lld)",
+    "v": "Wird geladen … %1$lld Installationen · %2$lld Ereignisse (Seite %3$lld)",
     "src": "d27d391e5a"
   },
   "불러오지 못했어요: %@": {
@@ -6466,7 +6470,7 @@
     "src": "454d077ed6"
   },
   "붙여넣기": {
-    "v": "Einsetzen",
+    "v": "Einfügen",
     "src": "399e74789b"
   },
   "붙여넣기 알림 설정": {
@@ -6511,11 +6515,11 @@
   },
   "붙여넣기 허용 팝업을 며칠 써 보신 뒤로 미뤘어요. 설치하자마자 묻지 않아요": {
     "v": "Die Frage nach der Einfügeerlaubnis kommt erst nach ein paar Tagen. Direkt nach der Installation erscheint sie nicht mehr",
-    "src": "3bbbacb324"
+    "src": "bd289c4114"
   },
   "붙여넣기 허용을 한 번에, 클립보드 화면에서 iOS 설정으로 바로 이동": {
     "v": "Einfügen mit einem Tipp erlauben: Von der Zwischenablage direkt zu den iOS-Einstellungen",
-    "src": "8364808060"
+    "src": "7a76c187dd"
   },
   "붙여넣기를 허용해 주세요": {
     "v": "Bitte erlaube das Einfügen",
@@ -6640,7 +6644,7 @@
     "src": "931d7644c6"
   },
   "빈칸 '%@'": {
-    "v": "Ausfüllfeld '%@'",
+    "v": "Ausfüllfeld „%@“",
     "src": "e4d3e6e717"
   },
   "빈칸 값 설정": {
@@ -6721,7 +6725,7 @@
   },
   "빗대는 줄을 누르면 다른 것으로 바뀌어요. 영화 한 편이 안 와닿으면 30km 달리기, 드라마 4편, 커피 7잔으로요": {
     "v": "Tippe auf die Vergleichszeile, um sie zu wechseln. Passt ein Film nicht, probiere 30 km Laufen, 4 Folgen oder 7 Tassen Kaffee",
-    "src": "7a761cdf08"
+    "src": "47d9bb7d2a"
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Tippe auf den leuchtenden Textbaustein",
@@ -6844,8 +6848,8 @@
     "src": "9e89b363a1"
   },
   "사용자가 직접 저장한 개수예요(온보딩 샘플 4개는 빼고 세요). 무료 한도(10개) 앞뒤를 촘촘히 끊었고, 9개는 따로 세요. 한 칸 남은 사람이라 할인 제안이 닿는 무리이고, 1~3개에 몰려 있으면 만들다 마는 거예요.": {
-    "v": "Zählt nur, was Nutzer selbst gespeichert haben (die 4 Beispiele aus dem Onboarding sind nicht dabei). Die Stufen liegen eng um das kostenlose Limit von 10, und 9 wird einzeln gezählt: Diese Nutzer sind einen Platz entfernt, die Gruppe, die ein Rabattangebot erreicht. Häufen sich Werte bei 1~3, fangen Leute an und hören auf.",
-    "src": "2b219c8d9c"
+    "v": "Zählt nur, was Nutzer selbst gespeichert haben (die 4 Beispiele aus dem Onboarding sind nicht dabei). Die Stufen liegen eng um das kostenlose Limit von 10, und 9 wird einzeln gezählt: Diese Nutzer sind einen Platz entfernt, die Gruppe, die ein Rabattangebot erreicht. Häufen sich Werte bei 1-3, fangen Leute an und hören auf.",
+    "src": "262ef7fa73"
   },
   "사이 글자": {
     "v": "Trennzeichen",
@@ -6869,7 +6873,7 @@
   },
   "사진 속 글자를 값으로 바로 넣을 수 있어요. 읽은 줄에서 필요한 것만 고르면 돼요": {
     "v": "Füll einen Wert direkt mit Text aus einem Foto. Wähle einfach die Zeile, die du brauchst",
-    "src": "10d981a6a2"
+    "src": "d50accf8e9"
   },
   "사진 속 글자만 읽어 와요. 사진은 저장되지 않아요": {
     "v": "Liest nur den Text aus einem Foto. Das Foto wird nicht gespeichert",
@@ -6885,7 +6889,7 @@
   },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Text aus Fotos oder der Kamera importieren, bei Kartenfotos nur Nummer und Ablaufdatum",
-    "src": "1aaeaf6685"
+    "src": "1953db957c"
   },
   "사진과 같은지 확인해 주세요": {
     "v": "Prüfe, ob alles mit dem Foto übereinstimmt",
@@ -6904,7 +6908,7 @@
     "src": "371b91b10a"
   },
   "사진에서 글자를 읽는 중…": {
-    "v": "Text wird gelesen…",
+    "v": "Text wird gelesen …",
     "src": "39b27a30e2"
   },
   "사진에서 글자를 찾지 못했어요. 그림으로 담을 수 있어요.": {
@@ -6949,10 +6953,10 @@
   },
   "사진을 그대로 담아요. 누르면 사진이 복사돼요": {
     "v": "Behält das Foto selbst. Beim Tippen auf den Textbaustein wird das Bild kopiert",
-    "src": "6d3e8572d8"
+    "src": "2638794477"
   },
   "사진을 찍고 필요한 글자 위를 손가락으로 문지르면 그 부분만 값으로 들어와요. 통장 사진에서 계좌번호만 집어 올 수 있어요": {
-    "v": "Mach ein Foto und wische über den Text, den du brauchst. Nur dieser Teil wird zum Wert, etwa nur die Kontonummer von einem Kontobuchfoto",
+    "v": "Mach ein Foto und wische über den Text, den du brauchst. Nur dieser Teil wird zum Wert, etwa nur die Kontonummer vom Foto eines Kontoauszugs",
     "src": "60a511fbe6"
   },
   "사진을 찾지 못했어요": {
@@ -7053,7 +7057,7 @@
   },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "v": "Bitte versuche zuerst eine Wiederherstellung, bevor du etwas Neues erstellst. Wenn du jetzt sicherst, kann die nicht lesbare Datei überschrieben werden.",
-    "src": "3ab760f536"
+    "src": "28ff158304"
   },
   "새 단축어를 작성하거나 텍스트를 가져옵니다": {
     "v": "Neuen Textbaustein schreiben oder Text importieren.",
@@ -7109,7 +7113,7 @@
   },
   "새 페르소나의 추천 카테고리가 추가됩니다. 기존 카테고리는 유지됩니다.": {
     "v": "Die neue Persona fügt ihre empfohlenen Kategorien hinzu. Bestehende Kategorien bleiben erhalten.",
-    "src": "8e74949d38"
+    "src": "7dd3c3b5bd"
   },
   "새로 만들기는 무료로 단축어 %1$d개, 템플릿 %2$d개, 스택 %3$d개, 이미지 단축어 %4$d개까지예요.": {
     "v": "Neu erstellen ist kostenlos bis %1$d Textbausteine, %2$d Vorlagen, %3$d Stapel und %4$d Bild-Textbausteine.",
@@ -7295,7 +7299,7 @@
   },
   "설정 > [사용자 이름] > iCloud에서 로그인할 수 있습니다.": {
     "v": "Du kannst dich unter Einstellungen > [Benutzername] > iCloud anmelden.",
-    "src": "cafc41d516"
+    "src": "fd00460be8"
   },
   "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요.": {
     "v": "Tippe ein Kürzel aus Einstellungen > Allgemein > Tastatur > Textersetzung und drück die Leertaste, um es durch den Text zu ersetzen. Drück direkt danach Löschen, um es rückgängig zu machen.",
@@ -7306,27 +7310,27 @@
     "src": "0b99e39c78"
   },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
-    "v": "Unter Einstellungen > Startbildschirm kannst du zwischen Snippet-Liste und Tastaturansicht wählen (per Symbolleiste direkt umschaltbar)",
-    "src": "97bb0d9bbe"
+    "v": "Unter Einstellungen > Startseite kannst du zwischen Textbaustein-Liste und Tastaturansicht wählen (per Symbolleiste direkt umschaltbar)",
+    "src": "1552924f13"
   },
   "설정 > 키보드 > 키보드 레이아웃에서 '최근' 탭을 끌 수 있어요.": {
     "v": "Den Tab „Zuletzt“ kannst du unter Einstellungen > Tastatur > Tastaturlayout ausschalten.",
     "src": "8a319a45fb"
   },
   "설정 > 키보드에서 '전체 접근 허용'을 켜주세요": {
-    "v": "Aktiviere in Einstellungen > Tastatur „Vollzugriff erlauben“",
-    "src": "3b70406a30"
+    "v": "Aktiviere in Einstellungen > Tastatur „Vollen Zugriff erlauben“",
+    "src": "f178d1a4c6"
   },
   "설정 → ClipKeyboard → '다른 앱에서 붙여넣기'를 '허용'으로 바꾸면 복사한 내용이 팝업 없이 바로 정리돼요.": {
-    "v": "Gehe zu Einstellungen → ClipKeyboard → „Aus anderen Apps einfügen“ und wähle „Erlauben“. Dann wird Kopiertes ohne Popup sofort sortiert.",
+    "v": "Gehe zu Einstellungen → ClipKeyboard → „Aus anderen Apps einsetzen“ und wähle „Erlauben“. Dann wird Kopiertes ohne Popup sofort sortiert.",
     "src": "1fbaafbf1f"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 바꾸면 팝업 없이 바로 정리돼요.": {
-    "v": "Stelle Einstellungen → ClipKeyboard → Aus anderen Apps einfügen → Erlauben ein, dann wird Kopiertes ohne Popup sofort sortiert.",
-    "src": "5487be8894"
+    "v": "Stelle Einstellungen → ClipKeyboard → Aus anderen Apps einsetzen → Erlauben ein, dann wird Kopiertes ohne Popup sofort sortiert.",
+    "src": "d29b40fc3d"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 설정하면 팝업이 더 이상 뜨지 않습니다.": {
-    "v": "Stelle Einstellungen → ClipKeyboard → Aus anderen Apps einfügen auf „Erlauben“, dann erscheint kein Popup mehr.",
+    "v": "Stelle Einstellungen → ClipKeyboard → Aus anderen Apps einsetzen auf „Erlauben“, dann erscheint kein Popup mehr.",
     "src": "9c3aaaa819"
   },
   "설정 → 디스플레이 및 밝기 → 다크": {
@@ -7346,7 +7350,7 @@
     "src": "7fb9c1353d"
   },
   "설정 → 손쉬운 사용 → 디스플레이 및 텍스트 크기 → 색상 없이 구별": {
-    "v": "Einstellungen → Bedienungshilfen → Anzeige & Textgröße → Ohne Farben unterscheiden",
+    "v": "Einstellungen → Bedienungshilfen → Anzeige & Textgröße → Ohne Farbe unterscheiden",
     "src": "29badbe31c"
   },
   "설정 → 손쉬운 사용 → 음성 명령": {
@@ -7366,7 +7370,7 @@
     "src": "64252656f2"
   },
   "설정 앱에서 '동작 버튼'을 열어요": {
-    "v": "Öffne in der Einstellungen-App „Action Button“",
+    "v": "Öffne in der Einstellungen-App „Aktionstaste“",
     "src": "05f9b57848"
   },
   "설정 앱에서 일반 ▸ 키보드 ▸ 키보드 ▸ 새로운 키보드 추가를 눌러요": {
@@ -7625,11 +7629,11 @@
     "src": "e3c5a426b4"
   },
   "숫자 판, 보내기, 지우기, 전체 삭제 키를 펼칩니다": {
-    "v": "Zeigt die Tasten für Ziffernblock, Return, Löschen und Alles löschen",
+    "v": "Zeigt die Tasten für Ziffernblock, Senden, Löschen und Alles löschen",
     "src": "da15387b89"
   },
   "숫자 판, 지우기, 전체 삭제 키를 펼칩니다": {
-    "v": "Zeigt Zahlenblock, Löschen und Alles löschen",
+    "v": "Zeigt die Tasten für Ziffernblock, Löschen und Alles löschen",
     "src": "fc5aa3822b"
   },
   "숫자 하나가 어긋났어요. 카드에 적힌 번호와 다시 맞춰보세요.": {
@@ -7713,7 +7717,7 @@
     "src": "97f8c523e5"
   },
   "시작하기": {
-    "v": "Los geht's",
+    "v": "Los geht’s",
     "src": "563875b777"
   },
   "시작하다 문제가 생겨도 다음 실행은 열려요": {
@@ -7737,7 +7741,7 @@
     "src": "098ff54eac"
   },
   "신한 계좌번호 예금주": {
-    "v": "Chase Kontonr. Inhaber",
+    "v": "Sparkasse Kontonr. Inhaber",
     "src": "e7ab8f9e79"
   },
   "실제로 돈을 낸 비율이에요. 새 플래그를 보낸 기기만 셉니다.": {
@@ -7963,7 +7967,7 @@
   },
   "아이폰에서 바꾼 순서도 맥의 모든 화면에 그대로 반영": {
     "v": "Die Reihenfolge vom iPhone gilt auch in allen Mac-Ansichten",
-    "src": "f16491ac93"
+    "src": "78701b3f51"
   },
   "아이폰의 Pro와는 따로예요. Mac 앱은 한 번 사면 모든 기능이 열리고, 더 결제할 것이 없어요.": {
     "v": "Sie gilt unabhängig von Pro auf dem iPhone. Die Mac-App kaufst du einmal, dann sind alle Funktionen freigeschaltet und es fallen keine weiteren Kosten an.",
@@ -8101,8 +8105,8 @@
     "src": "82575412e5"
   },
   "안녕하세요, {고객명}님. 주문번호 {주문번호} 교환 · 환불 요청 확인했습니다. 상품을 받은 뒤 2~3일 안에 처리해 드릴게요. 불편을 드려 죄송합니다.": {
-    "v": "Guten Tag {Kundenname}, Ihre Anfrage zu Umtausch oder Erstattung für Bestellung {Bestellnummer} habe ich erhalten. Ich bearbeite sie innerhalb von 2~3 Tagen nach Eingang der Ware. Entschuldigen Sie die Umstände.",
-    "src": "cf8985c17c"
+    "v": "Guten Tag {Kundenname}, Ihre Anfrage zu Umtausch oder Erstattung für Bestellung {Bestellnummer} habe ich erhalten. Ich bearbeite sie innerhalb von 2-3 Tagen nach Eingang der Ware. Entschuldigen Sie die Umstände.",
+    "src": "39c34dcd4b"
   },
   "안녕하세요, {수업명} 과제 제출합니다.\n학번: {학번}\n이름: {이름}\n첨부 파일 확인 부탁드립니다.": {
     "v": "Guten Tag, anbei meine Abgabe für {Kurs}.\nMatrikelnummer: {Matrikelnummer}\nName: {Name}\nDie Datei ist angehängt.",
@@ -8158,7 +8162,7 @@
   },
   "앞뒤를 남기고 가운데만 줄여요. 앞이 비슷한 이름끼리도 구분돼요.": {
     "v": "Behält Anfang und Ende und kürzt die Mitte. So bleiben Namen mit ähnlichem Anfang unterscheidbar.",
-    "src": "74ec2e9cd2"
+    "src": "6e50c08324"
   },
   "앞에 세운 안내": {
     "v": "Vorangestellter Hinweis",
@@ -8181,7 +8185,7 @@
     "src": "fe54a157a1"
   },
   "앱 실행 시 '붙여넣기 허용' 팝업이 뜬 경우, 아래 경로로 설정을 변경할 수 있습니다.": {
-    "v": "Wenn beim Start der App das Fenster „Einfügen erlauben“ erscheint, kannst du die Einstellung über den folgenden Pfad ändern.",
+    "v": "Wenn beim Start der App das Fenster „Einsetzen erlauben“ erscheint, kannst du die Einstellung über den folgenden Pfad ändern.",
     "src": "f6bd74633b"
   },
   "앱 안 키보드 미리보기에서 글이 한 글자씩 흘러 들어가요": {
@@ -8217,7 +8221,7 @@
     "src": "1ffb79bc22"
   },
   "앱에서 보안 PIN을 먼저 설정하세요": {
-    "v": "Lege zuerst in der App die sichere PIN fest",
+    "v": "Lege zuerst in der App die Sicherheits-PIN fest",
     "src": "62a3e0422a"
   },
   "앱에서 탭하면 값 목록에서 골라 복사, 키보드에선 2/3 분할로 값을 하나씩 입력": {
@@ -8234,7 +8238,7 @@
   },
   "앱을 다시 열 때 잠깐 멈추던 것을 고쳤어요. 맥에서 복사한 것을 가져오느라 기다리던 자리를 화면 밖으로 옮겼어요": {
     "v": "Ein kurzes Hängen beim erneuten Öffnen der App ist behoben. Das Warten auf Inhalte, die du am Mac kopiert hast, läuft nicht mehr im Vordergrund",
-    "src": "c32d803c2a"
+    "src": "cf06f657f6"
   },
   "앱을 연 설치": {
     "v": "Installationen, die die App geöffnet haben",
@@ -8258,7 +8262,7 @@
   },
   "앱을 열면 키보드가 올라온 모습 그대로, 눌러서 바로 써 볼 수 있어요": {
     "v": "Öffne die App und sieh die Tastatur genau so, wie sie sonst erscheint. Tippe, um sie gleich auszuprobieren",
-    "src": "3ceb147461"
+    "src": "1bd01614ff"
   },
   "앱을 열면 키보드가 올라온 모습이 그대로 보여요": {
     "v": "Öffne die App, und die Tastatur erscheint genau so, wie du sie sonst siehst",
@@ -8592,7 +8596,7 @@
     "src": "98f5e5a0ea"
   },
   "열 가지 중에서 열 때마다 다른 것이 뽑혀요. 마음에 안 들면 다른 걸로 버튼으로 굴려 볼 수 있어요": {
-    "v": "Eine von zehn, bei jedem Öffnen neu gewählt. Mit „Andere“ würfelst du neu",
+    "v": "Eine von zehn, bei jedem Öffnen neu gewählt. Mit „Anderes“ würfelst du neu",
     "src": "87ee6525d2"
   },
   "열 개수": {
@@ -8928,7 +8932,7 @@
     "src": "223ccee328"
   },
   "음성 명령: '탭 단축어 검색' 또는 '확인 탭' 말하기 → 반응 확인.": {
-    "v": "Sprachsteuerung: Sage 'Tippe auf Textbaustein-Suche' oder 'Tippe auf OK' → Reaktion prüfen.",
+    "v": "Sprachsteuerung: Sage „Tippe auf Textbaustein-Suche“ oder „Tippe auf OK“ → Reaktion prüfen.",
     "src": "bd7b37f028"
   },
   "음식": {
@@ -9007,7 +9011,7 @@
     "src": "47ccc575d9"
   },
   "이 단축어에 템플릿이 연결돼 있어요. 빈칸을 채우면 단축어 내용과 합쳐서 복사돼요. 아래 '입력될 결과'에서 미리 볼 수 있어요.": {
-    "v": "An diesem Textbaustein hängt eine Vorlage. Füll die Ausfüllfelder aus, dann wird das Ergebnis zusammen mit dem Textbaustein kopiert. Unten unter „Vorschau“ siehst du es vorab.",
+    "v": "An diesem Textbaustein hängt eine Vorlage. Füll die Ausfüllfelder aus, dann wird das Ergebnis zusammen mit dem Textbaustein kopiert. Unten unter „Ergebnis der Eingabe“ siehst du es vorab.",
     "src": "c1011140f7"
   },
   "이 동영상은 읽을 수 없어요": {
@@ -9135,7 +9139,7 @@
     "src": "1dde323d27"
   },
   "이 파일은 ClipKeyboard 백업 파일이 아니거나 손상되었습니다.": {
-    "v": "Das ist keine ClipKeyboard-Sicherung oder sie ist beschädigt.",
+    "v": "Diese Datei ist kein ClipKeyboard-Backup oder sie ist beschädigt.",
     "src": "c8cd40552d"
   },
   "이 화면과 저 화면을 오갑니다": {
@@ -9260,7 +9264,7 @@
   },
   "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 제어로 부를 수 있어요": {
     "v": "Unbeschriftete Schaltflächen haben jetzt Namen für VoiceOver und Sprachsteuerung",
-    "src": "a2fc667de4"
+    "src": "2c2f9b5d76"
   },
   "이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.": {
     "v": "Den Namen hat iOS festgelegt. Was du tippst und deine Textbausteine werden nirgendwohin gesendet. Sie bleiben nur auf diesem Gerät.",
@@ -9287,7 +9291,7 @@
       "one": "Du hast schon %d Minute gespart. Mit Pro unbegrenzt weiter",
       "other": "Du hast schon %d Minuten gespart. Mit Pro unbegrenzt weiter"
     },
-    "src": "e36e909b40"
+    "src": "10cf10dc3f"
   },
   "이미 ClipKeyboard로 %d분을 아꼈어요. Pro로 무제한으로 계속 아끼세요.": {
     "v": {
@@ -9346,7 +9350,7 @@
   },
   "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
     "v": "Ist ein Bild-Textbaustein ein Gutschein, erinnern wir dich 3 Tage und 1 Tag vor Ablauf. Bei anderen Bildern mit Datum erinnern wir dich 1 Tag vorher. Text wird nur auf diesem Gerät gelesen.",
-    "src": "63c242ca7b"
+    "src": "ae44c5156b"
   },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Tippe auf einen Bild-Textbaustein, und du siehst sofort, was kopiert wurde",
@@ -9358,7 +9362,7 @@
   },
   "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
     "v": "Liest das Ablaufdatum oder Datum aus einem Bild-Textbaustein und erinnert dich rechtzeitig davor.",
-    "src": "1d30a0b7e8"
+    "src": "17937d7785"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "v": "Die runden Ecken eines Bild-Textbausteins reagieren jetzt auch auf Tippen",
@@ -9536,7 +9540,7 @@
     "src": "1b0dd662d8"
   },
   "인스타그램 DM (@lee25_ios)": {
-    "v": "Instagram DM (@lee25_ios)",
+    "v": "Instagram-DM (@lee25_ios)",
     "src": "70791805c8"
   },
   "인식된 텍스트가 없어요": {
@@ -9809,11 +9813,11 @@
     "src": "e35ce33f54"
   },
   "자물쇠가 켜진 항목은 보안 단축어로 암호화되어 저장됩니다.": {
-    "v": "Objekte mit aktiviertem Schloss werden verschlüsselt als sichere Textbausteine gespeichert.",
+    "v": "Einträge mit aktiviertem Schloss werden verschlüsselt als geschützte Textbausteine gespeichert.",
     "src": "79ce831bf6"
   },
   "자물쇠가 켜진 항목은 보안 단축어로 암호화되어 저장됩니다. 항목을 길게 누르면 위 항목과 스택으로 묶거나 풀 수 있어요.": {
-    "v": "Objekte mit aktiviertem Schloss werden verschlüsselt als sichere Textbausteine gespeichert. Halte ein Objekt gedrückt, um es mit dem Objekt darüber zu einem Stapel zu verbinden oder einen Stapel zu lösen.",
+    "v": "Einträge mit aktiviertem Schloss werden verschlüsselt als geschützte Textbausteine gespeichert. Halte einen Eintrag gedrückt, um ihn mit dem Eintrag darüber zu einem Stapel zu verbinden oder einen Stapel zu lösen.",
     "src": "32c8576a89"
   },
   "자세히": {
@@ -9870,7 +9874,7 @@
   },
   "자주 쓰는 이메일 (선택 사항)": {
     "v": "Häufige E-Mail (optional)",
-    "src": "6a87e208ab"
+    "src": "fee7e03d4b"
   },
   "자주 쓰는 정보를 먼저 등록해드릴게요.": {
     "v": "Speichern wir zuerst die Infos, die du oft brauchst.",
@@ -9878,7 +9882,7 @@
   },
   "자주 쓰는 카테고리를 미리 만들어 드릴게요. 나중에 자유롭게 바꿀 수 있어요.": {
     "v": "Wir legen dir häufig genutzte Kategorien schon an. Du kannst sie später jederzeit ändern.",
-    "src": "558a5fc53e"
+    "src": "abcafe7702"
   },
   "자주 씀: %@": {
     "v": "Oft genutzt: %@",
@@ -10028,8 +10032,8 @@
     "src": "47cddeda73"
   },
   "저장된 보안 PIN을 삭제합니다": {
-    "v": "Den gespeicherten Sicherheits-PIN löschen",
-    "src": "9f05558b66"
+    "v": "Die gespeicherte Sicherheits-PIN löschen",
+    "src": "3feefde4ff"
   },
   "저장된 클립보드 항목이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.": {
     "v": "Alle gespeicherten Einträge der Zwischenablage werden gelöscht. Das lässt sich nicht rückgängig machen.",
@@ -10053,14 +10057,14 @@
   },
   "저장하는 도중 앱이 닫혀도 원본이 깨지지 않아요": {
     "v": "Deine Daten bleiben intakt, auch wenn die App beim Speichern schließt",
-    "src": "f57839b480"
+    "src": "328fc62c26"
   },
   "저장하면 키보드가 이 모습이 돼요. 키를 눌러 뺄 것을 빼고, 제목·자물쇠는 목록에서 손보세요.": {
     "v": "So sieht deine Tastatur aus. Tippe eine Taste an, um sie wegzulassen. Titel und Sperren bearbeitest du in der Liste.",
     "src": "db67f11890"
   },
   "저장하신 단축어의 제목·종류·빈칸 이름만 봐요. 기기 밖으로 보내지 않아요.": {
-    "v": "Es werden nur Titel, Typen und Ausfüllfeld-Namen deiner Snippets genutzt. Nichts verlässt dein Gerät.",
+    "v": "Es werden nur Titel, Typen und Ausfüllfeld-Namen deiner Textbausteine genutzt. Nichts verlässt dein Gerät.",
     "src": "492eaa4797"
   },
   "저장하지 못했어요": {
@@ -10073,7 +10077,7 @@
   },
   "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
     "v": "Sagt dir den Inhalt eines gespeicherten Textbausteins und gibt ihn als Text weiter.",
-    "src": "c3e17d960f"
+    "src": "6fa98c0cbe"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "v": "Kopiert den Wert eines gespeicherten Textbausteins in die Zwischenablage.",
@@ -10139,11 +10143,11 @@
     "src": "9fb056bb28"
   },
   "전역 단축키": {
-    "v": "Globales Kürzel",
+    "v": "Globales Tastenkürzel",
     "src": "87f3861940"
   },
   "전역 단축키: ⌃⌥K": {
-    "v": "Globales Kürzel: ⌃⌥K",
+    "v": "Globales Tastenkürzel: ⌃⌥K",
     "src": "ac4fd7b8d2"
   },
   "전체": {
@@ -10187,7 +10191,7 @@
     "src": "8123d8b27f"
   },
   "전체 접근 허용": {
-    "v": "Vollzugriff erlauben",
+    "v": "Vollen Zugriff erlauben",
     "src": "ada4e5f0a7"
   },
   "전체 접근 허용 켜기": {
@@ -10292,7 +10296,7 @@
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
     "v": "Beim Aufräumen werden keine Textbausteine gelöscht. Löschst du eine Kategorie, wandern die Textbausteine darin in den Standard-Tab.",
-    "src": "1b17ee9358"
+    "src": "ec4d65c4d5"
   },
   "정말 백업할까요?": {
     "v": "Trotzdem sichern?",
@@ -10360,7 +10364,7 @@
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사돼요. 제어센터에 '값 복사' 버튼을 추가해 보세요": {
     "v": "Kontrollzentrum und Widgets kopieren jetzt direkt, ohne die App zu öffnen. Probiere die Taste „Wert kopieren“ im Kontrollzentrum aus",
-    "src": "afa3f54f90"
+    "src": "6e0d62a4d7"
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사해요": {
     "v": "Aus Kontrollzentrum und Widgets kopieren, ohne die App zu öffnen",
@@ -10502,7 +10506,7 @@
     "src": "1ba1252ba5"
   },
   "즐겨찾기 단축어를 정리할 카테고리를 만들어볼까요?": {
-    "v": "Ein Thema für deine Favoriten anlegen?",
+    "v": "Eine Kategorie für deine Favoriten anlegen?",
     "src": "206be2478c"
   },
   "즐겨찾기 단축어를 탭하여 바로 복사합니다. 단축어를 왼쪽으로 밀어 즐겨찾기를 설정하세요.": {
@@ -10794,7 +10798,7 @@
   },
   "채우는 칸만 펼치고 나머지는 한 줄로 접어요. 빈칸이 여럿이어도 굴리지 않고 다 보입니다. 끄면 전부 펼쳐요.": {
     "v": "Nur das Feld, das du ausfüllst, ist offen, der Rest klappt auf eine Zeile zu. Auch mehrere Felder passen ohne Scrollen. Ausgeschaltet bleibt alles offen.",
-    "src": "2b64b3b33b"
+    "src": "0135618e20"
   },
   "채우는 칸이 뭔지 같은 문장을 값만 바꿔 두 줄로 보여줘요. { } 기호는 어디서도 안 보여요": {
     "v": "Sieh, was ein Ausfüllfeld macht: derselbe Satz zweimal mit anderen Werten. Kein { } zu sehen",
@@ -10840,7 +10844,7 @@
     "src": "b571655d26"
   },
   "처음 실행에서 쓰임새를 고르면 자주 쓰는 갈래를 미리 만들어 드려요": {
-    "v": "Sag beim ersten Start, wie du arbeitest, dann legen wir passende Themen an",
+    "v": "Sag beim ersten Start, wie du arbeitest, dann legen wir passende Kategorien an",
     "src": "5f17890e8d"
   },
   "처음 써 본 사람": {
@@ -10925,11 +10929,11 @@
   },
   "체크 도장은 언제나 연두예요. 축하 카드의 도장만 혼자 키 컬러를 따라가고 있었어요": {
     "v": "Das Häkchen-Siegel ist immer gelbgrün. Nur das auf der Glückwunschkarte folgte noch der Akzentfarbe",
-    "src": "0e6c9a5266"
+    "src": "61f6c51dd9"
   },
   "체크 표시는 언제나 연두예요. 골랐다는 말은 원래 자기 색을 갖고 있어서, 키 컬러를 따라가지 않아요": {
     "v": "Häkchen sind immer gelbgrün. Eine Auswahl hat ihre eigene Farbe und folgt nicht mehr deiner Akzentfarbe",
-    "src": "380d35ba66"
+    "src": "98dd57fc8f"
   },
   "체크섬을 통과했어요.": {
     "v": "Prüfsumme bestanden.",
@@ -11099,7 +11103,7 @@
   },
   "출근 보고": {
     "v": "Tagesstart",
-    "src": "ebbdafaa53"
+    "src": "70ab2f87d9"
   },
   "출력 예시": {
     "v": "Ausgabevorschau",
@@ -11139,7 +11143,7 @@
   },
   "친구들에게 알리기 영상에서 큰 자리에 아낀 시간 대신 그걸 빗댄 것이 서요. 12.5km 달리기, 드라마 8편, 책 3권, 마라톤 4번처럼요": {
     "v": "Im Video für Freunde steht groß nicht mehr die gesparte Zeit, sondern ein Vergleich dazu: 12,5 km Laufen, 8 Folgen, 3 Bücher, 4 Marathons",
-    "src": "f535197f88"
+    "src": "4afd615656"
   },
   "친구들에게 알리기를 누르면 영상을 먼저 보고 나서 보낼 수 있어요": {
     "v": "Wenn du auf Freunden Bescheid geben tippst, siehst du erst das Video und kannst dann senden.",
@@ -11207,7 +11211,7 @@
   },
   "카드에 살며시 보여줄 한 줄, 비우면 자동 요약": {
     "v": "Eine Zeile, die dezent auf der Karte erscheint. Leer lassen für automatische Kurzfassung",
-    "src": "471cda0a06"
+    "src": "7901f5c7d1"
   },
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "v": "Gib alle Ziffern auf der Karte ein",
@@ -11230,7 +11234,7 @@
     "src": "3ddd12f865"
   },
   "카테고리 '%@'": {
-    "v": "Kategorie '%@'",
+    "v": "Kategorie „%@“",
     "src": "1bf4ebf5c3"
   },
   "카테고리 고르기": {
@@ -11258,7 +11262,7 @@
     "src": "1b7ad2e7be"
   },
   "카테고리 색은 항상 표시돼요. 이 설정을 켜면 단축어 타입(템플릿·콤보·보안) 아이콘과 테두리, 심볼까지 함께 표시해 더 자세히 구분할 수 있어요. iOS '색상 없이 구별' 접근성 설정을 켜면 자동으로 표시됩니다.": {
-    "v": "Die Kategoriefarbe wird immer angezeigt. Wenn du das einschaltest, zeigen wir zusätzlich Symbole, Rahmen und Zeichen für den Typ des Textbausteins (Vorlage, Kombo, geschützt) an, damit sich alles besser unterscheiden lässt. Die Option schaltet sich automatisch ein, wenn in iOS „Ohne Farben unterscheiden“ aktiv ist.",
+    "v": "Die Kategoriefarbe wird immer angezeigt. Wenn du das einschaltest, zeigen wir zusätzlich Symbole, Rahmen und Zeichen für den Typ des Textbausteins (Vorlage, Kombo, geschützt) an, damit sich alles besser unterscheiden lässt. Die Option schaltet sich automatisch ein, wenn in iOS „Ohne Farbe unterscheiden“ aktiv ist.",
     "src": "3f94e9394b"
   },
   "카테고리 심볼": {
@@ -11442,7 +11446,7 @@
   },
   "켜면 앱에서 단축어를 눌렀을 때 복사하지 않고 편집 · 삭제 메뉴를 열어요. 복사는 길게 눌러서 해요. 키보드는 그대로예요.": {
     "v": "Wenn aktiviert, öffnet Tippen auf einen Textbaustein in der App das Menü zum Bearbeiten und Löschen, statt ihn zu kopieren. Zum Kopieren gedrückt halten. Die Tastatur bleibt unverändert.",
-    "src": "2ed3bdc2e7"
+    "src": "22920c6ff0"
   },
   "켜셨다면 키보드를 한 번 띄우면 바로 '켜짐'으로 바뀌어요. iOS가 키보드가 뜰 때만 알려 줘서요.": {
     "v": "Wenn du es aktiviert hast, wechselt der Status auf Ein, sobald du die Tastatur einmal einblendest. iOS meldet das nur, wenn die Tastatur erscheint.",
@@ -11485,7 +11489,7 @@
     "src": "750d93f803"
   },
   "콤보가 쉬워졌어요. 값을 이어 붙이고 보안 콤보로 암호화 저장까지": {
-    "v": "Kombos leicht gemacht: Werte aneinanderhängen, dazu verschlüsselt gespeicherte sichere Kombos",
+    "v": "Kombos leicht gemacht: Werte aneinanderhängen, dazu verschlüsselt gespeicherte geschützte Kombos",
     "src": "66b1f91b08"
   },
   "콤보는 3개까지, 클립보드 기록은 50개까지 늘렸어요": {
@@ -11616,8 +11620,8 @@
     "src": "573f1175e9"
   },
   "클립보드는 설정 > 내 데이터로, 사용 기록은 탭으로 자리를 바꿨어요": {
-    "v": "Die Zwischenablage ist jetzt unter Einstellungen › Meine Daten, und der Verlauf der Nutzung ist ein Tab.",
-    "src": "8743e35ef0"
+    "v": "Die Zwischenablage ist jetzt unter Einstellungen > Meine Daten, und der Verlauf der Nutzung ist ein Tab.",
+    "src": "e59165761a"
   },
   "클립보드에 복사": {
     "v": "In Zwischenablage kopieren",
@@ -11668,7 +11672,7 @@
   },
   "클립키보드예요. 자주 쓰는 글을 단축어로 담아 두고 키보드에서 바로 넣는 앱이에요. 화면 맨 위에는 지금 보는 카테고리 이름이 있고, 두 번 탭하면 다른 카테고리를 고를 수 있어요. 오른쪽 위 추가 단추로 새 단축어를 만들어요.": {
     "v": "Das ist ClipKeyboard. Speichere Text, den du oft brauchst, als Textbausteine und füge ihn direkt über die Tastatur ein. Oben auf dem Bildschirm steht der Name der Kategorie, die du gerade ansiehst. Tippe zweimal darauf, um eine andere Kategorie zu wählen. Mit der Taste Hinzufügen oben rechts legst du einen neuen Textbaustein an.",
-    "src": "7ca620198a"
+    "src": "9c4b8ed31b"
   },
   "키 개수·높이·글자 크기·색을 취향대로 바꿀 수 있어요. 한 화면에 여덟 개를 띄우는 사람도 있습니다.": {
     "v": "Tastenanzahl, Höhe, Schriftgröße und Farben stellst du frei ein. Manche zeigen acht Tasten auf einem Bildschirm.",
@@ -11716,7 +11720,7 @@
   },
   "키보드 검색에서 한글이 흩어지던 문제 수정, 이제 정확히 조합돼 찾아져요": {
     "v": "Koreanische Buchstaben wurden in der Tastatursuche auseinandergerissen. Jetzt werden sie richtig zusammengesetzt und gefunden",
-    "src": "38763963ab"
+    "src": "7a96e40eab"
   },
   "키보드 검색창에 한글을 칠 때 글자가 깨지던 것을 고쳤어요": {
     "v": "Behoben: Koreanische Schrift brach im Suchfeld der Tastatur auseinander",
@@ -11739,7 +11743,7 @@
     "src": "077ebe5d55"
   },
   "키보드 높이, 키 크기, 글자 크기, 열 개수, 보내기 키, 붙여넣기 키, 숫자 판, 검색창": {
-    "v": "Tastaturhöhe, Tastengröße, Schriftgröße, Spalten, Return-Taste, Einfügen-Taste, Zahlenblock, Suchleiste",
+    "v": "Tastaturhöhe, Tastengröße, Schriftgröße, Spalten, Senden-Taste, Einfügetaste, Ziffernblock, Suchleiste",
     "src": "0862a6df7a"
   },
   "키보드 높이를 기기의 기본 키보드에 맞췄어요. 올라올 때 높이가 튀던 것도 함께 없앴어요": {
@@ -11767,11 +11771,11 @@
     "src": "4e2ac94f06"
   },
   "키보드 목록에서 '클립키보드'를 탭": {
-    "v": "Tippe in der Tastaturliste auf 'ClipKeyboard'",
+    "v": "Tippe in der Tastaturliste auf „ClipKeyboard“",
     "src": "a814060f7e"
   },
   "키보드 목록에서 ClipKeyboard를 탭한 후, '전체 접근 허용'을 켜주세요.\n앱에 저장한 단축어를 키보드가 꺼내 오려면 필요해요. 치시는 글자는 기기 밖으로 보내지 않아요.": {
-    "v": "Tippe in der Tastaturliste auf ClipKeyboard und schalte dann 'Vollzugriff erlauben' ein.\nDie Tastatur braucht ihn, um die in der App gespeicherten Textbausteine zu holen. Was du tippst, verlässt dein Gerät nie.",
+    "v": "Tippe in der Tastaturliste auf ClipKeyboard und schalte dann „Vollen Zugriff erlauben“ ein.\nDie Tastatur braucht ihn, um die in der App gespeicherten Textbausteine zu holen. Was du tippst, verlässt dein Gerät nie.",
     "src": "c58bbb62f3"
   },
   "키보드 미리보기": {
@@ -11994,7 +11998,7 @@
     "src": "d8f968c6f3"
   },
   "키보드에서 '최근'을 보려면 전체 접근 허용을 켜 주세요": {
-    "v": "Aktiviere „Vollzugriff erlauben“, um „Zuletzt“ auf der Tastatur zu sehen",
+    "v": "Aktiviere „Vollen Zugriff erlauben“, um „Zuletzt“ auf der Tastatur zu sehen",
     "src": "f789b143d3"
   },
   "키보드에서 길게 누르면 값이 크게 보여요": {
@@ -12033,7 +12037,7 @@
     "src": "e133e09780"
   },
   "키보드에서 사진 단축어를 눌러도 붙여넣어지지 않던 것을 고쳤어요": {
-    "v": "Bildbausteine ließen sich auf der Tastatur nicht einfügen. Das ist behoben",
+    "v": "Bild-Textbausteine ließen sich auf der Tastatur nicht einfügen. Das ist behoben",
     "src": "2527e08f5f"
   },
   "키보드에서 이 순서로 입력돼요": {
@@ -12077,7 +12081,7 @@
     "src": "3afc6ec64c"
   },
   "키보드의 템플릿 빈칸": {
-    "v": "Vorlagenlücken in der Tastatur",
+    "v": "Ausfüllfelder von Vorlagen auf der Tastatur",
     "src": "0b3bfc5872"
   },
   "키의 두께와 눌리는 느낌만 바뀌어요. 색은 아래에서 따로 고를 수 있어요.": {
@@ -12122,7 +12126,7 @@
   },
   "탭을 숨긴 카테고리의 단축어가 어디에도 보이지 않던 문제를 고쳤어요. 갈 수 있는 탭이 없으면 기본 탭에 모여요": {
     "v": "Textbausteine in einer ausgeblendeten Kategorie waren nirgends zu sehen. Das ist behoben. Ohne eigenen Tab landen sie im Standard-Tab",
-    "src": "9c508e6139"
+    "src": "19502808be"
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Tippe erneut auf den Tab, um zwischen Textbaustein-Liste und Tastatur zu wechseln",
@@ -12225,7 +12229,7 @@
     "src": "56fda1a0f2"
   },
   "탭하여 Combo에 포함하거나 제외합니다": {
-    "v": "Tippen, um zum Kombo hinzuzufügen oder zu entfernen",
+    "v": "Tippen, um zur Kombo hinzuzufügen oder zu entfernen",
     "src": "1aa5947e6e"
   },
   "탭하여 복사": {
@@ -12273,11 +12277,11 @@
     "src": "f3ade67284"
   },
   "텍스트 인식 중...": {
-    "v": "Text wird erkannt...",
+    "v": "Text wird erkannt …",
     "src": "473c9c36f6"
   },
   "텍스트 인식 중…": {
-    "v": "Text wird erkannt…",
+    "v": "Text wird erkannt …",
     "src": "10b412118c"
   },
   "텍스트를 찾지 못했습니다": {
@@ -12289,7 +12293,7 @@
     "src": "303d4aba2b"
   },
   "템플릿 → 있는 걸 템플릿으로 바꾸기 → 콤보까지 차례로 익혀요(\"나중에\"를 고르면 다시 묻지 않아요)": {
-    "v": "Erst Vorlagen, dann Vorhandenes in eine Vorlage umwandeln, zuletzt Kombos, Schritt für Schritt (bei \"Später\" fragen wir nicht erneut)",
+    "v": "Erst Vorlagen, dann Vorhandenes in eine Vorlage umwandeln, zuletzt Kombos, Schritt für Schritt (bei „Später“ fragen wir nicht erneut)",
     "src": "03b7adf5f2"
   },
   "템플릿 개수 제한": {
@@ -12317,7 +12321,7 @@
     "src": "7adc72fa65"
   },
   "템플릿 불러오는 중...": {
-    "v": "Vorlage wird geladen...",
+    "v": "Vorlage wird geladen …",
     "src": "9720630b35"
   },
   "템플릿 빈칸": {
@@ -12437,7 +12441,7 @@
     "src": "1ed98be16d"
   },
   "팝업 없이 복사한 텍스트를 바로 확인하고 붙여넣을 수 있습니다. 클립보드 자동 분류 기능을 사용하려면 이 옵션을 권장합니다.": {
-    "v": "Du kannst kopierten Text ohne Popup sofort ansehen und einsetzen. Für die automatische Sortierung der Zwischenablage empfehlen wir diese Option.",
+    "v": "Du kannst kopierten Text ohne Popup sofort ansehen und einfügen. Für die automatische Sortierung der Zwischenablage empfehlen wir diese Option.",
     "src": "b73c73fa6c"
   },
   "페르소나": {
@@ -12489,7 +12493,7 @@
     "src": "f73075a05f"
   },
   "평생 Pro": {
-    "v": "Pro Lifetime",
+    "v": "Pro Lebenslang",
     "src": "82b76e83ce"
   },
   "평생 한 번 결제와 월 · 연 구독 중에 고를 수 있어요.": {
@@ -12545,11 +12549,11 @@
     "src": "8a723559b5"
   },
   "플레이스홀더 값 관리": {
-    "v": "Platzhalterwerte verwalten",
+    "v": "Werte der Ausfüllfelder verwalten",
     "src": "e644adba09"
   },
   "플레이스홀더 값 관리를 단축어 목록과 편집 화면에서 바로 열 수 있어요": {
-    "v": "Platzhalterwerte öffnest du direkt in der Textbaustein-Liste und im Editor",
+    "v": "Die Werte der Ausfüllfelder öffnest du direkt in der Textbaustein-Liste und im Editor",
     "src": "00a78edfbb"
   },
   "플레이스홀더와 변수로 갈려 있던 말을 빈칸 하나로 맞췄어요": {
@@ -12610,7 +12614,7 @@
   },
   "하나만 계속 쓰는 사람": {
     "v": "Ein Textbaustein, oft genutzt",
-    "src": "4e5d7ccdf5"
+    "src": "b8bcdd82cc"
   },
   "하나만 쓰는": {
     "v": "Nur einer",
@@ -12778,7 +12782,7 @@
   },
   "한꺼번에 가져올 때 저장하기 전에 키보드 모습으로 보여줘요. 키를 눌러 뺄 것만 빼면 돼요": {
     "v": "Beim Sammelimport siehst du vor dem Speichern eine Tastaturvorschau. Tippe auf Tasten, die du weglassen willst",
-    "src": "57b22ef807"
+    "src": "5b106062b0"
   },
   "한꺼번에 가져옴": {
     "v": "Gesammelt importiert",
@@ -12846,7 +12850,7 @@
   },
   "현재 데이터를 iCloud에 백업합니다": {
     "v": "Aktuelle Daten in iCloud sichern",
-    "src": "724c3b0ae1"
+    "src": "c4b21fd222"
   },
   "현재 선택됨": {
     "v": "Aktuell ausgewählt",
@@ -12885,7 +12889,7 @@
     "src": "3ba292333c"
   },
   "화면 색조에서 옅게 섞여 있던 노란 기를 걷어냈어요. 삭제·저장·주의를 알리는 빨강·초록·노랑과 갈래 색은 그대로예요": {
-    "v": "Der leichte Gelbstich in den Bildschirmfarben ist weg. Rot, Grün und Gelb für Löschen, Speichern und Warnungen bleiben, ebenso die Themenfarben",
+    "v": "Der leichte Gelbstich in den Bildschirmfarben ist weg. Rot, Grün und Gelb für Löschen, Speichern und Warnungen bleiben, ebenso die Kategoriefarben",
     "src": "5a3d1b741d"
   },
   "화면 오른쪽 위에서 쓸어내려 제어 센터를 열어요": {

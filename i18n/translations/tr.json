@@ -152,7 +152,7 @@
     "src": "6f4c3aac9f"
   },
   "%@ 시작하기": {
-    "v": "%@ başlatın",
+    "v": "%@ ile başlayın",
     "src": "cfeb30eeb2"
   },
   "%@ 시점의 단축어 %d개로 되돌립니다.": {
@@ -356,8 +356,8 @@
   },
   "%d개 단축어 잠김, iOS에서 Pro 구매 시 동기화됩니다": {
     "v": {
-      "one": "%d ifade kilitli, iOS'ta Pro alınca eşitlenir",
-      "other": "%d ifade kilitli, iOS'ta Pro alınca eşitlenir"
+      "one": "%d ifade kilitli, iOS'ta Pro alınca eşzamanlanır",
+      "other": "%d ifade kilitli, iOS'ta Pro alınca eşzamanlanır"
     },
     "src": "f8c6a3fbf4"
   },
@@ -669,11 +669,11 @@
     "src": "17ce5e4733"
   },
   "'개인'도 눌러 보세요": {
-    "v": "Şimdi 'Kişisel' temasına dokunun",
+    "v": "Şimdi 'Kişisel'e de dokunun",
     "src": "31c5c4bc09"
   },
   "'업무'를 눌러 보세요": {
-    "v": "'İş' temasına dokunun",
+    "v": "'İş'e dokunun",
     "src": "58a17831fb"
   },
   "'이모티콘'을 골라요. 지구본 대신 😀 키가 왼쪽에 서요": {
@@ -693,7 +693,7 @@
     "src": "ced0ad12fc"
   },
   "'최근' 에 복사한 때를 이렇게 보여 줘요: %@": {
-    "v": "Son, kopyalama zamanını şöyle gösterir: %@",
+    "v": "'Son' sekmesi kopyalama zamanını şöyle gösterir: %@",
     "src": "6d5b0dbd60"
   },
   "'최근' 탭에 30일 동안 있어요": {
@@ -701,7 +701,7 @@
     "src": "02989c7ab8"
   },
   "'클립보드 담기'를 찾아 골라요": {
-    "v": "'Panoyu Yakala' öğesini bulup seçin",
+    "v": "'Panoyu Kaydet' öğesini bulup seçin",
     "src": "9af4f4be32"
   },
   "'키보드'를 눌러요": {
@@ -797,7 +797,7 @@
   },
   "2번 '클립키보드 켜기'만 하면 돼요": {
     "v": "Sadece 2. adım kaldı: ClipKeyboard'u açın",
-    "src": "f4994e0a13"
+    "src": "bd337fbbb1"
   },
   "2주 뒤": {
     "v": "2 hafta sonra",
@@ -813,7 +813,7 @@
   },
   "3분까지 담아요. 누르면 동영상이 복사돼요": {
     "v": "En fazla 3 dakika. İfadeye dokunmak videoyu kopyalar",
-    "src": "f88bc9a6e5"
+    "src": "bbfbc233fe"
   },
   "3초": {
     "v": "3 saniye",
@@ -848,8 +848,12 @@
     "src": "2d4369bb61"
   },
   "@InfoPlist/ClipKeyboard/NSFaceIDUsageDescription": {
-    "v": "Güvenli notlara erişmek için Face ID gerekir.",
-    "src": "848590a8e9"
+    "v": "Güvenli ifadelere erişmek için Face ID gerekir.",
+    "src": "df9415fa07"
+  },
+  "@InfoPlist/ClipKeyboardActionExtension/CFBundleDisplayName": {
+    "v": "İfade Olarak Kaydet",
+    "src": "7cfeb7e5d7"
   },
   "ABC": {
     "v": "ABC",
@@ -889,7 +893,7 @@
   },
   "Add snippets in the main app, they'll appear here in seconds.": {
     "v": "Ana uygulamada ifade oluşturun, burada hemen görünür.",
-    "src": "d28760a38f"
+    "src": "8f085874fc"
   },
   "Add your own categories or remove ones you don't use. Defaults vary by region.": {
     "v": "Kendi kategorilerinizi ekleyin veya kullanmadıklarınızı silin. Varsayılanlar bölgeye göre değişir.",
@@ -933,7 +937,7 @@
   },
   "App will split the text and let you review each memo before saving.": {
     "v": "Metin otomatik bölünür, kaydetmeden önce her ifadeyi gözden geçirebilirsiniz.",
-    "src": "451b8662b9"
+    "src": "0ca4f2ca8a"
   },
   "Appearance": {
     "v": "Görünüm",
@@ -960,7 +964,7 @@
     "src": "2f11add8e6"
   },
   "Auto-classifies what you copy: find it later instantly.": {
-    "v": "Kopyaladıklarınızı otomatik sınıflandırır, sonra anında bulun.",
+    "v": "Kopyaladıklarınızı otomatik sınıflandırın, sonra anında bulun",
     "src": "82d7e53b25"
   },
   "Background": {
@@ -1000,11 +1004,11 @@
     "src": "0617a580a9"
   },
   "Cancel": {
-    "v": "İptal",
+    "v": "Vazgeç",
     "src": "587e1cf483"
   },
   "Capture Clipboard": {
-    "v": "Panoyu Yakala",
+    "v": "Panoyu Kaydet",
     "src": "cbd286a598"
   },
   "Capture a quick note into ClipKeyboard.": {
@@ -1044,7 +1048,7 @@
     "src": "b87ac2a2ec"
   },
   "Client's IBAN → filed automatically": {
-    "v": "Müşterinin IBAN'ı otomatik olarak kaydedildi",
+    "v": "Müşterinin IBAN'ı otomatik sınıflandırılıp kaydedilir",
     "src": "a95893906c"
   },
   "ClipKeyboard": {
@@ -1069,7 +1073,7 @@
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "v": "ClipKeyboard'u beğendiniz mi? Yorumunuz uygulamayı geliştirmemize çok yardımcı olur.",
-    "src": "33a9eb5735"
+    "src": "0a7c9823c1"
   },
   "ClipKeyboard는 모든 사용자를 위해 설계됐습니다": {
     "v": "ClipKeyboard herkes için tasarlandı",
@@ -1100,7 +1104,7 @@
     "src": "4d9c09d5e8"
   },
   "Combo '%@' 생성됨": {
-    "v": "Kombo '%@' oluşturuldu",
+    "v": "'%@' kombosu oluşturuldu",
     "src": "80c5ab5187"
   },
   "Combo 생성": {
@@ -1145,7 +1149,7 @@
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \"VAT / Tax ID\" and masks on display.": {
     "v": "PT123456789 veya EU123456789 biçiminde bir VAT numarası kopyalarsanız uygulama bunu \"VAT / Vergi No\" olarak tanır ve ekranda gizler.",
-    "src": "fae339688d"
+    "src": "d9fabe52c2"
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \\": {
     "v": "PT123456789 veya EU123456789 biçiminde bir VAT numarası kopyalarsanız uygulama bunu \\",
@@ -1168,7 +1172,7 @@
     "src": "cd5bc8395c"
   },
   "Couldn't save. Unlock your iPhone and try again.": {
-    "v": "Kaydedilemedi. iPhone’unun kilidini açıp tekrar dene.",
+    "v": "Kaydedilemedi. iPhone'unuzun kilidini açıp tekrar deneyin.",
     "src": "2c62438b63"
   },
   "Cross-border invoicing notice": {
@@ -1324,7 +1328,7 @@
     "src": "e4ed14be7c"
   },
   "Hi team, wifi at my co-working just dropped. Back online now from a backup spot. Ready to continue whenever you are.": {
-    "v": "Merhaba ekip, ortak çalışma alanımda wifi kesildi. Şimdi yedek bir yerden tekrar çevrimiçiyim. Siz hazır olduğunuzda devam edebilirim.",
+    "v": "Merhaba ekip, ortak çalışma alanımda Wi-Fi kesildi. Şimdi yedek bir yerden tekrar çevrimiçiyim. Siz hazır olduğunuzda devam edebilirim.",
     "src": "109a595420"
   },
   "Hi {client_name}, I noticed you're hiring for {role}. I've worked on similar projects for {reference}, here's a quick overview: {portfolio}. Open to a 15-min chat?": {
@@ -1341,7 +1345,7 @@
   },
   "Hi {client}, happy to take this on: it falls outside our original scope ({original_scope}), so I'll send an updated quote for this add-on. Does that work?": {
     "v": "Merhaba {client}, memnuniyetle yardımcı olurum. Ancak bu iş ilk kapsamın ({original_scope}) dışında kaldığı için güncel bir teklif göndereceğim. Uygun mudur?",
-    "src": "71a8d54b00"
+    "src": "8caaf9f25b"
   },
   "Hi {client}, if you enjoyed working together, a short testimonial (2 to 3 sentences) for my site would mean a lot. No pressure at all: only if it's easy.": {
     "v": "Merhaba {client}, birlikte çalışmaktan memnun kaldıysanız sitem için kısa bir referans yazısı (2-3 cümle) yazar mısınız? Hiç sorun değil, yalnızca vaktiniz olursa.",
@@ -1365,7 +1369,7 @@
   },
   "Hi! Signing off for the night ({time} in {city}, GMT+{offset}). Will reply first thing tomorrow.": {
     "v": "Merhaba! Bugünlük çalışmayı bitiriyorum ({city} saatiyle {time}, GMT+{offset}). Yarın sabah ilk iş döneceğim.",
-    "src": "62c2783de0"
+    "src": "ab51327b35"
   },
   "Home address quick share": {
     "v": "Ev adresi",
@@ -1595,11 +1599,11 @@
     "src": "6f543fb4cf"
   },
   "Nomad essentials": {
-    "v": "Gezgin temelleri",
+    "v": "Göçebe temelleri",
     "src": "90e5016e45"
   },
   "Nomad life essentials": {
-    "v": "Gezgin yaşamı için temel ifadeler",
+    "v": "Dijital göçebeler için temel ifadeler",
     "src": "46a5cc40fb"
   },
   "Not now": {
@@ -1651,7 +1655,7 @@
     "src": "92725b3a14"
   },
   "Open the app to add values for '%@' in placeholder settings": {
-    "v": "Uygulamada yer tutucu ayarlarını açıp '%@' için değer ekleyin",
+    "v": "Uygulamada Alanları Yönet'i açıp '%@' için değer ekleyin",
     "src": "4d31915ced"
   },
   "Open the main app to upgrade.": {
@@ -1687,7 +1691,7 @@
     "src": "4fb2e63688"
   },
   "Paper": {
-    "v": "Kâğıt",
+    "v": "Paper",
     "src": "5bbd97f4c5"
   },
   "Paste behavior": {
@@ -1756,14 +1760,14 @@
   },
   "Plus 활성화 완료!": {
     "v": "Plus etkinleştirildi!",
-    "src": "439850926b"
+    "src": "2aba77e90b"
   },
   "Preferences": {
-    "v": "Tercihler",
+    "v": "Ayarlar",
     "src": "dc059f1f89"
   },
   "Preferences…": {
-    "v": "Tercihler…",
+    "v": "Ayarlar…",
     "src": "7c93a42c6c"
   },
   "Press ⌃⌥K from any app to open your snippet list instantly.": {
@@ -1859,7 +1863,7 @@
     "src": "6ebffa6321"
   },
   "Pro는 개수 제한 없이 만들고, iCloud 백업과 기기 사이 동기화, 생체인증 잠금을 열어요.": {
-    "v": "Pro ile sınırsız oluşturabilir, iCloud yedekleme, cihazlar arası eşitleme ve biyometrik kilidi açabilirsiniz.",
+    "v": "Pro ile sınırsız oluşturabilir, iCloud yedekleme, cihazlar arası eşzamanlama ve biyometrik kilidi açabilirsiniz.",
     "src": "36fe7a5bd2"
   },
   "Pro로 열린 기능": {
@@ -1903,7 +1907,7 @@
     "src": "8c1b33ae4e"
   },
   "Quickly capture anything from the Share Sheet, Shortcuts, or Control Center. Decide later whether to keep it as a keyboard memo.": {
-    "v": "Paylaşım Sayfası, Kısayollar veya Denetim Merkezi'nden her şeyi hızla not edin. Klavye ifadesi olarak saklayıp saklamayacağınıza sonra karar verin.",
+    "v": "Paylaşım Sayfası, Kestirmeler veya Denetim Merkezi'nden her şeyi hızla not edin. Klavye ifadesi olarak saklayıp saklamayacağınıza sonra karar verin.",
     "src": "b7c02d344f"
   },
   "Quickly capture text into your ClipKeyboard inbox to decide later whether to keep it as a keyboard memo.": {
@@ -2077,7 +2081,7 @@
     "src": "22f55f5f9c"
   },
   "Syncs via iCloud": {
-    "v": "iCloud ile eşitlenir",
+    "v": "iCloud ile eşzamanlanır",
     "src": "a4279717f7"
   },
   "System": {
@@ -2098,7 +2102,7 @@
   },
   "The quick paste panel (⌃⇧V) stays over your current app, click a memo and the text is pasted directly into the text field you were typing in, without losing focus.": {
     "v": "Hızlı yapıştırma paneli (⌃⇧V) geçerli uygulamanızın üstünde kalır. Bir ifadeye tıklayın, metin odağı kaybetmeden yazdığınız alana doğrudan yapıştırılır.",
-    "src": "e8913c4712"
+    "src": "49a97876ff"
   },
   "The text to capture.": {
     "v": "Kaydedilecek metin.",
@@ -2249,7 +2253,7 @@
     "src": "940e226b42"
   },
   "Wise email: you@example.com\nPayPal: you@example.com\n(Prefer Wise, faster + lower fees for {currency})": {
-    "v": "Wise e-posta: you@example.com\nPayPal: you@example.com\n(Wise tercih edilir, {para birimi} için daha hızlı ve daha ucuz)",
+    "v": "Wise e-posta: you@example.com\nPayPal: you@example.com\n(Wise tercih edilir, {currency} için daha hızlı ve daha ucuz)",
     "src": "0a5e8b74e0"
   },
   "Writing cover letters in bulk": {
@@ -2269,7 +2273,7 @@
     "src": "5528dd8e36"
   },
   "Your memos, templates and clipboard history follow you between iPhone and Mac.": {
-    "v": "İfadeleriniz, şablonlarınız ve pano geçmişiniz iPhone ile Mac arasında eşitlenir.",
+    "v": "İfadeleriniz, şablonlarınız ve pano geçmişiniz iPhone ile Mac arasında eşzamanlanır.",
     "src": "de290fab8b"
   },
   "[%@] 복사됨": {
@@ -2286,14 +2290,14 @@
   },
   "iCloud Drive가 활성화되어 있는지 확인해주세요. 설정 > [사용자 이름] > iCloud > iCloud Drive를 켜주세요.": {
     "v": "iCloud Drive'ın açık olduğundan emin olun. Ayarlar > [Adınız] > iCloud > iCloud Drive'ı açın.",
-    "src": "0bd69616ad"
+    "src": "f96133a4ae"
   },
   "iCloud 동기화": {
-    "v": "iCloud Eşitleme",
+    "v": "iCloud Eşzamanlama",
     "src": "1fe9471fb1"
   },
   "iCloud 동기화가 어긋나던 것을 고쳤어요": {
-    "v": "iCloud eşitlemesindeki aksama düzeltildi",
+    "v": "iCloud eşzamanlamasındaki aksama düzeltildi",
     "src": "f82c1cf352"
   },
   "iCloud 백업": {
@@ -2374,7 +2378,7 @@
   },
   "iOS 26 에서 지구본 줄과 배경색이 갈려 보이던 것을 고쳤어요. 두 부분이 한 장으로 이어져요": {
     "v": "iOS 26'da dünya simgesi satırı artık farklı renkte görünmüyor. İki bölüm tek yüzey oldu",
-    "src": "f31d08dd06"
+    "src": "639a1546a3"
   },
   "iOS 26 이상에서 사용할 수 있어요": {
     "v": "iOS 26 veya üzerinde kullanılabilir",
@@ -2405,7 +2409,7 @@
     "src": "8a7a5f8f2f"
   },
   "iPhone 단축어 앱에 이 앱의 동작이 들어가 있어요. 빠른 메모 적기와 보관함 열기를 자동화에 끼우거나 Siri 로 부를 수 있습니다.": {
-    "v": "Bu uygulamanın eylemleri iPhone Kısayollar uygulamasında yer alır. Hızlı not eklemeyi ve Gelen Kutusu'nu açmayı otomasyona ekleyebilir veya Siri ile çağırabilirsiniz.",
+    "v": "Bu uygulamanın eylemleri iPhone'daki Kestirmeler uygulamasında yer alır. Hızlı not eklemeyi ve Gelen Kutusu'nu açmayı otomasyona ekleyebilir veya Siri ile çağırabilirsiniz.",
     "src": "92102a1e4b"
   },
   "iPhone 설정에서 ClipKeyboard 키보드를 추가하세요. 딱 한 번만 하면 됩니다.": {
@@ -2413,11 +2417,11 @@
     "src": "ca029e8c22"
   },
   "iPhone의 '색상 없이 구별'이 켜져 있어서, 이 설정을 꺼도 즐겨찾기와 분류에 든 단축어에는 하트와 분류 심볼이 보여요. 색만으로는 구별하기 어렵기 때문이에요.": {
-    "v": "iPhone'daki 'Renge Bağımlı Olmadan Ayırt Et' açık olduğundan, bu ayar kapalı olsa bile favorilerdeki ve temalardaki ifadelerde kalp ve tema simgesi görünür. Yalnızca renkle ayırt etmek zor olabilir.",
+    "v": "iPhone'daki 'Renk Olmadan Farklılaştır' açık olduğundan, bu ayar kapalı olsa bile favorilerdeki ve kategorilerdeki ifadelerde kalp ve kategori simgesi görünür. Yalnızca renkle ayırt etmek zor olabilir.",
     "src": "ea60faf8a6"
   },
   "macOS 전용 단축어 앱": {
-    "v": "macOS için İfade uygulaması",
+    "v": "macOS için ifade uygulaması",
     "src": "00d512e1b7"
   },
   "space": {
@@ -2437,8 +2441,8 @@
     "src": "46728dca4f"
   },
   "{고객명}님, 주문하신 상품이 오늘 발송되었습니다. 송장번호는 {송장번호}이고, 보통 1~2일 안에 도착합니다. 감사합니다.": {
-    "v": "Merhaba {Müşteri adı}, siparişiniz bugün kargoya verildi. Kargo takip numarası {Kargo takip no}, genellikle 1~2 gün içinde ulaşır. Teşekkür ederiz.",
-    "src": "dcd1318a37"
+    "v": "Merhaba {Müşteri adı}, siparişiniz bugün kargoya verildi. Kargo takip numarası {Kargo takip no}, genellikle 1-2 gün içinde ulaşır. Teşekkür ederiz.",
+    "src": "6115cf5d50"
   },
   "{금액}": {
     "v": "{tutar}",
@@ -2770,15 +2774,15 @@
     "src": "d95c9353c6"
   },
   "값이 여럿인 키예요": {
-    "v": "Bu anahtarda birden çok değer var",
+    "v": "Bu tuşta birden çok değer var",
     "src": "62d46883e7"
   },
   "강조된 칸만 채우면 나머지 문장은 그대로 완성돼요. 자주 쓰는 양식을 빠르게 입력하세요.": {
     "v": "Yalnızca vurgulanan alanları doldurun, metnin geri kalanı kendiliğinden tamamlanır. Sık kullandığınız kalıpları hızla girin.",
-    "src": "3e6e29e035"
+    "src": "317f5c0472"
   },
   "같은 iCloud 계정의 iPhone과 Mac 사이에서 단축어를 자동으로 동기화합니다. Pro 또는 두 대째 상품으로 열리며, 실험적 기능이라 먼저 두 기기에서 잘 맞는지 확인해 보세요. 보안 단축어는 암호화된 채로 동기화됩니다.": {
-    "v": "Aynı iCloud hesabındaki iPhone ve Mac arasında ifadeleri otomatik eşitler. Pro veya İki cihaz ürünüyle açılır. Deneysel bir özellik olduğundan önce iki cihazda da düzgün çalıştığını kontrol edin. Güvenli ifadeler şifreli olarak eşitlenir.",
+    "v": "Aynı iCloud hesabındaki iPhone ve Mac arasında ifadeleri otomatik eşzamanlar. Pro veya İki cihaz ürünüyle açılır. Deneysel bir özellik olduğundan önce iki cihazda da düzgün çalıştığını kontrol edin. Güvenli ifadeler şifreli olarak eşzamanlanır.",
     "src": "62def30970"
   },
   "같은 iCloud 계정의 다른 기기에서도 같은 단축어를 쓸 수 있습니다.": {
@@ -2790,7 +2794,7 @@
     "src": "2286f21bf6"
   },
   "같은 말을 자판으로 세 번 넘게 치면 임시함에 올려 단축어로 만들자고 권해요. 이 아이폰 안에서만 세고, 클립키보드는 따로 쓰는 서버가 없어 어디로도 보내지 않아요. 한 번만 친 말은 글로 남기지 않고, 숫자·이메일·링크가 든 말과 비밀번호·번호 칸은 세지 않아요. 끄면 센 것도 지워요.": {
-    "v": "Aynı ifadeyi klavyede üç kereden fazla yazarsanız, İfade olarak kaydetmeniz için Ayıklanacaklar'a eklenir. Sayım yalnızca bu iPhone'da yapılır. ClipKeyboard'un kendi sunucusu yoktur ve yazdıklarınızı hiçbir yere göndermez. Bir kez yazılan ifade metin olarak saklanmaz. Sayı, e-posta veya bağlantı içeren ifadeler ile parola ve numara alanları hiç sayılmaz. Kapatırsanız sayılanlar silinir.",
+    "v": "Aynı sözü klavyede üç kereden fazla yazarsanız, ifade olarak kaydetmeniz için Ayıklanacaklar'a eklenir. Sayım yalnızca bu iPhone'da yapılır. ClipKeyboard'un kendi sunucusu yoktur ve yazdıklarınızı hiçbir yere göndermez. Bir kez yazılan söz metin olarak saklanmaz. Sayı, e-posta veya bağlantı içeren sözler ile parola ve numara alanları hiç sayılmaz. Kapatırsanız sayılanlar silinir.",
     "src": "8a2f3cdadc"
   },
   "같은 문구를 잇달아 쓰면 찾아오는 시간을 한 번만 세요. 한 번 꺼내 온 값은 이미 손에 있으니까요": {
@@ -2999,7 +3003,7 @@
   },
   "고른 색은 키보드에서도 같이 써요. 갈래(카테고리) 색은 따로예요, 그건 \"무슨 종류인지\"를 말하는 색이라 그대로 둡니다.": {
     "v": "Seçtiğiniz renk klavyede de kullanılır. Kategori renkleri ayrıdır, \"ne tür olduğunu\" söylediği için olduğu gibi kalır.",
-    "src": "f12d1b09b0"
+    "src": "f976ca510f"
   },
   "고름": {
     "v": "Düzgün",
@@ -3010,7 +3014,7 @@
     "src": "6ac12247c8"
   },
   "고칠 곳을 빈칸으로, 실수 없이": {
-    "v": "Düzenlediğiniz yeri boşluğa çevirin. Hata olmaz",
+    "v": "Değişen yeri boş alana çevirin, hata yapmayın",
     "src": "e0ad3c5e43"
   },
   "골라 담으러 가기": {
@@ -3018,8 +3022,8 @@
     "src": "1499570ccd"
   },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
-    "v": "Paylaşım sayfasındaki eylem listesinde \"Kısayol Olarak Kaydet\"e dokunun, ekran açılmadan tek seferde kaydedilir",
-    "src": "ff8f17e855"
+    "v": "Paylaşım sayfasındaki eylem listesinde \"İfade Olarak Kaydet\"e dokunun, ekran açılmadan tek seferde kaydedilir",
+    "src": "e008a1d3ab"
   },
   "공유하기": {
     "v": "Paylaş",
@@ -3116,11 +3120,11 @@
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 복사되고, 위아래로 쓸어 더 보기를 고르면 편집과 삭제를 할 수 있어요.": {
     "v": "Altında ifadeler sıralanır. Kopyalamak için çift dokunun. Düzenlemek veya silmek için yukarı ya da aşağı kaydırıp Daha Fazla'yı seçin.",
-    "src": "6e6877902e"
+    "src": "ee74325cf9"
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 편집과 삭제 메뉴가 열리고, 위아래로 쓸어 복사를 고르면 복사돼요.": {
     "v": "Altında ifadeler sıralanır. Düzenleme ve silme menüsü için çift dokunun. Kopyalamak için yukarı ya da aşağı kaydırıp Kopyala'yı seçin.",
-    "src": "315b62d8db"
+    "src": "265a885e38"
   },
   "그 이름은 쓸 수 없어요. 이미 있거나 기본 탭과 같은 이름이에요.": {
     "v": "Bu ismi kullanamazsınız. Zaten var ya da varsayılan sekmeyle aynı.",
@@ -3194,7 +3198,7 @@
     "src": "dd2c538bc8"
   },
   "글은 자판으로 치고, 자주 쓰는 글은 단축어로 꺼내요. 다른 키보드로 오갈 일이 없어져요.": {
-    "v": "Yazıyı tuşlarla yazın, sık kullandığınız metinleri İfadelerden çıkarın. Artık başka klavyelere geçmeniz gerekmez.",
+    "v": "Yazıyı tuşlarla yazın, sık kullandığınız metinleri ifadelerinizden ekleyin. Artık başka klavyelere geçmeniz gerekmez.",
     "src": "bdebc6cf46"
   },
   "글자": {
@@ -3218,7 +3222,7 @@
     "src": "cddd29e8fa"
   },
   "글자 크기를 키워도 잘리지 않고 보기 좋게 다시 배치돼요.": {
-    "v": "Yazıyı büyüttüğünde her şey düzgünce yeniden yerleşir, hiçbir şey kesilmez.",
+    "v": "Yazıyı büyüttüğünüzde her şey düzgünce yeniden yerleşir, hiçbir şey kesilmez.",
     "src": "b8fb6d24e0"
   },
   "글자를 찾지 못했어요": {
@@ -3294,31 +3298,31 @@
     "src": "df43c7dbfc"
   },
   "기기 간 단축어 동기화": {
-    "v": "İfadeleri cihazlar arasında senkronla",
+    "v": "İfadeleri cihazlar arasında eşzamanla",
     "src": "70365919c6"
   },
   "기기 간 동기화 (베타)": {
-    "v": "Cihazlar Arası Senkronizasyon (Beta)",
+    "v": "Cihazlar Arası Eşzamanlama (Beta)",
     "src": "fa5258122e"
   },
   "기기 간 동기화 정식판": {
-    "v": "Cihazlar arası eşitleme, beta sona erdi",
+    "v": "Cihazlar arası eşzamanlama, beta sona erdi",
     "src": "9f80d61173"
   },
   "기기 간 동기화(베타) 수정, 전송이 확정된 뒤에만 완료 처리해 누락을 막아요": {
-    "v": "Cihazlar arası senkronizasyon (beta) düzeltmesi: değişiklikler yalnızca onaylandıktan sonra gönderilmiş sayılır, böylece hiçbir şey kaybolmaz",
+    "v": "Cihazlar arası eşzamanlama (beta) düzeltmesi: değişiklikler yalnızca onaylandıktan sonra gönderilmiş sayılır, böylece hiçbir şey kaybolmaz",
     "src": "f6f982321d"
   },
   "기기 간 동기화가 꺼져 있거나 아직 시작되지 않았어요.": {
-    "v": "Cihazlar arası senkronizasyon kapalı ya da henüz başlamadı.",
+    "v": "Cihazlar arası eşzamanlama kapalı ya da henüz başlamadı.",
     "src": "3201764ab6"
   },
   "기기 간 동기화에서 처음 올린 뒤의 수정과 삭제가 반영되지 않던 문제를 고쳤어요": {
-    "v": "Cihazlar arası senkronizasyonda ilk yüklemeden sonraki düzenleme ve silmelerin yansımaması sorunu giderildi",
+    "v": "Cihazlar arası eşzamanlamada ilk yüklemeden sonraki düzenleme ve silmelerin yansımaması sorunu giderildi",
     "src": "f81c9cc9f9"
   },
   "기기 사이 동기화": {
-    "v": "Cihazlar Arası Senkronizasyon",
+    "v": "Cihazlar Arası Eşzamanlama",
     "src": "16ea47473c"
   },
   "기기 사이 동기화에서 수정과 삭제가 반영되지 않던 것을 고쳤어요": {
@@ -3451,7 +3455,7 @@
   },
   "기존에 쓰던 단축어를 불러오는 방법이 있습니다. iCloud 백업에서 복원할 수 있어요.": {
     "v": "Daha önce kullandığınız ifadeleri geri getirmenin bir yolu var. iCloud yedeğinden geri yükleyebilirsiniz.",
-    "src": "25858c7c0b"
+    "src": "469801380e"
   },
   "기호": {
     "v": "Semboller",
@@ -3546,7 +3550,7 @@
     "src": "d8d771b857"
   },
   "나눠 담을 수 있어요": {
-    "v": "Temalara ayırabilirsiniz",
+    "v": "Kategorilere ayırabilirsiniz",
     "src": "a74243d83f"
   },
   "나에게 맞추기": {
@@ -3686,7 +3690,7 @@
     "src": "f8cba3d5b2"
   },
   "내가 자주 이어 쓰는 말을 기억해 자판 위에 띄워요. 기억한 것은 이 기기 밖으로 나가지 않아요.": {
-    "v": "Sık art arda yazdığınız ifadeleri hatırlar ve tuşların üstünde gösterir. Öğrendikleri bu cihazdan dışarı çıkmaz.",
+    "v": "Sık art arda yazdığınız sözleri hatırlar ve tuşların üstünde gösterir. Öğrendikleri bu cihazdan dışarı çıkmaz.",
     "src": "9bd6da9c82"
   },
   "내보내기 실패": {
@@ -3731,7 +3735,7 @@
   },
   "내용을 이어 더하면 스택이 돼요. 키보드에서 순서대로 입력됩니다.": {
     "v": "Daha fazla adım eklerseniz yığın olur. Klavyede sırayla girilir.",
-    "src": "cbede5816d"
+    "src": "2f2d3537dd"
   },
   "내용을 입력하세요": {
     "v": "İçerik girin",
@@ -3767,7 +3771,7 @@
   },
   "넣고 나서 매번 같은 자리를 고치시면 그 자리를 빈칸으로 만들지 물어봐요. 매번 같은 값으로 고치시면 저장해 둔 글을 그 값으로 바꿀지 물어봐요": {
     "v": "Ekledikten sonra hep aynı yeri düzeltirseniz, orayı doldurulacak alan yapalım mı diye sorarız. Hep aynı değerle düzeltirseniz, kayıtlı metni o değerle güncellemeyi öneririz",
-    "src": "cf9eec3a12"
+    "src": "008b8dd478"
   },
   "넣고 나서 매번 같은 자리만 바꾸시네요. 그 자리를 빈칸으로 만들까요?": {
     "v": "Ekledikten sonra her seferinde aynı yeri değiştiriyorsunuz. Orası doldurulacak alan olsun mu?",
@@ -3841,7 +3845,7 @@
     "src": "4c8bae2eca"
   },
   "누를 때마다 다음 값이 들어가는 키 하나로 묶을 수 있어요": {
-    "v": "Her dokunuşta sıradaki değeri giren tek bir anahtarda birleştirebilirsiniz",
+    "v": "Her dokunuşta sıradaki değeri giren tek bir tuşta birleştirebilirsiniz",
     "src": "99f9835f3b"
   },
   "누를 때마다 다음 값이 들어가요": {
@@ -3969,7 +3973,7 @@
     "src": "591fc7bc1e"
   },
   "다른 기기가 다음에 동기화할 때 이 기기와 같아져요.": {
-    "v": "Diğer cihazlarınız bir sonraki senkronizasyonda bu cihazla aynı olur.",
+    "v": "Diğer cihazlarınız bir sonraki eşzamanlamada bu cihazla aynı olur.",
     "src": "0fcdae3b29"
   },
   "다른 기기를 이 기기에 맞추기": {
@@ -4042,7 +4046,7 @@
   },
   "다른 앱에서 키보드가 올라온 모습 그대로 보여줘요. 언제든 설정 > 첫 화면에서 목록으로 되돌릴 수 있어요.": {
     "v": "Klavye, diğer uygulamalarda göründüğü gibi gösterilir. Dilediğiniz zaman Ayarlar › İlk ekran bölümünden listeye dönebilirsiniz.",
-    "src": "cb7bbc6371"
+    "src": "5233ac5ce4"
   },
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Klavyenin diğer uygulamalardaki görünümüyle aynı. Hemen denemek için dokunun.",
@@ -4286,7 +4290,7 @@
     "src": "cdbeba8c30"
   },
   "단축어 구분 표시": {
-    "v": "Görsel ipuçlarını göster",
+    "v": "Ayırt edici işaretleri göster",
     "src": "585a56ae73"
   },
   "단축어 내용 힌트": {
@@ -4327,10 +4331,10 @@
   },
   "단축어 마트에서 쓸 만한 문구를 골라 담을 수 있어요": {
     "v": "İfade Pazarı'ndan işinize yarayacak ifadeleri seçip ekleyebilirsiniz",
-    "src": "c3f16946f5"
+    "src": "1538a611e1"
   },
   "단축어 마트와 카테고리 제안이 쓰임새에 맞는 것부터 나와요": {
-    "v": "İfade marketi ve kategori önerilerinde size uygun olanlar öne çıkar",
+    "v": "İfade Pazarı ve kategori önerilerinde size uygun olanlar öne çıkar",
     "src": "17281b3ffc"
   },
   "단축어 만들기": {
@@ -4351,7 +4355,7 @@
   },
   "단축어 목록 화면에만 나타나요. 키보드는 그대로예요. '동작 줄이기'나 저전력 모드에서는 움직이는 것들이 쉬어요.": {
     "v": "Yalnızca ifade listesinde görünür. Klavyeniz aynı kalır. Hareketi Azalt veya Düşük Güç Modu açıkken hareketli öğeler durur.",
-    "src": "a7e2c56a00"
+    "src": "385fe0c881"
   },
   "단축어 목록에서 한 번 탭하면 카테고리·제목·내용을 읽어줍니다. 이중 탭하면 클립보드에 복사됩니다.\n\n위아래로 쓸어 넘기면 '즐겨찾기 추가', '삭제' 같은 추가 액션을 선택할 수 있습니다.": {
     "v": "Listedeki bir ifadeye bir kez dokunursanız kategori, başlık ve içerik okunur. Çift dokunursanız panoya kopyalanır.\n\nYukarı veya aşağı kaydırarak 'Favorilere ekle', 'Sil' gibi ek eylemleri seçebilirsiniz.",
@@ -4387,14 +4391,14 @@
   },
   "단축어 스킨": {
     "v": "İfade Görünümü",
-    "src": "b40aedf213"
+    "src": "42a3f089b7"
   },
   "단축어 안에 {커서} 를 적어 두면, 넣은 뒤 커서가 그 자리에 섭니다. 뒷말을 이어 쓸 때 손이 덜 갑니다.": {
     "v": "Bir ifadenin içine {imleç} yazarsanız, ifade girildikten sonra imleç o yerde durur. Yazmaya devam ederken işiniz kolaylaşır.",
     "src": "04200d837d"
   },
   "단축어 앱에서도 부를 수 있어요": {
-    "v": "Kısayollar uygulamasından da kullanabilirsiniz",
+    "v": "Kestirmeler uygulamasından da kullanabilirsiniz",
     "src": "8e1fbd892c"
   },
   "단축어 없음": {
@@ -4559,7 +4563,7 @@
   },
   "단축어를 만들 때 내용 칸의 파란 버튼 줄을 접었어요. 쓸 때 채우는 칸을 누르면 펼쳐지고, 한 번 펼치면 그대로 남아요": {
     "v": "İfade oluştururken içerik alanındaki mavi düğme satırı katlandı. Doldurulacak alan satırına dokunarak açın, açık kalır",
-    "src": "5f67d90724"
+    "src": "f0baff96f3"
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "v": "İfade oluştururken Metni tara ve ekle'ye dokunun, fotoğraf çekin, ardından gereken yerin üzerinde parmağınızı kaydırın. Yalnızca o metin değer olarak girer: banka cüzdanından sadece hesap numarası, kartvizitten sadece telefon numarası.",
@@ -4567,7 +4571,7 @@
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "v": "İfade oluştururken devam eden bir adımı silince uygulamanın kapanması düzeltildi",
-    "src": "0a44ffa1ef"
+    "src": "fe057ee661"
   },
   "단축어를 만들다 저장하지 않고 나가면 여기에 자동으로 보관돼요.": {
     "v": "İfade oluştururken kaydetmeden çıkarsanız burada otomatik olarak saklanır.",
@@ -4642,11 +4646,11 @@
     "src": "9bcf7460e5"
   },
   "담을 글이 없어요. 먼저 글을 복사해 주세요.": {
-    "v": "Yakalanacak metin yok. Önce bir metin kopyalayın.",
+    "v": "Kaydedilecek metin yok. Önce bir metin kopyalayın.",
     "src": "c44bc79ce2"
   },
   "담지 못했어요. 잠시 뒤 다시 해 주세요.": {
-    "v": "Yakalanamadı. Biraz sonra tekrar deneyin.",
+    "v": "Kaydedilemedi. Biraz sonra tekrar deneyin.",
     "src": "d0ca351c51"
   },
   "답장 5개 넣어 두기": {
@@ -4694,7 +4698,7 @@
     "src": "e55d918d00"
   },
   "더 자세한 내용은 App Store의 '새로운 기능'에서 볼 수 있어요.": {
-    "v": "Ayrıntılar için App Store'daki 'Yeni Özellikler' bölümüne bakın.",
+    "v": "Ayrıntılar için App Store'daki 'Yenilikler' bölümüne bakın.",
     "src": "63f465bb55"
   },
   "더 큰 텍스트": {
@@ -4810,23 +4814,23 @@
     "src": "006b56d8ee"
   },
   "동기화 · 백업": {
-    "v": "Senkronizasyon · Yedekleme",
+    "v": "Eşzamanlama · Yedekleme",
     "src": "1d6b855cc3"
   },
   "동기화 사용": {
-    "v": "Eşitleme kullanır",
+    "v": "Eşzamanlama kullanır",
     "src": "ad81bb641d"
   },
   "동기화 켠 사용자": {
-    "v": "Eşitlemesi açık kullanıcılar",
+    "v": "Eşzamanlaması açık kullanıcılar",
     "src": "71fcbb166f"
   },
   "동기화, iCloud, Mac, iPad": {
-    "v": "eşitleme, senkronizasyon, iCloud, Mac, iPad",
+    "v": "eşzamanlama, eşitleme, senkronizasyon, iCloud, Mac, iPad",
     "src": "3a1c207a07"
   },
   "동기화가 엇갈릴 때 고르는 화면": {
-    "v": "Eşitleme çakışınca sürüm seçin",
+    "v": "Eşzamanlama çakışınca sürüm seçin",
     "src": "bc772ff1e6"
   },
   "동물": {
@@ -4899,7 +4903,7 @@
   },
   "되돌리기, 복구, 지운 단축어": {
     "v": "geri al, kurtar, silinen ifadeler",
-    "src": "81cc973e65"
+    "src": "9ec632b48a"
   },
   "되돌릴 시점": {
     "v": "Geri alma noktaları",
@@ -5122,7 +5126,7 @@
   },
   "만드는 건 쉬운데 꺼내 쓰는 게 어려운 거예요. 찾기와 순서를 봐야 해요.": {
     "v": "Oluşturmak kolay, ama bulup kullanmak zor. Arama ve sıralamaya bakın.",
-    "src": "e2f7a105f7"
+    "src": "d1e8303602"
   },
   "만드는 법은 나중에 알아도 돼요. 먼저 눌러서 어떤 물건인지부터 보세요.": {
     "v": "Kendinizinkini oluşturmayı sonraya bırakabilirsiniz. Önce birine dokunup ne işe yaradığını görün.",
@@ -5133,7 +5137,7 @@
     "src": "9a08b594f0"
   },
   "만든 단축어는 결제하지 않아도 계속 써요": {
-    "v": "Oluşturduğunuz kısayollar ödeme yapmadan da çalışır",
+    "v": "Oluşturduğunuz ifadeler ödeme yapmadan da çalışır",
     "src": "0c7057a722"
   },
   "만든 단축어는 계속 무료로 넣을 수 있어요": {
@@ -5162,7 +5166,7 @@
   },
   "만들다 만 단축어만 임시저장, 열어만 봐도 쌓이던 문제 정리": {
     "v": "Yalnızca değişiklik yaptığınız taslaklar kaydedilir, taslak birikmesi sona erdi",
-    "src": "9a225093b7"
+    "src": "957395f15d"
   },
   "만들어만 두고 안 쓰는 비율. 높으면 가치 전달이 덜 된 거예요.": {
     "v": "Oluşturulup hiç kullanılmayanların oranı. Yüksekse değer yeterince aktarılamıyordur.",
@@ -5189,7 +5193,7 @@
     "src": "4a27778e6b"
   },
   "많아지면 탭으로 찾아요": {
-    "v": "Çoğaldıkça temalardan bulun",
+    "v": "Çoğaldıkça sekmelerden bulun",
     "src": "e9812a3b39"
   },
   "많이 쓰는 사람": {
@@ -5237,7 +5241,7 @@
     "src": "dbf4f07cee"
   },
   "맥에서 단축어 순서를 끌어다 바꾸고, 그 순서를 아이폰·키보드까지 동기화": {
-    "v": "Mac'te ifade sırasını sürükleyerek değiştirin, bu sırayı iPhone ve klavyeyle eşitleyin",
+    "v": "Mac'te ifade sırasını sürükleyerek değiştirin, bu sırayı iPhone ve klavyeyle eşzamanlayın",
     "src": "12d610ed49"
   },
   "맥에서 카테고리 탭이 사라지던 것과, 복원할 때 카테고리가 빠지던 것을 고쳤어요": {
@@ -5373,7 +5377,7 @@
     "src": "e896527fd6"
   },
   "모든 기기에서 데이터 동기화": {
-    "v": "Verileri tüm cihazlarda eşitle",
+    "v": "Verileri tüm cihazlarda eşzamanla",
     "src": "4c0f9b7542"
   },
   "모든 기능 바로 보기": {
@@ -5450,10 +5454,10 @@
   },
   "목록에서 두 손가락으로 톡 치면 고르는 화면이 열려요. 카드를 꾹 누른 판에도 같은 길이 있어요": {
     "v": "Listede iki parmakla dokunun, seçim ekranı açılır. Karta uzun bastığınızda açılan panelde de aynı yol var",
-    "src": "524c7319e5"
+    "src": "d1ab3ed11e"
   },
   "목록에서 옆으로 넘기면 분류가 바뀌어요": {
-    "v": "Listede yana kaydırarak temayı değiştirin",
+    "v": "Listede yana kaydırarak kategoriyi değiştirin",
     "src": "126bbfce33"
   },
   "목록에서 제목 아래 내용이 한 줄 보이고, 민감한 값은 가려져요": {
@@ -5492,7 +5496,7 @@
       "one": "%d ücretsiz ifade yeri kaldı. Pro ile sınırsız",
       "other": "%d ücretsiz ifade yeri kaldı. Pro ile sınırsız"
     },
-    "src": "d879333325"
+    "src": "33d0a3ba02"
   },
   "무료 버전에서는 최근 %d개의 클립보드 기록만 저장됩니다.": {
     "v": {
@@ -5749,7 +5753,7 @@
     "src": "cd9c13be8f"
   },
   "방금 복사한 글을 키보드 '최근'에 바로 담습니다.": {
-    "v": "Az önce kopyaladığınız metni klavyede doğrudan 'Son Kullanılanlar'a ekler.",
+    "v": "Az önce kopyaladığınız metni klavyede doğrudan 'Son' sekmesine ekler.",
     "src": "4ee1a6ee8e"
   },
   "방금 복사한 글이 있으면 키보드 맨 위에 띄워, 누르면 바로 들어가요. 전체 접근을 켜야 보여요.": {
@@ -5758,8 +5762,8 @@
   },
   "방금 복사한 글이 키보드 '최근'에 바로 담겨요. 저장할지 묻지 않고, 담긴 글은 %d일 뒤 저절로 지워져요.": {
     "v": {
-      "one": "Az önce kopyaladığınız metin klavyede doğrudan 'Son Kullanılanlar'a eklenir. Onay istenmez ve %d gün sonra kendiliğinden silinir.",
-      "other": "Az önce kopyaladığınız metin klavyede doğrudan 'Son Kullanılanlar'a eklenir. Onay istenmez ve %d gün sonra kendiliğinden silinir."
+      "one": "Az önce kopyaladığınız metin klavyede doğrudan 'Son' sekmesine eklenir. Onay istenmez ve %d gün sonra kendiliğinden silinir.",
+      "other": "Az önce kopyaladığınız metin klavyede doğrudan 'Son' sekmesine eklenir. Onay istenmez ve %d gün sonra kendiliğinden silinir."
     },
     "src": "b7c7ded4bc"
   },
@@ -5877,7 +5881,7 @@
   },
   "백업하기": {
     "v": "Yedekle",
-    "src": "67082aa267"
+    "src": "892f8fc90b"
   },
   "백업할 내용 없음": {
     "v": "Yedeklenecek Bir Şey Yok",
@@ -5912,7 +5916,7 @@
     "src": "75e443393c"
   },
   "버튼 한 번으로 담기": {
-    "v": "Tek Basışla Yakalayın",
+    "v": "Tek Basışla Kaydedin",
     "src": "215cd32f05"
   },
   "번역": {
@@ -5996,7 +6000,7 @@
     "src": "e65679ed25"
   },
   "병음이나 주음을 치면 자판 위에 한자 후보가 떠요. 긴 문장도 한 번에 바꿔요.": {
-    "v": "Pinyin veya Zhuyin yazın, kanji adayları tuşların üstünde görünsün. Uzun cümleler tek seferde dönüşür.",
+    "v": "Pinyin veya Zhuyin yazın, karakter adayları tuşların üstünde görünsün. Uzun cümleler tek seferde dönüşür.",
     "src": "0f85937d63"
   },
   "보관된 원본": {
@@ -6072,23 +6076,23 @@
     "src": "8cc53faa15"
   },
   "보안 PIN": {
-    "v": "Güvenli PIN",
+    "v": "Güvenlik PIN'i",
     "src": "f20b795b61"
   },
   "보안 PIN 삭제": {
-    "v": "Güvenli PIN'i sil",
-    "src": "135ffb2861"
+    "v": "Güvenlik PIN'ini sil",
+    "src": "63b1150c7f"
   },
   "보안 PIN 설정": {
-    "v": "Güvenli PIN belirle",
+    "v": "Güvenlik PIN'i belirle",
     "src": "c3644ab650"
   },
   "보안 PIN 입력": {
-    "v": "Güvenli PIN girin",
+    "v": "Güvenlik PIN'ini girin",
     "src": "abe10dd840"
   },
   "보안 PIN이 설정되어 있습니다": {
-    "v": "Güvenli PIN belirlenmiş",
+    "v": "Güvenlik PIN'i belirlenmiş",
     "src": "217a482daa"
   },
   "보안 단축어": {
@@ -6157,7 +6161,7 @@
   },
   "보이스오버를 쓰실 때는 두 손가락 탭이 열리지 않아요. 그 몸짓은 읽기를 멈추는 데 이미 쓰이니까요": {
     "v": "VoiceOver kullanırken iki parmakla dokunma açmaz. Bu hareket zaten okumayı durdurmak için kullanılır",
-    "src": "486cf6505b"
+    "src": "589f11209c"
   },
   "보통": {
     "v": "Orta",
@@ -6280,15 +6284,15 @@
     "src": "b3866934a5"
   },
   "복사한 글로 단축어를 만들까요?": {
-    "v": "Kopyaladığınız metinden İfade oluşturulsun mu?",
-    "src": "08ab6d55a6"
+    "v": "Kopyaladığınız metinden ifade oluşturulsun mu?",
+    "src": "cf4a96356f"
   },
   "복사한 글로 만들기": {
     "v": "Kopyalanan metni kullan",
     "src": "881b2eb7b8"
   },
   "복사한 글에 맞는 단축어 제안": {
-    "v": "Kopyaladığınız metne uygun İfade önerileri",
+    "v": "Kopyaladığınız metne uygun ifade önerileri",
     "src": "be882f04fa"
   },
   "복사한 글을 이 목록에 저장": {
@@ -6323,8 +6327,8 @@
     "src": "3a3d50e79e"
   },
   "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
-    "v": "Kopyaladığınız şeyin e-posta, bağlantı ya da hesap numarası olduğunu anlar, İfadeyi adlandırır ve değeri düzenler.",
-    "src": "966d56ddb3"
+    "v": "Kopyaladığınız şeyin e-posta, bağlantı ya da hesap numarası olduğunu anlar, ifadeyi adlandırır ve değeri düzenler.",
+    "src": "3a0e71ed26"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Kopyaladıklarınız otomatik saklanır",
@@ -6355,7 +6359,7 @@
   },
   "복사할 때 값이 저절로 저장되지 않아요. 한 번 쓰고 말 값으로 목록이 차던 것을 고쳤어요": {
     "v": "Kopyalarken değerler artık kendiliğinden kaydedilmez, tek seferlik değerler listeyi doldurmaz",
-    "src": "03998369ee"
+    "src": "b8e1063ff1"
   },
   "복사해 두고 꺼내 쓰는 것, 이게 전부예요": {
     "v": "Kopyala, sakla, kullan. Hepsi bu",
@@ -6445,7 +6449,7 @@
     "src": "d311748ec5"
   },
   "분류 탭": {
-    "v": "Tema Sekmeleri",
+    "v": "Kategori Sekmeleri",
     "src": "8960084754"
   },
   "불러오기": {
@@ -6514,18 +6518,18 @@
   },
   "붙여넣기 허용 팝업을 며칠 써 보신 뒤로 미뤘어요. 설치하자마자 묻지 않아요": {
     "v": "Yapıştırma izni isteği artık birkaç gün kullandıktan sonra çıkıyor. Kurulumdan hemen sonra sormuyor",
-    "src": "3bbbacb324"
+    "src": "bd289c4114"
   },
   "붙여넣기 허용을 한 번에, 클립보드 화면에서 iOS 설정으로 바로 이동": {
     "v": "Yapıştırmaya tek dokunuşla izin verin, Pano ekranından iOS Ayarları'na doğrudan geçin",
-    "src": "8364808060"
+    "src": "7a76c187dd"
   },
   "붙여넣기를 허용해 주세요": {
     "v": "Lütfen yapıştırmaya izin verin",
     "src": "6fb55e2113"
   },
   "붙여넣기를 허용해야 담을 수 있어요.": {
-    "v": "Yakalamak için yapıştırmaya izin verin.",
+    "v": "Kaydetmek için yapıştırmaya izin verin.",
     "src": "d420129e41"
   },
   "붙여넣어 담는 일이 잦네요": {
@@ -6679,7 +6683,7 @@
     "src": "3ecae2d040"
   },
   "빈칸과 콤보까지 쓴다. 초심자 안내가 모두 사라진다.": {
-    "v": "Doldurulacak alanları ve Kombo'ları kullanır. Tüm başlangıç ipuçları kaybolur.",
+    "v": "Doldurulacak alanları ve komboları kullanır. Tüm başlangıç ipuçları kaybolur.",
     "src": "4da3df78e2"
   },
   "빈칸마다 무슨 값인지 이름이 보이고, 칸이 따로 구분돼요": {
@@ -6724,7 +6728,7 @@
   },
   "빗대는 줄을 누르면 다른 것으로 바뀌어요. 영화 한 편이 안 와닿으면 30km 달리기, 드라마 4편, 커피 7잔으로요": {
     "v": "Karşılaştırma satırına dokunarak değiştirin. Bir film gelmiyorsa 30 km koşu, 4 dizi bölümü ya da 7 fincan kahve deneyin",
-    "src": "7a761cdf08"
+    "src": "47d9bb7d2a"
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Parlayan ifadeye dokunun",
@@ -6848,7 +6852,7 @@
   },
   "사용자가 직접 저장한 개수예요(온보딩 샘플 4개는 빼고 세요). 무료 한도(10개) 앞뒤를 촘촘히 끊었고, 9개는 따로 세요. 한 칸 남은 사람이라 할인 제안이 닿는 무리이고, 1~3개에 몰려 있으면 만들다 마는 거예요.": {
     "v": "Yalnızca kullanıcıların kendi kaydettiklerini sayar (4 örnek ifade hariç). Basamaklar 10 ifadelik ücretsiz sınırın çevresinde sıkıdır ve 9 ayrı sayılır: bunlar bir hak uzaktadır ve indirim teklifinin ulaşabileceği gruptur. 1 ile 3 arasında yığılma, insanların başlayıp bıraktığını gösterir.",
-    "src": "2b219c8d9c"
+    "src": "262ef7fa73"
   },
   "사이 글자": {
     "v": "Ayırıcılar",
@@ -6872,7 +6876,7 @@
   },
   "사진 속 글자를 값으로 바로 넣을 수 있어요. 읽은 줄에서 필요한 것만 고르면 돼요": {
     "v": "Fotoğraftaki yazıyı doğrudan değer olarak girebilirsiniz. Okunan satırlardan yalnızca ihtiyacınız olanı seçin",
-    "src": "10d981a6a2"
+    "src": "d50accf8e9"
   },
   "사진 속 글자만 읽어 와요. 사진은 저장되지 않아요": {
     "v": "Fotoğraftan yalnızca yazıyı okur. Fotoğraf kaydedilmez",
@@ -6888,7 +6892,7 @@
   },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Fotoğraftan veya kameradan metin tanıyıp alın, kart fotoğraflarından yalnızca numara ve son kullanma tarihi alınır",
-    "src": "1aaeaf6685"
+    "src": "1953db957c"
   },
   "사진과 같은지 확인해 주세요": {
     "v": "Fotoğrafla aynı olduğunu kontrol edin",
@@ -6923,7 +6927,7 @@
     "src": "73b45ce77e"
   },
   "사진에서 올리기": {
-    "v": "Fotoğraflar’dan yükleyin",
+    "v": "Fotoğraflar'dan yükleyin",
     "src": "6a5f1525c8"
   },
   "사진에서 인식된 텍스트가 없습니다. 글자가 선명한 사진으로 다시 시도해주세요.": {
@@ -6952,7 +6956,7 @@
   },
   "사진을 그대로 담아요. 누르면 사진이 복사돼요": {
     "v": "Fotoğrafın kendisini saklar. Dokununca fotoğraf kopyalanır",
-    "src": "6d3e8572d8"
+    "src": "2638794477"
   },
   "사진을 찍고 필요한 글자 위를 손가락으로 문지르면 그 부분만 값으로 들어와요. 통장 사진에서 계좌번호만 집어 올 수 있어요": {
     "v": "Fotoğraf çekin ve gereken yazının üzerinde parmağınızı gezdirin. Yalnızca o kısım değer olur, örneğin banka cüzdanı fotoğrafından sadece hesap numarası",
@@ -7056,7 +7060,7 @@
   },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "v": "Yeni bir şey oluşturmadan önce lütfen geri yüklemeyi deneyin. Şimdi kaydederseniz okunamayan dosyanın üzerine yazılabilir.",
-    "src": "3ab760f536"
+    "src": "28ff158304"
   },
   "새 단축어를 작성하거나 텍스트를 가져옵니다": {
     "v": "Yeni bir ifade yazın veya metin içe aktarın.",
@@ -7112,7 +7116,7 @@
   },
   "새 페르소나의 추천 카테고리가 추가됩니다. 기존 카테고리는 유지됩니다.": {
     "v": "Yeni persona, önerilen kategorilerini ekler. Mevcut kategoriler korunur.",
-    "src": "8e74949d38"
+    "src": "7dd3c3b5bd"
   },
   "새로 만들기는 무료로 단축어 %1$d개, 템플릿 %2$d개, 스택 %3$d개, 이미지 단축어 %4$d개까지예요.": {
     "v": "Yeni oluşturma ücretsiz olarak %1$d ifade, %2$d şablon, %3$d yığın ve %4$d görsel ifadeye kadardır.",
@@ -7151,7 +7155,7 @@
     "src": "e9b46c7e81"
   },
   "색상 없이 구별": {
-    "v": "Renk Olmadan Ayırt Et",
+    "v": "Renk Olmadan Farklılaştır",
     "src": "5555a78e6a"
   },
   "색상 초기화": {
@@ -7285,7 +7289,7 @@
     "src": "8cbbd63aa7"
   },
   "선택한 사용 패턴에 맞는 카테고리예요. 탭하면 만들어서 단축어를 한곳에 모을 수 있어요.": {
-    "v": "Bunlar kullanım biçiminize uyan kategoriler. Dokunarak oluşturun, İfadelerinizi tek yerde toplayın.",
+    "v": "Bunlar kullanım biçiminize uyan kategoriler. Dokunarak oluşturun, ifadelerinizi tek yerde toplayın.",
     "src": "57a4504040"
   },
   "선택한 시점의 데이터로 복원됩니다. 현재 데이터는 교체됩니다.": {
@@ -7298,7 +7302,7 @@
   },
   "설정 > [사용자 이름] > iCloud에서 로그인할 수 있습니다.": {
     "v": "Ayarlar > [Kullanıcı Adı] > iCloud bölümünden oturum açabilirsiniz.",
-    "src": "cafc41d516"
+    "src": "fd00460be8"
   },
   "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요.": {
     "v": "Ayarlar > Genel > Klavye > Metin Değiştirme'deki bir kısayolu yazıp boşluğa basın, ifadeye dönüşsün. Hemen ardından silmeye basarak geri alabilirsiniz.",
@@ -7310,15 +7314,15 @@
   },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
     "v": "İlk ekranı (İfade listesi veya klavye görünümü) Ayarlar > İlk ekran bölümünden seçebilir ya da araç çubuğundan hemen değiştirebilirsiniz",
-    "src": "97bb0d9bbe"
+    "src": "1552924f13"
   },
   "설정 > 키보드 > 키보드 레이아웃에서 '최근' 탭을 끌 수 있어요.": {
-    "v": "'Son Kullanılanlar' sekmesini Ayarlar > Klavye > Klavye düzeni bölümünden kapatabilirsiniz.",
+    "v": "'Son' sekmesini Ayarlar > Klavye > Klavye düzeni bölümünden kapatabilirsiniz.",
     "src": "8a319a45fb"
   },
   "설정 > 키보드에서 '전체 접근 허용'을 켜주세요": {
     "v": "Ayarlar > Klavye bölümünde 'Tam Erişime İzin Ver' seçeneğini açın",
-    "src": "3b70406a30"
+    "src": "f178d1a4c6"
   },
   "설정 → ClipKeyboard → '다른 앱에서 붙여넣기'를 '허용'으로 바꾸면 복사한 내용이 팝업 없이 바로 정리돼요.": {
     "v": "Ayarlar → ClipKeyboard → 'Diğer Uygulamalardan Yapıştır' bölümünde 'İzin Ver' seçerseniz kopyaladığınız içerik açılır pencere olmadan düzenlenir.",
@@ -7326,7 +7330,7 @@
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 바꾸면 팝업 없이 바로 정리돼요.": {
     "v": "Ayarlar → ClipKeyboard → Diğer Uygulamalardan Yapıştır → İzin Ver seçilirse, açılır pencere olmadan hemen düzenlenir.",
-    "src": "5487be8894"
+    "src": "d29b40fc3d"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 설정하면 팝업이 더 이상 뜨지 않습니다.": {
     "v": "Ayarlar → ClipKeyboard → Diğer Uygulamalardan Yapıştır → İzin Ver seçilirse açılır pencere artık görünmez.",
@@ -7337,7 +7341,7 @@
     "src": "16231e4d50"
   },
   "설정 → 디스플레이 및 밝기 → 텍스트 크기": {
-    "v": "Ayarlar → Ekran ve Parlaklık → Metin Boyutu",
+    "v": "Ayarlar → Ekran ve Parlaklık → Metin Puntosu",
     "src": "dffa43b358"
   },
   "설정 → 손쉬운 사용 → VoiceOver": {
@@ -7349,11 +7353,11 @@
     "src": "7fb9c1353d"
   },
   "설정 → 손쉬운 사용 → 디스플레이 및 텍스트 크기 → 색상 없이 구별": {
-    "v": "Ayarlar → Erişilebilirlik → Ekran ve Metin Boyutu → Renksiz Ayırt Et",
+    "v": "Ayarlar → Erişilebilirlik → Ekran ve Metin Puntosu → Renk Olmadan Farklılaştır",
     "src": "29badbe31c"
   },
   "설정 → 손쉬운 사용 → 음성 명령": {
-    "v": "Ayarlar → Erişilebilirlik → Ses Kontrolü",
+    "v": "Ayarlar → Erişilebilirlik → Sesle Denetim",
     "src": "3cb49a494d"
   },
   "설정 → 일반 → 키보드 → 키보드": {
@@ -7425,7 +7429,7 @@
     "src": "e8291faee7"
   },
   "설정에서 키 컬러를 고를 수 있어요. 일곱 가지 중에 고르면 앱과 키보드가 함께 그 색으로 바뀌어요": {
-    "v": "Ayarlar'a Tuş rengi eklendi. Yedi renkten birini seçin, uygulama ve klavye birlikte o renge geçer",
+    "v": "Ayarlar'a Vurgu rengi eklendi. Yedi renkten birini seçin, uygulama ve klavye birlikte o renge geçer",
     "src": "a661409c67"
   },
   "설정에서 키보드 연습하기를 뺐어요. 바로 위 키보드 설정 가이드가 같은 일을 하고 있었어요": {
@@ -7441,7 +7445,7 @@
     "src": "53cd11236a"
   },
   "설정을 열면 단축어를 몇 칸 더 만들 수 있는지 맨 위에 보여요": {
-    "v": "Ayarları açın, en üstte kaç İfade daha oluşturabileceğinizi görün",
+    "v": "Ayarları açın, en üstte kaç ifade daha oluşturabileceğinizi görün",
     "src": "afe3b888cd"
   },
   "설정을 열어 아래 두 단계를 순서대로 완료해주세요": {
@@ -7492,11 +7496,11 @@
     "src": "c22adfee02"
   },
   "설치 첫날, 자기 단축어가 없다. 무대 튜토리얼만 보인다.": {
-    "v": "İlk gün, kendi İfadesi yok. Yalnızca eğitim sahnesi görünür.",
+    "v": "İlk gün, kendi ifadesi yok. Yalnızca eğitim sahnesi görünür.",
     "src": "36fe57784a"
   },
   "설치당 단축어": {
-    "v": "Kurulum başına İfade",
+    "v": "Kurulum başına ifade",
     "src": "d9f0f5ff41"
   },
   "설치당 평균": {
@@ -7528,7 +7532,7 @@
     "src": "94d18a6f9d"
   },
   "셋을 눌러 본 뒤에는 직접 하나 만들어 보는 걸음으로 이어져요": {
-    "v": "Üçünü de denedikten sonra kendi İfadenizi oluşturursunuz",
+    "v": "Üçünü de denedikten sonra kendi ifadenizi oluşturursunuz",
     "src": "eeeb3c71a0"
   },
   "소개하는 이름": {
@@ -7604,7 +7608,7 @@
     "src": "61c5ed2bae"
   },
   "숨기면 이 단축어들이 탭에서 사라져서 찾기 어려워져요. 먼저 다른 카테고리로 옮기면 숨길 수 있어요.": {
-    "v": "Gizlerseniz bu İfadeler sekmelerden kalkar ve bulmak zorlaşır. Önce başka bir kategoriye taşıyın, sonra gizleyebilirsiniz.",
+    "v": "Gizlerseniz bu ifadeler sekmelerden kalkar ve bulmak zorlaşır. Önce başka bir kategoriye taşıyın, sonra gizleyebilirsiniz.",
     "src": "3cf1119e8b"
   },
   "숫자": {
@@ -7656,7 +7660,7 @@
     "src": "b37cd50e8c"
   },
   "스택 · 이미지 단축어 무제한": {
-    "v": "Sınırsız yığın · görsel ifadesi",
+    "v": "Sınırsız yığın · görsel ifade",
     "src": "e4bf4bb886"
   },
   "스택 개수 제한": {
@@ -7961,12 +7965,12 @@
     "src": "bd6f3f8b98"
   },
   "아이폰과 맥에서 단축어를 함께 써요 (베타)": {
-    "v": "İfadeler iPhone ve Mac arasında senkronize olur (beta)",
+    "v": "İfadeler iPhone ve Mac arasında eşzamanlanır (beta)",
     "src": "d90fae69d7"
   },
   "아이폰에서 바꾼 순서도 맥의 모든 화면에 그대로 반영": {
     "v": "iPhone'da değiştirilen sıra Mac'teki tüm ekranlara yansır",
-    "src": "f16491ac93"
+    "src": "78701b3f51"
   },
   "아이폰의 Pro와는 따로예요. Mac 앱은 한 번 사면 모든 기능이 열리고, 더 결제할 것이 없어요.": {
     "v": "iPhone'daki Pro'dan ayrıdır. Mac uygulamasını bir kez satın alın, tüm özellikler açılır ve ek ödeme gerekmez.",
@@ -8104,8 +8108,8 @@
     "src": "82575412e5"
   },
   "안녕하세요, {고객명}님. 주문번호 {주문번호} 교환 · 환불 요청 확인했습니다. 상품을 받은 뒤 2~3일 안에 처리해 드릴게요. 불편을 드려 죄송합니다.": {
-    "v": "Merhaba {Müşteri adı}, {Sipariş no} numaralı siparişinizin değişim · iade talebini aldım. Ürün elime ulaştıktan sonra 2~3 gün içinde işleme alacağım. Rahatsızlık için özür dilerim.",
-    "src": "cf8985c17c"
+    "v": "Merhaba {Müşteri adı}, {Sipariş no} numaralı siparişinizin değişim · iade talebini aldım. Ürün elime ulaştıktan sonra 2-3 gün içinde işleme alacağım. Rahatsızlık için özür dilerim.",
+    "src": "39c34dcd4b"
   },
   "안녕하세요, {수업명} 과제 제출합니다.\n학번: {학번}\n이름: {이름}\n첨부 파일 확인 부탁드립니다.": {
     "v": "Merhaba, {ders} ödevimi gönderiyorum.\nÖğrenci no: {öğrenci no}\nAd soyad: {isim}\nEkteki dosyayı kontrol edebilir misiniz?",
@@ -8161,7 +8165,7 @@
   },
   "앞뒤를 남기고 가운데만 줄여요. 앞이 비슷한 이름끼리도 구분돼요.": {
     "v": "Baştaki ve sondaki kısmı korur, ortayı kısaltır. Başı benzer olan adlar da ayırt edilebilir.",
-    "src": "74ec2e9cd2"
+    "src": "6e50c08324"
   },
   "앞에 세운 안내": {
     "v": "Öne alınan yönlendirme",
@@ -8232,12 +8236,12 @@
     "src": "89dc7d71c6"
   },
   "앱을 다시 깔거나 새 폰을 켜도, 켜기 전에는 iCloud 데이터를 당겨오지 않아요": {
-    "v": "Yeniden kurulumda veya yeni telefonda, eşitlemeyi açana kadar iCloud'dan hiçbir şey alınmaz",
+    "v": "Yeniden kurulumda veya yeni telefonda, eşzamanlamayı açana kadar iCloud'dan hiçbir şey alınmaz",
     "src": "003f6f3717"
   },
   "앱을 다시 열 때 잠깐 멈추던 것을 고쳤어요. 맥에서 복사한 것을 가져오느라 기다리던 자리를 화면 밖으로 옮겼어요": {
     "v": "Uygulamayı yeniden açarken yaşanan kısa donma düzeltildi. Mac'te kopyalananı beklemek artık ekran akışının dışında yapılıyor",
-    "src": "c32d803c2a"
+    "src": "cf06f657f6"
   },
   "앱을 연 설치": {
     "v": "Uygulamayı açan kurulumlar",
@@ -8261,7 +8265,7 @@
   },
   "앱을 열면 키보드가 올라온 모습 그대로, 눌러서 바로 써 볼 수 있어요": {
     "v": "Uygulamayı açın, klavyeyi başka yerlerdeki görünümüyle görün ve hemen dokunup deneyin",
-    "src": "3ceb147461"
+    "src": "1bd01614ff"
   },
   "앱을 열면 키보드가 올라온 모습이 그대로 보여요": {
     "v": "Uygulamayı açın, klavyeyi başka yerlerdeki görünümüyle görün",
@@ -8339,11 +8343,11 @@
     "src": "3950396e54"
   },
   "어떤 단축어를 알려 드릴까요?": {
-    "v": "Hangi ifadeyi istiyorsun?",
+    "v": "Hangi ifadeyi istiyorsunuz?",
     "src": "c32047b016"
   },
   "어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.": {
-    "v": "Bir kelimeden sonra hangi kısayolu eklediğinizi yalnızca bu cihazda sayar ve o kelimeyi tekrar yazınca kısayol düğmesinin yanında önce gösterir. Yazdıklarınız saklanmaz. Kapatırsanız öğrenilenler silinir.",
+    "v": "Bir kelimeden sonra hangi ifadeyi eklediğinizi yalnızca bu cihazda sayar ve o kelimeyi tekrar yazınca ifade düğmesinin yanında önce gösterir. Yazdıklarınız saklanmaz. Kapatırsanız öğrenilenler silinir.",
     "src": "aa1f5813cb"
   },
   "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.": {
@@ -8391,7 +8395,7 @@
     "src": "ae8c86df66"
   },
   "업무 · 개인처럼 나눠 담아요": {
-    "v": "İş · Kişisel gibi temalara ayırın",
+    "v": "İş · Kişisel gibi kategorilere ayırın",
     "src": "62d1489990"
   },
   "업무 · 개인처럼 나눠 담으면 찾기 쉬워요": {
@@ -8895,11 +8899,11 @@
     "src": "5f6a17e8ee"
   },
   "위 항목과 스택으로 묶기": {
-    "v": "Yukarıdaki öğeyle Yığın olarak birleştir",
+    "v": "Yukarıdaki öğeyle yığın olarak birleştir",
     "src": "fc20620c03"
   },
   "위 항목과 콤보로 묶기": {
-    "v": "Yukarıdaki öğeyle Kombo olarak birleştir",
+    "v": "Yukarıdaki öğeyle kombo olarak birleştir",
     "src": "1397bdc0e1"
   },
   "위의 버튼을 누르면 카드 목록으로 갑니다. 만들고 고치는 건 거기서 해요. 아래 키보드 탭을 한 번 더 눌러도 같은 곳을 오갑니다.": {
@@ -8911,7 +8915,7 @@
     "src": "7337d649c4"
   },
   "위젯에 보여 줄 즐겨찾기 단축어": {
-    "v": "Widget’ta gösterilecek favori ifade",
+    "v": "Widget'ta gösterilecek favori ifade",
     "src": "d1c6e95a27"
   },
   "위젯에 표시할 즐겨찾기 단축어를 선택합니다": {
@@ -8927,11 +8931,11 @@
     "src": "7c10a154df"
   },
   "음성 명령": {
-    "v": "Ses Denetimi",
+    "v": "Sesle Denetim",
     "src": "223ccee328"
   },
   "음성 명령: '탭 단축어 검색' 또는 '확인 탭' 말하기 → 반응 확인.": {
-    "v": "Ses Denetimi: 'İfade Ara'ya dokun' veya 'Tamam'a dokun' deyin → yanıtı kontrol edin.",
+    "v": "Sesle Denetim: 'İfade Ara'ya dokun' veya 'Tamam'a dokun' deyin → yanıtı kontrol edin.",
     "src": "bd7b37f028"
   },
   "음식": {
@@ -8994,7 +8998,7 @@
     "src": "2b7a68d640"
   },
   "이 기기에 동영상 파일이 없어요. 동영상은 iCloud로 옮겨지지 않아요": {
-    "v": "Video bu cihazda yok. Videolar iCloud ile eşitlenmez",
+    "v": "Video bu cihazda yok. Videolar iCloud ile eşzamanlanmaz",
     "src": "746b690d7e"
   },
   "이 기기에만 두기": {
@@ -9002,7 +9006,7 @@
     "src": "fc6304e857"
   },
   "이 기기의 단축어를 읽지 못했어요. 잠시 뒤 다시 해 주세요.": {
-    "v": "Bu cihazdaki ifadeler okunamadı. Birazdan tekrar dene.",
+    "v": "Bu cihazdaki ifadeler okunamadı. Birazdan tekrar deneyin.",
     "src": "333395cf79"
   },
   "이 단계 삭제": {
@@ -9262,8 +9266,8 @@
     "src": "be86093563"
   },
   "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 제어로 부를 수 있어요": {
-    "v": "Adı olmayan düğmelere artık VoiceOver ve Ses Denetimi için isimler verildi",
-    "src": "a2fc667de4"
+    "v": "Adı olmayan düğmelere artık VoiceOver ve Sesle Denetim için isimler verildi",
+    "src": "2c2f9b5d76"
   },
   "이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.": {
     "v": "Adı iOS belirledi. Yazdıklarınız ve ifadeleriniz hiçbir yere gönderilmez, yalnızca bu cihazda kalır.",
@@ -9290,7 +9294,7 @@
       "one": "Şimdiden %d dakika kazandınız. Pro ile sınırsız devam edin",
       "other": "Şimdiden %d dakika kazandınız. Pro ile sınırsız devam edin"
     },
-    "src": "e36e909b40"
+    "src": "10cf10dc3f"
   },
   "이미 ClipKeyboard로 %d분을 아꼈어요. Pro로 무제한으로 계속 아끼세요.": {
     "v": {
@@ -9348,23 +9352,23 @@
     "src": "d762bee0ea"
   },
   "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
-    "v": "Görsel İfadesi bir kuponsa, son kullanma tarihinden 3 gün önce ve 1 gün önce bildirim alırsınız. Tarihi olan diğer görsellerde 1 gün önce bildirim gelir. Metin yalnızca bu cihazda okunur.",
-    "src": "63c242ca7b"
+    "v": "Görsel ifade bir kuponsa, son kullanma tarihinden 3 gün önce ve 1 gün önce bildirim alırsınız. Tarihi olan diğer görsellerde 1 gün önce bildirim gelir. Metin yalnızca bu cihazda okunur.",
+    "src": "ae44c5156b"
   },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Görsel ifadeye dokunduğunuzda neyin kopyalandığı hemen görünür",
     "src": "9b24bc0f45"
   },
   "이미지 단축어를 누르면 미리보기 입력창에 바로 붙고, 보내면 그대로 올라가요": {
-    "v": "Görsel ifadesine dokunun, önizleme alanına hemen eklenir. Gönderirseniz olduğu gibi paylaşılır.",
+    "v": "Görsel ifadeye dokunun, önizleme alanına hemen eklenir. Gönderirseniz olduğu gibi paylaşılır.",
     "src": "c909951c13"
   },
   "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
-    "v": "Görsel İfadesinde yazan kupon son kullanma tarihini veya tarihi okur ve o gün gelmeden önce size bildirir.",
-    "src": "1d30a0b7e8"
+    "v": "Görsel ifadede yazan kupon son kullanma tarihini veya tarihi okur ve o gün gelmeden önce size bildirir.",
+    "src": "17937d7785"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
-    "v": "Görsel ifadesi tuşunun yuvarlak köşeleri de artık dokunuşa yanıt veriyor",
+    "v": "Görsel ifade tuşunun yuvarlak köşeleri de artık dokunuşa yanıt veriyor",
     "src": "0c98327df1"
   },
   "이미지 떼기": {
@@ -9812,11 +9816,11 @@
     "src": "e35ce33f54"
   },
   "자물쇠가 켜진 항목은 보안 단축어로 암호화되어 저장됩니다.": {
-    "v": "Kilidi açık olan öğeler güvenli ifade olarak şifrelenip kaydedilir.",
+    "v": "Kilitlenen öğeler güvenli ifade olarak şifrelenip kaydedilir.",
     "src": "79ce831bf6"
   },
   "자물쇠가 켜진 항목은 보안 단축어로 암호화되어 저장됩니다. 항목을 길게 누르면 위 항목과 스택으로 묶거나 풀 수 있어요.": {
-    "v": "Kilidi açık olan öğeler güvenli ifade olarak şifrelenip kaydedilir. Bir öğeye uzun basarak üstündeki öğeyle yığın yapabilir ya da yığını çözebilirsiniz.",
+    "v": "Kilitlenen öğeler güvenli ifade olarak şifrelenip kaydedilir. Bir öğeye uzun basarak üstündeki öğeyle yığın yapabilir ya da yığını çözebilirsiniz.",
     "src": "32c8576a89"
   },
   "자세히": {
@@ -9828,7 +9832,7 @@
     "src": "1c5683872d"
   },
   "자주 넣는 단축어 꺼내 주기": {
-    "v": "Sık kullanılan kısayolları öner",
+    "v": "Sık kullanılan ifadeleri öner",
     "src": "40ce387124"
   },
   "자주 넣은 글": {
@@ -9864,7 +9868,7 @@
     "src": "13a74fef33"
   },
   "자주 쓰는 말 이어서 추천": {
-    "v": "Sık yazdığınız sonraki ifadeyi önerir",
+    "v": "Sık yazdığınız sözlerin devamını önerir",
     "src": "b5cbf6d493"
   },
   "자주 쓰는 빈칸": {
@@ -9873,7 +9877,7 @@
   },
   "자주 쓰는 이메일 (선택 사항)": {
     "v": "Sık kullanılan e-posta (isteğe bağlı)",
-    "src": "6a87e208ab"
+    "src": "fee7e03d4b"
   },
   "자주 쓰는 정보를 먼저 등록해드릴게요.": {
     "v": "Önce sık kullandığınız bilgileri kaydedelim.",
@@ -9881,7 +9885,7 @@
   },
   "자주 쓰는 카테고리를 미리 만들어 드릴게요. 나중에 자유롭게 바꿀 수 있어요.": {
     "v": "Sık kullandığınız kategorileri sizin için önceden oluşturacağız. Sonra istediğiniz gibi değiştirebilirsiniz.",
-    "src": "558a5fc53e"
+    "src": "abcafe7702"
   },
   "자주 씀: %@": {
     "v": "Sık kullanılan: %@",
@@ -10032,7 +10036,7 @@
   },
   "저장된 보안 PIN을 삭제합니다": {
     "v": "Kayıtlı güvenlik PIN'i silinir",
-    "src": "9f05558b66"
+    "src": "3feefde4ff"
   },
   "저장된 클립보드 항목이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.": {
     "v": "Kayıtlı tüm pano öğeleri silinecek. Bu işlem geri alınamaz.",
@@ -10056,7 +10060,7 @@
   },
   "저장하는 도중 앱이 닫혀도 원본이 깨지지 않아요": {
     "v": "Kaydederken uygulama kapansa bile verileriniz bozulmaz",
-    "src": "f57839b480"
+    "src": "328fc62c26"
   },
   "저장하면 키보드가 이 모습이 돼요. 키를 눌러 뺄 것을 빼고, 제목·자물쇠는 목록에서 손보세요.": {
     "v": "Klavyeniz böyle görünecek. Çıkarmak istediğiniz tuşa dokunun; başlık ve kilitleri listeden düzenleyin.",
@@ -10076,7 +10080,7 @@
   },
   "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
     "v": "Kayıtlı bir ifadenin içeriğini söyler ve metin olarak aktarır.",
-    "src": "c3e17d960f"
+    "src": "6fa98c0cbe"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "v": "Kayıtlı bir ifadenin değerini panoya kopyalar.",
@@ -10278,7 +10282,7 @@
     "src": "2fb0421f41"
   },
   "정동석": {
-    "v": "Geod",
+    "v": "Jeot",
     "src": "91023b86ce"
   },
   "정류장 하나만큼 걸어갈 시간이에요.": {
@@ -10295,7 +10299,7 @@
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
     "v": "Düzenleme yapmak ifadeleri silmez. Bir kategoriyi sildiğinizde içindeki ifadeler Temel sekmesine taşınır.",
-    "src": "1b17ee9358"
+    "src": "ec4d65c4d5"
   },
   "정말 백업할까요?": {
     "v": "Yine de yedeklensin mi?",
@@ -10363,7 +10367,7 @@
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사돼요. 제어센터에 '값 복사' 버튼을 추가해 보세요": {
     "v": "Denetim Merkezi ve widget'lar artık uygulamayı açmadan kopyalıyor, Değer Kopyala düğmesini eklemeyi deneyin",
-    "src": "afa3f54f90"
+    "src": "6e0d62a4d7"
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사해요": {
     "v": "Denetim Merkezi ve widget'lardan uygulamayı açmadan kopyalayın",
@@ -10378,11 +10382,11 @@
     "src": "1a7a24c3af"
   },
   "조작 키 접기": {
-    "v": "Denetim tuşlarını gizle",
+    "v": "Kontrol tuşlarını gizle",
     "src": "613e7eeaa5"
   },
   "조작 키 크기": {
-    "v": "Denetim Tuşu Boyutu",
+    "v": "Kontrol Tuşu Boyutu",
     "src": "867f1acd4e"
   },
   "조작 키 펼치기": {
@@ -10760,7 +10764,7 @@
     "src": "966342687f"
   },
   "차분한 파랑이에요. 갈래 칩의 파랑과 나란히 서니 헷갈릴 수 있어요.": {
-    "v": "Sakin bir mavi. Tema çiplerinin mavisinin yanında durunca karışabilir.",
+    "v": "Sakin bir mavi. Kategori çiplerinin mavisinin yanında durunca karışabilir.",
     "src": "c395eae43d"
   },
   "창을 닫아도 앱은 백그라운드에서 계속 실행됩니다": {
@@ -10797,7 +10801,7 @@
   },
   "채우는 칸만 펼치고 나머지는 한 줄로 접어요. 빈칸이 여럿이어도 굴리지 않고 다 보입니다. 끄면 전부 펼쳐요.": {
     "v": "Yalnızca doldurduğunuz alan açılır, diğerleri tek satıra katlanır. Birden çok alan olsa da kaydırmadan hepsi görünür. Kapatırsanız hepsi açılır.",
-    "src": "2b64b3b33b"
+    "src": "0135618e20"
   },
   "채우는 칸이 뭔지 같은 문장을 값만 바꿔 두 줄로 보여줘요. { } 기호는 어디서도 안 보여요": {
     "v": "Doldurulacak alanın ne işe yaradığını görün: aynı cümle, farklı değerlerle iki satırda. Hiçbir yerde { } işareti görünmez",
@@ -10843,7 +10847,7 @@
     "src": "b571655d26"
   },
   "처음 실행에서 쓰임새를 고르면 자주 쓰는 갈래를 미리 만들어 드려요": {
-    "v": "İlk açılışta nasıl kullandığınızı seçin, sık kullanılan temaları sizin için hazırlayalım",
+    "v": "İlk açılışta nasıl kullandığınızı seçin, sık kullanılan kategorileri sizin için hazırlayalım",
     "src": "5f17890e8d"
   },
   "처음 써 본 사람": {
@@ -10927,12 +10931,12 @@
     "src": "5c6acbd13a"
   },
   "체크 도장은 언제나 연두예요. 축하 카드의 도장만 혼자 키 컬러를 따라가고 있었어요": {
-    "v": "Onay mührü her zaman sarımsı yeşil. Kutlama kartındaki mühür tek başına ana rengi izliyordu",
-    "src": "0e6c9a5266"
+    "v": "Onay mührü her zaman sarımsı yeşil. Kutlama kartındaki mühür tek başına vurgu rengini izliyordu",
+    "src": "61f6c51dd9"
   },
   "체크 표시는 언제나 연두예요. 골랐다는 말은 원래 자기 색을 갖고 있어서, 키 컬러를 따라가지 않아요": {
-    "v": "Onay işaretleri her zaman sarımsı yeşil. Seçmenin kendi rengi olduğundan ana rengi izlemez",
-    "src": "380d35ba66"
+    "v": "Onay işaretleri her zaman sarımsı yeşil. Seçmenin kendi rengi olduğundan vurgu rengini izlemez",
+    "src": "98dd57fc8f"
   },
   "체크섬을 통과했어요.": {
     "v": "Sağlama toplamı doğrulandı.",
@@ -11102,7 +11106,7 @@
   },
   "출근 보고": {
     "v": "Sabah kontrolü",
-    "src": "ebbdafaa53"
+    "src": "70ab2f87d9"
   },
   "출력 예시": {
     "v": "Çıktı önizleme",
@@ -11113,7 +11117,7 @@
     "src": "9d9c722000"
   },
   "취소": {
-    "v": "İptal",
+    "v": "Vazgeç",
     "src": "578d75b423"
   },
   "치면 떠오르는 단축어": {
@@ -11142,7 +11146,7 @@
   },
   "친구들에게 알리기 영상에서 큰 자리에 아낀 시간 대신 그걸 빗댄 것이 서요. 12.5km 달리기, 드라마 8편, 책 3권, 마라톤 4번처럼요": {
     "v": "Arkadaşlarınıza haber verin videosunda büyük yazıda artık kazandığınız süre yerine onun karşılığı yer alır: 12,5 km koşu, 8 bölüm dizi, 3 kitap, 4 maraton gibi",
-    "src": "f535197f88"
+    "src": "4afd615656"
   },
   "친구들에게 알리기를 누르면 영상을 먼저 보고 나서 보낼 수 있어요": {
     "v": "Arkadaşlarınıza haber verin düğmesine dokununca videoyu önce izleyip sonra gönderebilirsiniz",
@@ -11210,7 +11214,7 @@
   },
   "카드에 살며시 보여줄 한 줄, 비우면 자동 요약": {
     "v": "Kartta hafifçe görünecek bir satır, boşsa otomatik özet",
-    "src": "471cda0a06"
+    "src": "7901f5c7d1"
   },
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "v": "Kartın üzerindeki tüm rakamları girin",
@@ -11261,7 +11265,7 @@
     "src": "1b7ad2e7be"
   },
   "카테고리 색은 항상 표시돼요. 이 설정을 켜면 단축어 타입(템플릿·콤보·보안) 아이콘과 테두리, 심볼까지 함께 표시해 더 자세히 구분할 수 있어요. iOS '색상 없이 구별' 접근성 설정을 켜면 자동으로 표시됩니다.": {
-    "v": "Kategori renkleri her zaman görünür. Bunu açarsanız daha ayrıntılı ayırt etmek için ifade türü (şablon/kombo/güvenli) simgeleri, kenarlıklar ve semboller de gösterilir. iOS 'Renksiz Ayırt Et' erişilebilirlik ayarı açıksa otomatik açılır.",
+    "v": "Kategori renkleri her zaman görünür. Bunu açarsanız daha ayrıntılı ayırt etmek için ifade türü (şablon/kombo/güvenli) simgeleri, kenarlıklar ve semboller de gösterilir. iOS 'Renk Olmadan Farklılaştır' erişilebilirlik ayarı açıksa otomatik açılır.",
     "src": "3f94e9394b"
   },
   "카테고리 심볼": {
@@ -11297,7 +11301,7 @@
     "src": "8cfc65c32a"
   },
   "카테고리 칸과 단축어 카드에 보일 아이콘을 고릅니다. 이모지나 사진에서 올린 그림도 쓸 수 있어요.": {
-    "v": "Kategori kutularında ve ifade kartlarında görünecek simgeyi seçin. Emoji veya Fotoğraflar’dan bir görsel de kullanabilirsiniz.",
+    "v": "Kategori kutularında ve ifade kartlarında görünecek simgeyi seçin. Emoji veya Fotoğraflar'dan bir görsel de kullanabilirsiniz.",
     "src": "33175ea015"
   },
   "카테고리 칸에 내용 미리보기": {
@@ -11444,8 +11448,8 @@
     "src": "17fa569c64"
   },
   "켜면 앱에서 단축어를 눌렀을 때 복사하지 않고 편집 · 삭제 메뉴를 열어요. 복사는 길게 눌러서 해요. 키보드는 그대로예요.": {
-    "v": "Açıkken, uygulamada bir İfadeye dokunmak onu kopyalamaz, düzenleme ve silme menüsünü açar. Kopyalamak için basılı tutun. Klavye aynı kalır.",
-    "src": "2ed3bdc2e7"
+    "v": "Açıkken, uygulamada bir ifadeye dokunmak onu kopyalamaz, düzenleme ve silme menüsünü açar. Kopyalamak için basılı tutun. Klavye aynı kalır.",
+    "src": "22920c6ff0"
   },
   "켜셨다면 키보드를 한 번 띄우면 바로 '켜짐'으로 바뀌어요. iOS가 키보드가 뜰 때만 알려 줘서요.": {
     "v": "Açtıysanız klavyeyi bir kez açın, durum hemen Açık olarak değişir. iOS yalnızca klavye açılırken bildiriyor.",
@@ -11591,7 +11595,7 @@
     "src": "c019883740"
   },
   "클립보드 담기": {
-    "v": "Panoyu Yakala",
+    "v": "Panoyu Kaydet",
     "src": "a9914dba0c"
   },
   "클립보드 사용": {
@@ -11620,7 +11624,7 @@
   },
   "클립보드는 설정 > 내 데이터로, 사용 기록은 탭으로 자리를 바꿨어요": {
     "v": "Pano, Ayarlar › Verilerim altına taşındı; Kullanım ise sekme oldu.",
-    "src": "8743e35ef0"
+    "src": "e59165761a"
   },
   "클립보드에 복사": {
     "v": "Panoya Kopyala",
@@ -11671,7 +11675,7 @@
   },
   "클립키보드예요. 자주 쓰는 글을 단축어로 담아 두고 키보드에서 바로 넣는 앱이에요. 화면 맨 위에는 지금 보는 카테고리 이름이 있고, 두 번 탭하면 다른 카테고리를 고를 수 있어요. 오른쪽 위 추가 단추로 새 단축어를 만들어요.": {
     "v": "Burası ClipKeyboard. Sık kullandığınız metinleri ifade olarak kaydeder, klavyeden doğrudan eklersiniz. Ekranın en üstünde baktığınız kategorinin adı yer alır. Başka bir kategori seçmek için çift dokunun. Sağ üstteki Ekle düğmesiyle yeni bir ifade oluşturun.",
-    "src": "7ca620198a"
+    "src": "9c4b8ed31b"
   },
   "키 개수·높이·글자 크기·색을 취향대로 바꿀 수 있어요. 한 화면에 여덟 개를 띄우는 사람도 있습니다.": {
     "v": "Tuş sayısı, yükseklik, yazı boyutu, renkler: hepsi size kalmış. Bazı kişiler tek ekrana sekiz tuş sığdırıyor.",
@@ -11682,7 +11686,7 @@
     "src": "d57baead37"
   },
   "키 컬러": {
-    "v": "Tuş rengi",
+    "v": "Vurgu rengi",
     "src": "15eaab3734"
   },
   "키 크기와 개수": {
@@ -11714,12 +11718,12 @@
     "src": "678ee7da4c"
   },
   "키보드 '최근'에 담았어요: %@": {
-    "v": "Klavyede 'Son Kullanılanlar'a eklendi: %@",
+    "v": "Klavyede 'Son' sekmesine eklendi: %@",
     "src": "415a9cbd1b"
   },
   "키보드 검색에서 한글이 흩어지던 문제 수정, 이제 정확히 조합돼 찾아져요": {
     "v": "Klavye aramasında Korece harflerin dağılması düzeltildi, artık doğru birleşip bulunuyor",
-    "src": "38763963ab"
+    "src": "7a96e40eab"
   },
   "키보드 검색창에 한글을 칠 때 글자가 깨지던 것을 고쳤어요": {
     "v": "Klavye arama alanında Korece harflerin bozulması düzeltildi",
@@ -12000,7 +12004,7 @@
     "src": "d8f968c6f3"
   },
   "키보드에서 '최근'을 보려면 전체 접근 허용을 켜 주세요": {
-    "v": "Klavyede 'Son Kullanılanlar'ı görmek için Tam Erişime İzin Ver'i açın",
+    "v": "Klavyede 'Son' sekmesini görmek için Tam Erişime İzin Ver'i açın",
     "src": "f789b143d3"
   },
   "키보드에서 길게 누르면 값이 크게 보여요": {
@@ -12128,7 +12132,7 @@
   },
   "탭을 숨긴 카테고리의 단축어가 어디에도 보이지 않던 문제를 고쳤어요. 갈 수 있는 탭이 없으면 기본 탭에 모여요": {
     "v": "Sekmesi gizlenen kategorideki ifadelerin hiçbir yerde görünmemesi giderildi. Gidecek sekmesi olmayanlar Temel sekmesinde toplanır",
-    "src": "9c508e6139"
+    "src": "19502808be"
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Sekmeye bir kez daha dokunursanız ifade listesi ile klavye ekranı arasında geçiş yapabilirsiniz.",
@@ -12175,11 +12179,11 @@
     "src": "157651cb13"
   },
   "탭하면 빈칸만 채워서 저장해요": {
-    "v": "Boşlukları doldurup kaydetmek için dokunun",
+    "v": "Alanları doldurup kaydetmek için dokunun",
     "src": "315c2a6e52"
   },
   "탭하면 빈칸을 채워 붙여넣습니다": {
-    "v": "Boşlukları doldurup yapıştırmak için dokunun",
+    "v": "Alanları doldurup yapıştırmak için dokunun",
     "src": "c2423789b4"
   },
   "탭하면 선택을 해제합니다": {
@@ -12207,7 +12211,7 @@
     "src": "785c726ff4"
   },
   "탭하면 이 빈칸이 들어가고, 저장해 둔 값도 함께 따라옵니다": {
-    "v": "Bu boşluğu, kayıtlı değerleriyle birlikte ekler",
+    "v": "Bu alanı, kayıtlı değerleriyle birlikte ekler",
     "src": "ca8843e4e4"
   },
   "탭하면 추가 옵션, 꾹 누르면 클립보드에 복사": {
@@ -12215,7 +12219,7 @@
     "src": "34afd26aa2"
   },
   "탭하면 커서 자리에 빈칸이 들어갑니다": {
-    "v": "İmleç konumuna boşluk eklemek için dokunun",
+    "v": "İmleç konumuna alan eklemek için dokunun",
     "src": "9bcfa7f792"
   },
   "탭하면 클립보드에 복사, 꾹 누르면 추가 옵션": {
@@ -12231,7 +12235,7 @@
     "src": "56fda1a0f2"
   },
   "탭하여 Combo에 포함하거나 제외합니다": {
-    "v": "Kombo'ya dahil etmek veya çıkarmak için dokunun",
+    "v": "Komboya dahil etmek veya çıkarmak için dokunun",
     "src": "1aa5947e6e"
   },
   "탭하여 복사": {
@@ -12551,11 +12555,11 @@
     "src": "8a723559b5"
   },
   "플레이스홀더 값 관리": {
-    "v": "Yer tutucu değerlerini yönet",
+    "v": "Alan değerlerini yönet",
     "src": "e644adba09"
   },
   "플레이스홀더 값 관리를 단축어 목록과 편집 화면에서 바로 열 수 있어요": {
-    "v": "Yer tutucu değerlerini ifade listesinden ve düzenleme ekranından açabilirsiniz",
+    "v": "Alan değerlerini ifade listesinden ve düzenleme ekranından açabilirsiniz",
     "src": "00a78edfbb"
   },
   "플레이스홀더와 변수로 갈려 있던 말을 빈칸 하나로 맞췄어요": {
@@ -12616,7 +12620,7 @@
   },
   "하나만 계속 쓰는 사람": {
     "v": "Tek ifadeyi çok kullanan",
-    "src": "4e5d7ccdf5"
+    "src": "b8bcdd82cc"
   },
   "하나만 쓰는": {
     "v": "Tek ifade",
@@ -12784,7 +12788,7 @@
   },
   "한꺼번에 가져올 때 저장하기 전에 키보드 모습으로 보여줘요. 키를 눌러 뺄 것만 빼면 돼요": {
     "v": "Toplu içe aktarılanlar kaydetmeden önce klavye görünümünde gösterilir, hariç tutmak için bir tuşa dokunun",
-    "src": "57b22ef807"
+    "src": "5b106062b0"
   },
   "한꺼번에 가져옴": {
     "v": "Toplu içe aktarıldı",
@@ -12852,7 +12856,7 @@
   },
   "현재 데이터를 iCloud에 백업합니다": {
     "v": "Mevcut veriler iCloud'a yedeklenir",
-    "src": "724c3b0ae1"
+    "src": "c4b21fd222"
   },
   "현재 선택됨": {
     "v": "Şu an seçili",

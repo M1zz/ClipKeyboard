@@ -12,5 +12,5 @@
 /* Camera permission (bulk import OCR) */
 "NSCameraUsageDescription" = "Pro nasnímání karet či dokumentů a rozpoznání textu je potřeba přístup k fotoaparátu.";
 
-/* Face ID permission (secure memos) */
-"NSFaceIDUsageDescription" = "K zabezpečeným poznámkám je potřeba Face ID.";
+/* Face ID permission (secure snippets) */
+"NSFaceIDUsageDescription" = "K zabezpečeným frázím je potřeba Face ID.";

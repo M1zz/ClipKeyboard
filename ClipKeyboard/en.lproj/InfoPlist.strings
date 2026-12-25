@@ -9,5 +9,5 @@
 /* Camera permission (bulk import OCR) */
 "NSCameraUsageDescription" = "Camera access is needed to capture cards or documents and recognize their text.";
 
-/* Face ID permission (secure memos) */
-"NSFaceIDUsageDescription" = "Face ID is required to access secure memos.";
+/* Face ID permission (secure snippets) */
+"NSFaceIDUsageDescription" = "Face ID is required to access secure snippets.";

@@ -4242,7 +4242,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "„Vollzugriff erlauben“ einschalten ✓"
+            "value" : "„Vollen Zugriff erlauben“ einschalten ✓"
           }
         },
         "el" : {
@@ -4266,7 +4266,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ota käyttöön ”Salli täysi pääsy” ✓"
+            "value" : "Ota käyttöön ”Salli täysi käyttöoikeus” ✓"
           }
         },
         "fr" : {
@@ -4302,13 +4302,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slå på «Tillat full tilgang» ✓"
+            "value" : "Slå på «Gi full tilgang» ✓"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zet 'Sta volledige toegang toe' aan ✓"
+            "value" : "Zet 'Geef volledige toegang' aan ✓"
           }
         },
         "pl" : {
@@ -4338,7 +4338,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิด 'อนุญาตการเข้าถึงแบบเต็ม' ✓"
+            "value" : "เปิด 'อนุญาตการเข้าถึงทั้งหมด' ✓"
           }
         },
         "tr" : {
@@ -4391,7 +4391,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktiviere „Vollzugriff erlauben“ und tippe auf „Erlauben“"
+            "value" : "Aktiviere „Vollen Zugriff erlauben“ und tippe auf „Erlauben“"
           }
         },
         "el" : {
@@ -4415,7 +4415,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Laita päälle ”Salli täysi pääsy” ja napauta ”Salli”"
+            "value" : "Laita päälle ”Salli täysi käyttöoikeus” ja napauta ”Salli”"
           }
         },
         "fr" : {
@@ -4451,13 +4451,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slå på «Tillat full tilgang» og trykk på «Tillat»"
+            "value" : "Slå på «Gi full tilgang» og trykk på «Tillat»"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zet 'Sta volledige toegang toe' aan en tik op 'Sta toe'"
+            "value" : "Zet 'Geef volledige toegang' aan en tik op 'Sta toe'"
           }
         },
         "pl" : {
@@ -4487,7 +4487,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิด 'อนุญาตการเข้าถึงแบบเต็ม' แล้วแตะ 'อนุญาต'"
+            "value" : "เปิด 'อนุญาตการเข้าถึงทั้งหมด' แล้วแตะ 'อนุญาต'"
           }
         },
         "tr" : {
@@ -4541,7 +4541,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schalte „Vollzugriff erlauben“ ein"
+            "value" : "Schalte „Vollen Zugriff erlauben“ ein"
           }
         },
         "el" : {
@@ -4565,7 +4565,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ota käyttöön ”Salli täysi pääsy”"
+            "value" : "Ota käyttöön ”Salli täysi käyttöoikeus”"
           }
         },
         "fr" : {
@@ -4595,13 +4595,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slå på «Tillat full tilgang»"
+            "value" : "Slå på «Gi full tilgang»"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zet 'Sta volledige toegang toe' aan"
+            "value" : "Zet 'Geef volledige toegang' aan"
           }
         },
         "pl" : {
@@ -4631,7 +4631,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "โปรดเปิด 'อนุญาตการเข้าถึงแบบเต็ม'"
+            "value" : "โปรดเปิด 'อนุญาตการเข้าถึงทั้งหมด'"
           }
         },
         "tr" : {
@@ -6580,7 +6580,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dobrý den, {Jméno zákazníka}. Vaše objednávka byla dnes odeslána. Číslo zásilky je {Číslo zásilky}, obvykle dorazí do 1–2 dnů. Děkujeme."
+            "value" : "Dobrý den, {Jméno zákazníka}. Vaše objednávka byla dnes odeslána. Číslo zásilky je {Číslo zásilky}, obvykle dorazí do 1-2 dnů. Děkujeme."
           }
         },
         "da" : {
@@ -6592,19 +6592,19 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hallo {Kundenname}, Ihre Bestellung wurde heute versendet. Die Sendungsnummer lautet {Sendungsnummer}. Sie kommt meist innerhalb von 1–2 Tagen an. Vielen Dank."
+            "value" : "Hallo {Kundenname}, Ihre Bestellung wurde heute versendet. Die Sendungsnummer lautet {Sendungsnummer}. Sie kommt meist innerhalb von 1-2 Tagen an. Vielen Dank."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Γεια σας, {Όνομα πελάτη}. Η παραγγελία σας στάλθηκε σήμερα. Ο αριθμός αποστολής είναι {Αριθμός αποστολής} και συνήθως φτάνει σε 1–2 ημέρες. Ευχαριστούμε."
+            "value" : "Γεια σας, {Όνομα πελάτη}. Η παραγγελία σας στάλθηκε σήμερα. Ο αριθμός αποστολής είναι {Αριθμός αποστολής} και συνήθως φτάνει σε 1-2 ημέρες. Ευχαριστούμε."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hi {Customer name}, your order shipped today. The tracking number is {Tracking number}, and it usually arrives within 1–2 days. Thank you."
+            "value" : "Hi {Customer name}, your order shipped today. The tracking number is {Tracking number}, and it usually arrives within 1-2 days. Thank you."
           }
         },
         "es" : {
@@ -6616,7 +6616,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hei {Asiakkaan nimi}, tilauksesi lähti tänään. Seurantanumero on {Seurantanumero}, ja paketti saapuu yleensä 1–2 päivässä. Kiitos."
+            "value" : "Hei {Asiakkaan nimi}, tilauksesi lähti tänään. Seurantanumero on {Seurantanumero}, ja paketti saapuu yleensä 1-2 päivässä. Kiitos."
           }
         },
         "fr" : {
@@ -6646,7 +6646,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hei {Kundenavn}, bestillingen din er sendt i dag. Sporingsnummeret er {Sporingsnummer}, og den kommer vanligvis fram innen 1–2 dager. Takk."
+            "value" : "Hei {Kundenavn}, bestillingen din er sendt i dag. Sporingsnummeret er {Sporingsnummer}, og den kommer vanligvis fram innen 1-2 dager. Takk."
           }
         },
         "nl" : {
@@ -6658,7 +6658,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dzień dobry, {Imię klienta}. Zamówienie zostało dziś wysłane. Numer przesyłki to {Numer przesyłki}, zwykle dociera w 1–2 dni. Dziękujemy."
+            "value" : "Dzień dobry, {Imię klienta}. Zamówienie zostało dziś wysłane. Numer przesyłki to {Numer przesyłki}, zwykle dociera w 1-2 dni. Dziękujemy."
           }
         },
         "pt-BR" : {
@@ -6670,13 +6670,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "{Имя клиента}, ваш заказ отправлен сегодня. Номер отслеживания: {Номер отслеживания}. Обычно посылка приходит за 1–2 дня. Спасибо."
+            "value" : "{Имя клиента}, ваш заказ отправлен сегодня. Номер отслеживания: {Номер отслеживания}. Обычно посылка приходит за 1-2 дня. Спасибо."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hej {Kundnamn}, din beställning skickades idag. Spårningsnumret är {Spårningsnummer} och paketet brukar komma fram inom 1–2 dagar. Tack."
+            "value" : "Hej {Kundnamn}, din beställning skickades idag. Spårningsnumret är {Spårningsnummer} och paketet brukar komma fram inom 1-2 dagar. Tack."
           }
         },
         "th" : {
@@ -16572,19 +16572,19 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ – %2$@"
+            "value" : "%1$@ - %2$@"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ – %2$@"
+            "value" : "%1$@ - %2$@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ – %2$@"
+            "value" : "%1$@ - %2$@"
           }
         },
         "es" : {
@@ -16596,7 +16596,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ – %2$@"
+            "value" : "%1$@ - %2$@"
           }
         },
         "fr" : {
@@ -16614,7 +16614,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ – %2$@"
+            "value" : "%1$@ - %2$@"
           }
         },
         "ja" : {
@@ -16638,13 +16638,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ – %2$@"
+            "value" : "%1$@ - %2$@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ – %2$@"
+            "value" : "%1$@ - %2$@"
           }
         },
         "ru" : {
@@ -16668,7 +16668,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ – %2$@"
+            "value" : "%1$@ - %2$@"
           }
         },
         "vi" : {
@@ -179901,7 +179901,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Включите «Увеличение контраста», и бледный текст с линиями станут чётче"
+            "value" : "Включите «Увеличение контрастности», и бледный текст с линиями станут чётче"
           }
         },
         "sv" : {
@@ -254682,19 +254682,19 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zählt nur, was Nutzer selbst gespeichert haben (die 4 Beispiele aus dem Onboarding sind nicht dabei). Die Stufen liegen eng um das kostenlose Limit von 10, und 9 wird einzeln gezählt: Diese Nutzer sind einen Platz entfernt, die Gruppe, die ein Rabattangebot erreicht. Häufen sich Werte bei 1–3, fangen Leute an und hören auf."
+            "value" : "Zählt nur, was Nutzer selbst gespeichert haben (die 4 Beispiele aus dem Onboarding sind nicht dabei). Die Stufen liegen eng um das kostenlose Limit von 10, und 9 wird einzeln gezählt: Diese Nutzer sind einen Platz entfernt, die Gruppe, die ein Rabattangebot erreicht. Häufen sich Werte bei 1-3, fangen Leute an und hören auf."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Μετράει μόνο ό,τι αποθήκευσαν οι ίδιοι οι χρήστες (τα 4 δείγματα της εισαγωγής δεν υπολογίζονται). Τα διαστήματα είναι πυκνά γύρω από το δωρεάν όριο των 10, και το 9 μετράται χωριστά: είναι όσοι απέχουν μία θέση, η ομάδα που μπορεί να φτάσει μια προσφορά έκπτωσης. Αν οι περισσότεροι συγκεντρώνονται στο 1–3, ξεκινούν και σταματούν."
+            "value" : "Μετράει μόνο ό,τι αποθήκευσαν οι ίδιοι οι χρήστες (τα 4 δείγματα της εισαγωγής δεν υπολογίζονται). Τα διαστήματα είναι πυκνά γύρω από το δωρεάν όριο των 10, και το 9 μετράται χωριστά: είναι όσοι απέχουν μία θέση, η ομάδα που μπορεί να φτάσει μια προσφορά έκπτωσης. Αν οι περισσότεροι συγκεντρώνονται στο 1-3, ξεκινούν και σταματούν."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Counts only what users saved themselves (the 4 onboarding samples are excluded). The buckets are tight around the free limit of 10, and 9 is counted on its own: those are one slot away, the group a discount offer can reach. A pile-up at 1–3 means people start and stop."
+            "value" : "Counts only what users saved themselves (the 4 onboarding samples are excluded). The buckets are tight around the free limit of 10, and 9 is counted on its own: those are one slot away, the group a discount offer can reach. A pile-up at 1-3 means people start and stop."
           }
         },
         "es" : {
@@ -254706,7 +254706,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Laskee vain käyttäjien itse tallentamat (4 esittelyfraasia ei lasketa). Ryhmät on jaettu tiiviisti ilmaisen rajan (10) ympärille, ja 9 lasketaan erikseen: heiltä puuttuu yksi paikka, ja alennustarjous tavoittaa heidät. Jos 1–3 kasautuu, ihmiset aloittavat mutta lopettavat kesken."
+            "value" : "Laskee vain käyttäjien itse tallentamat (4 esittelyfraasia ei lasketa). Ryhmät on jaettu tiiviisti ilmaisen rajan (10) ympärille, ja 9 lasketaan erikseen: heiltä puuttuu yksi paikka, ja alennustarjous tavoittaa heidät. Jos 1-3 kasautuu, ihmiset aloittavat mutta lopettavat kesken."
           }
         },
         "fr" : {
@@ -254742,7 +254742,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Antall fraser brukerne har lagret selv (de 4 eksempelfrasene fra oppstarten er ikke med). Gruppene er smale rundt gratisgrensen på 10, og 9 telles for seg: de har én plass igjen, og er gruppen et rabattilbud kan nå. Mange på 1–3 betyr at folk begynner og gir opp."
+            "value" : "Antall fraser brukerne har lagret selv (de 4 eksempelfrasene fra oppstarten er ikke med). Gruppene er smale rundt gratisgrensen på 10, og 9 telles for seg: de har én plass igjen, og er gruppen et rabattilbud kan nå. Mange på 1-3 betyr at folk begynner og gir opp."
           }
         },
         "nl" : {
@@ -254754,7 +254754,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Liczy tylko to, co użytkownicy zapisali sami (bez 4 przykładów z wprowadzenia). Przedziały są gęste wokół darmowego limitu 10, a 9 liczy się osobno: to osoby z jednym wolnym miejscem, do których trafia oferta zniżki. Skupisko przy 1–3 oznacza, że ludzie zaczynają i przerywają."
+            "value" : "Liczy tylko to, co użytkownicy zapisali sami (bez 4 przykładów z wprowadzenia). Przedziały są gęste wokół darmowego limitu 10, a 9 liczy się osobno: to osoby z jednym wolnym miejscem, do których trafia oferta zniżki. Skupisko przy 1-3 oznacza, że ludzie zaczynają i przerywają."
           }
         },
         "pt-BR" : {
@@ -254772,7 +254772,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Visar bara det användarna sparat själva (de 4 exemplen från introduktionen räknas inte). Grupperna är tätt runt gränsen på 10 i gratisversionen, och 9 räknas för sig: de har en plats kvar, och det är dem ett rabatterbjudande når. Många på 1–3 betyder att folk börjar men slutar."
+            "value" : "Visar bara det användarna sparat själva (de 4 exemplen från introduktionen räknas inte). Grupperna är tätt runt gränsen på 10 i gratisversionen, och 9 räknas för sig: de har en plats kvar, och det är dem ett rabatterbjudande når. Många på 1-3 betyder att folk börjar men slutar."
           }
         },
         "th" : {
@@ -260038,7 +260038,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouvella phrase"
+            "value" : "Nouvelle phrase"
           }
         },
         "id" : {
@@ -260468,7 +260468,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Écran Nouvella phrase"
+            "value" : "Écran Nouvelle phrase"
           }
         },
         "id" : {
@@ -260617,7 +260617,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Écran Nouvella phrase simplifié, boutons de remplissage plus clairs et meilleure aide sur les variables"
+            "value" : "Écran Nouvelle phrase simplifié, boutons de remplissage plus clairs et meilleure aide sur les variables"
           }
         },
         "id" : {
@@ -260760,7 +260760,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’écran Nouvella phrase n’est plus replié. Tout est affiché dès le départ, à la création comme à la modification"
+            "value" : "L’écran Nouvelle phrase n’est plus replié. Tout est affiché dès le départ, à la création comme à la modification"
           }
         },
         "id" : {
@@ -260903,7 +260903,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’écran Nouvella phrase ne regarde plus votre presse-papiers à l’ouverture. Coller se fait désormais avec un bouton"
+            "value" : "L’écran Nouvelle phrase ne regarde plus votre presse-papiers à l’ouverture. Coller se fait désormais avec un bouton"
           }
         },
         "id" : {
@@ -272038,7 +272038,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktiviere in Einstellungen > Tastatur „Vollzugriff erlauben“"
+            "value" : "Aktiviere in Einstellungen > Tastatur „Vollen Zugriff erlauben“"
           }
         },
         "el" : {
@@ -272062,7 +272062,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ota ”Salli täysi pääsy” käyttöön kohdassa Asetukset > Näppäimistö"
+            "value" : "Ota ”Salli täysi käyttöoikeus” käyttöön kohdassa Asetukset > Näppäimistö"
           }
         },
         "fr" : {
@@ -272092,13 +272092,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slå på «Tillat full tilgang» i Innstillinger › Tastatur"
+            "value" : "Slå på «Gi full tilgang» i Innstillinger › Tastatur"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zet 'Sta volledige toegang toe' aan bij Instellingen > Toetsenbord"
+            "value" : "Zet 'Geef volledige toegang' aan bij Instellingen > Toetsenbord"
           }
         },
         "pl" : {
@@ -272128,7 +272128,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิด 'อนุญาตการเข้าถึงแบบเต็ม' ที่ การตั้งค่า › แป้นพิมพ์"
+            "value" : "เปิด 'อนุญาตการเข้าถึงทั้งหมด' ที่ การตั้งค่า › แป้นพิมพ์"
           }
         },
         "tr" : {
@@ -299169,7 +299169,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dobrý den, {Jméno zákazníka}. Vaši žádost o výměnu nebo vrácení u objednávky {Číslo objednávky} jsme přijali. Vyřídíme ji do 2–3 dnů od doručení zboží zpět. Omlouváme se za potíže."
+            "value" : "Dobrý den, {Jméno zákazníka}. Vaši žádost o výměnu nebo vrácení u objednávky {Číslo objednávky} jsme přijali. Vyřídíme ji do 2-3 dnů od doručení zboží zpět. Omlouváme se za potíže."
           }
         },
         "da" : {
@@ -299181,19 +299181,19 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guten Tag {Kundenname}, Ihre Anfrage zu Umtausch oder Erstattung für Bestellung {Bestellnummer} habe ich erhalten. Ich bearbeite sie innerhalb von 2–3 Tagen nach Eingang der Ware. Entschuldigen Sie die Umstände."
+            "value" : "Guten Tag {Kundenname}, Ihre Anfrage zu Umtausch oder Erstattung für Bestellung {Bestellnummer} habe ich erhalten. Ich bearbeite sie innerhalb von 2-3 Tagen nach Eingang der Ware. Entschuldigen Sie die Umstände."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Γεια σας, {Όνομα πελάτη}. Έλαβα το αίτημα αλλαγής ή επιστροφής για την παραγγελία {Αριθμός παραγγελίας}. Θα το διεκπεραιώσω σε 2–3 ημέρες από την παραλαβή του προϊόντος. Συγγνώμη για την ταλαιπωρία."
+            "value" : "Γεια σας, {Όνομα πελάτη}. Έλαβα το αίτημα αλλαγής ή επιστροφής για την παραγγελία {Αριθμός παραγγελίας}. Θα το διεκπεραιώσω σε 2-3 ημέρες από την παραλαβή του προϊόντος. Συγγνώμη για την ταλαιπωρία."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hello {Customer name}, I've received your exchange or refund request for order {Order number}. It will be processed within 2–3 days of the item arriving back. Sorry for the inconvenience."
+            "value" : "Hello {Customer name}, I've received your exchange or refund request for order {Order number}. It will be processed within 2-3 days of the item arriving back. Sorry for the inconvenience."
           }
         },
         "es" : {
@@ -299205,7 +299205,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hei {Asiakkaan nimi}, sain vaihto- tai palautuspyyntösi tilaukselle {Tilausnumero}. Käsittelen sen 2–3 päivässä siitä, kun tuote on palannut. Pahoittelen vaivaa."
+            "value" : "Hei {Asiakkaan nimi}, sain vaihto- tai palautuspyyntösi tilaukselle {Tilausnumero}. Käsittelen sen 2-3 päivässä siitä, kun tuote on palannut. Pahoittelen vaivaa."
           }
         },
         "fr" : {
@@ -299235,7 +299235,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hei, {Kundenavn}. Jeg har mottatt forespørselen din om bytte eller refusjon for ordre {Ordrenummer}. Den behandles innen 2–3 dager etter at varen er kommet tilbake. Beklager bryderiet."
+            "value" : "Hei, {Kundenavn}. Jeg har mottatt forespørselen din om bytte eller refusjon for ordre {Ordrenummer}. Den behandles innen 2-3 dager etter at varen er kommet tilbake. Beklager bryderiet."
           }
         },
         "nl" : {
@@ -299247,7 +299247,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dzień dobry, {Imię klienta}. Otrzymaliśmy prośbę o wymianę lub zwrot zamówienia {Numer zamówienia}. Zajmiemy się nią w 2–3 dni od odesłania produktu. Przepraszamy za kłopot."
+            "value" : "Dzień dobry, {Imię klienta}. Otrzymaliśmy prośbę o wymianę lub zwrot zamówienia {Numer zamówienia}. Zajmiemy się nią w 2-3 dni od odesłania produktu. Przepraszamy za kłopot."
           }
         },
         "pt-BR" : {
@@ -299259,13 +299259,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Здравствуйте, {Имя клиента}. Заявка на обмен или возврат по заказу {Номер заказа} принята. Оформим в течение 2–3 дней после получения товара. Приносим извинения за неудобства."
+            "value" : "Здравствуйте, {Имя клиента}. Заявка на обмен или возврат по заказу {Номер заказа} принята. Оформим в течение 2-3 дней после получения товара. Приносим извинения за неудобства."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hej {Kundnamn}, jag har tagit emot din begäran om byte eller återbetalning för beställning {Beställningsnummer}. Den hanteras inom 2–3 dagar efter att varan har kommit tillbaka. Ursäkta besväret."
+            "value" : "Hej {Kundnamn}, jag har tagit emot din begäran om byte eller återbetalning för beställning {Beställningsnummer}. Den hanteras inom 2-3 dagar efter att varan har kommit tillbaka. Ursäkta besväret."
           }
         },
         "th" : {
@@ -304907,7 +304907,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิดแอปเพื่อดูวิธีเปิดการเข้าถึงแบบเต็ม"
+            "value" : "เปิดแอปเพื่อดูวิธีเปิดการเข้าถึงทั้งหมด"
           }
         },
         "tr" : {
@@ -310157,7 +310157,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Passinumerossa on 6–9 kirjainta ja numeroa"
+            "value" : "Passinumerossa on 6-9 kirjainta ja numeroa"
           }
         },
         "fr" : {
@@ -339833,6 +339833,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "名前のなかったボタンに名前を付け、VoiceOverと音声コントロールで呼び出せます"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 명령으로 부를 수 있어요"
           }
         },
         "nb" : {
@@ -369676,7 +369682,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vollzugriff erlauben"
+            "value" : "Vollen Zugriff erlauben"
           }
         },
         "el" : {
@@ -369700,7 +369706,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salli täysi pääsy"
+            "value" : "Salli täysi käyttöoikeus"
           }
         },
         "fr" : {
@@ -369730,13 +369736,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tillat full tilgang"
+            "value" : "Gi full tilgang"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sta volledige toegang toe"
+            "value" : "Geef volledige toegang"
           }
         },
         "pl" : {
@@ -369766,7 +369772,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "อนุญาตการเข้าถึงแบบเต็ม"
+            "value" : "อนุญาตการเข้าถึงทั้งหมด"
           }
         },
         "tr" : {
@@ -369916,7 +369922,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิดการเข้าถึงแบบเต็ม"
+            "value" : "เปิดการเข้าถึงทั้งหมด"
           }
         },
         "tr" : {
@@ -370065,7 +370071,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ดูว่าการเข้าถึงแบบเต็มคืออะไรและเปิดอย่างไร"
+            "value" : "ดูว่าการเข้าถึงทั้งหมดคืออะไรและเปิดอย่างไร"
           }
         },
         "tr" : {
@@ -370142,7 +370148,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salli täysi pääsy"
+            "value" : "Salli täysi käyttöoikeus"
           }
         },
         "fr" : {
@@ -370172,13 +370178,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tillat full tilgang"
+            "value" : "Gi full tilgang"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sta volledige toegang toe"
+            "value" : "Geef volledige toegang"
           }
         },
         "pl" : {
@@ -370208,7 +370214,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "อนุญาตการเข้าถึงแบบเต็ม"
+            "value" : "อนุญาตการเข้าถึงทั้งหมด"
           }
         },
         "tr" : {
@@ -371143,7 +371149,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Puhelinnumerossa on 7–15 numeroa"
+            "value" : "Puhelinnumerossa on 7-15 numeroa"
           }
         },
         "fr" : {
@@ -413186,7 +413192,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "แต่ละขั้นตอนนับแยกกัน หากเปิดแล้วแต่ไม่แสดง แสดงว่ายังไม่ได้เรียกใช้ หรือใช้โดยไม่ได้เปิดการเข้าถึงแบบเต็ม จึงไม่มีร่องรอย การใช้ข้อความด่วนนับทุกคนที่ใช้จริง ทั้งจากคีย์บอร์ดและการคัดลอกในแอป ไม่รวมบันทึกเก่า %d รายการที่ไม่มีตัวชี้วัดใหม่"
+            "value" : "แต่ละขั้นตอนนับแยกกัน หากเปิดแล้วแต่ไม่แสดง แสดงว่ายังไม่ได้เรียกใช้ หรือใช้โดยไม่ได้เปิดการเข้าถึงทั้งหมด จึงไม่มีร่องรอย การใช้ข้อความด่วนนับทุกคนที่ใช้จริง ทั้งจากคีย์บอร์ดและการคัดลอกในแอป ไม่รวมบันทึกเก่า %d รายการที่ไม่มีตัวชี้วัดใหม่"
           }
         },
         "tr" : {
@@ -426284,7 +426290,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tippe in der Tastaturliste auf ClipKeyboard und schalte dann „Vollzugriff erlauben“ ein.\nDie Tastatur braucht ihn, um die in der App gespeicherten Textbausteine zu holen. Was du tippst, verlässt dein Gerät nie."
+            "value" : "Tippe in der Tastaturliste auf ClipKeyboard und schalte dann „Vollen Zugriff erlauben“ ein.\nDie Tastatur braucht ihn, um die in der App gespeicherten Textbausteine zu holen. Was du tippst, verlässt dein Gerät nie."
           }
         },
         "el" : {
@@ -426308,7 +426314,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Napauta näppäimistöluettelossa ClipKeyboard ja ota sitten käyttöön ”Salli täysi pääsy”.\nNäppäimistö tarvitsee sen hakeakseen sovellukseen tallennetut fraasit. Kirjoittamasi teksti ei poistu laitteesta."
+            "value" : "Napauta näppäimistöluettelossa ClipKeyboard ja ota sitten käyttöön ”Salli täysi käyttöoikeus”.\nNäppäimistö tarvitsee sen hakeakseen sovellukseen tallennetut fraasit. Kirjoittamasi teksti ei poistu laitteesta."
           }
         },
         "fr" : {
@@ -426344,13 +426350,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trykk på ClipKeyboard i tastaturlisten, og slå på «Tillat full tilgang».\nTastaturet trenger det for å hente fraser som er lagret i appen. Det du skriver forlater aldri enheten."
+            "value" : "Trykk på ClipKeyboard i tastaturlisten, og slå på «Gi full tilgang».\nTastaturet trenger det for å hente fraser som er lagret i appen. Det du skriver forlater aldri enheten."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tik in de lijst met toetsenborden op ClipKeyboard en zet 'Sta volledige toegang toe' aan.\nHet toetsenbord heeft dit nodig om bij de fragmenten uit de app te komen. Wat je typt, verlaat je apparaat nooit."
+            "value" : "Tik in de lijst met toetsenborden op ClipKeyboard en zet 'Geef volledige toegang' aan.\nHet toetsenbord heeft dit nodig om bij de fragmenten uit de app te komen. Wat je typt, verlaat je apparaat nooit."
           }
         },
         "pl" : {
@@ -426380,7 +426386,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "แตะ ClipKeyboard ในรายการคีย์บอร์ด แล้วเปิด \"อนุญาตการเข้าถึงแบบเต็ม\"\nคีย์บอร์ดต้องใช้สิทธิ์นี้เพื่อดึงข้อความด่วนที่บันทึกไว้ในแอป ข้อความที่คุณพิมพ์จะไม่ถูกส่งออกจากอุปกรณ์"
+            "value" : "แตะ ClipKeyboard ในรายการคีย์บอร์ด แล้วเปิด \"อนุญาตการเข้าถึงทั้งหมด\"\nคีย์บอร์ดต้องใช้สิทธิ์นี้เพื่อดึงข้อความด่วนที่บันทึกไว้ในแอป ข้อความที่คุณพิมพ์จะไม่ถูกส่งออกจากอุปกรณ์"
           }
         },
         "tr" : {
@@ -434338,7 +434344,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktiviere „Vollzugriff erlauben“, um „Zuletzt“ auf der Tastatur zu sehen"
+            "value" : "Aktiviere „Vollen Zugriff erlauben“, um „Zuletzt“ auf der Tastatur zu sehen"
           }
         },
         "el" : {
@@ -434362,7 +434368,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jos haluat nähdä Viimeisimmät näppäimistöllä, ota käyttöön Salli täysi pääsy"
+            "value" : "Jos haluat nähdä Viimeisimmät näppäimistöllä, ota käyttöön Salli täysi käyttöoikeus"
           }
         },
         "fr" : {
@@ -434392,7 +434398,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slå på Tillat full tilgang for å se Nylig på tastaturet"
+            "value" : "Slå på Gi full tilgang for å se Nylig på tastaturet"
           }
         },
         "nl" : {
@@ -434428,7 +434434,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิด “อนุญาตการเข้าถึงแบบเต็ม” เพื่อดู “ล่าสุด” บนคีย์บอร์ด"
+            "value" : "เปิด “อนุญาตการเข้าถึงทั้งหมด” เพื่อดู “ล่าสุด” บนคีย์บอร์ด"
           }
         },
         "tr" : {
@@ -471205,7 +471211,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เมื่อเพิ่งคัดลอกข้อความ จะแสดงที่ด้านบนสุดของคีย์บอร์ด แตะเพื่อวางได้ทันที ต้องเปิดการเข้าถึงแบบเต็ม"
+            "value" : "เมื่อเพิ่งคัดลอกข้อความ จะแสดงที่ด้านบนสุดของคีย์บอร์ด แตะเพื่อวางได้ทันที ต้องเปิดการเข้าถึงทั้งหมด"
           }
         },
         "tr" : {

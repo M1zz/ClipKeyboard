@@ -1,6 +1,6 @@
 {
   "\"Where are you based?\" answer": {
-    "v": "\"Bạn ở đâu?\" câu trả lời",
+    "v": "Câu trả lời cho \"Bạn ở đâu?\"",
     "src": "78e9bf2648"
   },
   "%1$@ 값이 든 단축어 %2$d개": {
@@ -504,7 +504,7 @@
     "src": "e7fcaef543"
   },
   "'%@' 탭만": {
-    "v": "Chỉ thẻ '%@'",
+    "v": "Chỉ tab '%@'",
     "src": "f9b620c371"
   },
   "'%@'에 단축어가 없습니다": {
@@ -580,7 +580,7 @@
     "src": "cbf9e6dd2b"
   },
   "'탭 단축어 검색'처럼 화면에 보이는 이름을 그대로 말해 조작합니다. 모든 버튼과 입력 필드에 읽기 가능한 이름이 지정되어 있습니다.": {
-    "v": "Hãy nói tên hiển thị trên màn hình, như 'Nhấn Tìm kiếm cụm từ', để điều khiển ứng dụng. Mọi nút và ô nhập đều có tên có thể đọc được.",
+    "v": "Hãy nói tên hiển thị trên màn hình, như 'Chạm Tìm cụm từ', để điều khiển ứng dụng. Mọi nút và ô nhập đều có tên có thể đọc được.",
     "src": "54273b3f9a"
   },
   "(권장)": {
@@ -665,7 +665,7 @@
   },
   "2번 '클립키보드 켜기'만 하면 돼요": {
     "v": "Chỉ cần làm bước 2, bật ClipKeyboard",
-    "src": "f4994e0a13"
+    "src": "bd337fbbb1"
   },
   "2주 뒤": {
     "v": "2 tuần nữa",
@@ -681,7 +681,7 @@
   },
   "3분까지 담아요. 누르면 동영상이 복사돼요": {
     "v": "Chứa tối đa 3 phút. Nhấn vào cụm từ để sao chép video",
-    "src": "f88bc9a6e5"
+    "src": "bbfbc233fe"
   },
   "3초": {
     "v": "3 giây",
@@ -716,8 +716,12 @@
     "src": "2d4369bb61"
   },
   "@InfoPlist/ClipKeyboard/NSFaceIDUsageDescription": {
-    "v": "Cần Face ID để truy cập các ghi chú bảo mật.",
-    "src": "848590a8e9"
+    "v": "Cần Face ID để truy cập các cụm từ bảo mật.",
+    "src": "df9415fa07"
+  },
+  "@InfoPlist/ClipKeyboardActionExtension/CFBundleDisplayName": {
+    "v": "Lưu thành cụm từ",
+    "src": "7cfeb7e5d7"
   },
   "ABC": {
     "v": "ABC",
@@ -757,7 +761,7 @@
   },
   "Add snippets in the main app, they'll appear here in seconds.": {
     "v": "Tạo cụm từ trong ứng dụng, chúng sẽ hiện ở đây ngay.",
-    "src": "d28760a38f"
+    "src": "8f085874fc"
   },
   "Add your own categories or remove ones you don't use. Defaults vary by region.": {
     "v": "Thêm danh mục riêng hoặc xóa mục bạn không dùng. Mặc định thay đổi theo khu vực.",
@@ -801,7 +805,7 @@
   },
   "App will split the text and let you review each memo before saving.": {
     "v": "Ứng dụng sẽ tự chia văn bản để bạn xem từng cụm từ trước khi lưu.",
-    "src": "451b8662b9"
+    "src": "0ca4f2ca8a"
   },
   "Appearance": {
     "v": "Giao diện",
@@ -840,7 +844,7 @@
     "src": "c16e6ca125"
   },
   "Based nowhere in particular: currently in {city}. I've set up for async-first communication so timezones usually don't matter, but I'll give you a clear window when I'm reachable.": {
-    "v": "Tôi không có nơi làm việc cố định, hiện đang ở {thành phố}. Tôi làm việc theo hướng không đồng bộ nên múi giờ thường không thành vấn đề, và tôi sẽ nói rõ khung giờ có thể liên lạc.",
+    "v": "Tôi không có nơi làm việc cố định, hiện đang ở {city}. Tôi làm việc theo hướng không đồng bộ nên múi giờ thường không thành vấn đề, và tôi sẽ nói rõ khung giờ có thể liên lạc.",
     "src": "7cd2277104"
   },
   "Blank line": {
@@ -872,7 +876,7 @@
     "src": "587e1cf483"
   },
   "Capture Clipboard": {
-    "v": "Chụp bảng tạm",
+    "v": "Lưu bảng tạm",
     "src": "cbd286a598"
   },
   "Capture a quick note into ClipKeyboard.": {
@@ -937,7 +941,7 @@
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "v": "Bạn thích ClipKeyboard chứ? Đánh giá của bạn giúp ứng dụng ngày càng tốt hơn.",
-    "src": "33a9eb5735"
+    "src": "0a7c9823c1"
   },
   "ClipKeyboard는 모든 사용자를 위해 설계됐습니다": {
     "v": "ClipKeyboard được thiết kế cho mọi người",
@@ -1013,7 +1017,7 @@
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \"VAT / Tax ID\" and masks on display.": {
     "v": "Khi bạn sao chép mã VAT dạng PT123456789 hoặc EU123456789, ứng dụng sẽ nhận ra đó là \"VAT / Mã số thuế\" và ẩn bớt khi hiển thị.",
-    "src": "fae339688d"
+    "src": "d9fabe52c2"
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \\": {
     "v": "Khi bạn sao chép mã VAT dạng PT123456789 hoặc EU123456789, ứng dụng sẽ nhận ra đó là \\",
@@ -1192,7 +1196,7 @@
     "src": "e4ed14be7c"
   },
   "Hi team, wifi at my co-working just dropped. Back online now from a backup spot. Ready to continue whenever you are.": {
-    "v": "Chào cả nhóm, wifi ở chỗ làm việc chung của mình vừa bị mất. Giờ mình đã online lại từ một nơi khác. Sẵn sàng tiếp tục bất cứ khi nào mọi người muốn.",
+    "v": "Chào cả nhóm, Wi-Fi ở chỗ làm việc chung của mình vừa bị mất. Giờ mình đã online lại từ một nơi khác. Sẵn sàng tiếp tục bất cứ khi nào mọi người muốn.",
     "src": "109a595420"
   },
   "Hi {client_name}, I noticed you're hiring for {role}. I've worked on similar projects for {reference}, here's a quick overview: {portfolio}. Open to a 15-min chat?": {
@@ -1209,7 +1213,7 @@
   },
   "Hi {client}, happy to take this on: it falls outside our original scope ({original_scope}), so I'll send an updated quote for this add-on. Does that work?": {
     "v": "Chào {client}, mình rất sẵn lòng nhận việc này. Tuy nhiên việc này nằm ngoài phạm vi ban đầu ({original_scope}), nên mình sẽ gửi báo giá cập nhật. Bạn thấy được không?",
-    "src": "71a8d54b00"
+    "src": "8caaf9f25b"
   },
   "Hi {client}, if you enjoyed working together, a short testimonial (2 to 3 sentences) for my site would mean a lot. No pressure at all: only if it's easy.": {
     "v": "Chào {client}, nếu bạn thấy hợp tác với mình vui vẻ, bạn viết giúp mình một lời giới thiệu ngắn (2-3 câu) cho trang web của mình được không? Không áp lực đâu, chỉ khi bạn tiện thôi.",
@@ -1232,8 +1236,8 @@
     "src": "621734a61f"
   },
   "Hi! Signing off for the night ({time} in {city}, GMT+{offset}). Will reply first thing tomorrow.": {
-    "v": "Chào bạn! Mình xin kết thúc ngày làm việc ({time} tại {city}, GMT+{offset}). Sáng mai mình sẽ trả lời đầu tiên.",
-    "src": "62c2783de0"
+    "v": "Chào bạn! Mình xin kết thúc ngày làm việc ({city} tại {city}, GMT+{offset}). Sáng mai mình sẽ trả lời ngay khi bắt đầu làm việc.",
+    "src": "ab51327b35"
   },
   "Home address quick share": {
     "v": "Địa chỉ nhà",
@@ -1612,7 +1616,7 @@
     "src": "34a4d7e13e"
   },
   "Plus 에서 열리는 것을 모두 그대로 써요": {
-    "v": "Có đủ mọi thứ Plus mở ra",
+    "v": "Dùng được mọi thứ có trong Plus",
     "src": "a79877edc2"
   },
   "Plus 의 모든 것": {
@@ -1621,7 +1625,7 @@
   },
   "Plus 활성화 완료!": {
     "v": "Plus đã được kích hoạt!",
-    "src": "439850926b"
+    "src": "2aba77e90b"
   },
   "Preferences": {
     "v": "Tùy chọn",
@@ -1632,7 +1636,7 @@
     "src": "7c93a42c6c"
   },
   "Press ⌃⌥K from any app to open your snippet list instantly.": {
-    "v": "Nhấn ⌃⌥K ở bất kỳ app nào để mở ngay danh sách cụm từ.",
+    "v": "Nhấn ⌃⌥K ở bất kỳ ứng dụng nào để mở ngay danh sách cụm từ.",
     "src": "acdefdd8c9"
   },
   "Pro": {
@@ -1957,7 +1961,7 @@
   },
   "The quick paste panel (⌃⇧V) stays over your current app, click a memo and the text is pasted directly into the text field you were typing in, without losing focus.": {
     "v": "Bảng dán nhanh (⌃⇧V) nằm trên ứng dụng bạn đang dùng. Nhấp vào một cụm từ và văn bản sẽ được dán thẳng vào ô bạn đang nhập, không mất tiêu điểm.",
-    "src": "e8913c4712"
+    "src": "49a97876ff"
   },
   "The text to capture.": {
     "v": "Văn bản cần lưu.",
@@ -2108,11 +2112,11 @@
     "src": "940e226b42"
   },
   "Wise email: you@example.com\nPayPal: you@example.com\n(Prefer Wise, faster + lower fees for {currency})": {
-    "v": "Email Wise: you@example.com\nPayPal: you@example.com\n(Ưu tiên Wise, nhanh hơn và phí thấp hơn với {tiền tệ})",
+    "v": "Email Wise: you@example.com\nPayPal: you@example.com\n(Ưu tiên Wise, nhanh hơn và phí thấp hơn với {currency})",
     "src": "0a5e8b74e0"
   },
   "Writing cover letters in bulk": {
-    "v": "Đang viết nhiều thư xin việc cùng lúc",
+    "v": "Đang viết nhiều đề xuất cùng lúc",
     "src": "dd19ab3284"
   },
   "Yesterday": {
@@ -2145,7 +2149,7 @@
   },
   "iCloud Drive가 활성화되어 있는지 확인해주세요. 설정 > [사용자 이름] > iCloud > iCloud Drive를 켜주세요.": {
     "v": "Hãy kiểm tra iCloud Drive đã được bật. Vào Cài đặt > [Tên của bạn] > iCloud > bật iCloud Drive.",
-    "src": "0bd69616ad"
+    "src": "f96133a4ae"
   },
   "iCloud 동기화": {
     "v": "Đồng bộ iCloud",
@@ -2233,7 +2237,7 @@
   },
   "iOS 26 에서 지구본 줄과 배경색이 갈려 보이던 것을 고쳤어요. 두 부분이 한 장으로 이어져요": {
     "v": "Trên iOS 26, hàng quả địa cầu không còn khác màu nền nữa. Hai phần nay liền thành một mặt",
-    "src": "f31d08dd06"
+    "src": "639a1546a3"
   },
   "iOS 26 이상에서 사용할 수 있어요": {
     "v": "Dùng được trên iOS 26 trở lên",
@@ -2272,11 +2276,11 @@
     "src": "ca029e8c22"
   },
   "iPhone의 '색상 없이 구별'이 켜져 있어서, 이 설정을 꺼도 즐겨찾기와 분류에 든 단축어에는 하트와 분류 심볼이 보여요. 색만으로는 구별하기 어렵기 때문이에요.": {
-    "v": "iPhone đang bật \"Phân biệt không dựa vào màu\", nên dù bạn tắt cài đặt này, mục ưa thích và cụm từ trong chủ đề vẫn hiện biểu tượng trái tim và biểu tượng chủ đề. Chỉ dựa vào màu thì khó phân biệt.",
+    "v": "iPhone đang bật \"Phân biệt không dựa vào màu\", nên dù bạn tắt cài đặt này, mục ưa thích và cụm từ trong danh mục vẫn hiện biểu tượng trái tim và ký hiệu danh mục. Chỉ dựa vào màu thì khó phân biệt.",
     "src": "ea60faf8a6"
   },
   "macOS 전용 단축어 앱": {
-    "v": "Ứng dụng Cụm từ dành riêng cho macOS",
+    "v": "Ứng dụng cụm từ dành riêng cho macOS",
     "src": "00d512e1b7"
   },
   "space": {
@@ -2296,8 +2300,8 @@
     "src": "46728dca4f"
   },
   "{고객명}님, 주문하신 상품이 오늘 발송되었습니다. 송장번호는 {송장번호}이고, 보통 1~2일 안에 도착합니다. 감사합니다.": {
-    "v": "Chào {Tên khách hàng}, đơn hàng của bạn đã được gửi đi hôm nay. Mã vận đơn là {Mã vận đơn}, thường sẽ đến trong 1~2 ngày. Cảm ơn bạn.",
-    "src": "dcd1318a37"
+    "v": "Chào {Tên khách hàng}, đơn hàng của bạn đã được gửi đi hôm nay. Mã vận đơn là {Mã vận đơn}, thường sẽ đến trong 1-2 ngày. Cảm ơn bạn.",
+    "src": "6115cf5d50"
   },
   "{금액}": {
     "v": "{số tiền}",
@@ -2492,7 +2496,7 @@
     "src": "39a950aacd"
   },
   "가져올 글자 위를 손가락으로 쓸어 보세요. 두 손가락으로 벌리면 확대됩니다.": {
-    "v": "Vuốt ngón tay lên phần chữ bạn muốn lấy. Banh hai ngón tay để phóng to.",
+    "v": "Vuốt ngón tay lên phần chữ bạn muốn lấy. Mở hai ngón tay để phóng to.",
     "src": "c5d9194284"
   },
   "가져올 단축어가 없어요": {
@@ -2504,15 +2508,15 @@
     "src": "b134af45a9"
   },
   "갈래를 옆으로 넘기다 마지막 갈래로 튀던 것을 고쳤어요": {
-    "v": "Đã sửa lỗi vuốt giữa các chủ đề bị nhảy về chủ đề cuối",
+    "v": "Đã sửa lỗi vuốt giữa các danh mục bị nhảy về danh mục cuối",
     "src": "41a18705e5"
   },
   "갈래를 하나만 쓰셔도 지구본이 사라지지 않아요": {
-    "v": "Biểu tượng quả địa cầu vẫn hiện dù bạn chỉ dùng một chủ đề",
+    "v": "Biểu tượng quả địa cầu vẫn hiện dù bạn chỉ dùng một danh mục",
     "src": "eec9762c58"
   },
   "갈래마다 아이콘이 붙어 목록에서 찾기 쉬워졌어요": {
-    "v": "Mỗi chủ đề có biểu tượng, nên dễ tìm hơn trong danh sách",
+    "v": "Mỗi danh mục có biểu tượng, nên dễ tìm hơn trong danh sách",
     "src": "4760e56062"
   },
   "값": {
@@ -2620,12 +2624,12 @@
     "src": "d95c9353c6"
   },
   "값이 여럿인 키예요": {
-    "v": "Khóa này chứa nhiều giá trị",
+    "v": "Phím này chứa nhiều giá trị",
     "src": "62d46883e7"
   },
   "강조된 칸만 채우면 나머지 문장은 그대로 완성돼요. 자주 쓰는 양식을 빠르게 입력하세요.": {
     "v": "Chỉ cần điền các ô được tô sáng, phần còn lại sẽ tự hoàn thành. Nhập nhanh các mẫu bạn hay dùng.",
-    "src": "3e6e29e035"
+    "src": "317f5c0472"
   },
   "같은 iCloud 계정의 iPhone과 Mac 사이에서 단축어를 자동으로 동기화합니다. Pro 또는 두 대째 상품으로 열리며, 실험적 기능이라 먼저 두 기기에서 잘 맞는지 확인해 보세요. 보안 단축어는 암호화된 채로 동기화됩니다.": {
     "v": "Tự động đồng bộ cụm từ giữa iPhone và Mac dùng cùng một tài khoản iCloud. Mở khóa bằng Pro hoặc gói Hai thiết bị. Đây là tính năng thử nghiệm, nên bạn hãy kiểm tra trước xem hai thiết bị có khớp nhau không. Cụm từ bảo mật vẫn được mã hóa khi đồng bộ.",
@@ -2849,7 +2853,7 @@
   },
   "고른 색은 키보드에서도 같이 써요. 갈래(카테고리) 색은 따로예요, 그건 \"무슨 종류인지\"를 말하는 색이라 그대로 둡니다.": {
     "v": "Màu bạn chọn cũng dùng trên bàn phím. Màu của nhóm (danh mục) là riêng, vì đó là màu cho biết \"thuộc loại nào\" nên được giữ nguyên.",
-    "src": "f12d1b09b0"
+    "src": "f976ca510f"
   },
   "고름": {
     "v": "Đều",
@@ -2868,8 +2872,8 @@
     "src": "1499570ccd"
   },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
-    "v": "Nhấn \"Lưu thành Phím tắt\" trong danh sách bên dưới bảng chia sẻ, mục sẽ được lưu ngay mà không cần mở màn hình",
-    "src": "ff8f17e855"
+    "v": "Nhấn \"Lưu thành cụm từ\" trong danh sách bên dưới bảng chia sẻ, mục sẽ được lưu ngay mà không cần mở màn hình",
+    "src": "e008a1d3ab"
   },
   "공유하기": {
     "v": "Chia sẻ",
@@ -2957,14 +2961,14 @@
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 복사되고, 위아래로 쓸어 더 보기를 고르면 편집과 삭제를 할 수 있어요.": {
     "v": "Các cụm từ của bạn nằm bên dưới. Nhấn đúp để sao chép, hoặc vuốt lên xuống rồi chọn Thêm để sửa hoặc xóa.",
-    "src": "6e6877902e"
+    "src": "ee74325cf9"
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 편집과 삭제 메뉴가 열리고, 위아래로 쓸어 복사를 고르면 복사돼요.": {
     "v": "Các cụm từ của bạn nằm bên dưới. Nhấn đúp để mở menu sửa và xóa, hoặc vuốt lên xuống rồi chọn Sao chép.",
-    "src": "315b62d8db"
+    "src": "265a885e38"
   },
   "그 이름은 쓸 수 없어요. 이미 있거나 기본 탭과 같은 이름이에요.": {
-    "v": "Không dùng được tên này. Tên đã có hoặc trùng với một thẻ mặc định.",
+    "v": "Không dùng được tên này. Tên đã có hoặc trùng với một tab có sẵn.",
     "src": "bb24d4c594"
   },
   "그거 아세요?": {
@@ -3289,7 +3293,7 @@
   },
   "기존에 쓰던 단축어를 불러오는 방법이 있습니다. iCloud 백업에서 복원할 수 있어요.": {
     "v": "Có cách để lấy lại các cụm từ bạn đã dùng trước đây. Bạn có thể khôi phục từ bản sao lưu iCloud.",
-    "src": "25858c7c0b"
+    "src": "469801380e"
   },
   "기호": {
     "v": "Ký hiệu",
@@ -3308,7 +3312,7 @@
     "src": "c16ea0533c"
   },
   "길게 눌러 선택하고, 복사하고, 돌아와서 붙여넣던 손놀림이에요.": {
-    "v": "Nhấn giữ để chọn, sao chép, quay lại rồi dán. Đúng là thao tác quen thuộc đó.",
+    "v": "Đó là chuỗi thao tác nhấn giữ để chọn, sao chép, quay lại rồi dán.",
     "src": "943d421e31"
   },
   "길어서 치기 싫은 것": {
@@ -3569,7 +3573,7 @@
   },
   "내용을 이어 더하면 스택이 돼요. 키보드에서 순서대로 입력됩니다.": {
     "v": "Thêm bước để thành ngăn xếp. Các bước được nhập lần lượt từ bàn phím.",
-    "src": "cbede5816d"
+    "src": "2f2d3537dd"
   },
   "내용을 입력하세요": {
     "v": "Nhập nội dung",
@@ -3600,12 +3604,12 @@
     "src": "39aca75469"
   },
   "넣고 나서 매번 같은 자리로 커서를 옮겨 이어 쓰시면, 세 번째부터 커서를 그 자리에 세워 드려요. 본문은 한 글자도 고치지 않고, 단축어 편집에서 끌 수 있어요": {
-    "v": "Nếu bạn cứ chuyển con trỏ về cùng một vị trí sau khi nhập, từ lần thứ ba CrocoClip sẽ đặt con trỏ sẵn ở đó. Nội dung không bị sửa chữ nào, và bạn có thể tắt trong phần sửa cụm từ",
+    "v": "Nếu bạn cứ chuyển con trỏ về cùng một vị trí sau khi nhập, từ lần thứ ba ứng dụng sẽ đặt con trỏ sẵn ở đó. Nội dung không bị sửa chữ nào, và bạn có thể tắt trong phần sửa cụm từ",
     "src": "e3f7bc859d"
   },
   "넣고 나서 매번 같은 자리를 고치시면 그 자리를 빈칸으로 만들지 물어봐요. 매번 같은 값으로 고치시면 저장해 둔 글을 그 값으로 바꿀지 물어봐요": {
-    "v": "Nếu bạn cứ sửa cùng một chỗ sau khi nhập, CrocoClip sẽ hỏi có nên biến chỗ đó thành ô cần điền không. Nếu lần nào bạn cũng sửa thành cùng một giá trị, CrocoClip sẽ hỏi có nên cập nhật nội dung đã lưu không",
-    "src": "cf9eec3a12"
+    "v": "Nếu bạn cứ sửa cùng một chỗ sau khi nhập, ứng dụng sẽ hỏi có nên biến chỗ đó thành ô cần điền không. Nếu lần nào bạn cũng sửa thành cùng một giá trị, ứng dụng sẽ hỏi có nên cập nhật nội dung đã lưu không",
+    "src": "008b8dd478"
   },
   "넣고 나서 매번 같은 자리만 바꾸시네요. 그 자리를 빈칸으로 만들까요?": {
     "v": "Bạn luôn sửa cùng một chỗ. Biến chỗ đó thành ô cần điền nhé?",
@@ -3640,7 +3644,7 @@
     "src": "8f7aba4276"
   },
   "노래 %@ 들을 수 있는 시간이에요": {
-    "v": "đủ thời gian nghe %@ nhạc",
+    "v": "đủ thời gian nghe %@",
     "src": "78835d2ea2"
   },
   "노래를 들을 수 있는 시간이에요": {
@@ -3676,7 +3680,7 @@
     "src": "4c8bae2eca"
   },
   "누를 때마다 다음 값이 들어가는 키 하나로 묶을 수 있어요": {
-    "v": "Gộp chúng thành một khóa, mỗi lần nhấn sẽ nhập giá trị tiếp theo",
+    "v": "Gộp chúng thành một phím, mỗi lần nhấn sẽ nhập giá trị tiếp theo",
     "src": "99f9835f3b"
   },
   "누를 때마다 다음 값이 들어가요": {
@@ -3852,11 +3856,11 @@
     "src": "c1b76984d5"
   },
   "다른 앱에서 복사하면 여기 보여요": {
-    "v": "Sao chép nội dung ở app khác, nội dung đó sẽ hiện ở đây",
+    "v": "Sao chép nội dung ở ứng dụng khác, nội dung đó sẽ hiện ở đây",
     "src": "20d42fe0e7"
   },
   "다른 앱에서 복사한 글이 임시함에 들어오는지 보기": {
-    "v": "Kiểm tra văn bản sao chép ở app khác có vào Cần sắp xếp không",
+    "v": "Kiểm tra văn bản sao chép ở ứng dụng khác có vào Cần sắp xếp không",
     "src": "f631ac9ee5"
   },
   "다른 앱에서 붙여넣기": {
@@ -3877,14 +3881,14 @@
   },
   "다른 앱에서 키보드가 올라온 모습 그대로 보여줘요. 언제든 설정 > 첫 화면에서 목록으로 되돌릴 수 있어요.": {
     "v": "Hiển thị đúng như bàn phím trong các ứng dụng khác. Bạn có thể quay lại danh sách bất cứ lúc nào tại Cài đặt > Màn hình đầu.",
-    "src": "cb7bbc6371"
+    "src": "5233ac5ce4"
   },
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Đúng như bàn phím trong các ứng dụng khác. Chạm để dùng thử ngay.",
     "src": "8a71491838"
   },
   "다른 앱에서 키보드를 바꿔 단축어를 눌러 바로 넣어 보기": {
-    "v": "Ở app khác, chuyển sang bàn phím rồi chạm một cụm từ để chèn",
+    "v": "Ở ứng dụng khác, chuyển sang bàn phím rồi chạm một cụm từ để chèn",
     "src": "4558e6db86"
   },
   "다른 이름도 눌러 보세요": {
@@ -3892,11 +3896,11 @@
     "src": "9ff10303e4"
   },
   "다른 카테고리 탭에서 다시 열어 보세요": {
-    "v": "Hãy thử mở lại từ thẻ danh mục khác",
+    "v": "Hãy thử mở lại từ tab danh mục khác",
     "src": "e45062201b"
   },
   "다른 카테고리 탭에서 순서 바꾸기를 열어 보세요": {
-    "v": "Hãy mở Sắp xếp từ thẻ danh mục khác",
+    "v": "Hãy mở Sắp xếp từ tab danh mục khác",
     "src": "7629d886ad"
   },
   "다른 카테고리로 옮기기": {
@@ -4141,7 +4145,7 @@
   },
   "단축어 마트에서 쓸 만한 문구를 골라 담을 수 있어요": {
     "v": "Bạn có thể chọn cụm từ có sẵn từ Chợ cụm từ",
-    "src": "c3f16946f5"
+    "src": "1538a611e1"
   },
   "단축어 마트와 카테고리 제안이 쓰임새에 맞는 것부터 나와요": {
     "v": "Chợ cụm từ và gợi ý danh mục sẽ ưu tiên những gì hợp với bạn",
@@ -4165,7 +4169,7 @@
   },
   "단축어 목록 화면에만 나타나요. 키보드는 그대로예요. '동작 줄이기'나 저전력 모드에서는 움직이는 것들이 쉬어요.": {
     "v": "Chỉ hiện ở danh sách cụm từ, bàn phím vẫn như cũ. Các hiệu ứng chuyển động sẽ dừng khi bật Giảm chuyển động hoặc Chế độ nguồn điện thấp.",
-    "src": "a7e2c56a00"
+    "src": "385fe0c881"
   },
   "단축어 목록에서 한 번 탭하면 카테고리·제목·내용을 읽어줍니다. 이중 탭하면 클립보드에 복사됩니다.\n\n위아래로 쓸어 넘기면 '즐겨찾기 추가', '삭제' 같은 추가 액션을 선택할 수 있습니다.": {
     "v": "Chạm một lần vào cụm từ trong danh sách để nghe danh mục, tiêu đề và nội dung. Chạm đúp để sao chép vào bảng tạm.\n\nVuốt lên hoặc xuống để chọn thêm thao tác như 'Thêm vào mục ưa thích' hoặc 'Xóa'.",
@@ -4201,10 +4205,10 @@
   },
   "단축어 스킨": {
     "v": "Giao diện cụm từ",
-    "src": "b40aedf213"
+    "src": "42a3f089b7"
   },
   "단축어 안에 {커서} 를 적어 두면, 넣은 뒤 커서가 그 자리에 섭니다. 뒷말을 이어 쓸 때 손이 덜 갑니다.": {
-    "v": "Nếu bạn ghi {con trỏ} trong cụm từ, con trỏ sẽ dừng ở đó sau khi nhập. Đỡ phải với tay khi bạn viết tiếp.",
+    "v": "Nếu bạn ghi {con trỏ} trong cụm từ, con trỏ sẽ dừng ở đó sau khi nhập. Viết tiếp đỡ tốn thao tác hơn.",
     "src": "04200d837d"
   },
   "단축어 앱에서도 부를 수 있어요": {
@@ -4361,15 +4365,15 @@
   },
   "단축어를 만들 때 내용 칸의 파란 버튼 줄을 접었어요. 쓸 때 채우는 칸을 누르면 펼쳐지고, 한 번 펼치면 그대로 남아요": {
     "v": "Khi tạo cụm từ, hàng nút màu xanh trong ô nội dung đã được thu gọn. Chạm hàng ô cần điền để mở ra, mở một lần là giữ nguyên",
-    "src": "5f67d90724"
+    "src": "f0baff96f3"
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
-    "v": "Khi tạo cụm từ, chạm Quét chữ vào, chụp ảnh rồi lướt ngón tay qua phần bạn cần. Chỉ chữ đó được đưa vào giá trị: chỉ số tài khoản từ sổ ngân hàng, chỉ số điện thoại từ danh thiếp.",
+    "v": "Khi tạo cụm từ, chạm Quét để nhập chữ, chụp ảnh rồi lướt ngón tay qua phần bạn cần. Chỉ chữ đó được đưa vào giá trị: chỉ số tài khoản từ sổ ngân hàng, chỉ số điện thoại từ danh thiếp.",
     "src": "383845d531"
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "v": "Đã sửa lỗi ứng dụng tắt khi bạn xóa bước tiếp theo lúc đang tạo cụm từ",
-    "src": "0a44ffa1ef"
+    "src": "fe057ee661"
   },
   "단축어를 만들다 저장하지 않고 나가면 여기에 자동으로 보관돼요.": {
     "v": "Nếu bạn thoát khi đang tạo cụm từ mà chưa lưu, bản nháp sẽ tự động được giữ ở đây.",
@@ -4701,7 +4705,7 @@
   },
   "되돌리기, 복구, 지운 단축어": {
     "v": "hoàn tác, khôi phục, cụm từ đã xóa",
-    "src": "81cc973e65"
+    "src": "9ec632b48a"
   },
   "되돌릴 시점": {
     "v": "Điểm khôi phục",
@@ -4921,7 +4925,7 @@
   },
   "만드는 건 쉬운데 꺼내 쓰는 게 어려운 거예요. 찾기와 순서를 봐야 해요.": {
     "v": "Họ tạo rất dễ nhưng lấy ra dùng lại khó. Hãy xem phần tìm kiếm và thứ tự.",
-    "src": "e2f7a105f7"
+    "src": "d1e8303602"
   },
   "만드는 법은 나중에 알아도 돼요. 먼저 눌러서 어떤 물건인지부터 보세요.": {
     "v": "Cách tự tạo có thể để sau. Bạn hãy chạm thử một mục trước để xem nó làm gì.",
@@ -4932,7 +4936,7 @@
     "src": "9a08b594f0"
   },
   "만든 단축어는 결제하지 않아도 계속 써요": {
-    "v": "Phím tắt đã tạo vẫn dùng được khi không trả phí",
+    "v": "Cụm từ đã tạo vẫn dùng được khi không trả phí",
     "src": "0c7057a722"
   },
   "만든 단축어는 계속 무료로 넣을 수 있어요": {
@@ -4961,7 +4965,7 @@
   },
   "만들다 만 단축어만 임시저장, 열어만 봐도 쌓이던 문제 정리": {
     "v": "Chỉ lưu nháp cụm từ khi bạn thực sự có thay đổi, không còn dồn nháp khi chỉ mở xem",
-    "src": "9a225093b7"
+    "src": "957395f15d"
   },
   "만들어만 두고 안 쓰는 비율. 높으면 가치 전달이 덜 된 거예요.": {
     "v": "Tỷ lệ tạo xong nhưng chưa dùng. Cao nghĩa là giá trị chưa đến được với người dùng.",
@@ -5084,7 +5088,7 @@
     "src": "baa8af4891"
   },
   "메모 보관함": {
-    "v": "Hộp thư ghi chú",
+    "v": "Hộp thư đến ghi chú",
     "src": "1b75459d4d"
   },
   "메모 스크린샷이나 카드 사진의 텍스트를 인식해 위 입력창에 추가합니다. 카드 사진은 카드번호와 유효기간을 자동으로 찾아냅니다.": {
@@ -5240,7 +5244,7 @@
     "src": "52fd91c85b"
   },
   "목록 카드와 키보드 칸에 함께 적용돼요. '항상 보이기'는 제목 아래에 내용 한 줄을 늘 보여 주고, '보였다 사라지기'는 잠깐 나타났다 사라져요. 보안 단축어의 내용은 표시되지 않아요.": {
-    "v": "Áp dụng cho cả thẻ trong danh sách và phím trên bàn phím. Luôn hiện giữ một dòng nội dung dưới tiêu đề, còn Hiện thoáng qua cho nội dung xuất hiện một lúc rồi mờ dần. Nội dung của cụm từ bảo mật không bao giờ được hiển thị.",
+    "v": "Áp dụng cho cả thẻ trong danh sách và phím trên bàn phím. “Luôn hiện” giữ một dòng nội dung dưới tiêu đề, còn “Hiện thoáng qua” cho nội dung xuất hiện một lúc rồi mờ dần. Nội dung của cụm từ bảo mật không bao giờ được hiển thị.",
     "src": "a3cd474d1c"
   },
   "목록 탭에 들어갈 때 화면이 한 번 까매지던 것을 고쳤어요": {
@@ -5249,7 +5253,7 @@
   },
   "목록에서 두 손가락으로 톡 치면 고르는 화면이 열려요. 카드를 꾹 누른 판에도 같은 길이 있어요": {
     "v": "Chạm hai ngón tay vào danh sách để mở chế độ chọn. Bảng hiện ra khi nhấn giữ thẻ cũng có lối này",
-    "src": "524c7319e5"
+    "src": "d1ab3ed11e"
   },
   "목록에서 옆으로 넘기면 분류가 바뀌어요": {
     "v": "Vuốt ngang trong danh sách để đổi nhóm",
@@ -5285,7 +5289,7 @@
   },
   "무료 단축어 %d칸 남았어요. Pro로 무제한": {
     "v": "Còn %d chỗ cụm từ miễn phí, lên Pro để không giới hạn",
-    "src": "d879333325"
+    "src": "33d0a3ba02"
   },
   "무료 버전에서는 최근 %d개의 클립보드 기록만 저장됩니다.": {
     "v": "Bản miễn phí chỉ lưu %d mục bảng tạm gần nhất.",
@@ -5384,11 +5388,11 @@
     "src": "da00ec5aa8"
   },
   "묶을 수 있는 단축어가 두 개 이상 필요해요": {
-    "v": "Cần ít nhất hai cụm từ có thể xếp chồng",
+    "v": "Cần ít nhất hai cụm từ có thể gộp",
     "src": "a32c595259"
   },
   "묶지 못했습니다": {
-    "v": "Không thể xếp chồng",
+    "v": "Không thể gộp",
     "src": "bd36f5f5ff"
   },
   "문구를 만드실 때 실제로 치는 속도를 재 두었다가 그 속도로 셈해요. 어림하던 것을 하나 줄였어요": {
@@ -5500,7 +5504,7 @@
     "src": "9c85312aeb"
   },
   "박도윤": {
-    "v": "Sam Patel",
+    "v": "Phạm Gia Huy",
     "src": "3f1b4d82f8"
   },
   "박서연": {
@@ -5512,7 +5516,7 @@
     "src": "5fcc22c951"
   },
   "받아쓰기를 켜 두면 오른쪽에 마이크가 서요": {
-    "v": "Bật chính tả bằng giọng nói để có micro ở bên phải",
+    "v": "Bật Đọc chính tả để có micro ở bên phải",
     "src": "7f396a172e"
   },
   "방금": {
@@ -5528,7 +5532,7 @@
     "src": "4ee1a6ee8e"
   },
   "방금 복사한 글이 있으면 키보드 맨 위에 띄워, 누르면 바로 들어가요. 전체 접근을 켜야 보여요.": {
-    "v": "Khi bạn vừa sao chép, nội dung sẽ hiện ở đầu bàn phím. Chạm để dán. Cần bật Truy cập đầy đủ.",
+    "v": "Khi bạn vừa sao chép, nội dung sẽ hiện ở đầu bàn phím. Chạm để dán. Cần bật Cho phép truy cập đầy đủ.",
     "src": "9db195b10e"
   },
   "방금 복사한 글이 키보드 '최근'에 바로 담겨요. 저장할지 묻지 않고, 담긴 글은 %d일 뒤 저절로 지워져요.": {
@@ -5649,7 +5653,7 @@
   },
   "백업하기": {
     "v": "Sao lưu",
-    "src": "67082aa267"
+    "src": "892f8fc90b"
   },
   "백업할 내용 없음": {
     "v": "Không có gì để sao lưu",
@@ -5849,7 +5853,7 @@
   },
   "보안 PIN 삭제": {
     "v": "Xóa PIN bảo mật",
-    "src": "135ffb2861"
+    "src": "63b1150c7f"
   },
   "보안 PIN 설정": {
     "v": "Đặt PIN bảo mật",
@@ -5929,7 +5933,7 @@
   },
   "보이스오버를 쓰실 때는 두 손가락 탭이 열리지 않아요. 그 몸짓은 읽기를 멈추는 데 이미 쓰이니까요": {
     "v": "Khi dùng VoiceOver, chạm hai ngón tay sẽ không mở được mục này, vì cử chỉ đó đã dùng để dừng đọc",
-    "src": "486cf6505b"
+    "src": "589f11209c"
   },
   "보통": {
     "v": "Trung bình",
@@ -6052,15 +6056,15 @@
     "src": "b3866934a5"
   },
   "복사한 글로 단축어를 만들까요?": {
-    "v": "Tạo Cụm từ từ nội dung bạn vừa sao chép?",
-    "src": "08ab6d55a6"
+    "v": "Tạo cụm từ từ nội dung bạn vừa sao chép?",
+    "src": "cf4a96356f"
   },
   "복사한 글로 만들기": {
     "v": "Dùng nội dung đã sao chép",
     "src": "881b2eb7b8"
   },
   "복사한 글에 맞는 단축어 제안": {
-    "v": "Gợi ý Cụm từ phù hợp với nội dung đã sao chép",
+    "v": "Gợi ý cụm từ phù hợp với nội dung đã sao chép",
     "src": "be882f04fa"
   },
   "복사한 글을 이 목록에 저장": {
@@ -6092,8 +6096,8 @@
     "src": "3a3d50e79e"
   },
   "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
-    "v": "Nhận biết bạn đã sao chép email, liên kết hay số tài khoản, đặt tên cho Cụm từ và chỉnh giá trị cho gọn.",
-    "src": "966d56ddb3"
+    "v": "Nhận biết bạn đã sao chép email, liên kết hay số tài khoản, đặt tên cho cụm từ và chỉnh giá trị cho gọn.",
+    "src": "3a0e71ed26"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Nội dung bạn sao chép sẽ tự được giữ lại",
@@ -6121,7 +6125,7 @@
   },
   "복사할 때 값이 저절로 저장되지 않아요. 한 번 쓰고 말 값으로 목록이 차던 것을 고쳤어요": {
     "v": "Khi sao chép, giá trị không còn tự động được lưu. Danh sách sẽ không bị đầy bởi các giá trị chỉ dùng một lần",
-    "src": "03998369ee"
+    "src": "b8e1063ff1"
   },
   "복사해 두고 꺼내 쓰는 것, 이게 전부예요": {
     "v": "Sao chép, lưu, dùng. Chỉ có vậy thôi",
@@ -6240,7 +6244,7 @@
     "src": "531523aede"
   },
   "붙여넣기 알림 설정을 붙여넣기 알림 허용 끄기로 바꿨어요. 빈칸 관리·카테고리 관리·보관함도 나란히 모았어요": {
-    "v": "Đã đổi cài đặt thông báo dán thành Tắt cảnh báo dán. Quản lý ô cần điền, quản lý chủ đề và Hộp thư đến cũng được gom lại cạnh nhau",
+    "v": "Đã đổi cài đặt thông báo dán thành Tắt cảnh báo dán. Quản lý ô cần điền, quản lý danh mục và Hộp thư đến cũng được gom lại cạnh nhau",
     "src": "1bb4089445"
   },
   "붙여넣기 알림 허용 끄기": {
@@ -6256,15 +6260,15 @@
     "src": "5d0bbd5f51"
   },
   "붙여넣기 옆에서 숫자 판으로 건너갑니다. 카드번호나 금액 몇 자를 넣으려고 키보드를 바꾸지 않아도 됩니다": {
-    "v": "Chuyển sang bàn phím số ngay cạnh nút dán. Bạn không cần đổi bàn phím chỉ để nhập số thẻ hay số tiền",
+    "v": "Chuyển sang bàn phím số ngay cạnh phím dán. Bạn không cần đổi bàn phím chỉ để nhập số thẻ hay số tiền",
     "src": "e3389bc711"
   },
   "붙여넣기 키": {
-    "v": "Nút dán",
+    "v": "Phím dán",
     "src": "4bd6262301"
   },
   "붙여넣기 키를 길게 누르면 복사한 것 중 필요한 데까지만 골라 넣을 수 있어요": {
-    "v": "Nhấn giữ nút dán để chỉ chèn phần bạn cần từ nội dung đã sao chép",
+    "v": "Nhấn giữ phím dán để chỉ chèn phần bạn cần từ nội dung đã sao chép",
     "src": "040f8c82f6"
   },
   "붙여넣기 팝업 없애는 방법": {
@@ -6277,11 +6281,11 @@
   },
   "붙여넣기 허용 팝업을 며칠 써 보신 뒤로 미뤘어요. 설치하자마자 묻지 않아요": {
     "v": "Cửa sổ hỏi quyền dán giờ chờ bạn dùng vài ngày rồi mới hiện. Ứng dụng không hỏi ngay khi vừa cài",
-    "src": "3bbbacb324"
+    "src": "bd289c4114"
   },
   "붙여넣기 허용을 한 번에, 클립보드 화면에서 iOS 설정으로 바로 이동": {
     "v": "Cho phép dán chỉ với một lần chạm, từ màn hình bảng tạm chuyển thẳng đến Cài đặt iOS",
-    "src": "8364808060"
+    "src": "7a76c187dd"
   },
   "붙여넣기를 허용해 주세요": {
     "v": "Vui lòng cho phép dán",
@@ -6356,7 +6360,7 @@
     "src": "b9021309d7"
   },
   "비어 있는 카테고리": {
-    "v": "Chủ đề trống",
+    "v": "Danh mục trống",
     "src": "d3e019f271"
   },
   "비워 두면 빈칸으로 남아요": {
@@ -6481,7 +6485,7 @@
   },
   "빗대는 줄을 누르면 다른 것으로 바뀌어요. 영화 한 편이 안 와닿으면 30km 달리기, 드라마 4편, 커피 7잔으로요": {
     "v": "Nhấn vào dòng so sánh để đổi sang cách khác. Nếu một bộ phim chưa hình dung được, hãy thử chạy bộ 30km, 4 tập phim, hoặc 7 ly cà phê",
-    "src": "7a761cdf08"
+    "src": "47d9bb7d2a"
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Nhấn vào cụm từ đang sáng",
@@ -6604,8 +6608,8 @@
     "src": "9e89b363a1"
   },
   "사용자가 직접 저장한 개수예요(온보딩 샘플 4개는 빼고 세요). 무료 한도(10개) 앞뒤를 촘촘히 끊었고, 9개는 따로 세요. 한 칸 남은 사람이라 할인 제안이 닿는 무리이고, 1~3개에 몰려 있으면 만들다 마는 거예요.": {
-    "v": "Chỉ tính những gì người dùng tự lưu (không gồm 4 mẫu giới thiệu). Các nhóm được chia sát quanh giới hạn miễn phí là 10, và 9 được tính riêng: đây là nhóm chỉ còn một chỗ, nơi lời mời giảm giá có thể phát huy. Nếu dồn ở mức 1~3, nghĩa là mọi người bắt đầu rồi bỏ dở.",
-    "src": "2b219c8d9c"
+    "v": "Chỉ tính những gì người dùng tự lưu (không gồm 4 mẫu giới thiệu). Các nhóm được chia sát quanh giới hạn miễn phí là 10, và 9 được tính riêng: đây là nhóm chỉ còn một chỗ, nơi lời mời giảm giá có thể phát huy. Nếu dồn ở mức 1-3, nghĩa là mọi người bắt đầu rồi bỏ dở.",
+    "src": "262ef7fa73"
   },
   "사이 글자": {
     "v": "Ký tự ngăn cách",
@@ -6629,7 +6633,7 @@
   },
   "사진 속 글자를 값으로 바로 넣을 수 있어요. 읽은 줄에서 필요한 것만 고르면 돼요": {
     "v": "Điền giá trị ngay từ chữ trong ảnh, chỉ cần chọn dòng bạn cần",
-    "src": "10d981a6a2"
+    "src": "d50accf8e9"
   },
   "사진 속 글자만 읽어 와요. 사진은 저장되지 않아요": {
     "v": "Chỉ lấy chữ từ ảnh. Ảnh sẽ không được lưu",
@@ -6645,7 +6649,7 @@
   },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Nhận dạng văn bản từ ảnh hoặc camera, với ảnh thẻ chỉ lấy số thẻ và ngày hết hạn",
-    "src": "1aaeaf6685"
+    "src": "1953db957c"
   },
   "사진과 같은지 확인해 주세요": {
     "v": "Hãy kiểm tra xem có khớp với ảnh không",
@@ -6709,7 +6713,7 @@
   },
   "사진을 그대로 담아요. 누르면 사진이 복사돼요": {
     "v": "Giữ nguyên ảnh. Chạm vào cụm từ sẽ sao chép ảnh",
-    "src": "6d3e8572d8"
+    "src": "2638794477"
   },
   "사진을 찍고 필요한 글자 위를 손가락으로 문지르면 그 부분만 값으로 들어와요. 통장 사진에서 계좌번호만 집어 올 수 있어요": {
     "v": "Chụp ảnh rồi vuốt lên chữ bạn cần. Chỉ phần đó trở thành giá trị, như chỉ lấy số tài khoản từ ảnh sổ ngân hàng",
@@ -6813,7 +6817,7 @@
   },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "v": "Hãy thử khôi phục trước khi tạo mục mới. Lưu lúc này có thể ghi đè tệp chưa đọc được.",
-    "src": "3ab760f536"
+    "src": "28ff158304"
   },
   "새 단축어를 작성하거나 텍스트를 가져옵니다": {
     "v": "Viết cụm từ mới hoặc nhập văn bản.",
@@ -6869,7 +6873,7 @@
   },
   "새 페르소나의 추천 카테고리가 추가됩니다. 기존 카테고리는 유지됩니다.": {
     "v": "Persona mới sẽ thêm các danh mục được đề xuất. Danh mục hiện có vẫn được giữ.",
-    "src": "8e74949d38"
+    "src": "7dd3c3b5bd"
   },
   "새로 만들기는 무료로 단축어 %1$d개, 템플릿 %2$d개, 스택 %3$d개, 이미지 단축어 %4$d개까지예요.": {
     "v": "Bạn có thể tạo miễn phí tối đa %1$d cụm từ, %2$d mẫu, %3$d ngăn xếp và %4$d cụm từ hình ảnh.",
@@ -6920,7 +6924,7 @@
     "src": "d8320c11e8"
   },
   "색에만 의존하지 않고 단축어를 구분하고 싶다면, 앱 설정 → 디스플레이 → 단축어 표시에서 '단축어 구분 표시'를 켜세요. 단축어 타입(템플릿·스택·보안) 아이콘·테두리와 즐겨찾기·카테고리 심볼이 함께 표시됩니다.": {
-    "v": "Nếu muốn phân biệt cụm từ mà không chỉ dựa vào màu, hãy bật 'Hiện dấu hiệu nhận biết' trong Cài đặt ứng dụng → Hiển thị → Hiển thị cụm từ. Biểu tượng và viền theo loại cụm từ (Mẫu/Ngăn xếp/Bảo mật) cùng ký hiệu mục ưa thích và danh mục sẽ hiện ra.",
+    "v": "Nếu muốn phân biệt cụm từ mà không chỉ dựa vào màu, hãy bật 'Hiện dấu phân biệt' trong Cài đặt ứng dụng → Hiển thị → Hiển thị cụm từ. Biểu tượng và viền theo loại cụm từ (Mẫu/Ngăn xếp/Bảo mật) cùng ký hiệu mục ưa thích và danh mục sẽ hiện ra.",
     "src": "807fe45653"
   },
   "색이 없어서 어디를 눌러야 하는지가 오히려 또렷해요. 갈래 색과 헷갈리지 않습니다.": {
@@ -6980,7 +6984,7 @@
     "src": "35e1bab14d"
   },
   "서울 마포구 월드컵북로 396": {
-    "v": "1 Market St, San Francisco",
+    "v": "45 Lý Thường Kiệt, Hoàn Kiếm, Hà Nội",
     "src": "078fd9af15"
   },
   "서울시 강남구 …": {
@@ -7049,7 +7053,7 @@
   },
   "설정 > [사용자 이름] > iCloud에서 로그인할 수 있습니다.": {
     "v": "Bạn có thể đăng nhập tại Cài đặt > [Tên người dùng] > iCloud.",
-    "src": "cafc41d516"
+    "src": "fd00460be8"
   },
   "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요.": {
     "v": "Gõ một phím tắt trong Cài đặt > Cài đặt chung > Bàn phím > Thay thế văn bản rồi nhấn dấu cách để đổi thành cụm từ. Nhấn xóa ngay sau đó để hoàn tác.",
@@ -7060,8 +7064,8 @@
     "src": "0b99e39c78"
   },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
-    "v": "Chọn màn hình đầu tiên (danh sách cụm từ hoặc bàn phím) trong Cài đặt > Màn hình đầu tiên, hoặc chuyển ngay từ thanh công cụ",
-    "src": "97bb0d9bbe"
+    "v": "Chọn màn hình đầu tiên (danh sách cụm từ hoặc bàn phím) trong Cài đặt > Màn hình đầu, hoặc chuyển ngay từ thanh công cụ",
+    "src": "1552924f13"
   },
   "설정 > 키보드 > 키보드 레이아웃에서 '최근' 탭을 끌 수 있어요.": {
     "v": "Bạn có thể tắt tab Gần đây trong Cài đặt > Bàn phím > Bố cục bàn phím.",
@@ -7069,7 +7073,7 @@
   },
   "설정 > 키보드에서 '전체 접근 허용'을 켜주세요": {
     "v": "Bật 'Cho phép truy cập đầy đủ' trong Cài đặt > Bàn phím",
-    "src": "3b70406a30"
+    "src": "f178d1a4c6"
   },
   "설정 → ClipKeyboard → '다른 앱에서 붙여넣기'를 '허용'으로 바꾸면 복사한 내용이 팝업 없이 바로 정리돼요.": {
     "v": "Vào Cài đặt → ClipKeyboard → 'Dán từ ứng dụng khác' và chọn 'Cho phép' để nội dung đã sao chép được sắp xếp ngay, không cần cửa sổ bật lên.",
@@ -7077,7 +7081,7 @@
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 바꾸면 팝업 없이 바로 정리돼요.": {
     "v": "Vào Cài đặt → ClipKeyboard → Dán từ ứng dụng khác → Cho phép, nội dung đã sao chép sẽ được sắp xếp ngay, không cần cửa sổ bật lên.",
-    "src": "5487be8894"
+    "src": "d29b40fc3d"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 설정하면 팝업이 더 이상 뜨지 않습니다.": {
     "v": "Vào Cài đặt → ClipKeyboard → Dán từ ứng dụng khác → Cho phép để cửa sổ bật lên không xuất hiện nữa.",
@@ -7104,7 +7108,7 @@
     "src": "29badbe31c"
   },
   "설정 → 손쉬운 사용 → 음성 명령": {
-    "v": "Cài đặt → Trợ năng → Điều khiển bằng giọng nói",
+    "v": "Cài đặt → Trợ năng → Khẩu lệnh",
     "src": "3cb49a494d"
   },
   "설정 → 일반 → 키보드 → 키보드": {
@@ -7312,7 +7316,7 @@
     "src": "4288672fa7"
   },
   "손으로 했다면 (어림)": {
-    "v": "Nếu làm tay (ước tính)",
+    "v": "Nếu làm thủ công (ước tính)",
     "src": "bd02e0a4fe"
   },
   "손짓": {
@@ -7488,7 +7492,7 @@
     "src": "098ff54eac"
   },
   "신한 계좌번호 예금주": {
-    "v": "Số tài khoản Chase, chủ tài khoản",
+    "v": "Số tài khoản Vietcombank, chủ tài khoản",
     "src": "e7ab8f9e79"
   },
   "실제로 돈을 낸 비율이에요. 새 플래그를 보낸 기기만 셉니다.": {
@@ -7672,7 +7676,7 @@
     "src": "ac45af4a2b"
   },
   "아래쪽의 '받아쓰기 활성화'를 꺼요": {
-    "v": "Tắt Bật đọc chính tả ở gần cuối trang",
+    "v": "Tắt “Bật Đọc chính tả” ở gần cuối trang",
     "src": "058b8804c2"
   },
   "아무 텍스트 필드 탭 → 🌐 눌러 전환 → 단축어 탭": {
@@ -7705,7 +7709,7 @@
   },
   "아이폰에서 바꾼 순서도 맥의 모든 화면에 그대로 반영": {
     "v": "Thứ tự sắp xếp trên iPhone được áp dụng cho mọi màn hình trên Mac",
-    "src": "f16491ac93"
+    "src": "78701b3f51"
   },
   "아이폰의 Pro와는 따로예요. Mac 앱은 한 번 사면 모든 기능이 열리고, 더 결제할 것이 없어요.": {
     "v": "Không dùng chung với Pro trên iPhone. Mua ứng dụng Mac một lần là có đầy đủ tính năng, không phải trả thêm.",
@@ -7840,8 +7844,8 @@
     "src": "82575412e5"
   },
   "안녕하세요, {고객명}님. 주문번호 {주문번호} 교환 · 환불 요청 확인했습니다. 상품을 받은 뒤 2~3일 안에 처리해 드릴게요. 불편을 드려 죄송합니다.": {
-    "v": "Chào {Tên khách hàng}, tôi đã nhận được yêu cầu đổi hàng · hoàn tiền cho đơn {Mã đơn hàng}. Tôi sẽ xử lý trong 2~3 ngày sau khi nhận lại sản phẩm. Xin lỗi vì sự bất tiện này.",
-    "src": "cf8985c17c"
+    "v": "Chào {Tên khách hàng}, tôi đã nhận được yêu cầu đổi hàng · hoàn tiền cho đơn {Mã đơn hàng}. Tôi sẽ xử lý trong 2-3 ngày sau khi nhận lại sản phẩm. Xin lỗi vì sự bất tiện này.",
+    "src": "39c34dcd4b"
   },
   "안녕하세요, {수업명} 과제 제출합니다.\n학번: {학번}\n이름: {이름}\n첨부 파일 확인 부탁드립니다.": {
     "v": "Em chào thầy/cô, em xin nộp bài tập môn {môn học}.\nMã số sinh viên: {MSSV}\nHọ tên: {tên}\nThầy/cô vui lòng kiểm tra tệp đính kèm ạ.",
@@ -7897,7 +7901,7 @@
   },
   "앞뒤를 남기고 가운데만 줄여요. 앞이 비슷한 이름끼리도 구분돼요.": {
     "v": "Giữ phần đầu và phần cuối, rút gọn ở giữa. Các tên có phần đầu giống nhau vẫn phân biệt được.",
-    "src": "74ec2e9cd2"
+    "src": "6e50c08324"
   },
   "앞에 세운 안내": {
     "v": "Lời nhắc đặt trước",
@@ -7973,7 +7977,7 @@
   },
   "앱을 다시 열 때 잠깐 멈추던 것을 고쳤어요. 맥에서 복사한 것을 가져오느라 기다리던 자리를 화면 밖으로 옮겼어요": {
     "v": "Đã sửa lỗi đứng hình ngắn khi mở lại ứng dụng. Việc chờ nội dung bạn sao chép trên Mac giờ được chuyển ra khỏi luồng hiển thị",
-    "src": "c32d803c2a"
+    "src": "cf06f657f6"
   },
   "앱을 연 설치": {
     "v": "Lượt cài đã mở ứng dụng",
@@ -7997,7 +8001,7 @@
   },
   "앱을 열면 키보드가 올라온 모습 그대로, 눌러서 바로 써 볼 수 있어요": {
     "v": "Mở ứng dụng là thấy bàn phím đúng như khi bạn dùng ở nơi khác, chạm vào là dùng thử ngay",
-    "src": "3ceb147461"
+    "src": "1bd01614ff"
   },
   "앱을 열면 키보드가 올라온 모습이 그대로 보여요": {
     "v": "Mở ứng dụng là bạn thấy bàn phím đúng như khi dùng ở nơi khác",
@@ -8076,7 +8080,7 @@
     "src": "c32047b016"
   },
   "어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.": {
-    "v": "Chỉ trên thiết bị này, đếm phím tắt nào bạn chèn sau một từ, rồi hiện nó cạnh nút phím tắt khi bạn gõ lại từ đó. Không lưu những gì bạn gõ. Tắt đi thì những gì đã học cũng bị xóa.",
+    "v": "Chỉ trên thiết bị này, ứng dụng đếm xem bạn chèn cụm từ nào sau một từ, rồi hiện cụm từ đó cạnh nút cụm từ khi bạn gõ lại từ đó. Không lưu những gì bạn gõ. Tắt đi thì những gì đã học cũng bị xóa.",
     "src": "aa1f5813cb"
   },
   "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.": {
@@ -8424,11 +8428,11 @@
     "src": "ec50b5da69"
   },
   "예: yyyy년 M월 d일": {
-    "v": "VD: yyyy年 M月 d日",
+    "v": "VD: d MMM yyyy",
     "src": "53da35c592"
   },
   "예: 서울 마포구 월드컵북로 396": {
-    "v": "VD: 1 Market St, San Francisco",
+    "v": "VD: 45 Lý Thường Kiệt, Hoàn Kiếm, Hà Nội",
     "src": "aeb4e3a4a8"
   },
   "예: 회사 이메일, 송금 계좌": {
@@ -8504,7 +8508,7 @@
     "src": "f52a8e0f83"
   },
   "올린 그림은 다른 단축어와 카테고리에서도 다시 고를 수 있어요. 길게 누르면 지울 수 있어요.": {
-    "v": "Ảnh bạn tải lên có thể chọn lại cho các cụm từ và danh mục khác. Chạm và giữ để xoá.",
+    "v": "Ảnh bạn tải lên có thể chọn lại cho các cụm từ và danh mục khác. Chạm và giữ để xóa.",
     "src": "d594f5b5fa"
   },
   "옮겼어요": {
@@ -8544,7 +8548,7 @@
     "src": "0ec7d08845"
   },
   "완주할 수 있는 시간이에요": {
-    "v": "là đủ thời gian để xem hết",
+    "v": "là đủ thời gian để chạy hết",
     "src": "856dd3a87e"
   },
   "왼쪽으로 밀면 지울 수 있어요.": {
@@ -8648,7 +8652,7 @@
     "src": "d1c6e95a27"
   },
   "위젯에 표시할 즐겨찾기 단축어를 선택합니다": {
-    "v": "Chọn một cụm từ ưa thích để hiển thị trong widget",
+    "v": "Chọn một cụm từ ưa thích để hiển thị trên tiện ích",
     "src": "13d40b4407"
   },
   "유지": {
@@ -8660,11 +8664,11 @@
     "src": "7c10a154df"
   },
   "음성 명령": {
-    "v": "Điều khiển bằng giọng nói",
+    "v": "Khẩu lệnh",
     "src": "223ccee328"
   },
   "음성 명령: '탭 단축어 검색' 또는 '확인 탭' 말하기 → 반응 확인.": {
-    "v": "Điều khiển bằng giọng nói: nói 'Chạm Tìm cụm từ' hoặc 'Chạm OK' → xác nhận phản hồi.",
+    "v": "Khẩu lệnh: nói 'Chạm Tìm cụm từ' hoặc 'Chạm OK' → xác nhận phản hồi.",
     "src": "bd7b37f028"
   },
   "음식": {
@@ -8740,7 +8744,7 @@
     "src": "47ccc575d9"
   },
   "이 단축어에 템플릿이 연결돼 있어요. 빈칸을 채우면 단축어 내용과 합쳐서 복사돼요. 아래 '입력될 결과'에서 미리 볼 수 있어요.": {
-    "v": "Cụm từ này có gắn một mẫu. Điền vào các ô cần điền, kết quả sẽ được sao chép cùng nội dung cụm từ. Bạn có thể xem trước ở mục 'Kết quả sẽ nhập' bên dưới.",
+    "v": "Cụm từ này có gắn một mẫu. Điền vào các ô cần điền, kết quả sẽ được sao chép cùng nội dung cụm từ. Bạn có thể xem trước ở mục 'Kết quả sẽ chèn' bên dưới.",
     "src": "c1011140f7"
   },
   "이 동영상은 읽을 수 없어요": {
@@ -8992,8 +8996,8 @@
     "src": "be86093563"
   },
   "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 제어로 부를 수 있어요": {
-    "v": "Các nút chưa có nhãn nay đã có tên cho VoiceOver và Điều khiển bằng giọng nói",
-    "src": "a2fc667de4"
+    "v": "Các nút chưa có nhãn nay đã có tên cho VoiceOver và Khẩu lệnh",
+    "src": "2c2f9b5d76"
   },
   "이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.": {
     "v": "Tên này do iOS đặt. Nội dung bạn gõ và các cụm từ của bạn không bao giờ được gửi đi đâu cả. Chúng chỉ nằm trên thiết bị này.",
@@ -9017,7 +9021,7 @@
   },
   "이미 %d분을 아꼈어요. Pro로 무제한으로 계속": {
     "v": "Bạn đã tiết kiệm %d phút, dùng Pro để không giới hạn",
-    "src": "e36e909b40"
+    "src": "10cf10dc3f"
   },
   "이미 ClipKeyboard로 %d분을 아꼈어요. Pro로 무제한으로 계속 아끼세요.": {
     "v": "Bạn đã tiết kiệm %d phút với ClipKeyboard. Dùng Pro để tiếp tục tiết kiệm không giới hạn.",
@@ -9028,7 +9032,7 @@
     "src": "a67c067d8d"
   },
   "이미 만들어 둔 단축어를 골라 콤보로 묶을 수 있어요": {
-    "v": "Gộp các cụm từ bạn đã có thành một combo",
+    "v": "Gộp các cụm từ bạn đã có thành một Combo",
     "src": "4fc5d1a307"
   },
   "이미 쓰는 빈칸": {
@@ -9072,8 +9076,8 @@
     "src": "d762bee0ea"
   },
   "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
-    "v": "Nếu Cụm từ hình ảnh là phiếu giảm giá, bạn sẽ được nhắc trước 3 ngày và 1 ngày khi hết hạn. Hình ảnh khác có ngày sẽ được nhắc trước 1 ngày. Chữ chỉ được đọc trên thiết bị này.",
-    "src": "63c242ca7b"
+    "v": "Nếu cụm từ hình ảnh là phiếu giảm giá, bạn sẽ được nhắc trước 3 ngày và 1 ngày khi hết hạn. Hình ảnh khác có ngày sẽ được nhắc trước 1 ngày. Chữ chỉ được đọc trên thiết bị này.",
+    "src": "ae44c5156b"
   },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Nhấn vào cụm từ hình ảnh để thấy ngay nội dung đã sao chép",
@@ -9084,8 +9088,8 @@
     "src": "c909951c13"
   },
   "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
-    "v": "Đọc ngày hết hạn phiếu giảm giá hoặc ngày ghi trong Cụm từ hình ảnh và nhắc bạn trước ngày đó.",
-    "src": "1d30a0b7e8"
+    "v": "Đọc ngày hết hạn phiếu giảm giá hoặc ngày ghi trong cụm từ hình ảnh và nhắc bạn trước ngày đó.",
+    "src": "17937d7785"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "v": "Các góc bo tròn của phím cụm từ hình ảnh nay đã phản hồi khi nhấn",
@@ -9540,7 +9544,7 @@
     "src": "1c5683872d"
   },
   "자주 넣는 단축어 꺼내 주기": {
-    "v": "Gợi ý phím tắt hay dùng",
+    "v": "Gợi ý cụm từ hay dùng",
     "src": "40ce387124"
   },
   "자주 넣은 글": {
@@ -9585,7 +9589,7 @@
   },
   "자주 쓰는 이메일 (선택 사항)": {
     "v": "Email hay dùng (không bắt buộc)",
-    "src": "6a87e208ab"
+    "src": "fee7e03d4b"
   },
   "자주 쓰는 정보를 먼저 등록해드릴게요.": {
     "v": "Hãy lưu trước những thông tin bạn hay dùng.",
@@ -9593,7 +9597,7 @@
   },
   "자주 쓰는 카테고리를 미리 만들어 드릴게요. 나중에 자유롭게 바꿀 수 있어요.": {
     "v": "Chúng tôi sẽ tạo sẵn các danh mục hay dùng. Bạn có thể đổi bất cứ lúc nào.",
-    "src": "558a5fc53e"
+    "src": "abcafe7702"
   },
   "자주 씀: %@": {
     "v": "Hay dùng: %@",
@@ -9668,7 +9672,7 @@
     "src": "25f90e43ab"
   },
   "잠근 단축어에 자물쇠가 늘 보여요. 구분 표시를 꺼 두셔도 보입니다": {
-    "v": "Cụm từ đã khóa luôn hiện ổ khóa, kể cả khi đã tắt dấu hiệu phân biệt",
+    "v": "Cụm từ đã khóa luôn hiện ổ khóa, kể cả khi đã tắt dấu phân biệt",
     "src": "d265be1978"
   },
   "잠금 번호를 아직 안 만드셨어요. 만들어야 키보드에서 꺼낼 수 있어요.": {
@@ -9676,11 +9680,11 @@
     "src": "50a1275d7e"
   },
   "잠금 화면과 홈 화면 위젯에서도 바로 적을 수 있어요": {
-    "v": "Widget Màn hình khóa và Màn hình chính cũng có thể bắt đầu ghi nhanh",
+    "v": "Tiện ích Màn hình khóa và Màn hình chính cũng có thể bắt đầu ghi nhanh",
     "src": "d296a6efdc"
   },
   "잠금화면 위젯에서 즐겨찾기를 바로 복사해요": {
-    "v": "Sao chép mục ưa thích ngay từ Widget Màn hình khóa",
+    "v": "Sao chép mục ưa thích ngay từ tiện ích Màn hình khóa",
     "src": "ccc5f8b198"
   },
   "잠긴 값이에요. 눌러서 인증하면 입력돼요.": {
@@ -9741,7 +9745,7 @@
   },
   "저장된 보안 PIN을 삭제합니다": {
     "v": "Xóa mã PIN bảo mật đã lưu",
-    "src": "9f05558b66"
+    "src": "3feefde4ff"
   },
   "저장된 클립보드 항목이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.": {
     "v": "Tất cả mục bảng tạm đã lưu sẽ bị xóa. Không thể hoàn tác thao tác này.",
@@ -9765,7 +9769,7 @@
   },
   "저장하는 도중 앱이 닫혀도 원본이 깨지지 않아요": {
     "v": "Dữ liệu của bạn vẫn nguyên vẹn dù ứng dụng đóng giữa lúc lưu",
-    "src": "f57839b480"
+    "src": "328fc62c26"
   },
   "저장하면 키보드가 이 모습이 돼요. 키를 눌러 뺄 것을 빼고, 제목·자물쇠는 목록에서 손보세요.": {
     "v": "Bàn phím của bạn sẽ trông như thế này. Chạm vào phím để bỏ ra; sửa tiêu đề và khóa trong danh sách.",
@@ -9785,7 +9789,7 @@
   },
   "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
     "v": "Cho bạn biết nội dung cụm từ đã lưu và chuyển tiếp dưới dạng chữ.",
-    "src": "c3e17d960f"
+    "src": "6fa98c0cbe"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "v": "Sao chép giá trị của cụm từ đã lưu vào bảng tạm.",
@@ -9984,7 +9988,7 @@
     "src": "2fb0421f41"
   },
   "정동석": {
-    "v": "Geode",
+    "v": "Tinh hốc",
     "src": "91023b86ce"
   },
   "정류장 하나만큼 걸어갈 시간이에요.": {
@@ -10000,15 +10004,15 @@
     "src": "1c4ea1521c"
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
-    "v": "Sắp xếp không xoá cụm từ nào. Khi bạn xoá một danh mục, các cụm từ bên trong sẽ chuyển sang tab Cơ bản.",
-    "src": "1b17ee9358"
+    "v": "Sắp xếp không xóa cụm từ nào. Khi bạn xóa một danh mục, các cụm từ bên trong sẽ chuyển sang tab Chung.",
+    "src": "ec4d65c4d5"
   },
   "정말 백업할까요?": {
     "v": "Vẫn sao lưu?",
     "src": "465d5bc555"
   },
   "정말 삭제할까요?": {
-    "v": "Xoá vĩnh viễn?",
+    "v": "Xóa vĩnh viễn?",
     "src": "d112d7e642"
   },
   "정보": {
@@ -10068,11 +10072,11 @@
     "src": "f5906e9381"
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사돼요. 제어센터에 '값 복사' 버튼을 추가해 보세요": {
-    "v": "Trung tâm điều khiển và Widget giờ sao chép được mà không cần mở ứng dụng. Hãy thử thêm nút Sao chép giá trị",
-    "src": "afa3f54f90"
+    "v": "Trung tâm điều khiển và tiện ích giờ sao chép được mà không cần mở ứng dụng. Hãy thử thêm nút Sao chép giá trị",
+    "src": "6e0d62a4d7"
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사해요": {
-    "v": "Sao chép từ Trung tâm điều khiển và Widget mà không cần mở ứng dụng",
+    "v": "Sao chép từ Trung tâm điều khiển và tiện ích mà không cần mở ứng dụng",
     "src": "ab54532688"
   },
   "조각": {
@@ -10208,7 +10212,7 @@
     "src": "1ba1252ba5"
   },
   "즐겨찾기 단축어를 정리할 카테고리를 만들어볼까요?": {
-    "v": "Tạo chủ đề để sắp xếp các cụm từ ưa thích không?",
+    "v": "Tạo danh mục để sắp xếp các cụm từ ưa thích không?",
     "src": "206be2478c"
   },
   "즐겨찾기 단축어를 탭하여 바로 복사합니다. 단축어를 왼쪽으로 밀어 즐겨찾기를 설정하세요.": {
@@ -10448,7 +10452,7 @@
     "src": "966342687f"
   },
   "차분한 파랑이에요. 갈래 칩의 파랑과 나란히 서니 헷갈릴 수 있어요.": {
-    "v": "Màu xanh dịu. Đặt cạnh chip xanh của phân loại, hai màu có thể dễ nhầm.",
+    "v": "Màu xanh dịu. Đặt cạnh chip danh mục màu xanh, hai màu có thể dễ nhầm.",
     "src": "c395eae43d"
   },
   "창을 닫아도 앱은 백그라운드에서 계속 실행됩니다": {
@@ -10485,7 +10489,7 @@
   },
   "채우는 칸만 펼치고 나머지는 한 줄로 접어요. 빈칸이 여럿이어도 굴리지 않고 다 보입니다. 끄면 전부 펼쳐요.": {
     "v": "Chỉ ô đang điền được mở, các ô còn lại gập thành một dòng. Nhiều ô vẫn vừa màn hình, không cần cuộn. Tắt để mở tất cả.",
-    "src": "2b64b3b33b"
+    "src": "0135618e20"
   },
   "채우는 칸이 뭔지 같은 문장을 값만 바꿔 두 줄로 보여줘요. { } 기호는 어디서도 안 보여요": {
     "v": "Xem ô cần điền hoạt động thế nào: cùng một câu, hai lần, với giá trị khác nhau, và không có { } nào",
@@ -10612,19 +10616,19 @@
     "src": "5c6acbd13a"
   },
   "체크 도장은 언제나 연두예요. 축하 카드의 도장만 혼자 키 컬러를 따라가고 있었어요": {
-    "v": "Dấu kiểm luôn màu xanh lá non. Chỉ dấu trên thẻ chúc mừng còn theo màu chủ đạo",
-    "src": "0e6c9a5266"
+    "v": "Dấu kiểm luôn màu xanh lá non. Chỉ dấu trên thẻ chúc mừng còn theo màu phím",
+    "src": "61f6c51dd9"
   },
   "체크 표시는 언제나 연두예요. 골랐다는 말은 원래 자기 색을 갖고 있어서, 키 컬러를 따라가지 않아요": {
-    "v": "Dấu kiểm luôn màu xanh lá non. Việc đã chọn có màu riêng, nên không còn theo màu chủ đạo của bạn",
-    "src": "380d35ba66"
+    "v": "Dấu kiểm luôn màu xanh lá non. Việc đã chọn có màu riêng, nên không còn theo màu phím của bạn",
+    "src": "98dd57fc8f"
   },
   "체크섬을 통과했어요.": {
     "v": "Đã qua bước kiểm tra checksum.",
     "src": "ef27d3ed9b"
   },
   "체크해서 함께 쓰는 값들을 콤보 한 키로 묶을 수 있어요. 떨어져 있어도 묶여요": {
-    "v": "Chọn các giá trị bạn hay dùng cùng nhau để gộp thành một phím combo, dù chúng không nằm cạnh nhau",
+    "v": "Chọn các giá trị bạn hay dùng cùng nhau để gộp thành một phím Combo, dù chúng không nằm cạnh nhau",
     "src": "53ef47c5f5"
   },
   "체험 시작! 모든 기능 잠금 해제됨": {
@@ -10781,7 +10785,7 @@
   },
   "출근 보고": {
     "v": "Báo cáo đầu ngày",
-    "src": "ebbdafaa53"
+    "src": "70ab2f87d9"
   },
   "출력 예시": {
     "v": "Xem trước kết quả",
@@ -10821,7 +10825,7 @@
   },
   "친구들에게 알리기 영상에서 큰 자리에 아낀 시간 대신 그걸 빗댄 것이 서요. 12.5km 달리기, 드라마 8편, 책 3권, 마라톤 4번처럼요": {
     "v": "Trong video chia sẻ, phần chữ lớn giờ hiển thị thứ tương đương với thời gian bạn tiết kiệm thay vì chính thời gian đó: chạy 12,5km, 8 tập phim, 3 cuốn sách, 4 lần marathon",
-    "src": "f535197f88"
+    "src": "4afd615656"
   },
   "친구들에게 알리기를 누르면 영상을 먼저 보고 나서 보낼 수 있어요": {
     "v": "Khi bạn chọn Rủ bạn bè dùng, video sẽ hiện trước để bạn xem rồi mới gửi",
@@ -10872,7 +10876,7 @@
     "src": "3553458d65"
   },
   "카드번호 · 이메일 · 주소 칸처럼 무엇을 넣는지 알려 주는 칸에서, 맞는 단축어를 맨 앞에 보여 줍니다. 칸에 쓴 글은 읽지 않아요.": {
-    "v": "Ở những ô cho biết cần nhập gì, như số thẻ, email hay địa chỉ, các cụm từ phù hợp sẽ hiện trước. CrocoClip không đọc nội dung bạn gõ.",
+    "v": "Ở những ô cho biết cần nhập gì, như số thẻ, email hay địa chỉ, các cụm từ phù hợp sẽ hiện trước. Ứng dụng không đọc nội dung bạn gõ.",
     "src": "0c9f208aec"
   },
   "카드번호 같아요. 잠가 둘까요?": {
@@ -10889,7 +10893,7 @@
   },
   "카드에 살며시 보여줄 한 줄, 비우면 자동 요약": {
     "v": "Một dòng hiện nhẹ trên thẻ, để trống sẽ tự tóm tắt",
-    "src": "471cda0a06"
+    "src": "7901f5c7d1"
   },
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "v": "Hãy nhập đủ các chữ số trên thẻ",
@@ -10940,7 +10944,7 @@
     "src": "1b7ad2e7be"
   },
   "카테고리 색은 항상 표시돼요. 이 설정을 켜면 단축어 타입(템플릿·콤보·보안) 아이콘과 테두리, 심볼까지 함께 표시해 더 자세히 구분할 수 있어요. iOS '색상 없이 구별' 접근성 설정을 켜면 자동으로 표시됩니다.": {
-    "v": "Màu danh mục luôn hiển thị. Bật mục này để hiện thêm biểu tượng loại cụm từ (mẫu/combo/bảo mật), viền và ký hiệu, giúp phân biệt rõ hơn. Mục này tự bật khi iOS 'Phân biệt không dùng màu' được bật.",
+    "v": "Màu danh mục luôn hiển thị. Bật mục này để hiện thêm biểu tượng loại cụm từ (mẫu/combo/bảo mật), viền và ký hiệu, giúp phân biệt rõ hơn. Mục này tự bật khi iOS 'Phân biệt không dựa vào màu' được bật.",
     "src": "3f94e9394b"
   },
   "카테고리 심볼": {
@@ -10980,11 +10984,11 @@
     "src": "33175ea015"
   },
   "카테고리 칸에 내용 미리보기": {
-    "v": "Xem trước trong ô chủ đề",
+    "v": "Xem trước trong ô danh mục",
     "src": "e4a1701714"
   },
   "카테고리 탭과 좌우 넘기기가 처음부터 보여요": {
-    "v": "Thẻ danh mục và vuốt ngang đã hiện ngay từ đầu",
+    "v": "Tab danh mục và vuốt ngang đã hiện ngay từ đầu",
     "src": "bc7c435286"
   },
   "카테고리가 많아졌어요": {
@@ -11040,7 +11044,7 @@
     "src": "3593d732fc"
   },
   "카테고리에 단축어가 들어 있으면 탭을 숨기기 전에 알려드리고, 다른 카테고리로 한 번에 옮길 수 있어요": {
-    "v": "Nếu danh mục còn Cụm từ, chúng tôi sẽ báo trước khi ẩn tab, và bạn có thể chuyển tất cả sang danh mục khác cùng lúc.",
+    "v": "Nếu danh mục còn cụm từ, chúng tôi sẽ báo trước khi ẩn tab, và bạn có thể chuyển tất cả sang danh mục khác cùng lúc.",
     "src": "dea42159d8"
   },
   "카테고리에 추가": {
@@ -11064,7 +11068,7 @@
     "src": "1e6e35cd9a"
   },
   "칸마다 따로 셉니다. 켰는데 안 떴다면 아직 안 불러냈거나 전체 접근 없이 써서 흔적이 안 남은 거예요. 꺼내 쓴 설치는 키보드든 앱 안 복사든 실제로 쓴 사람이에요. 새 지표를 안 보낸 옛 기록 %d개는 뺐어요.": {
-    "v": "Mỗi bước được đếm riêng. Nếu đã bật mà chưa hiện, nghĩa là chưa được gọi ra, hoặc được dùng khi không có Toàn quyền truy cập nên không để lại dấu vết. Mục đã dùng Cụm từ tính những người thật sự dùng, dù qua bàn phím hay sao chép trong ứng dụng. %d bản ghi cũ chưa có chỉ số mới đã bị loại.",
+    "v": "Mỗi bước được đếm riêng. Nếu đã bật mà chưa hiện, nghĩa là chưa được gọi ra, hoặc được dùng khi chưa bật Cho phép truy cập đầy đủ nên không để lại dấu vết. Mục “Đã dùng cụm từ” tính những người thật sự dùng, dù qua bàn phím hay sao chép trong ứng dụng. %d bản ghi cũ chưa có chỉ số mới đã bị loại.",
     "src": "b626346872"
   },
   "칸에 맞는 단축어 먼저": {
@@ -11120,8 +11124,8 @@
     "src": "17fa569c64"
   },
   "켜면 앱에서 단축어를 눌렀을 때 복사하지 않고 편집 · 삭제 메뉴를 열어요. 복사는 길게 눌러서 해요. 키보드는 그대로예요.": {
-    "v": "Khi bật, nhấn vào một Cụm từ trong ứng dụng sẽ không sao chép mà mở menu sửa và xóa. Nhấn giữ để sao chép. Bàn phím vẫn như cũ.",
-    "src": "2ed3bdc2e7"
+    "v": "Khi bật, nhấn vào một cụm từ trong ứng dụng sẽ không sao chép mà mở menu sửa và xóa. Nhấn giữ để sao chép. Bàn phím vẫn như cũ.",
+    "src": "22920c6ff0"
   },
   "켜셨다면 키보드를 한 번 띄우면 바로 '켜짐'으로 바뀌어요. iOS가 키보드가 뜰 때만 알려 줘서요.": {
     "v": "Nếu bạn đã bật, hãy mở bàn phím một lần, trạng thái sẽ chuyển sang Bật. iOS chỉ báo cho chúng tôi khi bàn phím mở.",
@@ -11196,7 +11200,7 @@
     "src": "5f4d147f8b"
   },
   "쿠폰 번호": {
-    "v": "Mã phiếu quà tặng",
+    "v": "Mã phiếu giảm giá",
     "src": "9099032d2f"
   },
   "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
@@ -11208,7 +11212,7 @@
     "src": "6684c0d121"
   },
   "쿠폰이 아니에요": {
-    "v": "Không phải phiếu quà tặng",
+    "v": "Không phải phiếu giảm giá",
     "src": "79b91d9107"
   },
   "크게": {
@@ -11293,7 +11297,7 @@
   },
   "클립보드는 설정 > 내 데이터로, 사용 기록은 탭으로 자리를 바꿨어요": {
     "v": "Bảng tạm đã chuyển sang Cài đặt › Dữ liệu của tôi, và Lịch sử dùng trở thành một tab.",
-    "src": "8743e35ef0"
+    "src": "e59165761a"
   },
   "클립보드에 복사": {
     "v": "Sao chép vào bảng tạm",
@@ -11341,7 +11345,7 @@
   },
   "클립키보드예요. 자주 쓰는 글을 단축어로 담아 두고 키보드에서 바로 넣는 앱이에요. 화면 맨 위에는 지금 보는 카테고리 이름이 있고, 두 번 탭하면 다른 카테고리를 고를 수 있어요. 오른쪽 위 추가 단추로 새 단축어를 만들어요.": {
     "v": "Đây là ClipKeyboard. Bạn lưu những đoạn văn hay dùng thành cụm từ, rồi chèn ngay từ bàn phím. Ở đầu màn hình là tên danh mục bạn đang xem. Nhấn đúp để chọn danh mục khác. Dùng nút Thêm ở phía trên bên phải để tạo cụm từ mới.",
-    "src": "7ca620198a"
+    "src": "9c4b8ed31b"
   },
   "키 개수·높이·글자 크기·색을 취향대로 바꿀 수 있어요. 한 화면에 여덟 개를 띄우는 사람도 있습니다.": {
     "v": "Bạn có thể tùy chỉnh số phím, chiều cao, cỡ chữ và màu. Có người để tám phím trên một màn hình.",
@@ -11389,7 +11393,7 @@
   },
   "키보드 검색에서 한글이 흩어지던 문제 수정, 이제 정확히 조합돼 찾아져요": {
     "v": "Đã sửa lỗi chữ tiếng Hàn bị rời khi tìm kiếm trên bàn phím, giờ được ghép và tìm chính xác",
-    "src": "38763963ab"
+    "src": "7a96e40eab"
   },
   "키보드 검색창에 한글을 칠 때 글자가 깨지던 것을 고쳤어요": {
     "v": "Đã sửa lỗi chữ tiếng Hàn bị vỡ trong ô tìm kiếm của bàn phím",
@@ -11720,7 +11724,7 @@
     "src": "fe5675182e"
   },
   "키보드에서 카테고리 탭에 표시되는 아이콘을 변경합니다.": {
-    "v": "Thay đổi biểu tượng hiển thị trên thẻ danh mục ở bàn phím.",
+    "v": "Thay đổi biểu tượng hiển thị trên tab danh mục ở bàn phím.",
     "src": "91dbc4a57b"
   },
   "키보드에서 해보기": {
@@ -11744,7 +11748,7 @@
     "src": "3afc6ec64c"
   },
   "키보드의 템플릿 빈칸": {
-    "v": "Ô trống mẫu trên bàn phím",
+    "v": "Ô cần điền của mẫu trên bàn phím",
     "src": "0b3bfc5872"
   },
   "키의 두께와 눌리는 느낌만 바뀌어요. 색은 아래에서 따로 고를 수 있어요.": {
@@ -11788,8 +11792,8 @@
     "src": "dae48e35e6"
   },
   "탭을 숨긴 카테고리의 단축어가 어디에도 보이지 않던 문제를 고쳤어요. 갈 수 있는 탭이 없으면 기본 탭에 모여요": {
-    "v": "Đã sửa lỗi cụm từ trong danh mục bị ẩn tab không hiện ở đâu cả. Cụm từ không có tab riêng sẽ được gom vào tab Cơ bản",
-    "src": "9c508e6139"
+    "v": "Đã sửa lỗi cụm từ trong danh mục bị ẩn tab không hiện ở đâu cả. Cụm từ không có tab riêng sẽ được gom vào tab Chung",
+    "src": "19502808be"
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Nhấn tab lần nữa để chuyển giữa danh sách cụm từ và bàn phím",
@@ -12028,7 +12032,7 @@
     "src": "cec2a2c7d7"
   },
   "템플릿과 콤보와 잠긴 단축어를 테두리 무늬로 구분해요": {
-    "v": "Mẫu, combo và cụm từ bị khóa được phân biệt bằng họa tiết viền",
+    "v": "Mẫu, Combo và cụm từ bị khóa được phân biệt bằng họa tiết viền",
     "src": "37e8294eb8"
   },
   "템플릿으로 만들기": {
@@ -12277,7 +12281,7 @@
   },
   "하나만 계속 쓰는 사람": {
     "v": "Dùng đi dùng lại một cụm từ",
-    "src": "4e5d7ccdf5"
+    "src": "b8bcdd82cc"
   },
   "하나만 쓰는": {
     "v": "Chỉ dùng một",
@@ -12376,7 +12380,7 @@
     "src": "0502dd1f78"
   },
   "한 번 꺼내 쓸 때마다 적어도 2분은 아낀 것으로 세요. 깃 토큰처럼 갈래를 못 알아보는 값이 10초로 적히던 걸 고쳤어요": {
-    "v": "Mỗi lần dùng được tính là tiết kiệm ít nhất 2 phút. Các giá trị không phân loại được, như biến git, trước đây bị ghi là 10 giây",
+    "v": "Mỗi lần dùng được tính là tiết kiệm ít nhất 2 phút. Các giá trị không phân loại được, như token Git, trước đây bị ghi là 10 giây",
     "src": "129fad03f3"
   },
   "한 번 누를 때마다": {
@@ -12408,7 +12412,7 @@
     "src": "0cf520aa8d"
   },
   "한 사람은 한 무리에만 들어가요(합이 전체와 같아요). 위에서부터 걸리는 첫 무리로 정해져요. '만들고 안 쓴 사람'이 크면 키보드를 켜는 데까지 못 간 거고, '쌓아만 두는 사람'이 크면 만드는 것보다 꺼내 쓰는 게 어려운 거예요.": {
-    "v": "Mỗi người chỉ thuộc một nhóm (tổng các nhóm bằng tổng số người), theo nhóm đầu tiên khớp từ trên xuống. Nếu \"Tạo nhưng chưa dùng\" lớn, nghĩa là mọi người chưa bật bàn phím. Nếu \"Người tích trữ\" lớn, nghĩa là lấy ra dùng khó hơn tạo.",
+    "v": "Mỗi người chỉ thuộc một nhóm (tổng các nhóm bằng tổng số người), theo nhóm đầu tiên khớp từ trên xuống. Nếu \"Đã tạo nhưng chưa dùng\" lớn, nghĩa là mọi người chưa bật bàn phím. Nếu \"Người hay tích trữ (ít dùng)\" lớn, nghĩa là lấy ra dùng khó hơn tạo.",
     "src": "65f0506867"
   },
   "한 시간을 벌었어요": {
@@ -12445,7 +12449,7 @@
   },
   "한꺼번에 가져올 때 저장하기 전에 키보드 모습으로 보여줘요. 키를 눌러 뺄 것만 빼면 돼요": {
     "v": "Khi nhập hàng loạt, bàn phím sẽ xem trước trước khi lưu. Chạm vào phím để bỏ phím đó",
-    "src": "57b22ef807"
+    "src": "5b106062b0"
   },
   "한꺼번에 가져옴": {
     "v": "Đã nhập hàng loạt",
@@ -12513,7 +12517,7 @@
   },
   "현재 데이터를 iCloud에 백업합니다": {
     "v": "Sao lưu dữ liệu hiện tại lên iCloud",
-    "src": "724c3b0ae1"
+    "src": "c4b21fd222"
   },
   "현재 선택됨": {
     "v": "Đang chọn",
@@ -12604,7 +12608,7 @@
     "src": "b0b83edca5"
   },
   "환급 영수증. 다시 치지 않은 횟수 %1$d번, 손으로 했다면 어림잡아 %2$@.": {
-    "v": "Biên lai hoàn tiền. Bạn đã không gõ lại %1$d lần, nếu làm tay thì mất khoảng %2$@.",
+    "v": "Biên lai hoàn tiền. Bạn đã không gõ lại %1$d lần, nếu làm thủ công thì mất khoảng %2$@.",
     "src": "5e04420b0d"
   },
   "환급 영수증에서 픽셀 그림을 빼고 진짜 영수증처럼 바꿨어요": {

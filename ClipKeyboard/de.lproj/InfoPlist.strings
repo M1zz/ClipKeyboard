@@ -12,5 +12,5 @@
 /* Camera permission (bulk import OCR) */
 "NSCameraUsageDescription" = "Für die Texterkennung von Karten oder Dokumenten braucht die App Zugriff auf die Kamera.";
 
-/* Face ID permission (secure memos) */
-"NSFaceIDUsageDescription" = "Für den Zugriff auf gesicherte Notizen wird Face ID benötigt.";
+/* Face ID permission (secure snippets) */
+"NSFaceIDUsageDescription" = "Für den Zugriff auf geschützte Textbausteine wird Face ID benötigt.";

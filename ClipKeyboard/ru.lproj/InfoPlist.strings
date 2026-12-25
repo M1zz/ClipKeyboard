@@ -12,5 +12,5 @@
 /* Camera permission (bulk import OCR) */
 "NSCameraUsageDescription" = "Доступ к камере нужен, чтобы сфотографировать карту или документ и распознать текст.";
 
-/* Face ID permission (secure memos) */
-"NSFaceIDUsageDescription" = "Face ID нужен для доступа к защищённым заметкам.";
+/* Face ID permission (secure snippets) */
+"NSFaceIDUsageDescription" = "Face ID нужен для доступа к защищённым фразам.";

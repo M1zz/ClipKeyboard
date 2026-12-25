@@ -16,9 +16,9 @@
         "translate": true
       },
       "NSFaceIDUsageDescription": {
-        "ko": "보안 메모에 접근하기 위해 Face ID가 필요합니다.",
-        "en": "Face ID is required to access secure memos.",
-        "comment": "Face ID permission (secure memos)",
+        "ko": "보안 단축어를 열려면 Face ID가 필요합니다.",
+        "en": "Face ID is required to access secure snippets.",
+        "comment": "Face ID permission (secure snippets)",
         "translate": true
       }
     },
@@ -33,9 +33,9 @@
     "ClipKeyboardActionExtension": {
       "CFBundleDisplayName": {
         "ko": "단축어로 저장",
-        "en": "Save as Shortcut",
+        "en": "Save as Snippet",
         "comment": "Action extension display name",
-        "translate": false
+        "translate": true
       }
     }
   }

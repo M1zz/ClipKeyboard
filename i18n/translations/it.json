@@ -16,7 +16,7 @@
     "src": "cf19dcbd6f"
   },
   "%1$@, %2$d회 사용": {
-    "v": "%1$@, usato %2$d volte",
+    "v": "%1$@, usata %2$d volte",
     "src": "a6d8daeeb4"
   },
   "%1$@, 무료: %2$@, Plus: %3$@, Pro: %4$@": {
@@ -72,7 +72,7 @@
     "src": "096e083e95"
   },
   "%1$d단계 중 %2$d단계": {
-    "v": "Passo %2$d di %1$d",
+    "v": "Passaggio %2$d di %1$d",
     "src": "7d11144e95"
   },
   "%1$d명 (%2$@)": {
@@ -152,7 +152,7 @@
     "src": "6f4c3aac9f"
   },
   "%@ 시작하기": {
-    "v": "Prendi %@",
+    "v": "Inizia con %@",
     "src": "cfeb30eeb2"
   },
   "%@ 시점의 단축어 %d개로 되돌립니다.": {
@@ -224,7 +224,7 @@
     "src": "2c8602f7f6"
   },
   "%@, 스택 %d단계": {
-    "v": "%@, Pila di %d passaggi",
+    "v": "%@, pila di %d passaggi",
     "src": "70ef11d44b"
   },
   "%@, 아이콘 변경": {
@@ -289,8 +289,8 @@
   },
   "%d memos detected": {
     "v": {
-      "one": "%d Frase rilevata",
-      "other": "%d Frasi rilevate"
+      "one": "%d frase rilevata",
+      "other": "%d frasi rilevate"
     },
     "src": "35b6f04c52"
   },
@@ -349,15 +349,15 @@
   },
   "%d개 단축어 더 보기 → Pro 업그레이드": {
     "v": {
-      "one": "Vedi %d Frase in più → Passa a Pro",
-      "other": "Vedi altre %d Frasi → Passa a Pro"
+      "one": "Vedi %d frase in più → Passa a Pro",
+      "other": "Vedi altre %d frasi → Passa a Pro"
     },
     "src": "373744da41"
   },
   "%d개 단축어 잠김, iOS에서 Pro 구매 시 동기화됩니다": {
     "v": {
-      "one": "%d Frase bloccata: si sblocca acquistando Pro su iOS",
-      "other": "%d Frasi bloccate: si sbloccano acquistando Pro su iOS"
+      "one": "%d frase bloccata: si sblocca acquistando Pro su iOS",
+      "other": "%d frasi bloccate: si sbloccano acquistando Pro su iOS"
     },
     "src": "f8c6a3fbf4"
   },
@@ -497,8 +497,8 @@
   },
   "%d일 무료 체험 + 무제한 단축어, iCloud 백업": {
     "v": {
-      "one": "Prova gratuita di %d giorno + Frasi illimitate, backup su iCloud",
-      "other": "Prova gratuita di %d giorni + Frasi illimitate, backup su iCloud"
+      "one": "Prova gratuita di %d giorno + frasi illimitate, backup su iCloud",
+      "other": "Prova gratuita di %d giorni + frasi illimitate, backup su iCloud"
     },
     "src": "0ddbceb5e7"
   },
@@ -796,8 +796,8 @@
     "src": "c340b5478c"
   },
   "2번 '클립키보드 켜기'만 하면 돼요": {
-    "v": "Basta il passo 2: attiva ClipKeyboard",
-    "src": "f4994e0a13"
+    "v": "Basta il passaggio 2: attiva ClipKeyboard",
+    "src": "bd337fbbb1"
   },
   "2주 뒤": {
     "v": "Tra 2 settimane",
@@ -813,7 +813,7 @@
   },
   "3분까지 담아요. 누르면 동영상이 복사돼요": {
     "v": "Fino a 3 minuti. Tocca la frase per copiare il video",
-    "src": "f88bc9a6e5"
+    "src": "bbfbc233fe"
   },
   "3초": {
     "v": "3 secondi",
@@ -848,8 +848,12 @@
     "src": "2d4369bb61"
   },
   "@InfoPlist/ClipKeyboard/NSFaceIDUsageDescription": {
-    "v": "Serve Face ID per accedere alle note protette.",
-    "src": "848590a8e9"
+    "v": "Serve Face ID per accedere alle frasi protette.",
+    "src": "df9415fa07"
+  },
+  "@InfoPlist/ClipKeyboardActionExtension/CFBundleDisplayName": {
+    "v": "Salva come frase",
+    "src": "7cfeb7e5d7"
   },
   "ABC": {
     "v": "ABC",
@@ -889,7 +893,7 @@
   },
   "Add snippets in the main app, they'll appear here in seconds.": {
     "v": "Crea le frasi nell'app e compariranno subito qui.",
-    "src": "d28760a38f"
+    "src": "8f085874fc"
   },
   "Add your own categories or remove ones you don't use. Defaults vary by region.": {
     "v": "Aggiungi le tue categorie o elimina quelle che non usi. I valori predefiniti cambiano in base all'area geografica.",
@@ -933,7 +937,7 @@
   },
   "App will split the text and let you review each memo before saving.": {
     "v": "Il testo viene diviso in automatico e potrai controllare ogni frase prima di salvare.",
-    "src": "451b8662b9"
+    "src": "0ca4f2ca8a"
   },
   "Appearance": {
     "v": "Aspetto",
@@ -1004,11 +1008,11 @@
     "src": "587e1cf483"
   },
   "Capture Clipboard": {
-    "v": "Acquisisci appunti",
+    "v": "Salva appunti",
     "src": "cbd286a598"
   },
   "Capture a quick note into ClipKeyboard.": {
-    "v": "Salva una nota veloce in ClipKeyboard.",
+    "v": "Salva una nota rapida in ClipKeyboard.",
     "src": "986e0e14bc"
   },
   "Card": {
@@ -1032,7 +1036,7 @@
     "src": "1618a16b1d"
   },
   "Click to paste": {
-    "v": "Tocca per incollare",
+    "v": "Fai clic per incollare",
     "src": "d3be7494ed"
   },
   "Client is waiting for you": {
@@ -1069,7 +1073,7 @@
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
     "v": "Ti piace ClipKeyboard? La tua recensione ci aiuta a migliorare l'app.",
-    "src": "33a9eb5735"
+    "src": "0a7c9823c1"
   },
   "ClipKeyboard는 모든 사용자를 위해 설계됐습니다": {
     "v": "ClipKeyboard è pensata per tutti",
@@ -1100,23 +1104,23 @@
     "src": "4d9c09d5e8"
   },
   "Combo '%@' 생성됨": {
-    "v": "Combo '%@' creato",
+    "v": "Combo '%@' creata",
     "src": "80c5ab5187"
   },
   "Combo 생성": {
-    "v": "Crea Combo",
+    "v": "Crea combo",
     "src": "1a1dc5d24a"
   },
   "Combo 생성 실패: %@": {
-    "v": "Creazione del Combo non riuscita: %@",
+    "v": "Creazione della combo non riuscita: %@",
     "src": "a86c28d2cd"
   },
   "Combo 이름": {
-    "v": "Nome del Combo",
+    "v": "Nome della combo",
     "src": "55392e6bdd"
   },
   "Combo 정보": {
-    "v": "Info Combo",
+    "v": "Info combo",
     "src": "3c436df22e"
   },
   "Content": {
@@ -1145,7 +1149,7 @@
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \"VAT / Tax ID\" and masks on display.": {
     "v": "Se copi una partita IVA nel formato PT123456789 o EU123456789, l'app la riconosce come \"VAT / Codice fiscale\" e la nasconde a schermo.",
-    "src": "fae339688d"
+    "src": "d9fabe52c2"
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \\": {
     "v": "Se copi una partita IVA nel formato PT123456789 o EU123456789, l'app la riconosce come \\",
@@ -1288,7 +1292,7 @@
     "src": "078a4035fb"
   },
   "Get Snippet": {
-    "v": "Ottieni frase",
+    "v": "Valore della frase",
     "src": "0eb1d8a87e"
   },
   "Global Shortcuts": {
@@ -1332,7 +1336,7 @@
     "src": "9c58f13c08"
   },
   "Hi {client}, I'm in GMT+{offset} right now ({city}). I can do {time_window}. Calendly: {link}": {
-    "v": "Ciao {cliente}, al momento sono in GMT+{differenza} ({città}). Sono disponibile {fascia_oraria}. Calendly: {link}",
+    "v": "Ciao {cliente}, al momento sono in GMT+{differenza} ({city}). Sono disponibile {fascia_oraria}. Calendly: {link}",
     "src": "4d97e52a99"
   },
   "Hi {client}, giving you a heads-up: {reason}, so I'm pushing the delivery to {new_date}. I'll send a progress preview tomorrow so you're not left in the dark.": {
@@ -1341,7 +1345,7 @@
   },
   "Hi {client}, happy to take this on: it falls outside our original scope ({original_scope}), so I'll send an updated quote for this add-on. Does that work?": {
     "v": "Ciao {cliente}, volentieri. Il lavoro però esce dall'ambito iniziale ({ambito_iniziale}), quindi ti mando un preventivo aggiornato. Va bene?",
-    "src": "71a8d54b00"
+    "src": "8caaf9f25b"
   },
   "Hi {client}, if you enjoyed working together, a short testimonial (2 to 3 sentences) for my site would mean a lot. No pressure at all: only if it's easy.": {
     "v": "Ciao {cliente}, se ti sei trovato bene a lavorare insieme, ti andrebbe di scrivere una breve recensione (2-3 frasi) per il mio sito? Nessun obbligo, solo se hai un attimo.",
@@ -1360,12 +1364,12 @@
     "src": "88f6800dda"
   },
   "Hi {상대 이름}, I'm in {도시} ({타임존}). I can do {가능한 시간}. Book here: {예약 링크}": {
-    "v": "Ciao {nome della persona}, sono a {città} ({fuso orario}). Posso in questi orari: {orari disponibili}. Prenota qui: {link prenotazione}",
+    "v": "Ciao {nome della persona}, sono a {city} ({timezone}). Posso in questi orari: {orari disponibili}. Prenota qui: {link prenotazione}",
     "src": "621734a61f"
   },
   "Hi! Signing off for the night ({time} in {city}, GMT+{offset}). Will reply first thing tomorrow.": {
-    "v": "Ciao! Per oggi ho finito ({ora} a {città}, GMT+{differenza_oraria}). Ti rispondo domattina appena inizio.",
-    "src": "62c2783de0"
+    "v": "Ciao! Per oggi ho finito ({city} a {città}, GMT+{differenza_oraria}). Ti rispondo domattina appena inizio.",
+    "src": "ab51327b35"
   },
   "Home address quick share": {
     "v": "Indirizzo di casa",
@@ -1407,7 +1411,7 @@
     "src": "cccdef7dfc"
   },
   "Invoice #{invoice_no} · {currency} {amount}\nDue: {due_date}\nPayment: Wise ([email])": {
-    "v": "Fattura #{numero_fattura} · {valuta} {importo}\nScadenza: {data_scadenza}\nPagamento: Wise ([email])",
+    "v": "Fattura #{numero_fattura} · {currency} {importo}\nScadenza: {data_scadenza}\nPagamento: Wise ([email])",
     "src": "8a721a72bc"
   },
   "Invoice #{번호} · {금액}\nDue: {기한}\nPayment: {결제 수단}": {
@@ -1443,7 +1447,7 @@
     "src": "62ec2286b4"
   },
   "Launch at login": {
-    "v": "Avvia al login",
+    "v": "Apri al login",
     "src": "8ea557e0a5"
   },
   "Library book request": {
@@ -1756,7 +1760,7 @@
   },
   "Plus 활성화 완료!": {
     "v": "Plus attivato!",
-    "src": "439850926b"
+    "src": "2aba77e90b"
   },
   "Preferences": {
     "v": "Preferenze",
@@ -1887,7 +1891,7 @@
     "src": "93ac90fa22"
   },
   "Quick Paste Panel": {
-    "v": "Pannello incolla rapido",
+    "v": "Pannello Incolla rapido",
     "src": "de691e6a77"
   },
   "Quick heads-up: I'm crossing borders today ({from} → {to}), so replies will be slower until ~{eta}. Everything is on track on my end.": {
@@ -1903,7 +1907,7 @@
     "src": "8c1b33ae4e"
   },
   "Quickly capture anything from the Share Sheet, Shortcuts, or Control Center. Decide later whether to keep it as a keyboard memo.": {
-    "v": "Salva al volo qualsiasi cosa dal foglio di condivisione, da Comandi rapidi o dal Centro di Controllo. Potrai decidere dopo se tenerla come frase per la tastiera.",
+    "v": "Salva al volo qualsiasi cosa dal foglio di condivisione, da Comandi Rapidi o dal Centro di Controllo. Potrai decidere dopo se tenerla come frase per la tastiera.",
     "src": "b7c02d344f"
   },
   "Quickly capture text into your ClipKeyboard inbox to decide later whether to keep it as a keyboard memo.": {
@@ -2097,8 +2101,8 @@
     "src": "2471fddfc6"
   },
   "The quick paste panel (⌃⇧V) stays over your current app, click a memo and the text is pasted directly into the text field you were typing in, without losing focus.": {
-    "v": "Il pannello di incolla rapida (⌃⇧V) resta sopra l'app in uso: clicca su una frase e il testo viene incollato direttamente nel campo in cui stavi scrivendo, senza perdere il focus.",
-    "src": "e8913c4712"
+    "v": "Il pannello Incolla rapido (⌃⇧V) resta sopra l'app in uso: clicca su una frase e il testo viene incollato direttamente nel campo in cui stavi scrivendo, senza perdere il focus.",
+    "src": "49a97876ff"
   },
   "The text to capture.": {
     "v": "Il testo da salvare.",
@@ -2205,7 +2209,7 @@
     "src": "d2fb1df472"
   },
   "VoiceOver: 단축어 행에서 한 번 탭 → 읽기 확인. 이중 탭 → '복사됨' 알림 확인.": {
-    "v": "VoiceOver: tocca una volta una riga Frase → verifica la lettura ad alta voce. Tocca due volte → verifica l'annuncio 'Copiato'.",
+    "v": "VoiceOver: tocca una volta la riga di una frase → verifica la lettura ad alta voce. Tocca due volte → verifica l'annuncio 'Copiato'.",
     "src": "166c97ee6e"
   },
   "VoiceOver로 더 편하게": {
@@ -2217,7 +2221,7 @@
     "src": "79ae1fd37b"
   },
   "Welcome to ClipKeyboard": {
-    "v": "Benvenuto in ClipKeyboard",
+    "v": "Ti diamo il benvenuto in ClipKeyboard",
     "src": "f11e9d7b9b"
   },
   "What do you want to capture?": {
@@ -2249,7 +2253,7 @@
     "src": "940e226b42"
   },
   "Wise email: you@example.com\nPayPal: you@example.com\n(Prefer Wise, faster + lower fees for {currency})": {
-    "v": "Email Wise: you@example.com\nPayPal: you@example.com\n(Meglio Wise, più veloce e con commissioni più basse per {valuta})",
+    "v": "Email Wise: you@example.com\nPayPal: you@example.com\n(Meglio Wise, più veloce e con commissioni più basse per {currency})",
     "src": "0a5e8b74e0"
   },
   "Writing cover letters in bulk": {
@@ -2286,7 +2290,7 @@
   },
   "iCloud Drive가 활성화되어 있는지 확인해주세요. 설정 > [사용자 이름] > iCloud > iCloud Drive를 켜주세요.": {
     "v": "Controlla che iCloud Drive sia attivo. Vai in Impostazioni > [il tuo nome] > iCloud e attiva iCloud Drive.",
-    "src": "0bd69616ad"
+    "src": "f96133a4ae"
   },
   "iCloud 동기화": {
     "v": "Sincronizzazione iCloud",
@@ -2374,7 +2378,7 @@
   },
   "iOS 26 에서 지구본 줄과 배경색이 갈려 보이던 것을 고쳤어요. 두 부분이 한 장으로 이어져요": {
     "v": "Su iOS 26 la riga del globo non appare più di un colore diverso dallo sfondo. Le due parti formano un'unica superficie",
-    "src": "f31d08dd06"
+    "src": "639a1546a3"
   },
   "iOS 26 이상에서 사용할 수 있어요": {
     "v": "Disponibile da iOS 26 in poi",
@@ -2405,7 +2409,7 @@
     "src": "8a7a5f8f2f"
   },
   "iPhone 단축어 앱에 이 앱의 동작이 들어가 있어요. 빠른 메모 적기와 보관함 열기를 자동화에 끼우거나 Siri 로 부를 수 있습니다.": {
-    "v": "Le azioni di questa app sono nell'app Comandi rapidi di iPhone. Puoi inserire Nuova nota rapida o Apri In arrivo in un'automazione, oppure chiederle a Siri.",
+    "v": "Le azioni di questa app sono nell'app Comandi Rapidi di iPhone. Puoi inserire Nuova nota rapida o Apri In arrivo in un'automazione, oppure chiederle a Siri.",
     "src": "92102a1e4b"
   },
   "iPhone 설정에서 ClipKeyboard 키보드를 추가하세요. 딱 한 번만 하면 됩니다.": {
@@ -2413,7 +2417,7 @@
     "src": "ca029e8c22"
   },
   "iPhone의 '색상 없이 구별'이 켜져 있어서, 이 설정을 꺼도 즐겨찾기와 분류에 든 단축어에는 하트와 분류 심볼이 보여요. 색만으로는 구별하기 어렵기 때문이에요.": {
-    "v": "Con «Differenzia senza colore» attivo su iPhone, i preferiti e le frasi in un tema mostrano comunque un cuore e un simbolo del tema, anche con questa opzione disattivata. Il solo colore può essere difficile da distinguere.",
+    "v": "Con «Differenzia senza colore» attivo su iPhone, i preferiti e le frasi in una categoria mostrano comunque un cuore e il simbolo della categoria, anche con questa opzione disattivata. Il solo colore può essere difficile da distinguere.",
     "src": "ea60faf8a6"
   },
   "macOS 전용 단축어 앱": {
@@ -2437,8 +2441,8 @@
     "src": "46728dca4f"
   },
   "{고객명}님, 주문하신 상품이 오늘 발송되었습니다. 송장번호는 {송장번호}이고, 보통 1~2일 안에 도착합니다. 감사합니다.": {
-    "v": "Buongiorno {Nome cliente}, il Suo ordine è stato spedito oggi. Il numero di tracciamento è {Numero di tracciamento} e di solito arriva in 1~2 giorni. Grazie.",
-    "src": "dcd1318a37"
+    "v": "Buongiorno {Nome cliente}, il Suo ordine è stato spedito oggi. Il numero di tracciamento è {Numero di tracciamento} e di solito arriva in 1-2 giorni. Grazie.",
+    "src": "6115cf5d50"
   },
   "{금액}": {
     "v": "{importo}",
@@ -2630,8 +2634,8 @@
   },
   "가져온 단축어 %d개": {
     "v": {
-      "one": "%d Frase importata",
-      "other": "%d Frasi importate"
+      "one": "%d frase importata",
+      "other": "%d frasi importate"
     },
     "src": "39a950aacd"
   },
@@ -2770,12 +2774,12 @@
     "src": "d95c9353c6"
   },
   "값이 여럿인 키예요": {
-    "v": "Questa chiave contiene più valori",
+    "v": "Questo tasto contiene più valori",
     "src": "62d46883e7"
   },
   "강조된 칸만 채우면 나머지 문장은 그대로 완성돼요. 자주 쓰는 양식을 빠르게 입력하세요.": {
     "v": "Compila solo i campi evidenziati: il resto del testo si completa da solo. Inserisci in fretta i moduli che usi più spesso.",
-    "src": "3e6e29e035"
+    "src": "317f5c0472"
   },
   "같은 iCloud 계정의 iPhone과 Mac 사이에서 단축어를 자동으로 동기화합니다. Pro 또는 두 대째 상품으로 열리며, 실험적 기능이라 먼저 두 기기에서 잘 맞는지 확인해 보세요. 보안 단축어는 암호화된 채로 동기화됩니다.": {
     "v": "Sincronizza automaticamente le frasi tra iPhone e Mac con lo stesso account iCloud. Si sblocca con Pro o con Due dispositivi. È una funzione sperimentale: verifica prima che funzioni su entrambi i dispositivi. Le frasi protette restano cifrate durante la sincronizzazione.",
@@ -2790,7 +2794,7 @@
     "src": "2286f21bf6"
   },
   "같은 말을 자판으로 세 번 넘게 치면 임시함에 올려 단축어로 만들자고 권해요. 이 아이폰 안에서만 세고, 클립키보드는 따로 쓰는 서버가 없어 어디로도 보내지 않아요. 한 번만 친 말은 글로 남기지 않고, 숫자·이메일·링크가 든 말과 비밀번호·번호 칸은 세지 않아요. 끄면 센 것도 지워요.": {
-    "v": "Quando scrivi la stessa frase più di tre volte, compare in Da riordinare e puoi salvarla come Frase. Il conteggio avviene solo su questo iPhone. ClipKeyboard non ha un server proprio e non invia mai da nessuna parte ciò che scrivi. Una frase scritta una sola volta non viene conservata come testo. Le frasi con numeri, email o link, e i campi password e numerici, non vengono mai contate. Se disattivi questa opzione, il conteggio viene cancellato.",
+    "v": "Quando scrivi la stessa frase più di tre volte, compare in Da sistemare e puoi salvarla come frase. Il conteggio avviene solo su questo iPhone. ClipKeyboard non ha un server proprio e non invia mai da nessuna parte ciò che scrivi. Una frase scritta una sola volta non viene conservata come testo. Le frasi con numeri, email o link, e i campi password e numerici, non vengono mai contate. Se disattivi questa opzione, il conteggio viene cancellato.",
     "src": "8a2f3cdadc"
   },
   "같은 문구를 잇달아 쓰면 찾아오는 시간을 한 번만 세요. 한 번 꺼내 온 값은 이미 손에 있으니까요": {
@@ -2999,7 +3003,7 @@
   },
   "고른 색은 키보드에서도 같이 써요. 갈래(카테고리) 색은 따로예요, 그건 \"무슨 종류인지\"를 말하는 색이라 그대로 둡니다.": {
     "v": "Il colore scelto vale anche sulla tastiera. I colori delle categorie sono separati: indicano «che tipo di cosa è», quindi restano invariati.",
-    "src": "f12d1b09b0"
+    "src": "f976ca510f"
   },
   "고름": {
     "v": "Uniforme",
@@ -3019,7 +3023,7 @@
   },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
     "v": "Tocca «Salva come frase» nell'elenco azioni del foglio di condivisione e si salva subito, senza schermate",
-    "src": "ff8f17e855"
+    "src": "e008a1d3ab"
   },
   "공유하기": {
     "v": "Condividi",
@@ -3116,11 +3120,11 @@
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 복사되고, 위아래로 쓸어 더 보기를 고르면 편집과 삭제를 할 수 있어요.": {
     "v": "Sotto trovi le tue frasi. Tocca due volte per copiare, oppure scorri in su o in giù e scegli Altro per modificare o eliminare.",
-    "src": "6e6877902e"
+    "src": "ee74325cf9"
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 편집과 삭제 메뉴가 열리고, 위아래로 쓸어 복사를 고르면 복사돼요.": {
     "v": "Sotto trovi le tue frasi. Tocca due volte per aprire il menu di modifica ed eliminazione, oppure scorri in su o in giù e scegli Copia.",
-    "src": "315b62d8db"
+    "src": "265a885e38"
   },
   "그 이름은 쓸 수 없어요. 이미 있거나 기본 탭과 같은 이름이에요.": {
     "v": "Non puoi usare questo nome. Esiste già o coincide con una scheda predefinita.",
@@ -3451,7 +3455,7 @@
   },
   "기존에 쓰던 단축어를 불러오는 방법이 있습니다. iCloud 백업에서 복원할 수 있어요.": {
     "v": "Puoi recuperare le frasi che usavi prima: ripristinale dal backup su iCloud.",
-    "src": "25858c7c0b"
+    "src": "469801380e"
   },
   "기호": {
     "v": "Simboli",
@@ -3642,7 +3646,7 @@
     "src": "fe9ae132cb"
   },
   "내 단축어에 추가": {
-    "v": "Aggiungi alle mie Frasi",
+    "v": "Aggiungi alle mie frasi",
     "src": "02047e2b47"
   },
   "내 데이터": {
@@ -3722,7 +3726,7 @@
     "src": "946330f15e"
   },
   "내용을 더 추가하면 스택 단축어가 됩니다": {
-    "v": "Aggiungi altro contenuto per creare una frase Pila",
+    "v": "Aggiungi altro contenuto per trasformarla in una pila",
     "src": "a8a6ae3908"
   },
   "내용을 수정 후 완료를 눌러 저장합니다": {
@@ -3731,7 +3735,7 @@
   },
   "내용을 이어 더하면 스택이 돼요. 키보드에서 순서대로 입력됩니다.": {
     "v": "Aggiungi altri passaggi per creare una pila: vengono inseriti in ordine dalla tastiera.",
-    "src": "cbede5816d"
+    "src": "2f2d3537dd"
   },
   "내용을 입력하세요": {
     "v": "Inserisci il contenuto",
@@ -3746,7 +3750,7 @@
     "src": "cbfd880c6e"
   },
   "내일부터 무료 플랜이에요": {
-    "v": "Da domani il piano è gratuito",
+    "v": "Da domani si applica il piano gratuito",
     "src": "2ba88210c5"
   },
   "넉넉하게": {
@@ -3767,7 +3771,7 @@
   },
   "넣고 나서 매번 같은 자리를 고치시면 그 자리를 빈칸으로 만들지 물어봐요. 매번 같은 값으로 고치시면 저장해 둔 글을 그 값으로 바꿀지 물어봐요": {
     "v": "Se correggi sempre lo stesso punto, ti chiediamo se renderlo un campo da compilare. Se lo correggi sempre con lo stesso valore, ti proponiamo di aggiornare il testo salvato",
-    "src": "cf9eec3a12"
+    "src": "008b8dd478"
   },
   "넣고 나서 매번 같은 자리만 바꾸시네요. 그 자리를 빈칸으로 만들까요?": {
     "v": "Cambi sempre lo stesso punto. Renderlo un campo da compilare?",
@@ -3861,7 +3865,7 @@
     "src": "b18b3c81a5"
   },
   "눈 덮인 카드에 쓸 때마다 발자국이 하나씩 남아요.": {
-    "v": "Sulle carte coperte di neve resta un'impronta a ogni utilizzo.",
+    "v": "Sulle schede coperte di neve resta un'impronta a ogni utilizzo.",
     "src": "00bd09dbbb"
   },
   "눈과 발자국": {
@@ -4021,7 +4025,7 @@
     "src": "20d42fe0e7"
   },
   "다른 앱에서 복사한 글이 임시함에 들어오는지 보기": {
-    "v": "Controlla che il testo copiato in altre app arrivi in Da riordinare",
+    "v": "Controlla che il testo copiato in altre app arrivi in Da sistemare",
     "src": "f631ac9ee5"
   },
   "다른 앱에서 붙여넣기": {
@@ -4042,7 +4046,7 @@
   },
   "다른 앱에서 키보드가 올라온 모습 그대로 보여줘요. 언제든 설정 > 첫 화면에서 목록으로 되돌릴 수 있어요.": {
     "v": "Mostra la tastiera esattamente come appare in altre app. Puoi tornare all'elenco in qualsiasi momento da Impostazioni › Schermata iniziale.",
-    "src": "cb7bbc6371"
+    "src": "5233ac5ce4"
   },
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Esattamente come appare la tastiera in altre app. Tocca per provarla subito.",
@@ -4258,7 +4262,7 @@
     "src": "9d1de3462e"
   },
   "단축어 값 가져오기": {
-    "v": "Ottieni contenuto della frase",
+    "v": "Ottieni valore della frase",
     "src": "b0a931618a"
   },
   "단축어 개수": {
@@ -4327,7 +4331,7 @@
   },
   "단축어 마트에서 쓸 만한 문구를 골라 담을 수 있어요": {
     "v": "Scegli frasi già pronte dal Mercato delle frasi",
-    "src": "c3f16946f5"
+    "src": "1538a611e1"
   },
   "단축어 마트와 카테고리 제안이 쓰임새에 맞는 것부터 나와요": {
     "v": "Mercato delle frasi e suggerimenti di categoria mostrano prima ciò che fa per te",
@@ -4351,7 +4355,7 @@
   },
   "단축어 목록 화면에만 나타나요. 키보드는 그대로예요. '동작 줄이기'나 저전력 모드에서는 움직이는 것들이 쉬어요.": {
     "v": "Solo nell'elenco delle frasi. La tastiera resta com'è. Con Riduci movimento o Risparmio energia, gli elementi in movimento si fermano.",
-    "src": "a7e2c56a00"
+    "src": "385fe0c881"
   },
   "단축어 목록에서 한 번 탭하면 카테고리·제목·내용을 읽어줍니다. 이중 탭하면 클립보드에 복사됩니다.\n\n위아래로 쓸어 넘기면 '즐겨찾기 추가', '삭제' 같은 추가 액션을 선택할 수 있습니다.": {
     "v": "Tocca una volta una frase nell'elenco per sentire categoria, titolo e contenuto. Tocca due volte per copiarla negli Appunti.\n\nScorri su o giù per scegliere altre azioni, come 'Aggiungi ai preferiti' o 'Elimina'.",
@@ -4387,14 +4391,14 @@
   },
   "단축어 스킨": {
     "v": "Aspetto delle frasi",
-    "src": "b40aedf213"
+    "src": "42a3f089b7"
   },
   "단축어 안에 {커서} 를 적어 두면, 넣은 뒤 커서가 그 자리에 섭니다. 뒷말을 이어 쓸 때 손이 덜 갑니다.": {
     "v": "Scrivi {cursore} in una frase e, dopo l'inserimento, il cursore si ferma lì. Così continui a scrivere senza spostarti.",
     "src": "04200d837d"
   },
   "단축어 앱에서도 부를 수 있어요": {
-    "v": "Funziona anche nell'app Comandi rapidi",
+    "v": "Funziona anche nell'app Comandi Rapidi",
     "src": "8e1fbd892c"
   },
   "단축어 없음": {
@@ -4559,15 +4563,15 @@
   },
   "단축어를 만들 때 내용 칸의 파란 버튼 줄을 접었어요. 쓸 때 채우는 칸을 누르면 펼쳐지고, 한 번 펼치면 그대로 남아요": {
     "v": "La riga dei pulsanti blu nel campo del contenuto ora è chiusa. Tocca la riga dei campi da compilare per aprirla: resta aperta.",
-    "src": "5f67d90724"
+    "src": "f0baff96f3"
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
-    "v": "Quando crei una frase, tocca Scansiona testo, scatta una foto e passa il dito sulla parte che ti serve. Nel valore entra solo quel testo: il numero di conto da un libretto, il numero di telefono da un biglietto da visita.",
+    "v": "Quando crei una frase, tocca Scansiona il testo, scatta una foto e passa il dito sulla parte che ti serve. Nel valore entra solo quel testo: il numero di conto da un libretto, il numero di telefono da un biglietto da visita.",
     "src": "383845d531"
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
     "v": "Risolto un arresto dell'app quando eliminavi un passaggio successivo durante la creazione di una frase",
-    "src": "0a44ffa1ef"
+    "src": "fe057ee661"
   },
   "단축어를 만들다 저장하지 않고 나가면 여기에 자동으로 보관돼요.": {
     "v": "Se esci mentre crei una frase senza salvare, viene conservata qui automaticamente.",
@@ -4899,7 +4903,7 @@
   },
   "되돌리기, 복구, 지운 단축어": {
     "v": "annulla, ripristina, recupera, frasi eliminate",
-    "src": "81cc973e65"
+    "src": "9ec632b48a"
   },
   "되돌릴 시점": {
     "v": "Punti di ripristino",
@@ -5010,7 +5014,7 @@
     "src": "7dcdb29b4f"
   },
   "따로 있던 콤보를 단축어 목록 안으로 들여왔어요": {
-    "v": "I Combo ora sono nell'elenco delle frasi",
+    "v": "Le combo ora sono nell'elenco delle frasi",
     "src": "7fc5e5675b"
   },
   "띄어쓰기가 없는 중국어와 일본어도 단어로 잘라서 보여드려요": {
@@ -5070,7 +5074,7 @@
     "src": "d5bf041e1c"
   },
   "링크 · 전화번호 · 이메일 단축어를 QR 코드로 띄워요. 상대가 카메라로 찍으면 바로 열려요.": {
-    "v": "Mostra come codice QR i Snippet con link, telefono o email. Inquadrandolo con la fotocamera, si apre subito.",
+    "v": "Mostra come codice QR le frasi con link, telefono o email. Inquadrandolo con la fotocamera, si apre subito.",
     "src": "d30639511a"
   },
   "링크 단축어 미리보기": {
@@ -5122,7 +5126,7 @@
   },
   "만드는 건 쉬운데 꺼내 쓰는 게 어려운 거예요. 찾기와 순서를 봐야 해요.": {
     "v": "Creare è facile, ritrovare no. Guarda ricerca e ordinamento.",
-    "src": "e2f7a105f7"
+    "src": "d1e8303602"
   },
   "만드는 법은 나중에 알아도 돼요. 먼저 눌러서 어떤 물건인지부터 보세요.": {
     "v": "Come crearne una puoi scoprirlo dopo. Prima tocca una e guarda cosa fa.",
@@ -5133,7 +5137,7 @@
     "src": "9a08b594f0"
   },
   "만든 단축어는 결제하지 않아도 계속 써요": {
-    "v": "Le scorciatoie create continuano a funzionare senza pagare",
+    "v": "Le frasi create continuano a funzionare senza pagare",
     "src": "0c7057a722"
   },
   "만든 단축어는 계속 무료로 넣을 수 있어요": {
@@ -5145,7 +5149,7 @@
     "src": "502d0d3228"
   },
   "만들고 안 쓴 사람": {
-    "v": "Creata ma mai usata",
+    "v": "Ha creato ma non ha mai usato",
     "src": "4d66bf35e0"
   },
   "만들기": {
@@ -5162,7 +5166,7 @@
   },
   "만들다 만 단축어만 임시저장, 열어만 봐도 쌓이던 문제 정리": {
     "v": "Le bozze si salvano solo se hai fatto modifiche, niente più accumulo di bozze",
-    "src": "9a225093b7"
+    "src": "957395f15d"
   },
   "만들어만 두고 안 쓰는 비율. 높으면 가치 전달이 덜 된 거예요.": {
     "v": "Percentuale di frasi create e mai usate. Se è alta, il valore non arriva.",
@@ -5277,7 +5281,7 @@
     "src": "db504a131e"
   },
   "메모 구분 표시를 꺼도 남아있던 카드 테두리까지 완전히 숨김": {
-    "v": "Con i segni distintivi delle note disattivati, ora nascondi anche i bordi rimasti sulle card",
+    "v": "Con gli indicatori visivi disattivati, ora spariscono del tutto anche i bordi rimasti sulle card",
     "src": "01de7383ff"
   },
   "메모 담기": {
@@ -5321,7 +5325,7 @@
     "src": "2bcb827fc0"
   },
   "메일 쓰기": {
-    "v": "Scrivi e-mail",
+    "v": "Scrivi email",
     "src": "bf4e551833"
   },
   "며칠 써 보신 뒤부터 복사한 내용을 자동으로 모아요.\n그때 iOS가 붙여넣기를 허용할지 한 번 물어봐요.": {
@@ -5450,7 +5454,7 @@
   },
   "목록에서 두 손가락으로 톡 치면 고르는 화면이 열려요. 카드를 꾹 누른 판에도 같은 길이 있어요": {
     "v": "Con due dita sull'elenco si apre la selezione. Lo stesso percorso è nel pannello della pressione prolungata sulla scheda",
-    "src": "524c7319e5"
+    "src": "d1ab3ed11e"
   },
   "목록에서 옆으로 넘기면 분류가 바뀌어요": {
     "v": "Scorri di lato nell'elenco per cambiare categoria",
@@ -5489,7 +5493,7 @@
       "one": "Ti resta %d frase gratuita. Con Pro senza limiti",
       "other": "Ti restano %d frasi gratuite. Con Pro senza limiti"
     },
-    "src": "d879333325"
+    "src": "33d0a3ba02"
   },
   "무료 버전에서는 최근 %d개의 클립보드 기록만 저장됩니다.": {
     "v": {
@@ -5726,7 +5730,7 @@
     "src": "3f1b4d82f8"
   },
   "박서연": {
-    "v": "Marco Bianchi",
+    "v": "Giulia Bianchi",
     "src": "5115597db0"
   },
   "받아쓰기 끄기": {
@@ -5734,7 +5738,7 @@
     "src": "5fcc22c951"
   },
   "받아쓰기를 켜 두면 오른쪽에 마이크가 서요": {
-    "v": "Lascia attivo il dettato per avere il microfono a destra",
+    "v": "Lascia attiva la dettatura per avere il microfono a destra",
     "src": "7f396a172e"
   },
   "방금": {
@@ -5873,8 +5877,8 @@
     "src": "3204cda1bb"
   },
   "백업하기": {
-    "v": "Backup",
-    "src": "67082aa267"
+    "v": "Esegui backup",
+    "src": "892f8fc90b"
   },
   "백업할 내용 없음": {
     "v": "Niente da salvare",
@@ -6013,7 +6017,7 @@
     "src": "ce1699bd5f"
   },
   "보관함에 담아 둬요. 나중에 앱에서 단축어로 만들지 정하면 돼요.": {
-    "v": "Resta in In arrivo, così potrai decidere più tardi se farne una Frase.",
+    "v": "Resta in In arrivo, così potrai decidere più tardi se farne una frase.",
     "src": "e1e1cea9ca"
   },
   "보기": {
@@ -6025,7 +6029,7 @@
     "src": "adfef7f3f0"
   },
   "보내 볼까요?": {
-    "v": "Pronto a inviare?",
+    "v": "Proviamo a inviare?",
     "src": "6ed75e40a0"
   },
   "보내기": {
@@ -6033,11 +6037,11 @@
     "src": "b47ad9123e"
   },
   "보내기 키": {
-    "v": "Tasto Invio",
+    "v": "Tasto Invia",
     "src": "5165bd1e95"
   },
   "보내기 키 늘 보이기": {
-    "v": "Mostra sempre il tasto Invio",
+    "v": "Mostra sempre il tasto Invia",
     "src": "59476ed389"
   },
   "보내기 키의 이름은 앱이 정합니다. 메시지 앱에서는 보내기, 검색창에서는 검색으로 보여요. 줄바꿈만 되는 앱도 있습니다.": {
@@ -6045,7 +6049,7 @@
     "src": "aa598dca64"
   },
   "보내기까지 눌러 보세요": {
-    "v": "Ora tocca invia",
+    "v": "Ora tocca Invia",
     "src": "8205e1634c"
   },
   "보내기를 누르면 메일 앱이 열려요. 메일에서 한 번 더 보내야 전달돼요. iCloud에 로그인하면 앱에서 바로 보내져요.": {
@@ -6074,7 +6078,7 @@
   },
   "보안 PIN 삭제": {
     "v": "Elimina PIN di sicurezza",
-    "src": "135ffb2861"
+    "src": "63b1150c7f"
   },
   "보안 PIN 설정": {
     "v": "Imposta PIN di sicurezza",
@@ -6154,7 +6158,7 @@
   },
   "보이스오버를 쓰실 때는 두 손가락 탭이 열리지 않아요. 그 몸짓은 읽기를 멈추는 데 이미 쓰이니까요": {
     "v": "Con VoiceOver il tocco con due dita non lo apre, perché quel gesto serve già a mettere in pausa la lettura",
-    "src": "486cf6505b"
+    "src": "589f11209c"
   },
   "보통": {
     "v": "Media",
@@ -6277,8 +6281,8 @@
     "src": "b3866934a5"
   },
   "복사한 글로 단축어를 만들까요?": {
-    "v": "Creare una Frase da quello che hai copiato?",
-    "src": "08ab6d55a6"
+    "v": "Creare una frase da quello che hai copiato?",
+    "src": "cf4a96356f"
   },
   "복사한 글로 만들기": {
     "v": "Usa il testo copiato",
@@ -6320,8 +6324,8 @@
     "src": "3a3d50e79e"
   },
   "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
-    "v": "Riconosce se hai copiato un'email, un link o un IBAN, dà un nome alla Frase e sistema il valore.",
-    "src": "966d56ddb3"
+    "v": "Riconosce se hai copiato un'email, un link o un IBAN, dà un nome alla frase e sistema il valore.",
+    "src": "3a0e71ed26"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Ciò che copi viene conservato",
@@ -6352,7 +6356,7 @@
   },
   "복사할 때 값이 저절로 저장되지 않아요. 한 번 쓰고 말 값으로 목록이 차던 것을 고쳤어요": {
     "v": "Copiare non salva più i valori da solo, così quelli usati una volta non riempiono più l'elenco",
-    "src": "03998369ee"
+    "src": "b8e1063ff1"
   },
   "복사해 두고 꺼내 쓰는 것, 이게 전부예요": {
     "v": "Copi, conservi, usi. Tutto qui",
@@ -6486,7 +6490,7 @@
     "src": "957e6404e9"
   },
   "붙여넣기 연습 화면을 뺐어요. 카드를 누른 순간 값은 이미 들어간 뒤였어요": {
-    "v": "Abbiamo tolto la schermata di prova dell'incolla. Il valore era già inserito appena toccavi una carta",
+    "v": "Abbiamo tolto la schermata di prova dell'incolla. Il valore era già inserito appena toccavi una scheda",
     "src": "5d0bbd5f51"
   },
   "붙여넣기 옆에서 숫자 판으로 건너갑니다. 카드번호나 금액 몇 자를 넣으려고 키보드를 바꾸지 않아도 됩니다": {
@@ -6511,11 +6515,11 @@
   },
   "붙여넣기 허용 팝업을 며칠 써 보신 뒤로 미뤘어요. 설치하자마자 묻지 않아요": {
     "v": "Il permesso di incolla ora arriva dopo qualche giorno d'uso, non appena installata l'app",
-    "src": "3bbbacb324"
+    "src": "bd289c4114"
   },
   "붙여넣기 허용을 한 번에, 클립보드 화면에서 iOS 설정으로 바로 이동": {
     "v": "Consenti l'incolla in un tocco: dalla schermata Appunti vai diretto alle impostazioni di iOS",
-    "src": "8364808060"
+    "src": "7a76c187dd"
   },
   "붙여넣기를 허용해 주세요": {
     "v": "Consenti di incollare",
@@ -6546,7 +6550,7 @@
     "src": "fccf49b28d"
   },
   "붙여넣을 내용의 단추를 둘로 갈랐어요. 스캔해서 글자 넣기는 사진 속 글자만 가져오고, 이미지 붙이기는 사진을 그대로 담아요": {
-    "v": "I pulsanti del contenuto ora sono due righe separate. Scansiona e inserisci testo prende solo il testo da una foto, Allega immagine tiene la foto stessa",
+    "v": "I pulsanti del contenuto ora sono due righe separate. Scansiona il testo prende solo il testo da una foto, Allega un'immagine tiene la foto stessa",
     "src": "646026a637"
   },
   "붙여넣지 않아도 바로 들어가요": {
@@ -6676,7 +6680,7 @@
     "src": "3ecae2d040"
   },
   "빈칸과 콤보까지 쓴다. 초심자 안내가 모두 사라진다.": {
-    "v": "Usa campi da compilare e Combo. Tutti i suggerimenti per chi inizia scompaiono.",
+    "v": "Usa campi da compilare e combo. Tutti i suggerimenti per chi inizia scompaiono.",
     "src": "4da3df78e2"
   },
   "빈칸마다 무슨 값인지 이름이 보이고, 칸이 따로 구분돼요": {
@@ -6720,8 +6724,8 @@
     "src": "6b6a1334d8"
   },
   "빗대는 줄을 누르면 다른 것으로 바뀌어요. 영화 한 편이 안 와닿으면 30km 달리기, 드라마 4편, 커피 7잔으로요": {
-    "v": "Tocca la riga di confronto per cambiarla. Se un film non rende l'idea, prova 30km di corsa, 4 episodi o 7 caffè",
-    "src": "7a761cdf08"
+    "v": "Tocca la riga di confronto per cambiarla. Se un film non rende l'idea, prova 30 km di corsa, 4 episodi o 7 caffè",
+    "src": "47d9bb7d2a"
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Tocca la frase evidenziata",
@@ -6748,7 +6752,7 @@
     "src": "e1e2b47f34"
   },
   "사번/학번": {
-    "v": "Matricola/ID studente",
+    "v": "Matricola dipendente/studente",
     "src": "a79f366e7e"
   },
   "사업자등록번호": {
@@ -6784,7 +6788,7 @@
     "src": "b0633f2958"
   },
   "사용 기록의 축하 카드와 횟수 카드를 한 장으로 합쳤어요. 같은 말이 위아래로 두 번 적혀 있었어요": {
-    "v": "La scheda di congratulazioni e la scheda del conteggio nella schermata di utilizzo ora sono una sola. La stessa frase compariva due volte, una sopra l'altra",
+    "v": "La scheda di congratulazioni e la scheda del conteggio nello storico ora sono una sola. La stessa frase compariva due volte, una sopra l'altra",
     "src": "a04fc1066f"
   },
   "사용 단계 흉내 (개발자)": {
@@ -6845,7 +6849,7 @@
   },
   "사용자가 직접 저장한 개수예요(온보딩 샘플 4개는 빼고 세요). 무료 한도(10개) 앞뒤를 촘촘히 끊었고, 9개는 따로 세요. 한 칸 남은 사람이라 할인 제안이 닿는 무리이고, 1~3개에 몰려 있으면 만들다 마는 거예요.": {
     "v": "Conta solo le frasi salvate dagli utenti (i 4 esempi iniziali sono esclusi). Le fasce sono fitte attorno al limite gratuito di 10, e 9 è contato a parte: sono a un solo posto dal limite, il gruppo che un'offerta di sconto può raggiungere. Se si accumulano tra 1 e 3, significa che molti iniziano e poi smettono.",
-    "src": "2b219c8d9c"
+    "src": "262ef7fa73"
   },
   "사이 글자": {
     "v": "Separatori",
@@ -6869,7 +6873,7 @@
   },
   "사진 속 글자를 값으로 바로 넣을 수 있어요. 읽은 줄에서 필요한 것만 고르면 돼요": {
     "v": "Puoi inserire un valore direttamente dal testo di una foto: basta scegliere la riga che ti serve",
-    "src": "10d981a6a2"
+    "src": "d50accf8e9"
   },
   "사진 속 글자만 읽어 와요. 사진은 저장되지 않아요": {
     "v": "Legge solo il testo da una foto. La foto non viene salvata",
@@ -6885,7 +6889,7 @@
   },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Importa testo da foto o fotocamera, per le carte vengono estratti solo numero e scadenza",
-    "src": "1aaeaf6685"
+    "src": "1953db957c"
   },
   "사진과 같은지 확인해 주세요": {
     "v": "Controlla che corrisponda alla foto",
@@ -6949,7 +6953,7 @@
   },
   "사진을 그대로 담아요. 누르면 사진이 복사돼요": {
     "v": "Conserva la foto così com'è. Toccando la frase, l'immagine viene copiata",
-    "src": "6d3e8572d8"
+    "src": "2638794477"
   },
   "사진을 찍고 필요한 글자 위를 손가락으로 문지르면 그 부분만 값으로 들어와요. 통장 사진에서 계좌번호만 집어 올 수 있어요": {
     "v": "Scatta una foto e passa il dito sul testo che ti serve. Solo quella parte diventa il valore, ad esempio il solo numero di conto da una foto del libretto",
@@ -7053,7 +7057,7 @@
   },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "v": "Prova a ripristinare prima di creare qualcosa di nuovo: salvando ora potresti sovrascrivere il file che non siamo riusciti a leggere.",
-    "src": "3ab760f536"
+    "src": "28ff158304"
   },
   "새 단축어를 작성하거나 텍스트를 가져옵니다": {
     "v": "Scrivi una nuova frase o importa del testo.",
@@ -7088,7 +7092,7 @@
     "src": "a607052d9e"
   },
   "새 콤보": {
-    "v": "Nuovo combo",
+    "v": "Nuova combo",
     "src": "9ad8823e35"
   },
   "새 키보드 화면을 써보시겠어요?": {
@@ -7109,7 +7113,7 @@
   },
   "새 페르소나의 추천 카테고리가 추가됩니다. 기존 카테고리는 유지됩니다.": {
     "v": "Il nuovo profilo aggiunge le categorie consigliate. Quelle esistenti vengono mantenute.",
-    "src": "8e74949d38"
+    "src": "7dd3c3b5bd"
   },
   "새로 만들기는 무료로 단축어 %1$d개, 템플릿 %2$d개, 스택 %3$d개, 이미지 단축어 %4$d개까지예요.": {
     "v": "I nuovi elementi sono gratuiti fino a %1$d frasi, %2$d modelli, %3$d pile e %4$d frasi con immagine.",
@@ -7148,7 +7152,7 @@
     "src": "e9b46c7e81"
   },
   "색상 없이 구별": {
-    "v": "Distingui senza colore",
+    "v": "Differenzia senza colore",
     "src": "5555a78e6a"
   },
   "색상 초기화": {
@@ -7160,7 +7164,7 @@
     "src": "d8320c11e8"
   },
   "색에만 의존하지 않고 단축어를 구분하고 싶다면, 앱 설정 → 디스플레이 → 단축어 표시에서 '단축어 구분 표시'를 켜세요. 단축어 타입(템플릿·스택·보안) 아이콘·테두리와 즐겨찾기·카테고리 심볼이 함께 표시됩니다.": {
-    "v": "Per distinguere le frasi senza affidarti solo al colore, attiva 'Mostra indicatori' in Impostazioni dell'app → Display → Visualizzazione frasi. Compariranno icone e bordi per il tipo di frase (Modello/Pila/Protetta) e i simboli di preferiti e categorie.",
+    "v": "Per distinguere le frasi senza affidarti solo al colore, attiva 'Mostra indicatori visivi' in Impostazioni dell'app → Display → Visualizzazione frasi. Compariranno icone e bordi per il tipo di frase (Modello/Pila/Protetta) e i simboli di preferiti e categorie.",
     "src": "807fe45653"
   },
   "색이 없어서 어디를 눌러야 하는지가 오히려 또렷해요. 갈래 색과 헷갈리지 않습니다.": {
@@ -7295,7 +7299,7 @@
   },
   "설정 > [사용자 이름] > iCloud에서 로그인할 수 있습니다.": {
     "v": "Puoi accedere da Impostazioni > [Nome utente] > iCloud.",
-    "src": "cafc41d516"
+    "src": "fd00460be8"
   },
   "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요.": {
     "v": "Digita un'abbreviazione di Impostazioni > Generali > Tastiera > Sostituzione testo e premi spazio per trasformarla nella frase. Premi Elimina subito dopo per annullare.",
@@ -7306,8 +7310,8 @@
     "src": "0b99e39c78"
   },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
-    "v": "Scegli la schermata iniziale (elenco Frasi o tastiera) in Impostazioni › Schermata iniziale, oppure passa dall'una all'altra con il pulsante nella barra",
-    "src": "97bb0d9bbe"
+    "v": "Scegli la schermata iniziale (elenco delle frasi o tastiera) in Impostazioni › Schermata iniziale, oppure passa dall'una all'altra con il pulsante nella barra",
+    "src": "1552924f13"
   },
   "설정 > 키보드 > 키보드 레이아웃에서 '최근' 탭을 끌 수 있어요.": {
     "v": "Puoi disattivare la scheda Recenti in Impostazioni > Tastiera > Layout della tastiera.",
@@ -7315,7 +7319,7 @@
   },
   "설정 > 키보드에서 '전체 접근 허용'을 켜주세요": {
     "v": "Attiva «Consenti accesso completo» in Impostazioni › Tastiera",
-    "src": "3b70406a30"
+    "src": "f178d1a4c6"
   },
   "설정 → ClipKeyboard → '다른 앱에서 붙여넣기'를 '허용'으로 바꾸면 복사한 내용이 팝업 없이 바로 정리돼요.": {
     "v": "Vai in Impostazioni → ClipKeyboard → «Incolla da altre app» e scegli «Consenti»: il testo copiato viene organizzato subito, senza popup.",
@@ -7323,7 +7327,7 @@
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 바꾸면 팝업 없이 바로 정리돼요.": {
     "v": "In Impostazioni → ClipKeyboard → Incolla da altre app → Consenti, il testo copiato viene organizzato subito, senza popup.",
-    "src": "5487be8894"
+    "src": "d29b40fc3d"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 설정하면 팝업이 더 이상 뜨지 않습니다.": {
     "v": "Vai in Impostazioni → ClipKeyboard → Incolla da altre app → Consenti per non vedere più il popup.",
@@ -7422,7 +7426,7 @@
     "src": "e8291faee7"
   },
   "설정에서 키 컬러를 고를 수 있어요. 일곱 가지 중에 고르면 앱과 키보드가 함께 그 색으로 바뀌어요": {
-    "v": "In Impostazioni ora c'è il colore dei tasti. Scegline uno tra sette e app e tastiera cambiano insieme",
+    "v": "In Impostazioni ora c'è il colore principale. Scegline uno tra sette e app e tastiera cambiano insieme",
     "src": "a661409c67"
   },
   "설정에서 키보드 연습하기를 뺐어요. 바로 위 키보드 설정 가이드가 같은 일을 하고 있었어요": {
@@ -7438,7 +7442,7 @@
     "src": "53cd11236a"
   },
   "설정을 열면 단축어를 몇 칸 더 만들 수 있는지 맨 위에 보여요": {
-    "v": "Apri Impostazioni e vedi in alto quante Frasi puoi ancora creare.",
+    "v": "Apri Impostazioni e vedi in alto quante frasi puoi ancora creare.",
     "src": "afe3b888cd"
   },
   "설정을 열어 아래 두 단계를 순서대로 완료해주세요": {
@@ -7462,7 +7466,7 @@
     "src": "64784a4b4a"
   },
   "설정의 선물하기에서 Plus와 Pro 월 · 연 구독 선물 화면 보기 (값, 할인 표시, 자동 갱신 안내가 맞는지)": {
-    "v": "In Impostazioni > Invia un regalo, guarda i regali degli abbonamenti mensili e annuali Plus e Pro (prezzo, sconto, avviso di rinnovo automatico)",
+    "v": "In Impostazioni > Regala, guarda i regali degli abbonamenti mensili e annuali Plus e Pro (prezzo, sconto, avviso di rinnovo automatico)",
     "src": "35d8e273c0"
   },
   "설정할 값이 없습니다": {
@@ -7489,7 +7493,7 @@
     "src": "c22adfee02"
   },
   "설치 첫날, 자기 단축어가 없다. 무대 튜토리얼만 보인다.": {
-    "v": "Primo giorno, ancora nessuna Frase propria. Si vede solo il tutorial.",
+    "v": "Primo giorno, ancora nessuna frase propria. Si vede solo il tutorial.",
     "src": "36fe57784a"
   },
   "설치당 단축어": {
@@ -7625,11 +7629,11 @@
     "src": "e3c5a426b4"
   },
   "숫자 판, 보내기, 지우기, 전체 삭제 키를 펼칩니다": {
-    "v": "Mostra i tasti tastierino numerico, invio, elimina e cancella tutto",
+    "v": "Mostra i tasti tastierino numerico, invia, elimina e cancella tutto",
     "src": "da15387b89"
   },
   "숫자 판, 지우기, 전체 삭제 키를 펼칩니다": {
-    "v": "Mostra tastierino numerico, cancella e cancella tutto",
+    "v": "Mostra tastierino numerico, elimina e cancella tutto",
     "src": "fc5aa3822b"
   },
   "숫자 하나가 어긋났어요. 카드에 적힌 번호와 다시 맞춰보세요.": {
@@ -7717,11 +7721,11 @@
     "src": "563875b777"
   },
   "시작하다 문제가 생겨도 다음 실행은 열려요": {
-    "v": "Se all'avvio qualcosa non va, il lancio successivo si apre comunque",
+    "v": "Se all'avvio qualcosa non va, la volta dopo l'app si apre comunque",
     "src": "2f119a762d"
   },
   "시작하다 문제가 생겨도 다음 실행은 열려요. 걸린 부분만 쉬고 화면부터 띄워요": {
-    "v": "Se durante l'avvio qualcosa va storto, il lancio successivo si apre comunque. Salta solo la parte bloccata e la schermata appare per prima.",
+    "v": "Se durante l'avvio qualcosa va storto, la volta dopo l'app si apre comunque. Salta solo la parte bloccata e la schermata appare per prima.",
     "src": "ea1551fce7"
   },
   "시차 안내": {
@@ -7850,7 +7854,7 @@
     "src": "e4a78ea36a"
   },
   "쓸수록 카드 위에 싹이 트고 나무와 집이 들어서요.": {
-    "v": "Più la usi, più sulla carta spuntano germogli, alberi e case.",
+    "v": "Più la usi, più sulla scheda spuntano germogli, alberi e case.",
     "src": "4e0db59246"
   },
   "아, 이렇게 보내는 거예요": {
@@ -7894,7 +7898,7 @@
     "src": "b0e5dbcd2c"
   },
   "아낀 시간이 어떻게 계산됐는지 사용 기록에서 펼쳐 볼 수 있어요": {
-    "v": "Nella cronologia d'uso puoi vedere come è stato calcolato il tempo risparmiato",
+    "v": "Nello storico puoi vedere come è stato calcolato il tempo risparmiato",
     "src": "6d14b38a18"
   },
   "아니요": {
@@ -7926,7 +7930,7 @@
     "src": "ecd4473fb2"
   },
   "아래에서 조각을 눌러 보세요": {
-    "v": "Tocca un pezzo qui sotto",
+    "v": "Tocca un elemento qui sotto",
     "src": "ac45af4a2b"
   },
   "아래쪽의 '받아쓰기 활성화'를 꺼요": {
@@ -7963,7 +7967,7 @@
   },
   "아이폰에서 바꾼 순서도 맥의 모든 화면에 그대로 반영": {
     "v": "L'ordine impostato su iPhone vale in tutte le schermate del Mac",
-    "src": "f16491ac93"
+    "src": "78701b3f51"
   },
   "아이폰의 Pro와는 따로예요. Mac 앱은 한 번 사면 모든 기능이 열리고, 더 결제할 것이 없어요.": {
     "v": "È separata da Pro su iPhone. Acquista l'app per Mac una sola volta e hai tutte le funzioni, senza altri pagamenti.",
@@ -7978,7 +7982,7 @@
     "src": "c034ce0cb4"
   },
   "아직 고른 글자가 없어요": {
-    "v": "Ancora nessun carattere scelto",
+    "v": "Ancora nessun testo scelto",
     "src": "b6e6da5626"
   },
   "아직 그릴 데이터가 없어요.": {
@@ -8101,8 +8105,8 @@
     "src": "82575412e5"
   },
   "안녕하세요, {고객명}님. 주문번호 {주문번호} 교환 · 환불 요청 확인했습니다. 상품을 받은 뒤 2~3일 안에 처리해 드릴게요. 불편을 드려 죄송합니다.": {
-    "v": "Buongiorno {Nome cliente}, ho ricevuto la Sua richiesta di cambio o rimborso per l'ordine {Numero ordine}. Sarà gestita entro 2~3 giorni dal rientro dell'articolo. Ci scusiamo per il disagio.",
-    "src": "cf8985c17c"
+    "v": "Buongiorno {Nome cliente}, ho ricevuto la Sua richiesta di cambio o rimborso per l'ordine {Numero ordine}. Sarà gestita entro 2-3 giorni dal rientro dell'articolo. Ci scusiamo per il disagio.",
+    "src": "39c34dcd4b"
   },
   "안녕하세요, {수업명} 과제 제출합니다.\n학번: {학번}\n이름: {이름}\n첨부 파일 확인 부탁드립니다.": {
     "v": "Buongiorno, invio il compito per il corso di {corso}.\nMatricola: {matricola}\nNome: {nome}\nIn allegato il file.",
@@ -8158,7 +8162,7 @@
   },
   "앞뒤를 남기고 가운데만 줄여요. 앞이 비슷한 이름끼리도 구분돼요.": {
     "v": "Mantiene l'inizio e la fine e accorcia il centro, così i nomi che iniziano allo stesso modo restano distinguibili.",
-    "src": "74ec2e9cd2"
+    "src": "6e50c08324"
   },
   "앞에 세운 안내": {
     "v": "Messaggio iniziale",
@@ -8234,7 +8238,7 @@
   },
   "앱을 다시 열 때 잠깐 멈추던 것을 고쳤어요. 맥에서 복사한 것을 가져오느라 기다리던 자리를 화면 밖으로 옮겼어요": {
     "v": "Risolto un breve blocco alla riapertura dell'app. L'attesa del contenuto copiato sul Mac ora avviene fuori dal percorso della schermata",
-    "src": "c32d803c2a"
+    "src": "cf06f657f6"
   },
   "앱을 연 설치": {
     "v": "Installazioni che hanno aperto l'app",
@@ -8258,7 +8262,7 @@
   },
   "앱을 열면 키보드가 올라온 모습 그대로, 눌러서 바로 써 볼 수 있어요": {
     "v": "Apri l'app e vedi la tastiera com'è altrove, tocca per provarla subito",
-    "src": "3ceb147461"
+    "src": "1bd01614ff"
   },
   "앱을 열면 키보드가 올라온 모습이 그대로 보여요": {
     "v": "Apri l'app e vedi la tastiera com'è altrove",
@@ -8340,7 +8344,7 @@
     "src": "c32047b016"
   },
   "어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.": {
-    "v": "Conta, solo su questo dispositivo, quale scorciatoia inserisci dopo una parola e la mostra accanto al pulsante delle scorciatoie quando riscrivi quella parola. Ciò che scrivi non viene salvato. Disattivando, ciò che ha imparato viene cancellato.",
+    "v": "Conta, solo su questo dispositivo, quale frase inserisci dopo una parola e la mostra accanto al pulsante delle frasi quando riscrivi quella parola. Ciò che scrivi non viene salvato. Disattivando, ciò che ha imparato viene cancellato.",
     "src": "aa1f5813cb"
   },
   "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.": {
@@ -8488,7 +8492,7 @@
     "src": "c2f72cf682"
   },
   "여러 개 고르기": {
-    "v": "Seleziona più note",
+    "v": "Selezione multipla",
     "src": "fcd90d1f1d"
   },
   "여러 개를 한 번에 옮기기": {
@@ -8508,7 +8512,7 @@
     "src": "34ccca6361"
   },
   "여러 줄을 붙여넣거나 손으로 줄줄이 만들고 계시면, 한 번에 정리하기를 그 자리에서 내놓아요": {
-    "v": "Incolla più righe, o creane alcune a mano di seguito, e l'importazione multipla compare subito",
+    "v": "Incolla più righe, o creane alcune a mano di seguito, e Importa in blocco compare subito lì",
     "src": "deac287e57"
   },
   "여러분이 남겨주신 피드백을 반영한 다듬기 업데이트": {
@@ -8592,7 +8596,7 @@
     "src": "98f5e5a0ea"
   },
   "열 가지 중에서 열 때마다 다른 것이 뽑혀요. 마음에 안 들면 다른 걸로 버튼으로 굴려 볼 수 있어요": {
-    "v": "Una su dieci, diversa a ogni apertura. Tocca Un'altra per estrarne un'altra",
+    "v": "Una su dieci, diversa a ogni apertura. Tocca Prova un altro per estrarne un'altra",
     "src": "87ee6525d2"
   },
   "열 개수": {
@@ -8608,7 +8612,7 @@
     "src": "d1813fd360"
   },
   "영상을 만드는 중이에요": {
-    "v": "Sto creando il video",
+    "v": "Creazione del video in corso",
     "src": "35f270577f"
   },
   "영상을 만들 때와 글을 쓸 때 앱이 갑자기 닫히던 자리 둘을 고쳤어요": {
@@ -8824,7 +8828,7 @@
     "src": "4cdbb06e2c"
   },
   "요금제와 응원": {
-    "v": "Piano e supporto",
+    "v": "Piano e sostegno",
     "src": "5dba5e34ea"
   },
   "요일": {
@@ -8892,11 +8896,11 @@
     "src": "5f6a17e8ee"
   },
   "위 항목과 스택으로 묶기": {
-    "v": "Unisci in una Pila con l'elemento sopra",
+    "v": "Unisci in una pila con l'elemento sopra",
     "src": "fc20620c03"
   },
   "위 항목과 콤보로 묶기": {
-    "v": "Unisci in un Combo con l'elemento sopra",
+    "v": "Unisci in una combo con l'elemento sopra",
     "src": "1397bdc0e1"
   },
   "위의 버튼을 누르면 카드 목록으로 갑니다. 만들고 고치는 건 거기서 해요. 아래 키보드 탭을 한 번 더 눌러도 같은 곳을 오갑니다.": {
@@ -8912,7 +8916,7 @@
     "src": "d1c6e95a27"
   },
   "위젯에 표시할 즐겨찾기 단축어를 선택합니다": {
-    "v": "Scegli una frase preferita da mostrare nel Widget",
+    "v": "Scegli una frase preferita da mostrare nel widget",
     "src": "13d40b4407"
   },
   "유지": {
@@ -9260,7 +9264,7 @@
   },
   "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 제어로 부를 수 있어요": {
     "v": "I pulsanti senza etichetta ora hanno un nome per VoiceOver e Controllo vocale",
-    "src": "a2fc667de4"
+    "src": "2c2f9b5d76"
   },
   "이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.": {
     "v": "Il nome lo ha scelto iOS. Ciò che scrivi e le tue frasi non vengono inviati da nessuna parte. Restano su questo dispositivo.",
@@ -9287,7 +9291,7 @@
       "one": "Hai già risparmiato %d minuto. Passa a Pro per andare senza limiti",
       "other": "Hai già risparmiato %d minuti. Passa a Pro per andare senza limiti"
     },
-    "src": "e36e909b40"
+    "src": "10cf10dc3f"
   },
   "이미 ClipKeyboard로 %d분을 아꼈어요. Pro로 무제한으로 계속 아끼세요.": {
     "v": {
@@ -9301,7 +9305,7 @@
     "src": "a67c067d8d"
   },
   "이미 만들어 둔 단축어를 골라 콤보로 묶을 수 있어요": {
-    "v": "Raggruppa in un combo le frasi che hai già",
+    "v": "Raggruppa in una combo le frasi che hai già",
     "src": "4fc5d1a307"
   },
   "이미 쓰는 빈칸": {
@@ -9321,7 +9325,7 @@
     "src": "f3e8452fa3"
   },
   "이미 켰는데 꺼짐으로 보이면, 아래 칸에서 키보드를 한 번 띄워 보세요.": {
-    "v": "Se l'hai già attivato ma risulta ancora Off, apri una volta la tastiera nel campo qui sotto.",
+    "v": "Se l'hai già attivato ma risulta ancora Disattivato, apri una volta la tastiera nel campo qui sotto.",
     "src": "3ce16cdc39"
   },
   "이미지": {
@@ -9345,8 +9349,8 @@
     "src": "d762bee0ea"
   },
   "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
-    "v": "Se una Frase immagine è un coupon, ricevi un promemoria 3 giorni e 1 giorno prima della scadenza. Le altre immagini con una data ne ricevono uno il giorno prima. Il testo viene letto solo su questo dispositivo.",
-    "src": "63c242ca7b"
+    "v": "Se una frase immagine è un coupon, ricevi un promemoria 3 giorni e 1 giorno prima della scadenza. Le altre immagini con una data ne ricevono uno il giorno prima. Il testo viene letto solo su questo dispositivo.",
+    "src": "ae44c5156b"
   },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Tocca una frase immagine e vedi subito cosa è stato copiato",
@@ -9357,8 +9361,8 @@
     "src": "c909951c13"
   },
   "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
-    "v": "Legge la scadenza del coupon o la data scritta in una Frase immagine e ti avvisa prima di quel giorno.",
-    "src": "1d30a0b7e8"
+    "v": "Legge la scadenza del coupon o la data scritta in una frase immagine e ti avvisa prima di quel giorno.",
+    "src": "17937d7785"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "v": "Gli angoli arrotondati di una frase immagine ora rispondono al tocco",
@@ -9492,7 +9496,7 @@
     "src": "27b71fc066"
   },
   "이전에 구매한 Pro를 복원합니다": {
-    "v": "Ripristina il Pro acquistato in precedenza",
+    "v": "Ripristina l'acquisto di Pro effettuato in precedenza",
     "src": "f4b89e1d93"
   },
   "이제 다른 앱에서 써 볼까요?": {
@@ -9635,7 +9639,7 @@
     "src": "d15cae856c"
   },
   "임시 저장에 담았어요. 앱에서 이어 만들 수 있어요.": {
-    "v": "Salvata in Da riordinare. Completala nell'app.",
+    "v": "Salvata nelle bozze. Completala nell'app.",
     "src": "fbadc38f97"
   },
   "임시 항목": {
@@ -9643,20 +9647,20 @@
     "src": "39d285e134"
   },
   "임시함": {
-    "v": "Da riordinare",
+    "v": "Da sistemare",
     "src": "1371072d55"
   },
   "임시함에 %d개": {
     "v": {
-      "one": "%d in Da riordinare",
-      "other": "%d in Da riordinare"
+      "one": "%d in Da sistemare",
+      "other": "%d in Da sistemare"
     },
     "src": "60e5095db6"
   },
   "임시함에 %d개를 넣었어요": {
     "v": {
-      "one": "%d aggiunta a Da riordinare",
-      "other": "%d aggiunte a Da riordinare"
+      "one": "%d aggiunta a Da sistemare",
+      "other": "%d aggiunte a Da sistemare"
     },
     "src": "c6a2b06f49"
   },
@@ -9685,7 +9689,7 @@
     "src": "58961289ea"
   },
   "입력 언어 전환": {
-    "v": "Cambia lingua di input",
+    "v": "Cambia lingua di scrittura",
     "src": "e90de3eb7c"
   },
   "입력 언어를 바꿉니다": {
@@ -9825,7 +9829,7 @@
     "src": "1c5683872d"
   },
   "자주 넣는 단축어 꺼내 주기": {
-    "v": "Suggerisci le scorciatoie frequenti",
+    "v": "Suggerisci le frasi che usi spesso",
     "src": "40ce387124"
   },
   "자주 넣은 글": {
@@ -9870,7 +9874,7 @@
   },
   "자주 쓰는 이메일 (선택 사항)": {
     "v": "Email usata spesso (facoltativo)",
-    "src": "6a87e208ab"
+    "src": "fee7e03d4b"
   },
   "자주 쓰는 정보를 먼저 등록해드릴게요.": {
     "v": "Iniziamo salvando le informazioni che usi più spesso.",
@@ -9878,7 +9882,7 @@
   },
   "자주 쓰는 카테고리를 미리 만들어 드릴게요. 나중에 자유롭게 바꿀 수 있어요.": {
     "v": "Prepariamo per te le categorie più usate. Potrai cambiarle quando vuoi.",
-    "src": "558a5fc53e"
+    "src": "abcafe7702"
   },
   "자주 씀: %@": {
     "v": "Usata spesso: %@",
@@ -9944,7 +9948,7 @@
     "src": "b784a1b96b"
   },
   "잠가서 담았어요. 앱에서 이어 만들 수 있어요.": {
-    "v": "Salvata in Da riordinare, bloccata. Completala nell'app.",
+    "v": "Salvata nelle bozze, bloccata. Completala nell'app.",
     "src": "1c4c0aca53"
   },
   "잠근 단축어도 값을 골라서 넣어요": {
@@ -9956,7 +9960,7 @@
     "src": "25f90e43ab"
   },
   "잠근 단축어에 자물쇠가 늘 보여요. 구분 표시를 꺼 두셔도 보입니다": {
-    "v": "Le frasi bloccate mostrano sempre un lucchetto, anche con i segnali visivi disattivati",
+    "v": "Le frasi bloccate mostrano sempre un lucchetto, anche con gli indicatori visivi disattivati",
     "src": "d265be1978"
   },
   "잠금 번호를 아직 안 만드셨어요. 만들어야 키보드에서 꺼낼 수 있어요.": {
@@ -10029,7 +10033,7 @@
   },
   "저장된 보안 PIN을 삭제합니다": {
     "v": "Elimina il PIN di sicurezza salvato",
-    "src": "9f05558b66"
+    "src": "3feefde4ff"
   },
   "저장된 클립보드 항목이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.": {
     "v": "Tutti gli elementi degli appunti salvati verranno eliminati. Questa azione non può essere annullata.",
@@ -10053,7 +10057,7 @@
   },
   "저장하는 도중 앱이 닫혀도 원본이 깨지지 않아요": {
     "v": "I tuoi dati restano integri anche se l'app si chiude durante il salvataggio",
-    "src": "f57839b480"
+    "src": "328fc62c26"
   },
   "저장하면 키보드가 이 모습이 돼요. 키를 눌러 뺄 것을 빼고, 제목·자물쇠는 목록에서 손보세요.": {
     "v": "Ecco come sarà la tua tastiera. Tocca un tasto per escluderlo; modifica titoli e lucchetti nell'elenco.",
@@ -10072,8 +10076,8 @@
     "src": "4a1aaf8fe6"
   },
   "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
-    "v": "Ti dice il contenuto di una frase salvata e lo passa come testo.",
-    "src": "c3e17d960f"
+    "v": "Ti dice il valore di una frase salvata e lo passa come testo.",
+    "src": "6fa98c0cbe"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "v": "Copia negli appunti il valore di una frase salvata.",
@@ -10287,12 +10291,12 @@
     "src": "210a60ada5"
   },
   "정리할 것이 없어요": {
-    "v": "Niente da riordinare",
+    "v": "Niente da sistemare",
     "src": "1c4ea1521c"
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
     "v": "Riordinare non elimina mai le frasi. Se rimuovi una categoria, le frasi al suo interno passano alla scheda Base.",
-    "src": "1b17ee9358"
+    "src": "ec4d65c4d5"
   },
   "정말 백업할까요?": {
     "v": "Eseguire il backup comunque?",
@@ -10307,7 +10311,7 @@
     "src": "62a752d419"
   },
   "정착": {
-    "v": "Esperto",
+    "v": "Consolidato",
     "src": "83b8773bdd"
   },
   "정해 둔 단축어의 값을 앱을 열지 않고 복사합니다.": {
@@ -10335,7 +10339,7 @@
     "src": "d210265d2f"
   },
   "제어 센터 버튼이 복사할 즐겨찾기 단축어": {
-    "v": "La frase preferita che copia il pulsante di Centro di Controllo",
+    "v": "La frase preferita che copia il pulsante del Centro di Controllo",
     "src": "a8a1c831e6"
   },
   "제어 센터에 두기": {
@@ -10360,7 +10364,7 @@
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사돼요. 제어센터에 '값 복사' 버튼을 추가해 보세요": {
     "v": "Centro di Controllo e widget ora copiano senza aprire l'app. Prova ad aggiungere il pulsante Copia valore",
-    "src": "afa3f54f90"
+    "src": "6e0d62a4d7"
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사해요": {
     "v": "Copia dal Centro di Controllo e dai widget senza aprire l'app",
@@ -10431,7 +10435,7 @@
     "src": "50ff9461b2"
   },
   "준비되었어요": {
-    "v": "Sono pronto",
+    "v": "Ci sono",
     "src": "05e79cb930"
   },
   "준비된 단축어·템플릿·스택을 다시 하나씩 눌러보며 안내해요. 목록의 단축어는 그대로 남아요.": {
@@ -10460,8 +10464,8 @@
   },
   "줄이 %d개네요. 하나씩 나눠 담을까요?": {
     "v": {
-      "one": "C'è %d riga. Dividerla in Frasi separate?",
-      "other": "Sono %d righe. Dividerle in Frasi separate?"
+      "one": "C'è %d riga. Dividerla in frasi separate?",
+      "other": "Sono %d righe. Dividerle in frasi separate?"
     },
     "src": "31e6835aaa"
   },
@@ -10470,7 +10474,7 @@
     "src": "22513304fe"
   },
   "중괄호 없이 이름만 적어 주세요. 단축어 내용에 {이름}처럼 적으면 이 빈칸을 불러 씁니다.": {
-    "v": "Scrivi solo il nome, senza parentesi graffe. Se nella Frase scrivi {nome}, questo campo viene richiamato.",
+    "v": "Scrivi solo il nome, senza parentesi graffe. Se nella frase scrivi {nome}, questo campo viene richiamato.",
     "src": "edeab59b65"
   },
   "중국어 한자 입력": {
@@ -10494,11 +10498,11 @@
     "src": "aa8cccea47"
   },
   "즐겨찾기 단축어 선택": {
-    "v": "Scegli Frase preferita",
+    "v": "Scegli frase preferita",
     "src": "dd2510a675"
   },
   "즐겨찾기 단축어 추가": {
-    "v": "Aggiungi Frase ai preferiti",
+    "v": "Aggiungi frase ai preferiti",
     "src": "1ba1252ba5"
   },
   "즐겨찾기 단축어를 정리할 카테고리를 만들어볼까요?": {
@@ -10506,7 +10510,7 @@
     "src": "206be2478c"
   },
   "즐겨찾기 단축어를 탭하여 바로 복사합니다. 단축어를 왼쪽으로 밀어 즐겨찾기를 설정하세요.": {
-    "v": "Tocca una Frase preferita per copiarla subito. Scorri una Frase verso sinistra per aggiungerla ai preferiti.",
+    "v": "Tocca una frase preferita per copiarla subito. Scorri una frase verso sinistra per aggiungerla ai preferiti.",
     "src": "a3316dae79"
   },
   "즐겨찾기 수": {
@@ -10534,7 +10538,7 @@
     "src": "f455f400d9"
   },
   "즐겨찾기한 단축어가 없습니다.\n단축어를 꾹 눌러 즐겨찾기에 추가해보세요": {
-    "v": "Nessuna Frase preferita.\nTieni premuta una Frase per aggiungerla ai preferiti.",
+    "v": "Nessuna frase preferita.\nTieni premuta una frase per aggiungerla ai preferiti.",
     "src": "85e08dc3f4"
   },
   "지구본": {
@@ -10791,7 +10795,7 @@
   },
   "채우는 칸만 펼치고 나머지는 한 줄로 접어요. 빈칸이 여럿이어도 굴리지 않고 다 보입니다. 끄면 전부 펼쳐요.": {
     "v": "Si apre solo il campo che stai compilando, gli altri restano su una riga. Anche con più campi, vedi tutto senza scorrere. Se la disattivi, si aprono tutti.",
-    "src": "2b64b3b33b"
+    "src": "0135618e20"
   },
   "채우는 칸이 뭔지 같은 문장을 값만 바꿔 두 줄로 보여줘요. { } 기호는 어디서도 안 보여요": {
     "v": "Vedi come funziona un campo da compilare: la stessa frase, due volte, con valori diversi. Nessun { } in vista",
@@ -10922,11 +10926,11 @@
   },
   "체크 도장은 언제나 연두예요. 축하 카드의 도장만 혼자 키 컬러를 따라가고 있었어요": {
     "v": "Il segno di spunta è sempre verde lime. Solo quello nella scheda di congratulazioni seguiva ancora il colore principale",
-    "src": "0e6c9a5266"
+    "src": "61f6c51dd9"
   },
   "체크 표시는 언제나 연두예요. 골랐다는 말은 원래 자기 색을 갖고 있어서, 키 컬러를 따라가지 않아요": {
     "v": "I segni di spunta sono sempre verde lime. Scegliere ha un colore suo, quindi non segue più il colore principale",
-    "src": "380d35ba66"
+    "src": "98dd57fc8f"
   },
   "체크섬을 통과했어요.": {
     "v": "Checksum superato.",
@@ -11096,7 +11100,7 @@
   },
   "출근 보고": {
     "v": "Report del mattino",
-    "src": "ebbdafaa53"
+    "src": "70ab2f87d9"
   },
   "출력 예시": {
     "v": "Anteprima output",
@@ -11136,7 +11140,7 @@
   },
   "친구들에게 알리기 영상에서 큰 자리에 아낀 시간 대신 그걸 빗댄 것이 서요. 12.5km 달리기, 드라마 8편, 책 3권, 마라톤 4번처럼요": {
     "v": "Nel video da condividere, in grande ora compare l'equivalente del tempo risparmiato al posto del tempo stesso: 12,5 km di corsa, 8 episodi, 3 libri, 4 maratone",
-    "src": "f535197f88"
+    "src": "4afd615656"
   },
   "친구들에게 알리기를 누르면 영상을 먼저 보고 나서 보낼 수 있어요": {
     "v": "Con Fallo sapere agli amici, ora vedi prima il video e poi decidi se inviarlo.",
@@ -11204,7 +11208,7 @@
   },
   "카드에 살며시 보여줄 한 줄, 비우면 자동 요약": {
     "v": "Una riga da mostrare sulla scheda, se vuoto riepilogo automatico",
-    "src": "471cda0a06"
+    "src": "7901f5c7d1"
   },
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "v": "Inserisci tutte le cifre riportate sulla carta",
@@ -11255,7 +11259,7 @@
     "src": "1b7ad2e7be"
   },
   "카테고리 색은 항상 표시돼요. 이 설정을 켜면 단축어 타입(템플릿·콤보·보안) 아이콘과 테두리, 심볼까지 함께 표시해 더 자세히 구분할 수 있어요. iOS '색상 없이 구별' 접근성 설정을 켜면 자동으로 표시됩니다.": {
-    "v": "I colori delle categorie sono sempre visibili. Se attivi questa opzione, vedrai anche icone, bordi e simboli del tipo di frase (modello, combo, protetta) per distinguerle meglio. Si attiva da sola quando in iOS è attivo \"Distingui senza colore\".",
+    "v": "I colori delle categorie sono sempre visibili. Se attivi questa opzione, vedrai anche icone, bordi e simboli del tipo di frase (modello, combo, protetta) per distinguerle meglio. Si attiva da sola quando in iOS è attivo \"Differenzia senza colore\".",
     "src": "3f94e9394b"
   },
   "카테고리 심볼": {
@@ -11418,7 +11422,7 @@
     "src": "e28f9835c5"
   },
   "켜 둔 빈 카테고리도 탭으로 남아 스와이프로 바로 이동": {
-    "v": "Le categorie vuote che hai attivato restano come schede, così puoi passarci con uno swipe",
+    "v": "Le categorie vuote che hai attivato restano come schede, così puoi raggiungerle scorrendo",
     "src": "0a7a91e636"
   },
   "켜 둔 언어": {
@@ -11438,11 +11442,11 @@
     "src": "17fa569c64"
   },
   "켜면 앱에서 단축어를 눌렀을 때 복사하지 않고 편집 · 삭제 메뉴를 열어요. 복사는 길게 눌러서 해요. 키보드는 그대로예요.": {
-    "v": "Se attivo, toccando una Frase nell'app si apre il menu per modificarla o eliminarla invece di copiarla. Tieni premuto per copiare. La tastiera resta uguale.",
-    "src": "2ed3bdc2e7"
+    "v": "Se attivo, toccando una frase nell'app si apre il menu per modificarla o eliminarla invece di copiarla. Tieni premuto per copiare. La tastiera resta uguale.",
+    "src": "22920c6ff0"
   },
   "켜셨다면 키보드를 한 번 띄우면 바로 '켜짐'으로 바뀌어요. iOS가 키보드가 뜰 때만 알려 줘서요.": {
-    "v": "Se l'hai attivato, apri una volta la tastiera e qui passerà subito a Attivo. iOS ce lo comunica solo quando la tastiera si apre.",
+    "v": "Se l'hai attivato, apri una volta la tastiera e qui passerà subito ad Attivo. iOS ce lo comunica solo quando la tastiera si apre.",
     "src": "a472d9b559"
   },
   "켜졌어요. 써 볼까요?": {
@@ -11514,7 +11518,7 @@
     "src": "5f4d147f8b"
   },
   "쿠폰 번호": {
-    "v": "Numero del buono",
+    "v": "Numero del coupon",
     "src": "9099032d2f"
   },
   "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
@@ -11526,7 +11530,7 @@
     "src": "6684c0d121"
   },
   "쿠폰이 아니에요": {
-    "v": "Non è un buono",
+    "v": "Non è un coupon",
     "src": "79b91d9107"
   },
   "크게": {
@@ -11614,7 +11618,7 @@
   },
   "클립보드는 설정 > 내 데이터로, 사용 기록은 탭으로 자리를 바꿨어요": {
     "v": "Gli appunti sono in Impostazioni › I miei dati, e Utilizzo ora è una scheda.",
-    "src": "8743e35ef0"
+    "src": "e59165761a"
   },
   "클립보드에 복사": {
     "v": "Copia negli appunti",
@@ -11665,7 +11669,7 @@
   },
   "클립키보드예요. 자주 쓰는 글을 단축어로 담아 두고 키보드에서 바로 넣는 앱이에요. 화면 맨 위에는 지금 보는 카테고리 이름이 있고, 두 번 탭하면 다른 카테고리를 고를 수 있어요. 오른쪽 위 추가 단추로 새 단축어를 만들어요.": {
     "v": "Questa è l'app ClipKeyboard. Salva i testi che usi spesso come frasi e inseriscili direttamente dalla tastiera. In alto nella schermata c'è il nome della categoria che stai guardando. Tocca due volte per sceglierne un'altra. Con il pulsante Aggiungi in alto a destra crei una nuova frase.",
-    "src": "7ca620198a"
+    "src": "9c4b8ed31b"
   },
   "키 개수·높이·글자 크기·색을 취향대로 바꿀 수 있어요. 한 화면에 여덟 개를 띄우는 사람도 있습니다.": {
     "v": "Numero, altezza, dimensione del testo e colore dei tasti: decidi tu. C'è chi ne mette otto in una schermata.",
@@ -11676,7 +11680,7 @@
     "src": "d57baead37"
   },
   "키 컬러": {
-    "v": "Colore tasti",
+    "v": "Colore principale",
     "src": "15eaab3734"
   },
   "키 크기와 개수": {
@@ -11713,7 +11717,7 @@
   },
   "키보드 검색에서 한글이 흩어지던 문제 수정, 이제 정확히 조합돼 찾아져요": {
     "v": "Corretta la scomposizione delle lettere coreane nella ricerca della tastiera: ora si compongono e vengono trovate correttamente",
-    "src": "38763963ab"
+    "src": "7a96e40eab"
   },
   "키보드 검색창에 한글을 칠 때 글자가 깨지던 것을 고쳤어요": {
     "v": "Corretto il problema delle lettere coreane spezzate nel campo di ricerca della tastiera",
@@ -11804,7 +11808,7 @@
     "src": "7f2798cbda"
   },
   "키보드 설정, 2단계 중 1단계": {
-    "v": "Configurazione della tastiera, passo 1 di 2",
+    "v": "Configurazione della tastiera, passaggio 1 di 2",
     "src": "e0268e2ed3"
   },
   "키보드 안에서 문구 순서를 바꿔요. 순서를 고치려고 앱까지 다녀와야 하면 대개 안 고치니까요": {
@@ -11824,7 +11828,7 @@
     "src": "ace3023374"
   },
   "키보드 위줄에 보내기 키가 생겼어요. 단축어를 넣고 키보드를 바꾸러 나갈 일이 없습니다. 키 이름은 앱이 정해요, 메시지 앱에서는 보내기로 보입니다.": {
-    "v": "Ora c'è un tasto di invio nella riga superiore della tastiera. Inserisci una frase e inviala senza cambiare tastiera. Il nome del tasto lo decide l'app: nei messaggi appare come Invia.",
+    "v": "Ora c'è un tasto Invia nella riga superiore della tastiera. Inserisci una frase e inviala senza cambiare tastiera. Il nome del tasto lo decide l'app: nei messaggi appare come Invia.",
     "src": "49705f7fce"
   },
   "키보드 입력 횟수": {
@@ -11960,7 +11964,7 @@
     "src": "c10bf5f418"
   },
   "키보드에 보내기 키가 생겼어요. 단축어를 넣고 키보드를 바꾸지 않고 그 자리에서 보냅니다": {
-    "v": "La tastiera ha un tasto Invio. Inserisci una frase e inviala subito, senza cambiare tastiera",
+    "v": "La tastiera ha un tasto Invia. Inserisci una frase e inviala subito, senza cambiare tastiera",
     "src": "2d6c797474"
   },
   "키보드에 이 버튼들이 서 있어서, 어느 앱에서든 한 번에 넣어요": {
@@ -12093,7 +12097,7 @@
     "src": "3b7a557c90"
   },
   "키컬러를 주황으로 바꿔 눌러야 할 곳이 분명해졌어요": {
-    "v": "Il nuovo colore arancione dei tasti rende chiaro dove toccare",
+    "v": "Il nuovo colore principale arancione rende chiaro dove toccare",
     "src": "ee60172a3c"
   },
   "타임존": {
@@ -12122,7 +12126,7 @@
   },
   "탭을 숨긴 카테고리의 단축어가 어디에도 보이지 않던 문제를 고쳤어요. 갈 수 있는 탭이 없으면 기본 탭에 모여요": {
     "v": "Corretto il problema delle frasi di una categoria con scheda nascosta, che non comparivano da nessuna parte. Se non c'è una scheda disponibile, finiscono in Base.",
-    "src": "9c508e6139"
+    "src": "19502808be"
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Tocca di nuovo la scheda per passare dall'elenco delle frasi alla tastiera.",
@@ -12225,7 +12229,7 @@
     "src": "56fda1a0f2"
   },
   "탭하여 Combo에 포함하거나 제외합니다": {
-    "v": "Tocca per includere o escludere dal Combo",
+    "v": "Tocca per includere o escludere dalla combo",
     "src": "1aa5947e6e"
   },
   "탭하여 복사": {
@@ -12577,7 +12581,7 @@
     "src": "b1fce73d1b"
   },
   "필요 없는 것은 밀어서 지우고, 남은 것을 내 단축어에 추가하세요": {
-    "v": "Scorri per eliminare ciò che non ti serve, poi aggiungi il resto alle tue Frasi",
+    "v": "Scorri per eliminare ciò che non ti serve, poi aggiungi il resto alle tue frasi",
     "src": "e999966eb7"
   },
   "필요 없으면 꺼 두세요": {
@@ -12610,7 +12614,7 @@
   },
   "하나만 계속 쓰는 사람": {
     "v": "Usa sempre una sola frase",
-    "src": "4e5d7ccdf5"
+    "src": "b8bcdd82cc"
   },
   "하나만 쓰는": {
     "v": "Una sola frase",
@@ -12677,7 +12681,7 @@
     "src": "cd9ef8f134"
   },
   "학습, 추천, 임시함, 개인정보": {
-    "v": "apprendimento, suggerimenti, da riordinare, privacy",
+    "v": "apprendimento, suggerimenti, da sistemare, privacy",
     "src": "236f1f03e2"
   },
   "한": {
@@ -12753,7 +12757,7 @@
     "src": "88c43bbd31"
   },
   "한 줄씩 나눠서 담으면 키보드에서 따로따로 꺼내 쓸 수 있어요.": {
-    "v": "Dividi in una Frase per riga, così puoi richiamare ognuna separatamente dalla tastiera.",
+    "v": "Dividi in una frase per riga, così puoi richiamare ognuna separatamente dalla tastiera.",
     "src": "b34847d054"
   },
   "한 줄을 더 얹어요. 단축어를 굴리지 않고 보고 싶을 때.": {
@@ -12777,8 +12781,8 @@
     "src": "b3d2056a5e"
   },
   "한꺼번에 가져올 때 저장하기 전에 키보드 모습으로 보여줘요. 키를 눌러 뺄 것만 빼면 돼요": {
-    "v": "Le importazioni multiple si mostrano come la tua tastiera prima del salvataggio. Tocca un tasto per escluderlo",
-    "src": "57b22ef807"
+    "v": "Le importazioni in blocco si mostrano come la tua tastiera prima del salvataggio. Tocca un tasto per escluderlo",
+    "src": "5b106062b0"
   },
   "한꺼번에 가져옴": {
     "v": "Importate in blocco",
@@ -12789,11 +12793,11 @@
     "src": "5ee76c9a25"
   },
   "한번에 가져오기 개편, 붙여넣으면 서비스명·아이디·비밀번호를 알아서 분리": {
-    "v": "Importazione multipla rinnovata: incolla e nome del servizio, ID e password vengono separati in automatico",
+    "v": "Importazione in blocco rinnovata: incolla e nome del servizio, ID e password vengono separati in automatico",
     "src": "04957cd864"
   },
   "한번에 많은 단축어 정리하기": {
-    "v": "Organizza più Frasi in una volta",
+    "v": "Organizza più frasi in una volta",
     "src": "19c9fb1ad6"
   },
   "한자 변환은 준비 중이에요": {
@@ -12809,7 +12813,7 @@
     "src": "220e01d8eb"
   },
   "함께 쓰는 앱에 실제 앱 아이콘이 보여요": {
-    "v": "Le app usate insieme ora mostrano la vera icona di ciascuna",
+    "v": "In «App da usare insieme» ora si vede la vera icona di ogni app",
     "src": "6c5f60a1c3"
   },
   "함께 쓰면 좋은 앱": {
@@ -12846,7 +12850,7 @@
   },
   "현재 데이터를 iCloud에 백업합니다": {
     "v": "Esegue il backup dei dati attuali su iCloud",
-    "src": "724c3b0ae1"
+    "src": "c4b21fd222"
   },
   "현재 선택됨": {
     "v": "Selezionato ora",
@@ -12865,7 +12869,7 @@
     "src": "6006a50459"
   },
   "홈 버튼이 없는 iPhone에서는 홈 막대와 겹치지 않게 iOS가 키보드 아래에 늘 띠를 비워 둬요. 키보드를 하나만 남기고 받아쓰기를 꺼도 남고, 접는 설정은 없어요. 어느 키보드든 이 띠 위에 올라가요. 그래서 이 자리를 쓰게 두는 편이 나아요.": {
-    "v": "Su un iPhone senza tasto Home, iOS lascia sempre una barra sotto la tastiera per non sovrapporsi alla barra Home. Resta anche con una sola tastiera e il dettato disattivato, e non c'è un'impostazione per nasconderla. Ogni tastiera ci sta sopra, quindi conviene usare questo spazio.",
+    "v": "Su un iPhone senza tasto Home, iOS lascia sempre una barra sotto la tastiera per non sovrapporsi alla barra Home. Resta anche con una sola tastiera e la dettatura disattivata, e non c'è un'impostazione per nasconderla. Ogni tastiera ci sta sopra, quindi conviene usare questo spazio.",
     "src": "a8a5c40b7b"
   },
   "홈 화면 앱 이름과 아이콘을 바로잡았어요": {
@@ -12885,7 +12889,7 @@
     "src": "3ba292333c"
   },
   "화면 색조에서 옅게 섞여 있던 노란 기를 걷어냈어요. 삭제·저장·주의를 알리는 빨강·초록·노랑과 갈래 색은 그대로예요": {
-    "v": "Tolta la leggera tinta gialla dalla palette. Rosso, verde e giallo per eliminare, salvare e avvisare restano uguali, come i colori dei Temi",
+    "v": "Tolta la leggera tinta gialla dalla palette. Rosso, verde e giallo per eliminare, salvare e avvisare restano uguali, come i colori delle categorie",
     "src": "5a3d1b741d"
   },
   "화면 오른쪽 위에서 쓸어내려 제어 센터를 열어요": {
@@ -12905,7 +12909,7 @@
     "src": "b46669de5b"
   },
   "화면이 둘이라고 알려 드릴 때 위의 버튼과 아래 탭이 함께 빛나요. 콤보 키에서 잘려 나가던 물결도 고쳤어요": {
-    "v": "Quando ti indichiamo che questa scheda ha due schermate, il pulsante in alto e la scheda in basso si illuminano insieme. Corretta anche l'onda sul tasto Combo, che veniva tagliata.",
+    "v": "Quando ti indichiamo che questa scheda ha due schermate, il pulsante in alto e la scheda in basso si illuminano insieme. Corretta anche l'onda sul tasto combo, che veniva tagliata.",
     "src": "459064740b"
   },
   "확인": {
@@ -12945,7 +12949,7 @@
     "src": "2c49d73dba"
   },
   "환영합니다": {
-    "v": "Benvenuto",
+    "v": "Ti diamo il benvenuto",
     "src": "a9990f1da5"
   },
   "활동": {
@@ -12969,11 +12973,11 @@
     "src": "50f0475137"
   },
   "회사 이메일": {
-    "v": "E-mail di lavoro",
+    "v": "Email di lavoro",
     "src": "049af41a4b"
   },
   "회사 이메일, 명함 정보, 미팅 관련 입력이 잦은 분께 추천": {
-    "v": "Consigliato a chi scrive spesso e-mail di lavoro, dati di biglietti da visita e info sulle riunioni",
+    "v": "Consigliato a chi scrive spesso email di lavoro, dati di biglietti da visita e info sulle riunioni",
     "src": "1b34e5404b"
   },
   "회사명": {
@@ -13013,7 +13017,7 @@
     "src": "d09bcb77d4"
   },
   "훑어보고 넣을 것만 내 단축어에 추가하세요": {
-    "v": "Dai un'occhiata e aggiungi alle tue Frasi solo quelle che vuoi",
+    "v": "Dai un'occhiata e aggiungi alle tue frasi solo quelle che vuoi",
     "src": "e77b6e3896"
   },
   "휴대폰 번호": {
@@ -13077,7 +13081,7 @@
     "src": "c154306025"
   },
   "📚 학교 이메일": {
-    "v": "📚 E-mail scuola",
+    "v": "📚 Email scuola",
     "src": "eb7781645f"
   },
   "📝 과제 템플릿": {
@@ -13089,7 +13093,7 @@
     "src": "925db84436"
   },
   "📧 회사 이메일": {
-    "v": "📧 E-mail lavoro",
+    "v": "📧 Email lavoro",
     "src": "7ed6da0f28"
   },
   "🔑 긴급 연락처": {

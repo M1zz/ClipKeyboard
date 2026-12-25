@@ -1,6 +1,6 @@
 {
   "\"Where are you based?\" answer": {
-    "v": "\"Missä asut?\" -vastaus",
+    "v": "”Missä asut?” -vastaus",
     "src": "78e9bf2648"
   },
   "%1$@ 값이 든 단축어 %2$d개": {
@@ -8,7 +8,7 @@
     "src": "217119b545"
   },
   "%1$@ 같은 갈래로 나눠 두었고, %2$@ 처럼 바로 쓸 수 있는 문구가 들어 있어요. 마음에 드는 것만 골라 담으면 됩니다.": {
-    "v": "Ne on jaettu ryhmiin, kuten %1$@, ja mukana on heti käyttövalmiita fraaseja, esim. %2$@. Poimi vain mieleiset.",
+    "v": "Ne on jaettu luokkiin, kuten %1$@, ja mukana on heti käyttövalmiita fraaseja, esim. %2$@. Poimi vain mieleiset.",
     "src": "b18267b195"
   },
   "%1$@ 아꼈어요 · %2$@": {
@@ -64,7 +64,7 @@
     "src": "bfed5cd3e1"
   },
   "%1$d개를 '%2$@'(으)로 옮겼어요": {
-    "v": "Siirrettiin %1$d kohteeseen '%2$@'",
+    "v": "Siirrettiin %1$d kohteeseen ”%2$@”",
     "src": "c5c55fef28"
   },
   "%1$d건 · 설치 %2$d곳": {
@@ -200,11 +200,11 @@
     "src": "51354bac6b"
   },
   "%@ 카테고리 이름을 변경합니다": {
-    "v": "Nimeä kategoria %@ uudelleen",
+    "v": "Nimeä luokka %@ uudelleen",
     "src": "abafb7de4b"
   },
   "%@ 카테고리 표시": {
-    "v": "Näytä kategoria %@",
+    "v": "Näytä luokka %@",
     "src": "5614dd08b3"
   },
   "%@ 타입 없음": {
@@ -261,8 +261,8 @@
   },
   "%d categories": {
     "v": {
-      "one": "%d kategoria",
-      "other": "%d kategoriaa"
+      "one": "%d luokka",
+      "other": "%d luokkaa"
     },
     "src": "8ffbe2368e"
   },
@@ -573,7 +573,7 @@
     "src": "cf22b4198e"
   },
   "'%1$@' 낱말이 든 단축어 %2$d개": {
-    "v": "%2$d fraasia, joissa sana '%1$@'",
+    "v": "%2$d fraasia, joissa sana ”%1$@”",
     "src": "f6dbc64bba"
   },
   "'%1$@' 뒤에 '%2$@' 묶기": {
@@ -581,19 +581,19 @@
     "src": "4a961d65e7"
   },
   "'%@' 값을 수정하세요.": {
-    "v": "Muokkaa arvoa '%@'.",
+    "v": "Muokkaa arvoa ”%@”.",
     "src": "4e3139e3c0"
   },
   "'%@' 검색 결과가 없어요": {
-    "v": "Ei tuloksia haulle '%@'",
+    "v": "Ei tuloksia haulle ”%@”",
     "src": "e3147687a8"
   },
   "'%@' 단축어 만들기": {
-    "v": "Luo fraasi '%@'",
+    "v": "Luo fraasi ”%@”",
     "src": "4745253186"
   },
   "'%@' 단축어가 %d개 있어요": {
-    "v": "'%1$@': %2$d fraasia",
+    "v": "”%1$@”: %2$d fraasia",
     "src": "b3308dbf7b"
   },
   "'%@' 단축어는 기간이 끝나서 이제 쓸 수 없어요. 지울까요?": {
@@ -605,75 +605,75 @@
     "src": "2c6683eb63"
   },
   "'%@' 빈칸을 지울까요?": {
-    "v": "Poistetaanko täytettävä kenttä '%@'?",
+    "v": "Poistetaanko täytettävä kenttä ”%@”?",
     "src": "3c6f711025"
   },
   "'%@' 이름을 바꿀까요?": {
-    "v": "Nimetäänkö '%@' uudelleen?",
+    "v": "Nimetäänkö ”%@” uudelleen?",
     "src": "45b5da2213"
   },
   "'%@' 추가": {
-    "v": "Lisää kohteeseen '%@'",
+    "v": "Lisää kohteeseen ”%@”",
     "src": "9082a3d837"
   },
   "'%@' 카테고리 삭제": {
-    "v": "Poista luokka '%@'",
+    "v": "Poista luokka ”%@”",
     "src": "c72caddb6c"
   },
   "'%@' 카테고리를 만들어 한 곳에 모아드릴까요?": {
-    "v": "Luodaanko luokka '%@', jotta ne ovat samassa paikassa?",
+    "v": "Luodaanko luokka ”%@”, jotta ne ovat samassa paikassa?",
     "src": "aada03d00f"
   },
   "'%@' 카테고리를 삭제하시겠습니까? 단축어는 유지됩니다.": {
-    "v": "Poistetaanko luokka '%@'? Fraasit säilyvät.",
+    "v": "Poistetaanko luokka ”%@”? Fraasit säilyvät.",
     "src": "53835b256a"
   },
   "'%@' 카테고리에 단축어 추가": {
-    "v": "Lisää fraasi luokkaan '%@'",
+    "v": "Lisää fraasi luokkaan ”%@”",
     "src": "e7fcaef543"
   },
   "'%@' 탭만": {
-    "v": "Vain välilehti '%@'",
+    "v": "Vain välilehti ”%@”",
     "src": "f9b620c371"
   },
   "'%@'에 단축어가 없습니다": {
-    "v": "Ei fraaseja luokassa '%@'",
+    "v": "Ei fraaseja luokassa ”%@”",
     "src": "b72a3fe750"
   },
   "'%@'에 해당하는 단축어가 없습니다": {
-    "v": "Ei fraaseja haulle '%@'",
+    "v": "Ei fraaseja haulle ”%@”",
     "src": "a7d43ca55d"
   },
   "'%@'에서 옮기거나 지울 카드를 고르세요": {
-    "v": "Valitse kortit luokasta '%@', jotka siirretään tai poistetaan",
+    "v": "Valitse kortit luokasta ”%@”, jotka siirretään tai poistetaan",
     "src": "1dd22a7e84"
   },
   "'%@'은 자동으로 채워져요": {
-    "v": "'%@' täytetään automaattisesti",
+    "v": "”%@” täytetään automaattisesti",
     "src": "dd363129ee"
   },
   "'%@'을(를) 삭제하시겠습니까?": {
-    "v": "Poistetaanko '%@'?",
+    "v": "Poistetaanko ”%@”?",
     "src": "682e4f531b"
   },
   "'%@'을(를) 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.": {
-    "v": "Poistetaanko '%@'? Tätä ei voi perua.",
+    "v": "Poistetaanko ”%@”? Tätä ei voi perua.",
     "src": "7681a813d1"
   },
   "'%@'의 카드를 끌어 순서를 바꾸세요": {
-    "v": "Järjestä luokan '%@' kortit vetämällä",
+    "v": "Järjestä luokan ”%@” kortit vetämällä",
     "src": "2e39d1933b"
   },
   "'+' 버튼을 탭하면 iMessage, Mail 또는 기타 앱에서 쉽게 접근할 수 있는 문구나 일반 텍스트를 추가할 수 있습니다.": {
-    "v": "Lisää '+'-painikkeella fraaseja tai tekstiä, joita voit käyttää helposti iMessagessa, Mailissa ja muissa apeissa.",
+    "v": "Lisää ”+”-painikkeella fraaseja tai tekstiä, joita voit käyttää helposti iMessagessa, Mailissa ja muissa sovelluksissa.",
     "src": "17ce5e4733"
   },
   "'개인'도 눌러 보세요": {
-    "v": "Napauta myös 'Henkilökohtainen'",
+    "v": "Napauta myös ”Henkilökohtainen”",
     "src": "31c5c4bc09"
   },
   "'업무'를 눌러 보세요": {
-    "v": "Napauta 'Työ'",
+    "v": "Napauta ”Työ”",
     "src": "58a17831fb"
   },
   "'이모티콘'을 골라요. 지구본 대신 😀 키가 왼쪽에 서요": {
@@ -681,15 +681,15 @@
     "src": "14ee490ed6"
   },
   "'전체 접근 허용' 토글 켜기 ✓": {
-    "v": "Ota käyttöön 'Salli täysi pääsy' ✓",
+    "v": "Ota käyttöön ”Salli täysi käyttöoikeus” ✓",
     "src": "8f11e92ee4"
   },
   "'전체 접근 허용'을 켜고 '허용'을 눌러요": {
-    "v": "Laita päälle 'Salli täysi pääsy' ja napauta 'Salli'",
+    "v": "Laita päälle ”Salli täysi käyttöoikeus” ja napauta ”Salli”",
     "src": "bca0b956af"
   },
   "'전체 접근 허용'을 켜주세요": {
-    "v": "Ota käyttöön 'Salli täysi pääsy'",
+    "v": "Ota käyttöön ”Salli täysi käyttöoikeus”",
     "src": "ced0ad12fc"
   },
   "'최근' 에 복사한 때를 이렇게 보여 줘요: %@": {
@@ -705,11 +705,11 @@
     "src": "9af4f4be32"
   },
   "'키보드'를 눌러요": {
-    "v": "Napauta 'Näppäimistöt'",
+    "v": "Napauta ”Näppäimistöt”",
     "src": "cbf9e6dd2b"
   },
   "'탭 단축어 검색'처럼 화면에 보이는 이름을 그대로 말해 조작합니다. 모든 버튼과 입력 필드에 읽기 가능한 이름이 지정되어 있습니다.": {
-    "v": "Ohjaa appia sanomalla näytöllä näkyvä nimi, esimerkiksi 'Napauta Fraasihaku'. Kaikilla painikkeilla ja kentillä on luettavissa oleva nimi.",
+    "v": "Ohjaa sovellusta sanomalla näytöllä näkyvä nimi, esimerkiksi ”Napauta Fraasihaku”. Kaikilla painikkeilla ja kentillä on luettavissa oleva nimi.",
     "src": "54273b3f9a"
   },
   "(권장)": {
@@ -797,7 +797,7 @@
   },
   "2번 '클립키보드 켜기'만 하면 돼요": {
     "v": "Vaihe 2 riittää: ota ClipKeyboard käyttöön",
-    "src": "f4994e0a13"
+    "src": "bd337fbbb1"
   },
   "2주 뒤": {
     "v": "2 viikon päästä",
@@ -813,7 +813,7 @@
   },
   "3분까지 담아요. 누르면 동영상이 복사돼요": {
     "v": "Enintään 3 minuuttia. Napautus kopioi videon",
-    "src": "f88bc9a6e5"
+    "src": "bbfbc233fe"
   },
   "3초": {
     "v": "3 sekuntia",
@@ -848,8 +848,12 @@
     "src": "2d4369bb61"
   },
   "@InfoPlist/ClipKeyboard/NSFaceIDUsageDescription": {
-    "v": "Face ID tarvitaan suojattujen muistiinpanojen avaamiseen.",
-    "src": "848590a8e9"
+    "v": "Face ID tarvitaan suojattujen fraasien avaamiseen.",
+    "src": "df9415fa07"
+  },
+  "@InfoPlist/ClipKeyboardActionExtension/CFBundleDisplayName": {
+    "v": "Tallenna fraasiksi",
+    "src": "7cfeb7e5d7"
   },
   "ABC": {
     "v": "ABC",
@@ -888,8 +892,8 @@
     "src": "0fdf083245"
   },
   "Add snippets in the main app, they'll appear here in seconds.": {
-    "v": "Lisää fraaseja pääsovelluksessa, ne näkyvät tässä hetkessä.",
-    "src": "d28760a38f"
+    "v": "Lisää fraaseja pääsovelluksessa, niin ne näkyvät tässä heti.",
+    "src": "8f085874fc"
   },
   "Add your own categories or remove ones you don't use. Defaults vary by region.": {
     "v": "Lisää omia luokkia tai poista turhat. Oletukset vaihtelevat alueen mukaan.",
@@ -933,7 +937,7 @@
   },
   "App will split the text and let you review each memo before saving.": {
     "v": "Sovellus jakaa tekstin, ja voit tarkistaa jokaisen fraasin ennen tallennusta.",
-    "src": "451b8662b9"
+    "src": "0ca4f2ca8a"
   },
   "Appearance": {
     "v": "Ulkoasu",
@@ -956,7 +960,7 @@
     "src": "5aad02a912"
   },
   "Auto": {
-    "v": "Auto",
+    "v": "Automaattinen",
     "src": "2f11add8e6"
   },
   "Auto-classifies what you copy: find it later instantly.": {
@@ -972,7 +976,7 @@
     "src": "c16e6ca125"
   },
   "Based nowhere in particular: currently in {city}. I've set up for async-first communication so timezones usually don't matter, but I'll give you a clear window when I'm reachable.": {
-    "v": "Minulla ei ole kiinteää sijaintia, tällä hetkellä olen paikassa {kaupunki}. Työskentelen asynkronisesti, joten aikavyöhykkeillä ei yleensä ole väliä, mutta kerron selvästi, milloin tavoitat minut.",
+    "v": "Minulla ei ole kiinteää sijaintia, tällä hetkellä olen paikassa {city}. Työskentelen asynkronisesti, joten aikavyöhykkeillä ei yleensä ole väliä, mutta kerron selvästi, milloin tavoitat minut.",
     "src": "7cd2277104"
   },
   "Blank line": {
@@ -1004,7 +1008,7 @@
     "src": "587e1cf483"
   },
   "Capture Clipboard": {
-    "v": "Kaappaa leikepöytä",
+    "v": "Tallenna leikepöytä",
     "src": "cbd286a598"
   },
   "Capture a quick note into ClipKeyboard.": {
@@ -1060,16 +1064,16 @@
     "src": "a757307740"
   },
   "ClipKeyboard needs Accessibility permission to register global shortcuts. Grant access in System Settings → Privacy & Security → Accessibility.": {
-    "v": "ClipKeyboard tarvitsee Esteettömyys-luvan yleisten pikanäppäinten rekisteröintiin. Myönnä lupa: Järjestelmäasetukset → Tietosuoja ja turvallisuus → Esteettömyys.",
+    "v": "ClipKeyboard tarvitsee Esteettömyys-luvan yleisten pikanäppäinten rekisteröintiin. Myönnä lupa: Järjestelmäasetukset → Tietosuoja ja suojaus → Esteettömyys.",
     "src": "0248a71c60"
   },
   "ClipKeyboard 앱을 한 번 연 뒤 다시 공유해 주세요.": {
-    "v": "Avaa ClipKeyboard-appi kerran ja jaa sitten uudelleen.",
+    "v": "Avaa ClipKeyboard-sovellus kerran ja jaa sitten uudelleen.",
     "src": "97b9930590"
   },
   "ClipKeyboard가 마음에 드셨나요? 여러분의 리뷰는 앱을 더 발전시키는 데 큰 도움이 됩니다.": {
-    "v": "Piditkö ClipKeyboardista? Arvostelusi auttaa kehittämään appia.",
-    "src": "33a9eb5735"
+    "v": "Piditkö ClipKeyboardista? Arvostelusi auttaa kehittämään sovellusta.",
+    "src": "0a7c9823c1"
   },
   "ClipKeyboard는 모든 사용자를 위해 설계됐습니다": {
     "v": "ClipKeyboard on suunniteltu kaikille",
@@ -1100,7 +1104,7 @@
     "src": "4d9c09d5e8"
   },
   "Combo '%@' 생성됨": {
-    "v": "Kombo '%@' luotu",
+    "v": "Kombo ”%@” luotu",
     "src": "80c5ab5187"
   },
   "Combo 생성": {
@@ -1124,7 +1128,7 @@
     "src": "026fb11309"
   },
   "Copied Stripe URLs are auto-tagged as \"URL\". Pull them up anytime from the clipboard history.": {
-    "v": "Kopioidut Stripe URL -osoitteet merkitään automaattisesti tunnisteella \"URL\". Löydät ne milloin tahansa leikepöytähistoriasta.",
+    "v": "Kopioidut Stripe URL -osoitteet merkitään automaattisesti tunnisteella ”URL”. Löydät ne milloin tahansa leikepöytähistoriasta.",
     "src": "9207d22ab1"
   },
   "Copied Stripe URLs are auto-tagged as \\": {
@@ -1144,11 +1148,11 @@
     "src": "db83e51b77"
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \"VAT / Tax ID\" and masks on display.": {
-    "v": "Kun kopioit ALV-numeron muodossa PT123456789 tai EU123456789, appi tunnistaa sen tunnisteella \"ALV / verotunnus\" ja piilottaa sen näytöllä.",
-    "src": "fae339688d"
+    "v": "Kun kopioit ALV-numeron muodossa PT123456789 tai EU123456789, sovellus tunnistaa sen tunnisteella ”ALV / verotunnus” ja piilottaa sen näytöllä.",
+    "src": "d9fabe52c2"
   },
   "Copy a VAT number in format PT123456789 or EU123456789, the app recognizes it as \\": {
-    "v": "Kun kopioit ALV-numeron muodossa PT123456789 tai EU123456789, appi tunnistaa sen tunnisteella \\",
+    "v": "Kun kopioit ALV-numeron muodossa PT123456789 tai EU123456789, sovellus tunnistaa sen tunnisteella \\\\",
     "src": "be3cf40a90"
   },
   "Copy and Paste": {
@@ -1156,11 +1160,11 @@
     "src": "4172ebda9e"
   },
   "Copy any IBAN: the app auto-tags it as \"IBAN\". Find it later under the IBAN filter without searching.": {
-    "v": "Kun kopioit IBANin, appi lisää siihen automaattisesti tunnisteen \"IBAN\". Löydät sen IBAN-suodattimesta ilman hakua.",
+    "v": "Kun kopioit IBANin, sovellus lisää siihen automaattisesti tunnisteen ”IBAN”. Löydät sen IBAN-suodattimesta ilman hakua.",
     "src": "9aa8984689"
   },
   "Copy any IBAN: the app auto-tags it as \\": {
-    "v": "Kun kopioit IBANin, appi lisää siihen automaattisesti tunnisteen \\",
+    "v": "Kun kopioit IBANin, sovellus lisää siihen automaattisesti tunnisteen \\\\",
     "src": "57db5e851b"
   },
   "Copy to clipboard": {
@@ -1341,7 +1345,7 @@
   },
   "Hi {client}, happy to take this on: it falls outside our original scope ({original_scope}), so I'll send an updated quote for this add-on. Does that work?": {
     "v": "Hei {client}, autan mielelläni. Tämä jää alkuperäisen laajuuden ({original_scope}) ulkopuolelle, joten lähetän päivitetyn tarjouksen. Sopiiko?",
-    "src": "71a8d54b00"
+    "src": "8caaf9f25b"
   },
   "Hi {client}, if you enjoyed working together, a short testimonial (2 to 3 sentences) for my site would mean a lot. No pressure at all: only if it's easy.": {
     "v": "Hei {client}, jos yhteistyö oli mukavaa, kirjoittaisitko lyhyen suosituksen (2 tai 3 lausetta) sivuilleni? Ei ole pakko, vain jos ehdit helposti.",
@@ -1364,8 +1368,8 @@
     "src": "621734a61f"
   },
   "Hi! Signing off for the night ({time} in {city}, GMT+{offset}). Will reply first thing tomorrow.": {
-    "v": "Hei! Lopetan tältä päivältä ({time}, {city}, GMT+{offset}). Vastaan huomenna heti aamulla.",
-    "src": "62c2783de0"
+    "v": "Hei! Lopetan tältä päivältä ({city}, {city}, GMT+{offset}). Vastaan huomenna heti aamulla.",
+    "src": "ab51327b35"
   },
   "Home address quick share": {
     "v": "Kotiosoite",
@@ -1407,11 +1411,11 @@
     "src": "cccdef7dfc"
   },
   "Invoice #{invoice_no} · {currency} {amount}\nDue: {due_date}\nPayment: Wise ([email])": {
-    "v": "Lasku #{invoice_no} · {currency} {amount}\nErä: {due_date}\nMaksu: Wise ([email])",
+    "v": "Lasku #{invoice_no} · {currency} {amount}\nEräpäivä: {due_date}\nMaksu: Wise ([email])",
     "src": "8a721a72bc"
   },
   "Invoice #{번호} · {금액}\nDue: {기한}\nPayment: {결제 수단}": {
-    "v": "Lasku #{Numero} · {summa}\nErä: {Eräpäivä}\nMaksu: {Maksutapa}",
+    "v": "Lasku #{Numero} · {summa}\nEräpäivä: {Eräpäivä}\nMaksu: {Maksutapa}",
     "src": "57069d6738"
   },
   "Invoice is past due": {
@@ -1443,7 +1447,7 @@
     "src": "62ec2286b4"
   },
   "Launch at login": {
-    "v": "Käynnistä kirjautuessa",
+    "v": "Avaa sisäänkirjautuessa",
     "src": "8ea557e0a5"
   },
   "Library book request": {
@@ -1503,11 +1507,11 @@
     "src": "5cd1a41601"
   },
   "Menu bar access": {
-    "v": "Käyttö valikkopalkista",
+    "v": "Käyttö valikkoriviltä",
     "src": "4b989ddadd"
   },
   "Menu bar access · Global hotkey · iCloud sync": {
-    "v": "Valikkopalkki · Yleisnäppäin · iCloud-synkronointi",
+    "v": "Valikkorivi · yleinen pikanäppäin · iCloud-synkronointi",
     "src": "2ce807ff2c"
   },
   "MetricKit이 보내주는 익명 진단이에요. 콜스택·앱 버전·OS만 담기고 사용자 정보는 들어가지 않습니다.": {
@@ -1531,7 +1535,7 @@
     "src": "5a7feea065"
   },
   "Native keyboard shortcuts": {
-    "v": "Natiivit näppäinoikotiet",
+    "v": "Macin omat pikanäppäimet",
     "src": "09a36f2ee8"
   },
   "New": {
@@ -1571,7 +1575,7 @@
     "src": "5deb0db3dd"
   },
   "No matches for \"%@\"": {
-    "v": "Ei osumia haulle \"%@\"",
+    "v": "Ei osumia haulle ”%@”",
     "src": "b2f561e6bd"
   },
   "No matches for \\": {
@@ -1619,7 +1623,7 @@
     "src": "9dd687d19c"
   },
   "Once installed, look for the ClipKeyboard icon in your Mac menu bar. Sign in with the same Apple ID to sync via iCloud.": {
-    "v": "Asennuksen jälkeen etsi ClipKeyboard-kuvake Macin valikkopalkista. Kirjaudu samalla Apple ID:llä, niin iCloud-synkronointi toimii.",
+    "v": "Asennuksen jälkeen etsi ClipKeyboard-kuvake Macin valikkoriviltä. Kirjaudu samalla Apple ID:llä, niin iCloud-synkronointi toimii.",
     "src": "17d07b0071"
   },
   "One per line": {
@@ -1651,7 +1655,7 @@
     "src": "92725b3a14"
   },
   "Open the app to add values for '%@' in placeholder settings": {
-    "v": "Lisää kentän '%@' arvot sovelluksessa täytettävien kenttien hallinnassa",
+    "v": "Lisää kentän ”%@” arvot sovelluksessa täytettävien kenttien hallinnassa",
     "src": "4d31915ced"
   },
   "Open the main app to upgrade.": {
@@ -1687,7 +1691,7 @@
     "src": "4fb2e63688"
   },
   "Paper": {
-    "v": "Paperi",
+    "v": "Paper",
     "src": "5bbd97f4c5"
   },
   "Paste behavior": {
@@ -1711,7 +1715,7 @@
     "src": "4bab23f068"
   },
   "Paywall": {
-    "v": "Päivitä Pro",
+    "v": "Päivitä Pro-versioon",
     "src": "e6a7be94be"
   },
   "Per-platform shortcuts": {
@@ -1756,7 +1760,7 @@
   },
   "Plus 활성화 완료!": {
     "v": "Plus on käytössä!",
-    "src": "439850926b"
+    "src": "2aba77e90b"
   },
   "Preferences": {
     "v": "Asetukset",
@@ -1831,7 +1835,7 @@
     "src": "c7865730b2"
   },
   "Pro 업그레이드": {
-    "v": "Päivitä Pro",
+    "v": "Päivitä Pro-versioon",
     "src": "daf7b6010a"
   },
   "Pro 업그레이드 화면을 엽니다": {
@@ -1887,7 +1891,7 @@
     "src": "93ac90fa22"
   },
   "Quick Paste Panel": {
-    "v": "Pikaliitospaneeli",
+    "v": "Pikasijoituspaneeli",
     "src": "de691e6a77"
   },
   "Quick heads-up: I'm crossing borders today ({from} → {to}), so replies will be slower until ~{eta}. Everything is on track on my end.": {
@@ -1923,11 +1927,11 @@
     "src": "0c1bfce0e7"
   },
   "Remove all categories": {
-    "v": "Poista kaikki teemat",
+    "v": "Poista kaikki luokat",
     "src": "3c801166e5"
   },
   "Remove all categories?": {
-    "v": "Poistetaanko kaikki teemat?",
+    "v": "Poistetaanko kaikki luokat?",
     "src": "f3fbe428d9"
   },
   "Reset": {
@@ -2033,7 +2037,7 @@
     "src": "1226995e6c"
   },
   "Shortcuts": {
-    "v": "Oikotiet",
+    "v": "Pikanäppäimet",
     "src": "92762e1530"
   },
   "Show Onboarding": {
@@ -2049,7 +2053,7 @@
     "src": "5c57764444"
   },
   "Siri에게 앱 이름을 말하지 않아도 단축어를 찾아 바로 복사해요.": {
-    "v": "Siri löytää ja kopioi fraasisi, vaikka et sanoisi apin nimeä.",
+    "v": "Siri löytää ja kopioi fraasisi, vaikka et sanoisi sovelluksen nimeä.",
     "src": "b0da3e3b4f"
   },
   "Smart Clipboard": {
@@ -2097,8 +2101,8 @@
     "src": "2471fddfc6"
   },
   "The quick paste panel (⌃⇧V) stays over your current app, click a memo and the text is pasted directly into the text field you were typing in, without losing focus.": {
-    "v": "Pikaliitospaneeli (⌃⇧V) pysyy nykyisen appin päällä. Napsauta fraasia, niin teksti liitetään suoraan kenttään, johon kirjoitit, ja kohdistin pysyy paikallaan.",
-    "src": "e8913c4712"
+    "v": "Pikasijoituspaneeli (⌃⇧V) pysyy nykyisen sovelluksen päällä. Napsauta fraasia, niin teksti liitetään suoraan kenttään, johon kirjoitit, ja kohdistin pysyy paikallaan.",
+    "src": "49a97876ff"
   },
   "The text to capture.": {
     "v": "Tallennettava teksti.",
@@ -2205,7 +2209,7 @@
     "src": "d2fb1df472"
   },
   "VoiceOver: 단축어 행에서 한 번 탭 → 읽기 확인. 이중 탭 → '복사됨' 알림 확인.": {
-    "v": "VoiceOver: napauta fraasiriviä kerran → varmista, että se luetaan ääneen. Napauta kahdesti → varmista ilmoitus 'Kopioitu'.",
+    "v": "VoiceOver: napauta fraasiriviä kerran → varmista, että se luetaan ääneen. Napauta kahdesti → varmista ilmoitus ”Kopioitu”.",
     "src": "166c97ee6e"
   },
   "VoiceOver로 더 편하게": {
@@ -2213,7 +2217,7 @@
     "src": "b6b047abf4"
   },
   "Welcome aboard, {client}! Here's what to expect:\n\n1. Calendly for our first sync: {calendly}\n2. Banking info below (if paying by wire)\n3. Slack channel invite coming in 24h\n4. Progress demos every Thursday\n\nLooking forward to working together!": {
-    "v": "Tervetuloa, {asiakas}! Näin edetään:\n\n1. Ensimmäinen tapaaminen Calendlyssä: {calendly}\n2. Tilitiedot alla (jos maksat tilisiirrolla)\n3. Slack-kutsu 24 tunnin sisällä\n4. Edistymisen jako joka torstai\n\nOdotamme yhteistyötä!",
+    "v": "Tervetuloa, {asiakas}! Näin edetään:\n\n1. Ensimmäinen tapaaminen Calendlyssä: {calendly}\n2. Tilitiedot alla (jos maksat tilisiirrolla)\n3. Slack-kutsu 24 tunnin sisällä\n4. Tilannekatsaus joka torstai\n\nMukava päästä tekemään yhteistyötä!",
     "src": "79ae1fd37b"
   },
   "Welcome to ClipKeyboard": {
@@ -2229,7 +2233,7 @@
     "src": "80477b3891"
   },
   "When on, pressing Enter in the menu bar popover copies AND pastes to the frontmost app. Otherwise, Enter only copies (use ⌥Enter to paste).": {
-    "v": "Kun päällä, Enter valikkorivin ponnahdusikkunassa kopioi JA liittää etummaiseen appiin. Muuten Enter vain kopioi (liitä painamalla ⌥Enter).",
+    "v": "Kun päällä, Enter valikkorivin ponnahdusikkunassa kopioi JA liittää etummaiseen sovellukseen. Muuten Enter vain kopioi (liitä painamalla ⌥Enter).",
     "src": "7bf80d4055"
   },
   "Wifi dropped: back online": {
@@ -2249,7 +2253,7 @@
     "src": "940e226b42"
   },
   "Wise email: you@example.com\nPayPal: you@example.com\n(Prefer Wise, faster + lower fees for {currency})": {
-    "v": "Wise-sähköposti: you@example.com\nPayPal: you@example.com\n(Wise suositeltu, nopeampi ja edullisemmat kulut: {valuutta})",
+    "v": "Wise-sähköposti: you@example.com\nPayPal: you@example.com\n(Wise suositeltu, nopeampi ja edullisemmat kulut: {currency})",
     "src": "0a5e8b74e0"
   },
   "Writing cover letters in bulk": {
@@ -2286,7 +2290,7 @@
   },
   "iCloud Drive가 활성화되어 있는지 확인해주세요. 설정 > [사용자 이름] > iCloud > iCloud Drive를 켜주세요.": {
     "v": "Varmista, että iCloud Drive on päällä. Avaa Asetukset > [Nimesi] > iCloud ja kytke iCloud Drive päälle.",
-    "src": "0bd69616ad"
+    "src": "f96133a4ae"
   },
   "iCloud 동기화": {
     "v": "iCloud-synkronointi",
@@ -2374,7 +2378,7 @@
   },
   "iOS 26 에서 지구본 줄과 배경색이 갈려 보이던 것을 고쳤어요. 두 부분이 한 장으로 이어져요": {
     "v": "iOS 26:ssa maapallorivi ja tausta eivät enää näy eri sävyisinä. Ne ovat nyt yhtä pintaa",
-    "src": "f31d08dd06"
+    "src": "639a1546a3"
   },
   "iOS 26 이상에서 사용할 수 있어요": {
     "v": "Käytettävissä iOS 26:ssa tai uudemmassa",
@@ -2393,11 +2397,11 @@
     "src": "9b7e1a951c"
   },
   "iOS 앱에서 Pro를 구매하면 macOS에서도 자동으로 활성화됩니다.": {
-    "v": "Osta Pro iOS-apissa, niin se aktivoituu myös macOS:ssä.",
+    "v": "Osta Pro iOS-sovelluksessa, niin se aktivoituu myös macOS:ssä.",
     "src": "bd48e18f31"
   },
   "iOS 앱에서 Pro를 구매하면 이 Mac에서도 자동으로 활성화됩니다.": {
-    "v": "Osta Pro iOS-apissa, niin se aktivoituu myös tässä Macissa.",
+    "v": "Osta Pro iOS-sovelluksessa, niin se aktivoituu myös tässä Macissa.",
     "src": "a3d4c6b014"
   },
   "iPhone 15 Pro 이후 모델의 왼쪽 위 버튼이에요.": {
@@ -2405,7 +2409,7 @@
     "src": "8a7a5f8f2f"
   },
   "iPhone 단축어 앱에 이 앱의 동작이 들어가 있어요. 빠른 메모 적기와 보관함 열기를 자동화에 끼우거나 Siri 로 부를 수 있습니다.": {
-    "v": "Tämän apin toiminnot näkyvät iPhonen Pikakomennot-apissa. Voit lisätä automaatioon pikamuistiinpanon kirjoittamisen tai Saapuneet-kansion avaamisen, tai pyytää Siriä.",
+    "v": "Tämän sovelluksen toiminnot näkyvät iPhonen Pikakomennot-sovelluksessa. Voit lisätä automaatioon pikamuistiinpanon kirjoittamisen tai Saapuneet-kansion avaamisen, tai pyytää Siriä.",
     "src": "92102a1e4b"
   },
   "iPhone 설정에서 ClipKeyboard 키보드를 추가하세요. 딱 한 번만 하면 됩니다.": {
@@ -2413,7 +2417,7 @@
     "src": "ca029e8c22"
   },
   "iPhone의 '색상 없이 구별'이 켜져 있어서, 이 설정을 꺼도 즐겨찾기와 분류에 든 단축어에는 하트와 분류 심볼이 보여요. 색만으로는 구별하기 어렵기 때문이에요.": {
-    "v": "iPhonen Värisokean tila -asetus on päällä, joten suosikkien ja ryhmiin kuuluvien fraasien vieressä näkyy sydän ja ryhmän symboli, vaikka tämän asetuksen kytkisi pois. Pelkän värin perusteella niitä voi olla vaikea erottaa.",
+    "v": "iPhonen Erottele ilman väriä -asetus on päällä, joten suosikkien ja luokkiin kuuluvien fraasien vieressä näkyy sydän ja luokan symboli, vaikka tämän asetuksen kytkisi pois. Pelkän värin perusteella niitä voi olla vaikea erottaa.",
     "src": "ea60faf8a6"
   },
   "macOS 전용 단축어 앱": {
@@ -2421,7 +2425,7 @@
     "src": "00d512e1b7"
   },
   "space": {
-    "v": "väli",
+    "v": "välilyönti",
     "src": "4713698866"
   },
   "x 버튼을 탭하면 검색을 닫습니다": {
@@ -2437,8 +2441,8 @@
     "src": "46728dca4f"
   },
   "{고객명}님, 주문하신 상품이 오늘 발송되었습니다. 송장번호는 {송장번호}이고, 보통 1~2일 안에 도착합니다. 감사합니다.": {
-    "v": "Hei {Asiakkaan nimi}, tilauksesi lähti tänään. Seurantanumero on {Seurantanumero}, ja paketti saapuu yleensä 1~2 päivässä. Kiitos.",
-    "src": "dcd1318a37"
+    "v": "Hei {Asiakkaan nimi}, tilauksesi lähti tänään. Seurantanumero on {Seurantanumero}, ja paketti saapuu yleensä 1-2 päivässä. Kiitos.",
+    "src": "6115cf5d50"
   },
   "{금액}": {
     "v": "{summa}",
@@ -2501,7 +2505,7 @@
     "src": "5090c5a115"
   },
   "{클립보드} 를 적어 두면 그 자리에 방금 복사한 것이 들어가요. \"운송장 번호는 {클립보드} 입니다\" 처럼요.": {
-    "v": "Kirjoita {leikepöytä}, niin juuri kopioimasi tulee siihen. Esimerkiksi \"Seurantanumerosi on {leikepöytä}\".",
+    "v": "Kirjoita {leikepöytä}, niin juuri kopioimasi tulee siihen. Esimerkiksi ”Seurantanumerosi on {leikepöytä}”.",
     "src": "a9018a584a"
   },
   "{학과} {학번} {이름}": {
@@ -2517,7 +2521,7 @@
     "src": "19b5f9412c"
   },
   "‘%@’을 복사했어요.": {
-    "v": "Kopioitu “%@”.",
+    "v": "Kopioitu ”%@”.",
     "src": "4c7eb35030"
   },
   "• iCloud와 별개로, 데이터를 파일로 직접 보관하는 가장 확실한 방법입니다\n• 가져오기는 현재 데이터를 지우지 않고 합칩니다(같은 항목은 최신본 유지)": {
@@ -2648,15 +2652,15 @@
     "src": "b134af45a9"
   },
   "갈래를 옆으로 넘기다 마지막 갈래로 튀던 것을 고쳤어요": {
-    "v": "Korjattu: teemojen välillä pyyhkäisy hyppäsi viimeiseen teemaan",
+    "v": "Korjattu: luokkien välillä pyyhkäisy hyppäsi viimeiseen luokkaan",
     "src": "41a18705e5"
   },
   "갈래를 하나만 쓰셔도 지구본이 사라지지 않아요": {
-    "v": "Maapallo pysyy näkyvissä, vaikka käytössä olisi vain yksi teema",
+    "v": "Maapallo pysyy näkyvissä, vaikka käytössä olisi vain yksi luokka",
     "src": "eec9762c58"
   },
   "갈래마다 아이콘이 붙어 목록에서 찾기 쉬워졌어요": {
-    "v": "Jokaisella teemalla on kuvake, joten listaa on helpompi selata",
+    "v": "Jokaisella luokalla on kuvake, joten listaa on helpompi selata",
     "src": "4760e56062"
   },
   "값": {
@@ -2775,7 +2779,7 @@
   },
   "강조된 칸만 채우면 나머지 문장은 그대로 완성돼요. 자주 쓰는 양식을 빠르게 입력하세요.": {
     "v": "Täytä vain korostetut kentät, niin loppu teksti valmistuu itsestään. Kirjoita usein käyttämäsi lomakkeet nopeasti.",
-    "src": "3e6e29e035"
+    "src": "317f5c0472"
   },
   "같은 iCloud 계정의 iPhone과 Mac 사이에서 단축어를 자동으로 동기화합니다. Pro 또는 두 대째 상품으로 열리며, 실험적 기능이라 먼저 두 기기에서 잘 맞는지 확인해 보세요. 보안 단축어는 암호화된 채로 동기화됩니다.": {
     "v": "Synkronoi fraasit automaattisesti iPhonen ja Macin välillä, kun molemmissa on sama iCloud-tili. Käyttöön Pro tai Kaksi laitetta -paketilla. Ominaisuus on kokeellinen, joten tarkista ensin, että se toimii molemmilla laitteilla. Suojatut fraasit pysyvät salattuina synkronoinnin aikana.",
@@ -2806,7 +2810,7 @@
     "src": "e7d5c33cae"
   },
   "같이 과제하는 친구에게도 알려 줄까요?": {
-    "v": "Kerrotko siitä myös luokkakaverille?",
+    "v": "Kerrotko siitä myös opiskelukaverille?",
     "src": "99a7f40c84"
   },
   "개발자 모드가 꺼졌어요": {
@@ -2878,7 +2882,7 @@
     "src": "07616c5508"
   },
   "검색...": {
-    "v": "Hae...",
+    "v": "Hae…",
     "src": "432dd5fc23"
   },
   "검색어 지우기": {
@@ -2966,7 +2970,7 @@
     "src": "a1c8ad048d"
   },
   "계좌번호를 복사하면 계좌로, 주소를 복사하면 주소로 스스로 분류돼요. 나중에 찾을 때 검색하지 않고 갈래만 고르면 됩니다.": {
-    "v": "Kopioi tilinumero, niin se lajittuu tileihin. Kopioi osoite, niin se menee osoitteisiin. Myöhemmin valitset vain ryhmän etkä hae.",
+    "v": "Kopioi tilinumero, niin se lajittuu tileihin. Kopioi osoite, niin se menee osoitteisiin. Myöhemmin valitset vain luokan etkä hae.",
     "src": "8535ff0acf"
   },
   "고르는 즉시 앱에 적용돼요. 키보드는 다음에 열 때부터 바뀝니다.": {
@@ -2978,7 +2982,7 @@
     "src": "83a577dde6"
   },
   "고르신 쓰임새에 맞는 갈래와 문구를 골라 알려드려요": {
-    "v": "Ehdotamme käyttötapaasi sopivat ryhmät ja fraasit",
+    "v": "Ehdotamme käyttötapaasi sopivat luokat ja fraasit",
     "src": "99d0651b2f"
   },
   "고른 값만 담아요. 여러 개를 고르면 키보드에서 누를 때마다 차례로 들어가요.": {
@@ -2998,8 +3002,8 @@
     "src": "c7b4fd7a1a"
   },
   "고른 색은 키보드에서도 같이 써요. 갈래(카테고리) 색은 따로예요, 그건 \"무슨 종류인지\"를 말하는 색이라 그대로 둡니다.": {
-    "v": "Valitsemaasi väriä käytetään myös näppäimistössä. Ryhmien (kategorioiden) värit ovat erikseen, koska ne kertovat, mistä on kyse, joten ne pysyvät ennallaan.",
-    "src": "f12d1b09b0"
+    "v": "Valitsemaasi väriä käytetään myös näppäimistössä. Luokkien värit ovat erikseen, koska ne kertovat, mistä on kyse, joten ne pysyvät ennallaan.",
+    "src": "f976ca510f"
   },
   "고름": {
     "v": "Tasainen",
@@ -3018,8 +3022,8 @@
     "src": "1499570ccd"
   },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
-    "v": "Napauta jakoarkin toimintolistasta \"Tallenna fraasiksi\", niin se tallentuu kerralla ilman näyttöä",
-    "src": "ff8f17e855"
+    "v": "Napauta jakoarkin toimintolistasta ”Tallenna fraasiksi”, niin se tallentuu kerralla ilman erillistä näkymää",
+    "src": "e008a1d3ab"
   },
   "공유하기": {
     "v": "Jaa",
@@ -3116,11 +3120,11 @@
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 복사되고, 위아래로 쓸어 더 보기를 고르면 편집과 삭제를 할 수 있어요.": {
     "v": "Fraasit näkyvät sen alla. Kopioi kaksoisnapauttamalla tai pyyhkäise ylös tai alas ja valitse Lisää, niin voit muokata tai poistaa.",
-    "src": "6e6877902e"
+    "src": "ee74325cf9"
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 편집과 삭제 메뉴가 열리고, 위아래로 쓸어 복사를 고르면 복사돼요.": {
     "v": "Fraasit näkyvät sen alla. Kaksoisnapauta avataksesi muokkaus- ja poistovalikon tai pyyhkäise ylös tai alas ja valitse Kopioi.",
-    "src": "315b62d8db"
+    "src": "265a885e38"
   },
   "그 이름은 쓸 수 없어요. 이미 있거나 기본 탭과 같은 이름이에요.": {
     "v": "Nimeä ei voi käyttää. Se on jo olemassa tai vastaa oletusvälilehteä.",
@@ -3451,7 +3455,7 @@
   },
   "기존에 쓰던 단축어를 불러오는 방법이 있습니다. iCloud 백업에서 복원할 수 있어요.": {
     "v": "Aiemmin käyttämäsi fraasit voi tuoda takaisin. Voit palauttaa ne iCloud-varmuuskopiosta.",
-    "src": "25858c7c0b"
+    "src": "469801380e"
   },
   "기호": {
     "v": "Symbolit",
@@ -3546,7 +3550,7 @@
     "src": "d8d771b857"
   },
   "나눠 담을 수 있어요": {
-    "v": "Voit jakaa ne teemoihin",
+    "v": "Voit lajitella ne",
     "src": "a74243d83f"
   },
   "나에게 맞추기": {
@@ -3731,7 +3735,7 @@
   },
   "내용을 이어 더하면 스택이 돼요. 키보드에서 순서대로 입력됩니다.": {
     "v": "Lisää vaiheita, niin tästä tulee Pino. Ne kirjoitetaan näppäimistöltä järjestyksessä.",
-    "src": "cbede5816d"
+    "src": "2f2d3537dd"
   },
   "내용을 입력하세요": {
     "v": "Kirjoita sisältö",
@@ -3767,7 +3771,7 @@
   },
   "넣고 나서 매번 같은 자리를 고치시면 그 자리를 빈칸으로 만들지 물어봐요. 매번 같은 값으로 고치시면 저장해 둔 글을 그 값으로 바꿀지 물어봐요": {
     "v": "Jos korjaat aina saman kohdan, kysymme, tehdäänkö siitä täytettävä kenttä. Jos korjaat sen aina samaan arvoon, tarjoamme tallennetun tekstin päivitystä",
-    "src": "cf9eec3a12"
+    "src": "008b8dd478"
   },
   "넣고 나서 매번 같은 자리만 바꾸시네요. 그 자리를 빈칸으로 만들까요?": {
     "v": "Muutat joka kerta samaa kohtaa. Tehdäänkö siitä täytettävä kenttä?",
@@ -3825,7 +3829,7 @@
     "src": "c8a6079a2f"
   },
   "누가 \"계좌 알려주세요\" 할 때": {
-    "v": "Kun joku kysyy \"Mikä on tilinumerosi?\"",
+    "v": "Kun joku kysyy ”Mikä on tilinumerosi?”",
     "src": "b391c1214c"
   },
   "누르면 그 빈칸이 들어가고, 예전에 넣어 둔 값도 함께 따라와요": {
@@ -4013,15 +4017,15 @@
     "src": "4fc7fc8744"
   },
   "다른 앱에서 보일 키보드를 여기서 미리": {
-    "v": "Esikatsele näppäimistöä, jonka näet muissa apeissa",
+    "v": "Esikatsele näppäimistöä, jonka näet muissa sovelluksissa",
     "src": "c1b76984d5"
   },
   "다른 앱에서 복사하면 여기 보여요": {
-    "v": "Kopioi jotain toisessa apissa, niin se näkyy tässä",
+    "v": "Kopioi jotain toisessa sovelluksessa, niin se näkyy tässä",
     "src": "20d42fe0e7"
   },
   "다른 앱에서 복사한 글이 임시함에 들어오는지 보기": {
-    "v": "Tarkista, että muissa apeissa kopioitu teksti tulee Lajiteltavat-välilehdelle",
+    "v": "Tarkista, että muissa sovelluksissa kopioitu teksti tulee Lajiteltavat-välilehdelle",
     "src": "f631ac9ee5"
   },
   "다른 앱에서 붙여넣기": {
@@ -4029,11 +4033,11 @@
     "src": "43186426db"
   },
   "다른 앱에서 지구본 한 번": {
-    "v": "Napauta maapalloa missä tahansa apissa",
+    "v": "Napauta maapalloa missä tahansa sovelluksessa",
     "src": "360d6cba38"
   },
   "다른 앱에서 지구본을 누르면 이 키보드가 떠요": {
-    "v": "Napauta maapalloa missä tahansa apissa, niin tämä näppäimistö avautuu",
+    "v": "Napauta maapalloa missä tahansa sovelluksessa, niin tämä näppäimistö avautuu",
     "src": "0da9272aca"
   },
   "다른 앱에서 찾아오던 시간을 실제로 재 본 크기로 올렸어요. 은행 앱을 여는 건 28초에 끝나는 일이 아니었어요": {
@@ -4042,14 +4046,14 @@
   },
   "다른 앱에서 키보드가 올라온 모습 그대로 보여줘요. 언제든 설정 > 첫 화면에서 목록으로 되돌릴 수 있어요.": {
     "v": "Näyttää näppäimistön täsmälleen sellaisena kuin se on muissa sovelluksissa. Voit palata luetteloon milloin vain kohdassa Asetukset › Ensimmäinen näkymä.",
-    "src": "cb7bbc6371"
+    "src": "5233ac5ce4"
   },
   "다른 앱에서 키보드가 올라온 모습 그대로예요. 눌러서 바로 써 볼 수 있어요.": {
     "v": "Täsmälleen sellainen kuin näppäimistö on muissa sovelluksissa. Kokeile napauttamalla.",
     "src": "8a71491838"
   },
   "다른 앱에서 키보드를 바꿔 단축어를 눌러 바로 넣어 보기": {
-    "v": "Vaihda toisessa apissa näppäimistöön ja lisää fraasi napauttamalla",
+    "v": "Vaihda toisessa sovelluksessa näppäimistöön ja lisää fraasi napauttamalla",
     "src": "4558e6db86"
   },
   "다른 이름도 눌러 보세요": {
@@ -4057,15 +4061,15 @@
     "src": "9ff10303e4"
   },
   "다른 카테고리 탭에서 다시 열어 보세요": {
-    "v": "Avaa se toisesta kategoriavälilehdestä",
+    "v": "Avaa se toisesta luokkavälilehdestä",
     "src": "e45062201b"
   },
   "다른 카테고리 탭에서 순서 바꾸기를 열어 보세요": {
-    "v": "Avaa Järjestä toisesta kategoriavälilehdestä",
+    "v": "Avaa Järjestä toisesta luokkavälilehdestä",
     "src": "7629d886ad"
   },
   "다른 카테고리로 옮기기": {
-    "v": "Siirrä toiseen kategoriaan",
+    "v": "Siirrä toiseen luokkaan",
     "src": "710255cf6a"
   },
   "다른 키보드 빼기": {
@@ -4189,7 +4193,7 @@
     "src": "9a861d1035"
   },
   "단축어 %1$d개 추가, %2$d개 갱신 (총 %3$d개).\n스택 %4$d개, 이미지 %5$d개, 카테고리 %6$d개를 가져왔습니다.": {
-    "v": "Lisätty %1$d fraasia, päivitetty %2$d (yhteensä %3$d).\nTuotu %4$d pinoa, %5$d kuvaa ja %6$d kategoriaa.",
+    "v": "Lisätty %1$d fraasia, päivitetty %2$d (yhteensä %3$d).\nTuotu %4$d pinoa, %5$d kuvaa ja %6$d luokkaa.",
     "src": "b57c527f8f"
   },
   "단축어 %1$d곳에서 씀, 값 %2$d개": {
@@ -4298,7 +4302,7 @@
     "src": "ffec1ddb5e"
   },
   "단축어 넣기는 지금도 돼요. 켜면 아래 기능이 더 열려요.": {
-    "v": "Fraasien lisääminen toimii jo nyt. Laita päälle, niin saat lisää ominaisuuksia alla.",
+    "v": "Fraasien lisääminen toimii jo nyt. Laita päälle, niin alla olevat ominaisuudet aukeavat.",
     "src": "f44cf741d3"
   },
   "단축어 높이": {
@@ -4327,10 +4331,10 @@
   },
   "단축어 마트에서 쓸 만한 문구를 골라 담을 수 있어요": {
     "v": "Valitse valmiita fraaseja Fraasitorista",
-    "src": "c3f16946f5"
+    "src": "1538a611e1"
   },
   "단축어 마트와 카테고리 제안이 쓰임새에 맞는 것부터 나와요": {
-    "v": "Fraasikauppa ja kategoriaehdotukset näyttävät sinulle sopivat ensin",
+    "v": "Fraasitori ja luokkaehdotukset näyttävät sinulle sopivat ensin",
     "src": "17281b3ffc"
   },
   "단축어 만들기": {
@@ -4351,10 +4355,10 @@
   },
   "단축어 목록 화면에만 나타나요. 키보드는 그대로예요. '동작 줄이기'나 저전력 모드에서는 움직이는 것들이 쉬어요.": {
     "v": "Näkyy vain fraasilistassa. Näppäimistö pysyy ennallaan. Liike pysähtyy, kun Vähennä liikettä tai virransäästötila on päällä.",
-    "src": "a7e2c56a00"
+    "src": "385fe0c881"
   },
   "단축어 목록에서 한 번 탭하면 카테고리·제목·내용을 읽어줍니다. 이중 탭하면 클립보드에 복사됩니다.\n\n위아래로 쓸어 넘기면 '즐겨찾기 추가', '삭제' 같은 추가 액션을 선택할 수 있습니다.": {
-    "v": "Napauta fraasia listassa kerran, niin kuulet kategorian, otsikon ja sisällön. Kaksoisnapautus kopioi sen leikepöydälle.\n\nPyyhkäise ylös tai alas valitaksesi lisätoiminnon, kuten 'Lisää suosikkeihin' tai 'Poista'.",
+    "v": "Napauta fraasia listassa kerran, niin kuulet luokan, otsikon ja sisällön. Kaksoisnapautus kopioi sen leikepöydälle.\n\nPyyhkäise ylös tai alas valitaksesi lisätoiminnon, kuten ”Lisää suosikkeihin” tai ”Poista”.",
     "src": "e8e86546d9"
   },
   "단축어 무제한": {
@@ -4387,14 +4391,14 @@
   },
   "단축어 스킨": {
     "v": "Fraasin ulkoasu",
-    "src": "b40aedf213"
+    "src": "42a3f089b7"
   },
   "단축어 안에 {커서} 를 적어 두면, 넣은 뒤 커서가 그 자리에 섭니다. 뒷말을 이어 쓸 때 손이 덜 갑니다.": {
     "v": "Kirjoita fraasiin {kohdistin}, niin kohdistin jää siihen paikkaan, kun fraasi on lisätty. Jatkaminen on helpompaa.",
     "src": "04200d837d"
   },
   "단축어 앱에서도 부를 수 있어요": {
-    "v": "Toimii myös Pikakomennot-apissa",
+    "v": "Toimii myös Pikakomennot-sovelluksessa",
     "src": "8e1fbd892c"
   },
   "단축어 없음": {
@@ -4450,7 +4454,7 @@
     "src": "c6404813d9"
   },
   "단축어 판의 키보드 키를 누르면 자판으로 돌아와요": {
-    "v": "Palaa kirjoittamiseen napauttamalla fraasipaneelin näppäimistö-painiketta",
+    "v": "Palaa kirjoittamiseen napauttamalla fraasipaneelin näppäimistöpainiketta",
     "src": "0c803b9128"
   },
   "단축어 표시": {
@@ -4559,15 +4563,15 @@
   },
   "단축어를 만들 때 내용 칸의 파란 버튼 줄을 접었어요. 쓸 때 채우는 칸을 누르면 펼쳐지고, 한 번 펼치면 그대로 남아요": {
     "v": "Fraasin sisältökentän sinisten painikkeiden rivi on piilotettu. Avaa se napauttamalla täytettävien kenttien riviä, niin se pysyy auki",
-    "src": "5f67d90724"
+    "src": "f0baff96f3"
   },
   "단축어를 만들 때 스캔해서 글자 넣기로 사진을 찍고, 필요한 곳 위를 손가락으로 쓱 문지르면 그 글자만 값으로 들어와요. 통장 사진에서 계좌번호만, 명함에서 전화번호만 집어 올 수 있습니다.": {
     "v": "Kun luot fraasin, valitse Skannaa teksti, ota kuva ja pyyhkäise sormella tarvitsemasi kohdan yli. Vain se teksti tulee arvoksi: esimerkiksi pelkkä tilinumero tiliotteesta tai pelkkä puhelinnumero käyntikortista.",
     "src": "383845d531"
   },
   "단축어를 만들다 이어지는 단계를 지울 때 앱이 죽던 것을 고쳤어요": {
-    "v": "Korjasimme virheen, jossa appi sulkeutui, kun poistit jatkovaiheen fraasia luodessasi",
-    "src": "0a44ffa1ef"
+    "v": "Korjasimme virheen, jossa sovellus sulkeutui, kun poistit jatkovaiheen fraasia luodessasi",
+    "src": "fe057ee661"
   },
   "단축어를 만들다 저장하지 않고 나가면 여기에 자동으로 보관돼요.": {
     "v": "Jos poistut fraasin luonnista tallentamatta, se säilyy täällä automaattisesti.",
@@ -4594,7 +4598,7 @@
     "src": "217ed98fca"
   },
   "단축어를 불러오다 문제가 있었어요. 다음에 열 때 다시 불러와요. 계속되면 앱을 열어 주세요.": {
-    "v": "Fraasien lataus epäonnistui. Ne ladataan uudelleen seuraavalla avauskerralla. Jos ongelma jatkuu, avaa appi.",
+    "v": "Fraasien lataus epäonnistui. Ne ladataan uudelleen seuraavalla avauskerralla. Jos ongelma jatkuu, avaa sovellus.",
     "src": "bfa4d3be57"
   },
   "단축어를 이름으로 빠르게 찾습니다": {
@@ -4694,7 +4698,7 @@
     "src": "e55d918d00"
   },
   "더 자세한 내용은 App Store의 '새로운 기능'에서 볼 수 있어요.": {
-    "v": "Lisätietoja löydät App Storen kohdasta 'Uutta'.",
+    "v": "Lisätietoja löydät App Storen kohdasta ”Uutta”.",
     "src": "63f465bb55"
   },
   "더 큰 텍스트": {
@@ -4702,7 +4706,7 @@
     "src": "1eca9a94c4"
   },
   "더 큰 텍스트: 설정에서 텍스트 크기 최대로 → 앱 단축어 목록에서 텍스트 크기 확인.": {
-    "v": "Suurempi teksti: Aseta asetuksissa tekstin koko suurimmaksi → tarkista tekstin koko apin fraasilistasta.",
+    "v": "Suurempi teksti: Aseta asetuksissa tekstin koko suurimmaksi → tarkista tekstin koko sovelluksen fraasilistasta.",
     "src": "49dcd55dd5"
   },
   "더보기": {
@@ -4746,7 +4750,7 @@
     "src": "b029663445"
   },
   "데이터가 성공적으로 복구되었습니다. 앱을 재시작하여 변경사항을 확인하세요.": {
-    "v": "Tiedot palautettiin. Käynnistä appi uudelleen, niin näet muutokset.",
+    "v": "Tiedot palautettiin. Käynnistä sovellus uudelleen, niin näet muutokset.",
     "src": "38f657018b"
   },
   "데이터를 iCloud에 안전하게 백업하세요": {
@@ -4762,7 +4766,7 @@
     "src": "2b8a741ff6"
   },
   "데이터를 준비하는 중 문제가 발생했습니다. 앱을 재시작하고 다시 시도해주세요.": {
-    "v": "Tietojen valmistelussa tapahtui virhe. Käynnistä appi uudelleen ja yritä uudestaan.",
+    "v": "Tietojen valmistelussa tapahtui virhe. Käynnistä sovellus uudelleen ja yritä uudestaan.",
     "src": "d6c5127e68"
   },
   "데이터를 파일 하나로 내보내고 가져올 수 있어요. 사진까지 함께 담겨요": {
@@ -4838,7 +4842,7 @@
     "src": "d9933f809a"
   },
   "동영상 단축어": {
-    "v": "Video-fraasi",
+    "v": "Videofraasi",
     "src": "65a45ba898"
   },
   "동영상 복사됨 · 붙여넣기 하세요": {
@@ -4878,7 +4882,7 @@
     "src": "91d07fe859"
   },
   "동작 버튼에 걸기": {
-    "v": "Aseta Toimintopainike",
+    "v": "Lisää toimintopainikkeeseen",
     "src": "1a855ca800"
   },
   "동작 줄이기": {
@@ -4886,7 +4890,7 @@
     "src": "889775ab22"
   },
   "동작 줄이기: 설정 ON 후 즐겨찾기 추가 → 하트가 이동 없이 페이드 확인.": {
-    "v": "Vähennä liikettä: Ota asetus käyttöön, lisää suosikkeihin → varmista, että sydän häivtyy liikkumatta.",
+    "v": "Vähennä liikettä: Ota asetus käyttöön, lisää suosikkeihin → varmista, että sydän häipyy liikkumatta.",
     "src": "8855067077"
   },
   "되돌렸어요": {
@@ -4899,7 +4903,7 @@
   },
   "되돌리기, 복구, 지운 단축어": {
     "v": "kumoa, palauta, poistetut fraasit",
-    "src": "81cc973e65"
+    "src": "9ec632b48a"
   },
   "되돌릴 시점": {
     "v": "Palautuskohdat",
@@ -4986,7 +4990,7 @@
     "src": "0fe34a8563"
   },
   "들어갔어요. 보내기를 눌러 올려보세요.": {
-    "v": "Se on sisällä. Napauta Lähetä.",
+    "v": "Teksti lisättiin. Napauta Lähetä.",
     "src": "aa811a53da"
   },
   "들어갔어요. 이제 보내기를 눌러 보세요.": {
@@ -5109,7 +5113,7 @@
     "src": "6d05f875c9"
   },
   "마지막은 스택이에요. 여러 개가 순서대로 들어가요.": {
-    "v": "Viimeisenä on pino. Useita arvoja menee sisään peräkkäin.",
+    "v": "Viimeisenä on pino. Useita arvoja lisätään peräkkäin.",
     "src": "b5d4e6b183"
   },
   "마지막은 스택이에요. 키의 왼쪽을 눌러 첫 번째 값을 넣어보세요.": {
@@ -5122,7 +5126,7 @@
   },
   "만드는 건 쉬운데 꺼내 쓰는 게 어려운 거예요. 찾기와 순서를 봐야 해요.": {
     "v": "Luominen on helppoa, mutta käyttäminen vaikeaa. Katso hakua ja järjestystä.",
-    "src": "e2f7a105f7"
+    "src": "d1e8303602"
   },
   "만드는 법은 나중에 알아도 돼요. 먼저 눌러서 어떤 물건인지부터 보세요.": {
     "v": "Omien tekeminen voi odottaa. Napauta ensin yhtä ja katso, mitä se tekee.",
@@ -5133,7 +5137,7 @@
     "src": "9a08b594f0"
   },
   "만든 단축어는 결제하지 않아도 계속 써요": {
-    "v": "Tekemäsi pikatekstit toimivat ilman maksua",
+    "v": "Tekemäsi fraasit toimivat ilman maksua",
     "src": "0c7057a722"
   },
   "만든 단축어는 계속 무료로 넣을 수 있어요": {
@@ -5162,7 +5166,7 @@
   },
   "만들다 만 단축어만 임시저장, 열어만 봐도 쌓이던 문제 정리": {
     "v": "Luonnos tallentuu vain, jos teit muutoksia. Luonnoskasa ei enää kerry",
-    "src": "9a225093b7"
+    "src": "957395f15d"
   },
   "만들어만 두고 안 쓰는 비율. 높으면 가치 전달이 덜 된 거예요.": {
     "v": "Luotujen mutta käyttämättömien osuus. Jos se on korkea, arvo ei välity.",
@@ -5189,7 +5193,7 @@
     "src": "4a27778e6b"
   },
   "많아지면 탭으로 찾아요": {
-    "v": "Etsi teeman välilehdeltä, kun niitä kertyy",
+    "v": "Etsi välilehdiltä, kun niitä kertyy",
     "src": "e9812a3b39"
   },
   "많이 쓰는 사람": {
@@ -5241,7 +5245,7 @@
     "src": "12d610ed49"
   },
   "맥에서 카테고리 탭이 사라지던 것과, 복원할 때 카테고리가 빠지던 것을 고쳤어요": {
-    "v": "Korjattu: kategoriavälilehdet katosivat Macilla, ja kategoriat puuttuivat palautuksen jälkeen",
+    "v": "Korjattu: luokkavälilehdet katosivat Macilla, ja luokat puuttuivat palautuksen jälkeen",
     "src": "6969f511e5"
   },
   "맨 아래 띠 쓰기": {
@@ -5409,11 +5413,11 @@
     "src": "630811973c"
   },
   "모든 카테고리 끝에 추가 카드가 생겼어요": {
-    "v": "Jokaisen kategorian loppuun tuli lisäyskortti",
+    "v": "Jokaisen luokan loppuun tuli lisäyskortti",
     "src": "f686233cf6"
   },
   "모든 카테고리를 삭제합니다. 단축어는 유지됩니다.": {
-    "v": "Poistaa kaikki kategoriat. Fraasit säilyvät.",
+    "v": "Poistaa kaikki luokat. Fraasit säilyvät.",
     "src": "125ac4e8f9"
   },
   "모든 탭": {
@@ -5450,10 +5454,10 @@
   },
   "목록에서 두 손가락으로 톡 치면 고르는 화면이 열려요. 카드를 꾹 누른 판에도 같은 길이 있어요": {
     "v": "Kahden sormen napautus luettelossa avaa valintatilan. Sama reitti löytyy myös kortin pitkän painalluksen valikosta",
-    "src": "524c7319e5"
+    "src": "d1ab3ed11e"
   },
   "목록에서 옆으로 넘기면 분류가 바뀌어요": {
-    "v": "Vaihda teemaa pyyhkäisemällä listaa sivulle",
+    "v": "Vaihda luokkaa pyyhkäisemällä listaa sivulle",
     "src": "126bbfce33"
   },
   "목록에서 제목 아래 내용이 한 줄 보이고, 민감한 값은 가려져요": {
@@ -5492,7 +5496,7 @@
       "one": "%d ilmainen fraasipaikka jäljellä, Pro poistaa rajan",
       "other": "%d ilmaista fraasipaikkaa jäljellä, Pro poistaa rajan"
     },
-    "src": "d879333325"
+    "src": "33d0a3ba02"
   },
   "무료 버전에서는 최근 %d개의 클립보드 기록만 저장됩니다.": {
     "v": {
@@ -5864,7 +5868,7 @@
     "src": "11c9e0fbd2"
   },
   "백업 중...": {
-    "v": "Varmuuskopioidaan...",
+    "v": "Varmuuskopioidaan…",
     "src": "789e8af8db"
   },
   "백업 화면 열기": {
@@ -5877,7 +5881,7 @@
   },
   "백업하기": {
     "v": "Varmuuskopioi",
-    "src": "67082aa267"
+    "src": "892f8fc90b"
   },
   "백업할 내용 없음": {
     "v": "Ei varmuuskopioitavaa",
@@ -6052,7 +6056,7 @@
     "src": "8205e1634c"
   },
   "보내기를 누르면 메일 앱이 열려요. 메일에서 한 번 더 보내야 전달돼요. iCloud에 로그인하면 앱에서 바로 보내져요.": {
-    "v": "Lähetä-painike avaa Mail-apin, ja viesti pitää lähettää vielä sieltä. Kirjaudu iCloudiin, niin voit lähettää suoraan apista.",
+    "v": "Lähetä-painike avaa Mail-sovelluksen, ja viesti pitää lähettää vielä sieltä. Kirjaudu iCloudiin, niin voit lähettää suoraan sovelluksesta.",
     "src": "ade455e417"
   },
   "보내면 말풍선이 돼요": {
@@ -6072,23 +6076,23 @@
     "src": "8cc53faa15"
   },
   "보안 PIN": {
-    "v": "Suojattu PIN",
+    "v": "Suojaus-PIN",
     "src": "f20b795b61"
   },
   "보안 PIN 삭제": {
-    "v": "Poista suojauksen PIN",
-    "src": "135ffb2861"
+    "v": "Poista suojaus-PIN",
+    "src": "63b1150c7f"
   },
   "보안 PIN 설정": {
-    "v": "Aseta suojattu PIN",
+    "v": "Aseta suojaus-PIN",
     "src": "c3644ab650"
   },
   "보안 PIN 입력": {
-    "v": "Anna suojattu PIN",
+    "v": "Anna suojaus-PIN",
     "src": "abe10dd840"
   },
   "보안 PIN이 설정되어 있습니다": {
-    "v": "Suojattu PIN on asetettu",
+    "v": "Suojaus-PIN on asetettu",
     "src": "217a482daa"
   },
   "보안 단축어": {
@@ -6120,7 +6124,7 @@
     "src": "6cce13c3a2"
   },
   "보안 단축어를 키보드에서 입력할 때 사용하는 4자리 PIN입니다. 메인 앱에서 설정하면 키보드 익스텐션에서 인증에 사용됩니다.": {
-    "v": "nelinumeroinen PIN, jota käytetään suojattujen fraasien lisäämiseen näppäimistöltä. Kun asetat sen pääsovelluksessa, näppäimistölaajennus käyttää sitä tunnistautumiseen.",
+    "v": "Nelinumeroinen PIN, jota käytetään suojattujen fraasien lisäämiseen näppäimistöltä. Kun asetat sen pääsovelluksessa, näppäimistölaajennus käyttää sitä tunnistautumiseen.",
     "src": "8de62e9294"
   },
   "보안 단축어에 접근하려면 생체 인증이 필요합니다": {
@@ -6157,7 +6161,7 @@
   },
   "보이스오버를 쓰실 때는 두 손가락 탭이 열리지 않아요. 그 몸짓은 읽기를 멈추는 데 이미 쓰이니까요": {
     "v": "VoiceOverin kanssa kahden sormen napautus ei avaa sitä, koska ele keskeyttää jo puheen",
-    "src": "486cf6505b"
+    "src": "589f11209c"
   },
   "보통": {
     "v": "Keskitaso",
@@ -6184,7 +6188,7 @@
     "src": "67425d30be"
   },
   "복구 중...": {
-    "v": "Palautetaan...",
+    "v": "Palautetaan…",
     "src": "fac964e4eb"
   },
   "복구가 어려우면 이 파일명과 함께 문의해 주세요.": {
@@ -6281,7 +6285,7 @@
   },
   "복사한 글로 단축어를 만들까요?": {
     "v": "Tehdäänkö kopioidusta tekstistä fraasi?",
-    "src": "08ab6d55a6"
+    "src": "cf4a96356f"
   },
   "복사한 글로 만들기": {
     "v": "Käytä kopioitua tekstiä",
@@ -6324,7 +6328,7 @@
   },
   "복사한 글이 이메일인지 링크인지 계좌인지 보고 이름을 지어 주고, 값도 쓰기 좋게 다듬어요.": {
     "v": "Tunnistaa, onko kopioitu teksti sähköposti, linkki vai tilinumero. Nimeää fraasin ja siistii arvon.",
-    "src": "966d56ddb3"
+    "src": "3a0e71ed26"
   },
   "복사한 글이 저절로 남아요": {
     "v": "Kopioimasi teksti säilyy automaattisesti",
@@ -6355,7 +6359,7 @@
   },
   "복사할 때 값이 저절로 저장되지 않아요. 한 번 쓰고 말 값으로 목록이 차던 것을 고쳤어요": {
     "v": "Kopiointi ei enää tallenna arvoja itsestään, joten kertaluonteiset arvot eivät täytä listaa",
-    "src": "03998369ee"
+    "src": "b8e1063ff1"
   },
   "복사해 두고 꺼내 쓰는 것, 이게 전부예요": {
     "v": "Kopioi, tallenna, käytä. Siinä kaikki",
@@ -6453,7 +6457,7 @@
     "src": "2e96f73f13"
   },
   "불러오는 중...": {
-    "v": "Ladataan...",
+    "v": "Ladataan…",
     "src": "96b341ab27"
   },
   "불러오는 중…": {
@@ -6477,7 +6481,7 @@
     "src": "531523aede"
   },
   "붙여넣기 알림 설정을 붙여넣기 알림 허용 끄기로 바꿨어요. 빈칸 관리·카테고리 관리·보관함도 나란히 모았어요": {
-    "v": "Liittämisilmoitusten asetus on nyt Poista liittämisilmoitus käytöstä. Kentät, teemat ja Saapuneet ovat nyt samassa paikassa",
+    "v": "Liittämisilmoitusten asetus on nyt Poista liittämisilmoitus käytöstä. Kentät, luokat ja Saapuneet ovat nyt samassa paikassa",
     "src": "1bb4089445"
   },
   "붙여넣기 알림 허용 끄기": {
@@ -6514,11 +6518,11 @@
   },
   "붙여넣기 허용 팝업을 며칠 써 보신 뒤로 미뤘어요. 설치하자마자 묻지 않아요": {
     "v": "Liittämisen lupakysely tulee nyt vasta muutaman päivän kuluttua, ei heti asennuksen jälkeen",
-    "src": "3bbbacb324"
+    "src": "bd289c4114"
   },
   "붙여넣기 허용을 한 번에, 클립보드 화면에서 iOS 설정으로 바로 이동": {
     "v": "Salli liittäminen yhdellä napautuksella, siirry suoraan iOS-asetuksiin leikepöydän kohdalle",
-    "src": "8364808060"
+    "src": "7a76c187dd"
   },
   "붙여넣기를 허용해 주세요": {
     "v": "Salli liittäminen",
@@ -6553,7 +6557,7 @@
     "src": "646026a637"
   },
   "붙여넣지 않아도 바로 들어가요": {
-    "v": "Se menee sisään ilman liittämistä",
+    "v": "Teksti lisätään suoraan ilman liittämistä",
     "src": "6965edda85"
   },
   "붙여넣지 않아도 버튼이 바로 넣어요": {
@@ -6593,7 +6597,7 @@
     "src": "b9021309d7"
   },
   "비어 있는 카테고리": {
-    "v": "Tyhjät teemat",
+    "v": "Tyhjät luokat",
     "src": "d3e019f271"
   },
   "비워 두면 빈칸으로 남아요": {
@@ -6643,7 +6647,7 @@
     "src": "931d7644c6"
   },
   "빈칸 '%@'": {
-    "v": "Kenttä '%@'",
+    "v": "Kenttä ”%@”",
     "src": "e4d3e6e717"
   },
   "빈칸 값 설정": {
@@ -6724,7 +6728,7 @@
   },
   "빗대는 줄을 누르면 다른 것으로 바뀌어요. 영화 한 편이 안 와닿으면 30km 달리기, 드라마 4편, 커피 7잔으로요": {
     "v": "Napauta vertailuriviä, niin se vaihtuu. Jos elokuva ei puhuttele, kokeile 30 km juoksua, 4 jaksoa tai 7 kuppia kahvia",
-    "src": "7a761cdf08"
+    "src": "47d9bb7d2a"
   },
   "빛나는 단축어를 눌러 보세요": {
     "v": "Napauta korostettua fraasia",
@@ -6847,8 +6851,8 @@
     "src": "9e89b363a1"
   },
   "사용자가 직접 저장한 개수예요(온보딩 샘플 4개는 빼고 세요). 무료 한도(10개) 앞뒤를 촘촘히 끊었고, 9개는 따로 세요. 한 칸 남은 사람이라 할인 제안이 닿는 무리이고, 1~3개에 몰려 있으면 만들다 마는 거예요.": {
-    "v": "Laskee vain käyttäjien itse tallentamat (4 esittelyfraasia ei lasketa). Ryhmät on jaettu tiiviisti ilmaisen rajan (10) ympärille, ja 9 lasketaan erikseen: heiltä puuttuu yksi paikka, ja alennustarjous tavoittaa heidät. Jos 1~3 kasautuu, ihmiset aloittavat mutta lopettavat kesken.",
-    "src": "2b219c8d9c"
+    "v": "Laskee vain käyttäjien itse tallentamat (4 esittelyfraasia ei lasketa). Ryhmät on jaettu tiiviisti ilmaisen rajan (10) ympärille, ja 9 lasketaan erikseen: heiltä puuttuu yksi paikka, ja alennustarjous tavoittaa heidät. Jos 1-3 kasautuu, ihmiset aloittavat mutta lopettavat kesken.",
+    "src": "262ef7fa73"
   },
   "사이 글자": {
     "v": "Erottimet",
@@ -6872,7 +6876,7 @@
   },
   "사진 속 글자를 값으로 바로 넣을 수 있어요. 읽은 줄에서 필요한 것만 고르면 돼요": {
     "v": "Voit täyttää arvon suoraan kuvan tekstistä. Valitse vain tarvitsemasi rivi",
-    "src": "10d981a6a2"
+    "src": "d50accf8e9"
   },
   "사진 속 글자만 읽어 와요. 사진은 저장되지 않아요": {
     "v": "Vain kuvan teksti luetaan. Kuvaa ei tallenneta",
@@ -6888,7 +6892,7 @@
   },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Tuo teksti kuvista tai kamerasta. Korttikuvista haetaan vain numero ja voimassaoloaika",
-    "src": "1aaeaf6685"
+    "src": "1953db957c"
   },
   "사진과 같은지 확인해 주세요": {
     "v": "Tarkista, että tiedot vastaavat kuvaa",
@@ -6952,7 +6956,7 @@
   },
   "사진을 그대로 담아요. 누르면 사진이 복사돼요": {
     "v": "Tallentaa itse kuvan. Fraasia napauttamalla kuva kopioidaan",
-    "src": "6d3e8572d8"
+    "src": "2638794477"
   },
   "사진을 찍고 필요한 글자 위를 손가락으로 문지르면 그 부분만 값으로 들어와요. 통장 사진에서 계좌번호만 집어 올 수 있어요": {
     "v": "Ota kuva ja pyyhkäise tarvitsemasi tekstin yli. Vain se osa tulee arvoksi, esimerkiksi pelkkä tilinumero tiliotteen kuvasta",
@@ -7056,7 +7060,7 @@
   },
   "새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.": {
     "v": "Yritä palauttaa ensin, ennen kuin luot mitään uutta. Tallennus nyt voi korvata tiedoston, jota emme voineet lukea.",
-    "src": "3ab760f536"
+    "src": "28ff158304"
   },
   "새 단축어를 작성하거나 텍스트를 가져옵니다": {
     "v": "Kirjoita uusi fraasi tai tuo teksti.",
@@ -7079,15 +7083,15 @@
     "src": "e85457223a"
   },
   "새 카테고리 이름": {
-    "v": "Uuden kategorian nimi",
+    "v": "Uuden luokan nimi",
     "src": "811db905bb"
   },
   "새 카테고리 추가": {
-    "v": "Lisää uusi kategoria",
+    "v": "Lisää uusi luokka",
     "src": "77ca744002"
   },
   "새 카테고리에 추가": {
-    "v": "Lisää uuteen kategoriaan",
+    "v": "Lisää uuteen luokkaan",
     "src": "a607052d9e"
   },
   "새 콤보": {
@@ -7111,8 +7115,8 @@
     "src": "f26cc61b9b"
   },
   "새 페르소나의 추천 카테고리가 추가됩니다. 기존 카테고리는 유지됩니다.": {
-    "v": "Uusi persoona lisää omat suositellut kategoriansa. Nykyiset kategoriat säilyvät.",
-    "src": "8e74949d38"
+    "v": "Uusi persoona lisää omat suositellut luokkansa. Nykyiset luokat säilyvät.",
+    "src": "7dd3c3b5bd"
   },
   "새로 만들기는 무료로 단축어 %1$d개, 템플릿 %2$d개, 스택 %3$d개, 이미지 단축어 %4$d개까지예요.": {
     "v": "Uusia voi luoda ilmaiseksi enintään %1$d fraasia, %2$d pohjaa, %3$d pinoa ja %4$d kuvafraasia.",
@@ -7135,7 +7139,7 @@
     "src": "d62adcfe09"
   },
   "새로운 카테고리를 만들까요?": {
-    "v": "Luodaanko uusi kategoria?",
+    "v": "Luodaanko uusi luokka?",
     "src": "86224420c8"
   },
   "새로운 키보드 추가…": {
@@ -7163,11 +7167,11 @@
     "src": "d8320c11e8"
   },
   "색에만 의존하지 않고 단축어를 구분하고 싶다면, 앱 설정 → 디스플레이 → 단축어 표시에서 '단축어 구분 표시'를 켜세요. 단축어 타입(템플릿·스택·보안) 아이콘·테두리와 즐겨찾기·카테고리 심볼이 함께 표시됩니다.": {
-    "v": "Jos haluat erottaa fraasit muutenkin kuin värin avulla, ota käyttöön 'Näytä erottavat merkit' kohdassa Asetukset → Ulkoasu → Fraasien näkymä. Fraasin tyypin (pohja, pino, suojattu) kuvakkeet ja reunat sekä suosikki- ja kategoriasymbolit tulevat näkyviin.",
+    "v": "Jos haluat erottaa fraasit muutenkin kuin värin avulla, ota käyttöön ”Näytä erottavat merkit” kohdassa Asetukset → Ulkoasu → Fraasien näkymä. Fraasin tyypin (pohja, pino, suojattu) kuvakkeet ja reunat sekä suosikki- ja luokkasymbolit tulevat näkyviin.",
     "src": "807fe45653"
   },
   "색이 없어서 어디를 눌러야 하는지가 오히려 또렷해요. 갈래 색과 헷갈리지 않습니다.": {
-    "v": "Väriä ei ole, joten napautettava kohta erottuu entistä selvemmin. Sitä ei sekoita kategorioiden väreihin.",
+    "v": "Väriä ei ole, joten napautettava kohta erottuu entistä selvemmin. Sitä ei sekoita luokkien väreihin.",
     "src": "36ac829492"
   },
   "샘플 단축어를 삭제하지 못했습니다": {
@@ -7214,7 +7218,7 @@
     "src": "abaa967139"
   },
   "서드파티 키보드 목록에서 'ClipKeyboard'를 찾아 탭하세요.": {
-    "v": "Etsi kolmannen osapuolen näppäimistöjen luettelosta 'ClipKeyboard' ja napauta sitä.",
+    "v": "Etsi kolmannen osapuolen näppäimistöjen luettelosta ”ClipKeyboard” ja napauta sitä.",
     "src": "f41733e33f"
   },
   "서로 다른 값 두 개가 들어갔어요": {
@@ -7285,7 +7289,7 @@
     "src": "8cbbd63aa7"
   },
   "선택한 사용 패턴에 맞는 카테고리예요. 탭하면 만들어서 단축어를 한곳에 모을 수 있어요.": {
-    "v": "Nämä sopivat tapaasi käyttää appia. Luo luokka napauttamalla, niin fraasit pysyvät yhdessä paikassa.",
+    "v": "Nämä sopivat tapaasi käyttää sovellusta. Luo luokka napauttamalla, niin fraasit pysyvät yhdessä paikassa.",
     "src": "57a4504040"
   },
   "선택한 시점의 데이터로 복원됩니다. 현재 데이터는 교체됩니다.": {
@@ -7298,7 +7302,7 @@
   },
   "설정 > [사용자 이름] > iCloud에서 로그인할 수 있습니다.": {
     "v": "Voit kirjautua kohdassa Asetukset > [Käyttäjän nimi] > iCloud.",
-    "src": "cafc41d516"
+    "src": "fd00460be8"
   },
   "설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요.": {
     "v": "Kirjoita oikotie kohdasta Asetukset > Yleiset > Näppäimistö > Tekstinkorvaus ja paina välilyöntiä, niin se vaihtuu fraasiksi. Peru painamalla poistoa heti perään.",
@@ -7310,23 +7314,23 @@
   },
   "설정 > 첫 화면에서 단축어 목록과 키보드 화면 중 고를 수 있어요(툴바 버튼으로 바로 전환)": {
     "v": "Valitse aloitusnäkymä (fraasilista tai näppäimistö) kohdassa Asetukset > Aloitusnäkymä tai vaihda työkalupalkista heti",
-    "src": "97bb0d9bbe"
+    "src": "1552924f13"
   },
   "설정 > 키보드 > 키보드 레이아웃에서 '최근' 탭을 끌 수 있어요.": {
     "v": "Voit poistaa Viimeisimmät-välilehden käytöstä kohdassa Asetukset > Näppäimistö > Näppäimistön asettelu.",
     "src": "8a319a45fb"
   },
   "설정 > 키보드에서 '전체 접근 허용'을 켜주세요": {
-    "v": "Ota 'Salli täysi käyttö' käyttöön kohdassa Asetukset > Näppäimistö",
-    "src": "3b70406a30"
+    "v": "Ota ”Salli täysi käyttöoikeus” käyttöön kohdassa Asetukset > Näppäimistö",
+    "src": "f178d1a4c6"
   },
   "설정 → ClipKeyboard → '다른 앱에서 붙여넣기'를 '허용'으로 바꾸면 복사한 내용이 팝업 없이 바로 정리돼요.": {
-    "v": "Valitse Asetukset → ClipKeyboard → 'Liitä muista sovelluksista' ja 'Salli', niin kopioitu sisältö järjestyy heti ilman ponnahdusikkunaa.",
+    "v": "Valitse Asetukset → ClipKeyboard → ”Liitä muista sovelluksista” ja ”Salli”, niin kopioitu sisältö järjestyy heti ilman ponnahdusikkunaa.",
     "src": "1fbaafbf1f"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 바꾸면 팝업 없이 바로 정리돼요.": {
     "v": "Valitse Asetukset → ClipKeyboard → Liitä muista sovelluksista → Salli, niin kopioitu sisältö järjestyy heti ilman ponnahdusikkunaa.",
-    "src": "5487be8894"
+    "src": "d29b40fc3d"
   },
   "설정 → ClipKeyboard → 다른 앱에서 붙여넣기 → 허용으로 설정하면 팝업이 더 이상 뜨지 않습니다.": {
     "v": "Valitse Asetukset → ClipKeyboard → Liitä muista sovelluksista → Salli, niin ponnahdusikkuna ei enää tule näkyviin.",
@@ -7369,7 +7373,7 @@
     "src": "64252656f2"
   },
   "설정 앱에서 '동작 버튼'을 열어요": {
-    "v": "Avaa Asetukset-apissa Toimintopainike",
+    "v": "Avaa Asetukset-sovelluksessa Toimintopainike",
     "src": "05f9b57848"
   },
   "설정 앱에서 일반 ▸ 키보드 ▸ 키보드 ▸ 새로운 키보드 추가를 눌러요": {
@@ -7377,11 +7381,11 @@
     "src": "24d8a25a5b"
   },
   "설정 앱에서 일반 ▸ 키보드 ▸ 키보드를 열어요": {
-    "v": "Avaa Asetukset-apissa Yleiset ▸ Näppäimistö ▸ Näppäimistöt",
+    "v": "Avaa Asetukset-sovelluksessa Yleiset ▸ Näppäimistö ▸ Näppäimistöt",
     "src": "494359b21e"
   },
   "설정 앱에서 일반 ▸ 키보드를 열어요": {
-    "v": "Avaa Asetukset-apissa Yleiset ▸ Näppäimistö",
+    "v": "Avaa Asetukset-sovelluksessa Yleiset ▸ Näppäimistö",
     "src": "d144e8a8bd"
   },
   "설정 열기": {
@@ -7425,7 +7429,7 @@
     "src": "e8291faee7"
   },
   "설정에서 키 컬러를 고를 수 있어요. 일곱 가지 중에 고르면 앱과 키보드가 함께 그 색으로 바뀌어요": {
-    "v": "Asetuksissa on nyt Näppäinväri. Valitse seitsemästä, niin sovellus ja näppäimistö vaihtavat väriä yhdessä",
+    "v": "Asetuksissa on nyt Korostusväri. Valitse seitsemästä, niin sovellus ja näppäimistö vaihtavat väriä yhdessä",
     "src": "a661409c67"
   },
   "설정에서 키보드 연습하기를 뺐어요. 바로 위 키보드 설정 가이드가 같은 일을 하고 있었어요": {
@@ -7441,7 +7445,7 @@
     "src": "53cd11236a"
   },
   "설정을 열면 단축어를 몇 칸 더 만들 수 있는지 맨 위에 보여요": {
-    "v": "Asetuksissa näet ylhäällä, montako Fraasia voit vielä luoda.",
+    "v": "Asetuksissa näet ylhäällä, montako fraasia voit vielä luoda.",
     "src": "afe3b888cd"
   },
   "설정을 열어 아래 두 단계를 순서대로 완료해주세요": {
@@ -7684,7 +7688,7 @@
     "src": "9edb9e9bc2"
   },
   "스페이스": {
-    "v": "väli",
+    "v": "välilyönti",
     "src": "f0aab83939"
   },
   "시각·운동·청각 보조 기능을 함께 지원합니다. 아래 기능들은 iPhone 설정 → 손쉬운 사용에서 켤 수 있습니다.": {
@@ -7966,7 +7970,7 @@
   },
   "아이폰에서 바꾼 순서도 맥의 모든 화면에 그대로 반영": {
     "v": "iPhonessa asetettu järjestys näkyy kaikkialla Macissa",
-    "src": "f16491ac93"
+    "src": "78701b3f51"
   },
   "아이폰의 Pro와는 따로예요. Mac 앱은 한 번 사면 모든 기능이 열리고, 더 결제할 것이 없어요.": {
     "v": "Se on erillinen iPhonen Prosta. Osta Mac-sovellus kerran, niin kaikki ominaisuudet ovat käytössä. Muuta maksettavaa ei ole.",
@@ -7993,7 +7997,7 @@
     "src": "83da82b778"
   },
   "아직 다른 앱에서는 못 써요": {
-    "v": "Ei vielä käytettävissä muissa apeissa",
+    "v": "Ei vielä käytettävissä muissa sovelluksissa",
     "src": "644afa8fe1"
   },
   "아직 단축어가 없어요. 위 + 를 눌러 하나 만들어요.": {
@@ -8057,7 +8061,7 @@
     "src": "90b2445d6b"
   },
   "아직 집계할 기록이 없어요. 새 지표(직접 저장한 개수)는 앱이 다시 켜질 때부터 쌓여요.": {
-    "v": "Ei vielä laskettavaa. Uusi mittari (itse tallennetut fraasit) alkaa kertyä, kun appi käynnistyy seuraavan kerran.",
+    "v": "Ei vielä laskettavaa. Uusi mittari (itse tallennetut fraasit) alkaa kertyä, kun sovellus käynnistyy seuraavan kerran.",
     "src": "e789316db9"
   },
   "아직 처리 안 함": {
@@ -8104,8 +8108,8 @@
     "src": "82575412e5"
   },
   "안녕하세요, {고객명}님. 주문번호 {주문번호} 교환 · 환불 요청 확인했습니다. 상품을 받은 뒤 2~3일 안에 처리해 드릴게요. 불편을 드려 죄송합니다.": {
-    "v": "Hei {Asiakkaan nimi}, sain vaihto- tai palautuspyyntösi tilaukselle {Tilausnumero}. Käsittelen sen 2~3 päivässä siitä, kun tuote on palannut. Pahoittelen vaivaa.",
-    "src": "cf8985c17c"
+    "v": "Hei {Asiakkaan nimi}, sain vaihto- tai palautuspyyntösi tilaukselle {Tilausnumero}. Käsittelen sen 2-3 päivässä siitä, kun tuote on palannut. Pahoittelen vaivaa.",
+    "src": "39c34dcd4b"
   },
   "안녕하세요, {수업명} 과제 제출합니다.\n학번: {학번}\n이름: {이름}\n첨부 파일 확인 부탁드립니다.": {
     "v": "Hei! Palautan kurssin {kurssi} tehtävän.\nOpiskelijanumero: {opiskelijanumero}\nNimi: {nimi}\nTiedosto on liitteenä.",
@@ -8144,7 +8148,7 @@
     "src": "4d885eaa68"
   },
   "알림을 켜 두면 만료 3일 전과 하루 전에 알려요. 기간이 지나면 쓸 수 없게 하고, 지울지 물어봐요.": {
-    "v": "Kun ilmoitukset ovat päällä, saat muistutuksen 3 päivää ja 1 päivän ennen. Sen jälkeen sitä ei voi käyttää, ja sinulta kysytään poistosta.",
+    "v": "Kun ilmoitukset ovat päällä, saat muistutuksen 3 päivää ja 1 päivä ennen erääntymistä. Sen jälkeen sitä ei voi käyttää, ja sinulta kysytään poistosta.",
     "src": "b6c41ac43d"
   },
   "알아본 모양: %@": {
@@ -8161,7 +8165,7 @@
   },
   "앞뒤를 남기고 가운데만 줄여요. 앞이 비슷한 이름끼리도 구분돼요.": {
     "v": "Säilyttää alun ja lopun, lyhentää keskiosan. Samalla alkavat nimet erottuvat toisistaan.",
-    "src": "74ec2e9cd2"
+    "src": "6e50c08324"
   },
   "앞에 세운 안내": {
     "v": "Edeltävä ohje",
@@ -8172,11 +8176,11 @@
     "src": "41f9f2f37e"
   },
   "앱 내에서 리뷰 작성": {
-    "v": "Kirjoita arvostelu appissa",
+    "v": "Kirjoita arvostelu sovelluksessa",
     "src": "188d0c5379"
   },
   "앱 메뉴: 클립키보드": {
-    "v": "Appivalikko: ClipKeyboard",
+    "v": "Sovellusvalikko: ClipKeyboard",
     "src": "3925c2c462"
   },
   "앱 사용 내용": {
@@ -8184,7 +8188,7 @@
     "src": "fe54a157a1"
   },
   "앱 실행 시 '붙여넣기 허용' 팝업이 뜬 경우, 아래 경로로 설정을 변경할 수 있습니다.": {
-    "v": "Jos sovellus näyttää 'Salli liittäminen' -ikkunan käynnistyksessä, voit muuttaa asetusta alla olevasta polusta.",
+    "v": "Jos sovellus näyttää ”Salli liittäminen” -ikkunan käynnistyksessä, voit muuttaa asetusta alla olevasta polusta.",
     "src": "f6bd74633b"
   },
   "앱 안 키보드 미리보기에서 글이 한 글자씩 흘러 들어가요": {
@@ -8204,7 +8208,7 @@
     "src": "76ea65d8a3"
   },
   "앱 이름 없이 Siri에게": {
-    "v": "Kysy Siriltä ilman apin nimeä",
+    "v": "Kysy Siriltä ilman sovelluksen nimeä",
     "src": "ea23c16175"
   },
   "앱 정보": {
@@ -8220,7 +8224,7 @@
     "src": "1ffb79bc22"
   },
   "앱에서 보안 PIN을 먼저 설정하세요": {
-    "v": "Aseta ensin suojattu PIN sovelluksessa",
+    "v": "Aseta ensin suojaus-PIN sovelluksessa",
     "src": "62a3e0422a"
   },
   "앱에서 탭하면 값 목록에서 골라 복사, 키보드에선 2/3 분할로 값을 하나씩 입력": {
@@ -8237,7 +8241,7 @@
   },
   "앱을 다시 열 때 잠깐 멈추던 것을 고쳤어요. 맥에서 복사한 것을 가져오느라 기다리던 자리를 화면 밖으로 옮겼어요": {
     "v": "Korjattu lyhyt jumi sovelluksen avauksessa. Macilla kopioidun sisällön odotus ei enää pysäytä näyttöä",
-    "src": "c32d803c2a"
+    "src": "cf06f657f6"
   },
   "앱을 연 설치": {
     "v": "Avasi sovelluksen",
@@ -8248,7 +8252,7 @@
     "src": "a2144ee186"
   },
   "앱을 열고 고른 단축어의 값을 복사합니다.": {
-    "v": "Avaa apin ja kopioi valitun fraasin arvon.",
+    "v": "Avaa sovelluksen ja kopioi valitun fraasin arvon.",
     "src": "0e182bf08a"
   },
   "앱을 열다가 멈추던 것을 고쳤어요. iCloud 준비가 첫 화면을 그리는 일과 같은 줄에 서 있었어요": {
@@ -8261,7 +8265,7 @@
   },
   "앱을 열면 키보드가 올라온 모습 그대로, 눌러서 바로 써 볼 수 있어요": {
     "v": "Avaa sovellus, niin näet näppäimistön juuri sellaisena kuin se näkyy muualla. Kokeile napauttamalla",
-    "src": "3ceb147461"
+    "src": "1bd01614ff"
   },
   "앱을 열면 키보드가 올라온 모습이 그대로 보여요": {
     "v": "Avaa sovellus, niin näet näppäimistön juuri sellaisena kuin se näkyy muualla",
@@ -8276,11 +8280,11 @@
     "src": "3e208a2bde"
   },
   "앱의 iCloud 백업과 다른 기기에 싣지 않아요": {
-    "v": "Ei mukana apin iCloud-varmuuskopiossa eikä muilla laitteillasi",
+    "v": "Ei mukana sovelluksen iCloud-varmuuskopiossa eikä muilla laitteillasi",
     "src": "c9f4ff5bb4"
   },
   "앱의 iCloud 백업에도, 다른 기기에도 싣지 않아요. 저희에게도 오지 않아요.": {
-    "v": "Ei mene apin iCloud-varmuuskopioon eikä muille laitteillesi. Se ei myöskään tule meille.",
+    "v": "Ei mene sovelluksen iCloud-varmuuskopioon eikä muille laitteillesi. Se ei myöskään tule meille.",
     "src": "c8bfe65f7e"
   },
   "앱의 판단이 틀렸을 때만 고르세요.": {
@@ -8343,7 +8347,7 @@
     "src": "c32047b016"
   },
   "어떤 말 뒤에 어떤 단축어를 넣는지 기기 안에서만 세어, 다음에 그 말을 치면 단축어 버튼 옆에 먼저 띄워요. 친 글은 남기지 않아요. 끄면 배운 것도 지워요.": {
-    "v": "Laskee vain tällä laitteella, minkä pikatekstin lisäät sanan jälkeen, ja näyttää sen pikatekstipainikkeen vieressä, kun kirjoitat sanan uudelleen. Kirjoittamaasi ei tallenneta. Pois päältä kytkeminen poistaa opitun.",
+    "v": "Laskee vain tällä laitteella, minkä fraasin lisäät sanan jälkeen, ja näyttää sen fraasipainikkeen vieressä, kun kirjoitat sanan uudelleen. Kirjoittamaasi ei tallenneta. Pois päältä kytkeminen poistaa opitun.",
     "src": "aa1f5813cb"
   },
   "어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.": {
@@ -8395,7 +8399,7 @@
     "src": "62d1489990"
   },
   "업무 · 개인처럼 나눠 담으면 찾기 쉬워요": {
-    "v": "Jaa ryhmiin kuten Työ ja Oma, niin löydät ne helpommin",
+    "v": "Jaa luokkiin, kuten Työ ja Oma, niin löydät ne helpommin",
     "src": "d4832f5763"
   },
   "업무 것만 남았어요": {
@@ -8427,7 +8431,7 @@
     "src": "cc24be47c1"
   },
   "여권번호는 영문과 숫자 6~9자예요": {
-    "v": "Passinumerossa on 6 - 9 kirjainta ja numeroa",
+    "v": "Passinumerossa on 6-9 kirjainta ja numeroa",
     "src": "949ca68b8f"
   },
   "여기": {
@@ -8439,7 +8443,7 @@
     "src": "38cbe1f062"
   },
   "여기가 실제로 붙여넣어질 내용이에요. 키를 누르면 이게 들어가요.": {
-    "v": "Tämä on se teksti, joka liitetään. Kun napautat näppäintä, tämä menee sisään.",
+    "v": "Tämä on se teksti, joka liitetään. Kun napautat näppäintä, tämä lisätään.",
     "src": "52323df69c"
   },
   "여기를 누르고 지구본으로 클립키보드 고르기": {
@@ -8499,11 +8503,11 @@
     "src": "ba69a8ddef"
   },
   "여러 날에 걸쳐 쓴다. 카테고리와 백업이 열린다.": {
-    "v": "Käytät sitä usean päivän ajan. Kategoriat ja varmuuskopio avautuvat.",
+    "v": "Käytät sitä usean päivän ajan. Luokat ja varmuuskopio avautuvat.",
     "src": "ba4290da6f"
   },
   "여러 단축어를 한 번에 골라 카테고리로 옮기거나 지울 수 있어요": {
-    "v": "Valitse useita fraaseja kerralla ja siirrä ne kategoriaan tai poista ne",
+    "v": "Valitse useita fraaseja kerralla ja siirrä ne luokkaan tai poista ne",
     "src": "9fad51fd79"
   },
   "여러 줄을 골랐을 때 줄바꿈을 살립니다": {
@@ -8511,7 +8515,7 @@
     "src": "34ccca6361"
   },
   "여러 줄을 붙여넣거나 손으로 줄줄이 만들고 계시면, 한 번에 정리하기를 그 자리에서 내놓아요": {
-    "v": "Liitä useita rivejä tai luo muutama käsin peräkkäin, niin joukkotuonti tulee heti esiin",
+    "v": "Liitä useita rivejä tai luo muutama käsin peräkkäin, niin Tuo kerralla -toiminto tulee heti esiin",
     "src": "deac287e57"
   },
   "여러분이 남겨주신 피드백을 반영한 다듬기 업데이트": {
@@ -8615,7 +8619,7 @@
     "src": "35f270577f"
   },
   "영상을 만들 때와 글을 쓸 때 앱이 갑자기 닫히던 자리 둘을 고쳤어요": {
-    "v": "Korjattu kaksi kohtaa, joissa appi saattoi sulkeutua yllättäen: videon luonti ja kirjoittaminen",
+    "v": "Korjattu kaksi kohtaa, joissa sovellus saattoi sulkeutua yllättäen: videon luonti ja kirjoittaminen",
     "src": "b7b65e5f63"
   },
   "영상을 만들지 못했어요": {
@@ -8655,7 +8659,7 @@
     "src": "75a6fb80a0"
   },
   "예) “입금액 {금액}원” → 단축어를 쓸 때 금액만 새로 넣어 재사용해요. 그냥 ‘금액’이라고 쓰면 글자 그대로 고정됩니다.": {
-    "v": "Esim. “Talletus {summa}” → käytä fraasia uudelleen ja syötä uusi summa joka kerta. Pelkkä teksti, kuten ‘summa’, pysyy samana.",
+    "v": "Esim. ”Talletus {summa}” → käytä fraasia uudelleen ja syötä uusi summa joka kerta. Pelkkä teksti, kuten ’summa’, pysyy samana.",
     "src": "e8fcf11de2"
   },
   "예: 010-1234-5678": {
@@ -8771,7 +8775,7 @@
     "src": "f52a8e0f83"
   },
   "올린 그림은 다른 단축어와 카테고리에서도 다시 고를 수 있어요. 길게 누르면 지울 수 있어요.": {
-    "v": "Lataamiasi kuvia voi valita uudelleen muille fraaseille ja kategorioille. Poista kuva painamalla sitä pitkään.",
+    "v": "Lataamiasi kuvia voi valita uudelleen muille fraaseille ja luokille. Poista kuva painamalla sitä pitkään.",
     "src": "d594f5b5fa"
   },
   "옮겼어요": {
@@ -8783,7 +8787,7 @@
     "src": "3479073abf"
   },
   "옮기고 나면 이 카테고리 탭은 숨겨져요. 단축어는 그대로 있어요.": {
-    "v": "Siirron jälkeen tämä kategoriavälilehti piilotetaan. Fraasit säilyvät.",
+    "v": "Siirron jälkeen tämä luokkavälilehti piilotetaan. Fraasit säilyvät.",
     "src": "94d29b7093"
   },
   "옮기기": {
@@ -8851,7 +8855,7 @@
     "src": "88f02c6aed"
   },
   "원래는 다른 앱을 열어 찾고, 선택해서 복사하고, 돌아와서 붙여넣어야 했던 값이에요. 아낀 시간의 대부분이 여기서 나와요.": {
-    "v": "Ennen sinun piti avata toinen appi, etsiä arvo, valita ja kopioida se ja palata liittämään. Suurin osa säästämästäsi ajasta tulee tästä.",
+    "v": "Ennen sinun piti avata toinen sovellus, etsiä arvo, valita ja kopioida se ja palata liittämään. Suurin osa säästämästäsi ajasta tulee tästä.",
     "src": "5e004d9651"
   },
   "원래대로": {
@@ -8927,11 +8931,11 @@
     "src": "7c10a154df"
   },
   "음성 명령": {
-    "v": "Puheohjaus",
+    "v": "Ääniohjaus",
     "src": "223ccee328"
   },
   "음성 명령: '탭 단축어 검색' 또는 '확인 탭' 말하기 → 반응 확인.": {
-    "v": "Puheohjaus: sano \"Napauta Fraasihaku\" tai \"Napauta OK\" ja tarkista vastaus.",
+    "v": "Ääniohjaus: sano ”Napauta Fraasihaku” tai ”Napauta OK” ja tarkista vastaus.",
     "src": "bd7b37f028"
   },
   "음식": {
@@ -9010,7 +9014,7 @@
     "src": "47ccc575d9"
   },
   "이 단축어에 템플릿이 연결돼 있어요. 빈칸을 채우면 단축어 내용과 합쳐서 복사돼요. 아래 '입력될 결과'에서 미리 볼 수 있어요.": {
-    "v": "Tähän fraasiin on liitetty pohja. Täytä kentät, niin tulos kopioidaan fraasin kanssa. Näet yhdistetyn tuloksen alla kohdassa 'Esikatselu'.",
+    "v": "Tähän fraasiin on liitetty pohja. Täytä kentät, niin tulos kopioidaan fraasin kanssa. Näet yhdistetyn tuloksen alla kohdassa ”Esikatselu”.",
     "src": "c1011140f7"
   },
   "이 동영상은 읽을 수 없어요": {
@@ -9054,11 +9058,11 @@
     "src": "a5d51c1ec0"
   },
   "이 안내는 맨 위 카테고리 이름에서 위아래로 쓸어 %@를 고르면 다시 들을 수 있어요.": {
-    "v": "Voit kuunnella tämän uudelleen pyyhkäisemällä ylös tai alas ylhäällä olevan kategorian nimen kohdalla ja valitsemalla %@.",
+    "v": "Voit kuunnella tämän uudelleen pyyhkäisemällä ylös tai alas ylhäällä olevan luokan nimen kohdalla ja valitsemalla %@.",
     "src": "03b66505cf"
   },
   "이 앱에는 서버가 없어요. 계좌번호도 주민등록번호도 이 폰 안에만 있고, 저희조차 볼 수 없습니다. 털릴 서버가 없으니 털릴 방법도 없어요.": {
-    "v": "Tässä apissa ei ole palvelinta. Tilinumerosi ja henkilötunnuksesi ovat vain tässä puhelimessa, emmekä näe niitä itsekään. Murrettavaa palvelinta ei ole, joten murtaa ei voi.",
+    "v": "Tässä sovelluksessa ei ole palvelinta. Tilinumerosi ja henkilötunnuksesi ovat vain tässä puhelimessa, emmekä näe niitä itsekään. Murrettavaa palvelinta ei ole, joten murtaa ei voi.",
     "src": "748fd3e528"
   },
   "이 앱으로 할 수 있는 일": {
@@ -9070,15 +9074,15 @@
     "src": "259ccf35b2"
   },
   "이 앱은 아이폰 키보드에서 쓰는 앱이라 Mac에서는 단축어를 넣을 수 없어요. Mac용 탭클립키보드는 메뉴 막대와 단축키로 어느 앱에서나 바로 붙여넣어요.": {
-    "v": "Tämä app toimii iPhonen näppäimistön kautta, joten se ei voi kirjoittaa fraasejasi Macilla. ClipKeyboard Macille liittää ne mihin tahansa appiin valikkorivistä tai pikanäppäimellä.",
+    "v": "Tämä sovellus toimii iPhonen näppäimistön kautta, joten se ei voi kirjoittaa fraasejasi Macilla. ClipKeyboard Macille liittää ne mihin tahansa sovellukseen valikkorivistä tai pikanäppäimellä.",
     "src": "2e5ad98226"
   },
   "이 앱을 쓰느라 든 시간": {
-    "v": "Tähän appiin kulunut aika",
+    "v": "Tähän sovellukseen kulunut aika",
     "src": "a12038db6b"
   },
   "이 앱이 하루에 박혀 있는 사람들이에요. 리뷰와 입소문이 여기서 나와요.": {
-    "v": "Appi on osa heidän päiväänsä. Arvostelut ja suosittelut tulevat täältä.",
+    "v": "Sovellus on osa heidän päiväänsä. Arvostelut ja suosittelut tulevat täältä.",
     "src": "a2bdb42049"
   },
   "이 언어를 키보드에 더합니다": {
@@ -9166,7 +9170,7 @@
     "src": "94636b1f8b"
   },
   "이게 클립키보드예요": {
-    "v": "Tältä ClipKeyboard toimii",
+    "v": "Tällainen on ClipKeyboard",
     "src": "7e6e4b6e18"
   },
   "이대로 할게요": {
@@ -9262,8 +9266,8 @@
     "src": "be86093563"
   },
   "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 제어로 부를 수 있어요": {
-    "v": "Painikkeilla, joilla ei ollut nimeä, on nyt nimi VoiceOveria ja puheohjausta varten",
-    "src": "a2fc667de4"
+    "v": "Painikkeilla, joilla ei ollut nimeä, on nyt nimi VoiceOveria ja ääniohjausta varten",
+    "src": "2c2f9b5d76"
   },
   "이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.": {
     "v": "Nimen on valinnut iOS. Kirjoittamasi teksti ja fraasisi eivät lähde minnekään. Ne pysyvät vain tällä laitteella.",
@@ -9290,7 +9294,7 @@
       "one": "Olet jo säästänyt %d minuutin. Pro poistaa rajat",
       "other": "Olet jo säästänyt %d minuuttia. Pro poistaa rajat"
     },
-    "src": "e36e909b40"
+    "src": "10cf10dc3f"
   },
   "이미 ClipKeyboard로 %d분을 아꼈어요. Pro로 무제한으로 계속 아끼세요.": {
     "v": {
@@ -9349,7 +9353,7 @@
   },
   "이미지 단축어가 쿠폰이면 만료 3일 전과 하루 전에, 그 밖에 날짜가 적혀 있으면 하루 전에 알려요. 글자는 이 기기 안에서만 읽어요.": {
     "v": "Jos kuvafraasi on kuponki, saat muistutuksen 3 päivää ja 1 päivä ennen erääntymistä. Muista päivämäärällisistä kuvista saat muistutuksen päivää ennen. Teksti luetaan vain tällä laitteella.",
-    "src": "63c242ca7b"
+    "src": "ae44c5156b"
   },
   "이미지 단축어를 누르면 무엇이 복사됐는지 바로 보여요": {
     "v": "Kun napautat kuvafraasia, näet heti, mitä kopioitiin",
@@ -9361,7 +9365,7 @@
   },
   "이미지 단축어에 적힌 쿠폰 만료일이나 날짜를 읽어, 그날이 오기 전에 알려요.": {
     "v": "Lukee kuvafraasiin kirjatun kupongin voimassaolon tai päivämäärän ja muistuttaa ennen sitä.",
-    "src": "1d30a0b7e8"
+    "src": "17937d7785"
   },
   "이미지 단축어의 둥근 모서리를 눌러도 이제 반응해요": {
     "v": "Kuvafraasin pyöristetyt kulmat reagoivat nyt napautukseen",
@@ -9499,7 +9503,7 @@
     "src": "f4b89e1d93"
   },
   "이제 다른 앱에서 써 볼까요?": {
-    "v": "Kokeillaanko sitä muissa apeissa?",
+    "v": "Kokeillaanko sitä muissa sovelluksissa?",
     "src": "347da98733"
   },
   "이제 다른 앱에서 써보세요": {
@@ -9511,7 +9515,7 @@
     "src": "8d2e17bfdc"
   },
   "이제 어느 앱에서든 이렇게 써요": {
-    "v": "Nyt voit tehdä näin missä tahansa apissa",
+    "v": "Nyt voit tehdä näin missä tahansa sovelluksessa",
     "src": "48c804c73d"
   },
   "이제 직접 하나 만들어 보세요. 위의 + 를 누르면 돼요.": {
@@ -9523,7 +9527,7 @@
     "src": "56b470a57f"
   },
   "이제 키의 오른쪽 → 를 눌러보세요. 다음 값으로 바뀝니다.": {
-    "v": "Napauta nyt avaimen oikealla puolella olevaa →. Arvo vaihtuu seuraavaan.",
+    "v": "Napauta nyt näppäimen oikealla puolella olevaa →. Arvo vaihtuu seuraavaan.",
     "src": "26dfe6ccbb"
   },
   "익음": {
@@ -9591,7 +9595,7 @@
     "src": "d8f3db7758"
   },
   "일부 항목을 지우지 못했어요. 앱을 다시 실행한 뒤 시도해 주세요.": {
-    "v": "Joitakin kohteita ei voitu poistaa. Käynnistä appi uudelleen ja yritä uudelleen.",
+    "v": "Joitakin kohteita ei voitu poistaa. Käynnistä sovellus uudelleen ja yritä uudelleen.",
     "src": "f4d9075d9a"
   },
   "일상에서 자주 쓰는 기본 정보만 빠르게 입력": {
@@ -9638,7 +9642,7 @@
     "src": "d15cae856c"
   },
   "임시 저장에 담았어요. 앱에서 이어 만들 수 있어요.": {
-    "v": "Tallennettu luonnoksiin. Viimeistele se apissa.",
+    "v": "Tallennettu luonnoksiin. Viimeistele se sovelluksessa.",
     "src": "fbadc38f97"
   },
   "임시 항목": {
@@ -9708,7 +9712,7 @@
     "src": "b6edf32f33"
   },
   "입력창에 줄바꿈을 넣습니다. 앱에 따라 보내기로 동작합니다": {
-    "v": "Lisää rivinvaihdon. Joissakin apeissa tämä lähettää viestin",
+    "v": "Lisää rivinvaihdon. Joissakin sovelluksissa tämä lähettää viestin",
     "src": "23be16ca8e"
   },
   "입력칸 위 '붙여넣기'를 누르세요": {
@@ -9736,7 +9740,7 @@
     "src": "bc91b07aff"
   },
   "입력하지 않아도 돼요. 언제든지 앱에서 추가할 수 있어요.": {
-    "v": "Mitään ei tarvitse kirjoittaa nyt. Voit lisätä lisää myöhemmin apissa.",
+    "v": "Mitään ei tarvitse kirjoittaa nyt. Voit lisätä lisää myöhemmin sovelluksessa.",
     "src": "751203bb01"
   },
   "입력한 내용과 이름을 지웁니다. 카테고리는 그대로 둡니다": {
@@ -9828,7 +9832,7 @@
     "src": "1c5683872d"
   },
   "자주 넣는 단축어 꺼내 주기": {
-    "v": "Ehdota usein käytettyjä pikatekstejä",
+    "v": "Ehdota usein käytettyjä fraaseja",
     "src": "40ce387124"
   },
   "자주 넣은 글": {
@@ -9873,7 +9877,7 @@
   },
   "자주 쓰는 이메일 (선택 사항)": {
     "v": "Usein käytetty sähköposti (valinnainen)",
-    "src": "6a87e208ab"
+    "src": "fee7e03d4b"
   },
   "자주 쓰는 정보를 먼저 등록해드릴게요.": {
     "v": "Aloitetaan tallentamalla usein käyttämäsi tiedot.",
@@ -9881,7 +9885,7 @@
   },
   "자주 쓰는 카테고리를 미리 만들어 드릴게요. 나중에 자유롭게 바꿀 수 있어요.": {
     "v": "Luomme valmiiksi yleisimmät luokat. Voit muuttaa niitä milloin vain.",
-    "src": "558a5fc53e"
+    "src": "abcafe7702"
   },
   "자주 씀: %@": {
     "v": "Usein käytetty: %@",
@@ -9947,7 +9951,7 @@
     "src": "b784a1b96b"
   },
   "잠가서 담았어요. 앱에서 이어 만들 수 있어요.": {
-    "v": "Tallennettu lukittuna Lajiteltavat-kohtaan. Viimeistele se apissa.",
+    "v": "Tallennettu lukittuna Lajiteltavat-kohtaan. Viimeistele se sovelluksessa.",
     "src": "1c4c0aca53"
   },
   "잠근 단축어도 값을 골라서 넣어요": {
@@ -9967,7 +9971,7 @@
     "src": "50a1275d7e"
   },
   "잠금 화면과 홈 화면 위젯에서도 바로 적을 수 있어요": {
-    "v": "Voit aloittaa muistiinpanon myös lukitusnäytön ja kotinäytön widgetistä",
+    "v": "Voit aloittaa muistiinpanon myös lukitusnäytön ja Koti-valikon widgetistä",
     "src": "d296a6efdc"
   },
   "잠금화면 위젯에서 즐겨찾기를 바로 복사해요": {
@@ -9999,7 +10003,7 @@
     "src": "51fb3c90fd"
   },
   "잠깐 쓸 글은 키보드 맨 앞 '최근' 탭에 모아 두세요.": {
-    "v": "Pidä tilapäinen teksti näppäimmistön ensimmäisessä välilehdessä, Viimeisimmät.",
+    "v": "Pidä tilapäinen teksti näppäimistön ensimmäisessä välilehdessä, Viimeisimmät.",
     "src": "603fa305b6"
   },
   "장과 장 사이 기다리는 시간을 3초로 줄였고, 그 동그라미를 누르면 곧바로 넘어가요": {
@@ -10032,7 +10036,7 @@
   },
   "저장된 보안 PIN을 삭제합니다": {
     "v": "Poista tallennettu suojaus-PIN",
-    "src": "9f05558b66"
+    "src": "3feefde4ff"
   },
   "저장된 클립보드 항목이 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.": {
     "v": "Kaikki tallennetut leikepöydän kohteet poistetaan. Toimintoa ei voi kumota.",
@@ -10056,7 +10060,7 @@
   },
   "저장하는 도중 앱이 닫혀도 원본이 깨지지 않아요": {
     "v": "Tietosi pysyvät ehjinä, vaikka sovellus sulkeutuisi kesken tallennuksen",
-    "src": "f57839b480"
+    "src": "328fc62c26"
   },
   "저장하면 키보드가 이 모습이 돼요. 키를 눌러 뺄 것을 빼고, 제목·자물쇠는 목록에서 손보세요.": {
     "v": "Näppäimistösi näyttää tältä tallennuksen jälkeen. Napauta näppäintä jättääksesi sen pois. Muokkaa otsikoita ja lukkoja listassa.",
@@ -10076,7 +10080,7 @@
   },
   "저장한 단축어의 값을 알려 주고, 다음 동작에 글로 넘깁니다.": {
     "v": "Kertoo tallennetun fraasin sisällön ja välittää sen tekstinä eteenpäin.",
-    "src": "c3e17d960f"
+    "src": "6fa98c0cbe"
   },
   "저장한 단축어의 값을 클립보드에 복사합니다.": {
     "v": "Kopioi tallennetun fraasin leikepöydälle.",
@@ -10190,7 +10194,7 @@
     "src": "8123d8b27f"
   },
   "전체 접근 허용": {
-    "v": "Salli täysi käyttö",
+    "v": "Salli täysi käyttöoikeus",
     "src": "ada4e5f0a7"
   },
   "전체 접근 허용 켜기": {
@@ -10202,7 +10206,7 @@
     "src": "fb18f5deb7"
   },
   "전체 접근을 허용해요": {
-    "v": "Salli täysi pääsy",
+    "v": "Salli täysi käyttöoikeus",
     "src": "ca1a16a50c"
   },
   "전체 통계를 읽으려면 CloudKit 컨테이너의 read 권한과 UsageSnapshot·UsageEvent 스키마 배포가 필요해요.": {
@@ -10230,7 +10234,7 @@
     "src": "3e771ae891"
   },
   "전화번호는 숫자 7~15자리예요": {
-    "v": "Puhelinnumerossa on 7 - 15 numeroa",
+    "v": "Puhelinnumerossa on 7-15 numeroa",
     "src": "dfe791dc2a"
   },
   "절약한 시간 (분)": {
@@ -10295,7 +10299,7 @@
   },
   "정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.": {
     "v": "Järjestely ei poista fraaseja. Kun poistat luokan, sen fraasit siirtyvät Perus-välilehdelle.",
-    "src": "1b17ee9358"
+    "src": "ec4d65c4d5"
   },
   "정말 백업할까요?": {
     "v": "Varmuuskopioidaanko silti?",
@@ -10314,7 +10318,7 @@
     "src": "83b8773bdd"
   },
   "정해 둔 단축어의 값을 앱을 열지 않고 복사합니다.": {
-    "v": "Kopioi fraasisi arvon avaamatta appia.",
+    "v": "Kopioi fraasisi arvon avaamatta sovellusta.",
     "src": "5b3581c09b"
   },
   "제거": {
@@ -10350,7 +10354,7 @@
     "src": "ced682da9b"
   },
   "제어센터에 빠른 메모 버튼을 넣어 두면, 앱을 열지 않고 적어만 둘 수 있어요. 적어 둔 것은 보관함에 쌓이고, 나중에 쓸 만한 것만 단축어로 올리면 됩니다.": {
-    "v": "Lisää Pikamuistiinpano-painike Ohjauskeskukseen, niin voit kirjoittaa ylös avaamatta appia. Se tallentuu Saapuneisiin, ja myöhemmin nostat fraasiksi vain ne, jotka kannattaa pitää.",
+    "v": "Lisää Pikamuistiinpano-painike Ohjauskeskukseen, niin voit kirjoittaa ylös avaamatta sovellusta. Se tallentuu Saapuneisiin, ja myöhemmin nostat fraasiksi vain ne, jotka kannattaa pitää.",
     "src": "89ced1d7c5"
   },
   "제어센터에서 바로 적어 둘 수 있어요": {
@@ -10362,11 +10366,11 @@
     "src": "f5906e9381"
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사돼요. 제어센터에 '값 복사' 버튼을 추가해 보세요": {
-    "v": "Ohjauskeskus ja widgetit kopioivat nyt avaamatta appia. Kokeile lisätä Kopioi arvo -painike",
-    "src": "afa3f54f90"
+    "v": "Ohjauskeskus ja widgetit kopioivat nyt avaamatta sovellusta. Kokeile lisätä Kopioi arvo -painike",
+    "src": "6e0d62a4d7"
   },
   "제어센터와 위젯에서 앱을 열지 않고 바로 복사해요": {
-    "v": "Kopioi Ohjauskeskuksesta ja widgeteistä avaamatta appia",
+    "v": "Kopioi Ohjauskeskuksesta ja widgeteistä avaamatta sovellusta",
     "src": "ab54532688"
   },
   "조각": {
@@ -10386,7 +10390,7 @@
     "src": "867f1acd4e"
   },
   "조작 키 펼치기": {
-    "v": "Näytä ohjainpainikkeet",
+    "v": "Näytä ohjausnäppäimet",
     "src": "552adc2dee"
   },
   "조장이 되어 회의 공지를 올릴 때": {
@@ -10394,7 +10398,7 @@
     "src": "d242bc67c8"
   },
   "종류별로 모아 보는 카테고리를 준비해 뒀어요": {
-    "v": "Lajeittain kokoavat teemat ovat valmiina käyttöön",
+    "v": "Lajeittain kokoavat luokat ovat valmiina käyttöön",
     "src": "cb40e0e6a5"
   },
   "종이 질감에 가장 가깝게 붙는 흙빛 노랑이에요.": {
@@ -10505,7 +10509,7 @@
     "src": "1ba1252ba5"
   },
   "즐겨찾기 단축어를 정리할 카테고리를 만들어볼까요?": {
-    "v": "Luodaanko teema suosikkifraaseille?",
+    "v": "Luodaanko luokka suosikkifraaseille?",
     "src": "206be2478c"
   },
   "즐겨찾기 단축어를 탭하여 바로 복사합니다. 단축어를 왼쪽으로 밀어 즐겨찾기를 설정하세요.": {
@@ -10665,7 +10669,7 @@
     "src": "4f5f463022"
   },
   "지우기·보내기 같은 조작 키 크기도 정할 수 있어요": {
-    "v": "Voit säätää myös ohjauspainikkeiden, kuten poiston ja lähetyksen, kokoa.",
+    "v": "Voit säätää myös ohjausnäppäinten, kuten poiston ja lähetyksen, kokoa.",
     "src": "dd773283fb"
   },
   "지운 문구": {
@@ -10677,7 +10681,7 @@
     "src": "399213516f"
   },
   "지원 섹션에 '접수된 피드백' 메뉴가 나타납니다.": {
-    "v": "Tukiosioon tulee valikko 'Saapunut palaute'.",
+    "v": "Tukiosioon tulee valikko ”Saapunut palaute”.",
     "src": "827a32d558"
   },
   "지하철 %@ 갈 수 있는 시간이에요": {
@@ -10760,7 +10764,7 @@
     "src": "966342687f"
   },
   "차분한 파랑이에요. 갈래 칩의 파랑과 나란히 서니 헷갈릴 수 있어요.": {
-    "v": "Rauhallinen sininen. Se on teemasirujen sinisen vieressä, joten ne voivat sekoittua.",
+    "v": "Rauhallinen sininen. Se on luokkasirujen sinisen vieressä, joten ne voivat sekoittua.",
     "src": "c395eae43d"
   },
   "창을 닫아도 앱은 백그라운드에서 계속 실행됩니다": {
@@ -10797,7 +10801,7 @@
   },
   "채우는 칸만 펼치고 나머지는 한 줄로 접어요. 빈칸이 여럿이어도 굴리지 않고 다 보입니다. 끄면 전부 펼쳐요.": {
     "v": "Vain täytettävä kenttä on auki, muut kutistuvat yhdelle riville. Useampikin kenttä mahtuu ilman vieritystä. Kun otat tämän pois päältä, kaikki aukeavat.",
-    "src": "2b64b3b33b"
+    "src": "0135618e20"
   },
   "채우는 칸이 뭔지 같은 문장을 값만 바꿔 두 줄로 보여줘요. { } 기호는 어디서도 안 보여요": {
     "v": "Näe, mitä täytettävä kenttä tekee: sama lause kahdesti eri arvoilla, eikä { }-merkkejä näy missään",
@@ -10843,7 +10847,7 @@
     "src": "b571655d26"
   },
   "처음 실행에서 쓰임새를 고르면 자주 쓰는 갈래를 미리 만들어 드려요": {
-    "v": "Kerro ensimmäisellä käynnistyksellä, miten käytät sovellusta, niin teemat luodaan valmiiksi",
+    "v": "Kerro ensimmäisellä käynnistyksellä, miten käytät sovellusta, niin luokat luodaan valmiiksi",
     "src": "5f17890e8d"
   },
   "처음 써 본 사람": {
@@ -10927,12 +10931,12 @@
     "src": "5c6acbd13a"
   },
   "체크 도장은 언제나 연두예요. 축하 카드의 도장만 혼자 키 컬러를 따라가고 있었어요": {
-    "v": "Valintamerkin leima on aina limenvihreä. Vain juhlakortin leima seurasi vielä avainväriä",
-    "src": "0e6c9a5266"
+    "v": "Valintamerkin leima on aina limenvihreä. Vain juhlakortin leima seurasi vielä korostusväriä",
+    "src": "61f6c51dd9"
   },
   "체크 표시는 언제나 연두예요. 골랐다는 말은 원래 자기 색을 갖고 있어서, 키 컬러를 따라가지 않아요": {
-    "v": "Valintamerkit ovat aina limenvihreitä. Valinnalla on oma värinsä, joten se ei enää seuraa avainväriä",
-    "src": "380d35ba66"
+    "v": "Valintamerkit ovat aina limenvihreitä. Valinnalla on oma värinsä, joten se ei enää seuraa korostusväriä",
+    "src": "98dd57fc8f"
   },
   "체크섬을 통과했어요.": {
     "v": "Tarkistussumma hyväksyttiin.",
@@ -11102,7 +11106,7 @@
   },
   "출근 보고": {
     "v": "Aamuraportti",
-    "src": "ebbdafaa53"
+    "src": "70ab2f87d9"
   },
   "출력 예시": {
     "v": "Tulosteen esikatselu",
@@ -11142,7 +11146,7 @@
   },
   "친구들에게 알리기 영상에서 큰 자리에 아낀 시간 대신 그걸 빗댄 것이 서요. 12.5km 달리기, 드라마 8편, 책 3권, 마라톤 4번처럼요": {
     "v": "Jakovideossa isolla näkyy nyt säästetyn ajan vastine itse ajan sijaan: 12,5 km juoksua, 8 jaksoa, 3 kirjaa, 4 maratonia",
-    "src": "f535197f88"
+    "src": "4afd615656"
   },
   "친구들에게 알리기를 누르면 영상을 먼저 보고 나서 보낼 수 있어요": {
     "v": "Kerro kavereille näyttää nyt videon ensin, joten voit päättää ennen lähettämistä.",
@@ -11153,7 +11157,7 @@
     "src": "7148dfd37b"
   },
   "카드 오른쪽 점이 카테고리를 표시해요. 끄시겠어요?": {
-    "v": "Kortin oikealla puolella oleva piste näyttää kategorian. Poistetaanko se käytöstä?",
+    "v": "Kortin oikealla puolella oleva piste näyttää luokan. Poistetaanko se käytöstä?",
     "src": "ac7e9df4f1"
   },
   "카드 정보 함께 넣기": {
@@ -11210,7 +11214,7 @@
   },
   "카드에 살며시 보여줄 한 줄, 비우면 자동 요약": {
     "v": "Kortilla hiljaa näkyvä rivi, tyhjänä automaattinen tiivistelmä",
-    "src": "471cda0a06"
+    "src": "7901f5c7d1"
   },
   "카드에 적힌 숫자를 모두 입력해 주세요": {
     "v": "Kirjoita kaikki kortin numerot",
@@ -11225,79 +11229,79 @@
     "src": "640a016d0d"
   },
   "카테고리": {
-    "v": "Kategoria",
+    "v": "Luokka",
     "src": "a0a4dc0298"
   },
   "카테고리 %1$d개 가운데 %2$d개에는 단축어가 하나도 없어요. 안 쓰는 것을 정리하면 목록을 옆으로 넘길 때 훨씬 가벼워집니다.": {
-    "v": "Kategorioita on %1$d, ja %2$d:ssa ei ole yhtään fraasia. Käyttämättömien siivoaminen keventää luettelon selaamista.",
+    "v": "Luokkia on %1$d, ja %2$d:ssa ei ole yhtään fraasia. Käyttämättömien siivoaminen keventää luettelon selaamista.",
     "src": "3ddd12f865"
   },
   "카테고리 '%@'": {
-    "v": "Kategoria '%@'",
+    "v": "Luokka ”%@”",
     "src": "1bf4ebf5c3"
   },
   "카테고리 고르기": {
-    "v": "Valitse kategoria",
+    "v": "Valitse luokka",
     "src": "473c9316cd"
   },
   "카테고리 관리": {
-    "v": "Hallitse kategorioita",
+    "v": "Hallitse luokkia",
     "src": "bc6456a9cf"
   },
   "카테고리 만들기": {
-    "v": "Luo kategoria",
+    "v": "Luo luokka",
     "src": "8e2f3eb598"
   },
   "카테고리 사용": {
-    "v": "Käyttää kategorioita",
+    "v": "Käyttää luokkia",
     "src": "7e3cdf9d52"
   },
   "카테고리 삭제": {
-    "v": "Poista kategoria",
+    "v": "Poista luokka",
     "src": "7dca3149ab"
   },
   "카테고리 색상 배지": {
-    "v": "Kategorian värimerkki",
+    "v": "Luokan värimerkki",
     "src": "1b7ad2e7be"
   },
   "카테고리 색은 항상 표시돼요. 이 설정을 켜면 단축어 타입(템플릿·콤보·보안) 아이콘과 테두리, 심볼까지 함께 표시해 더 자세히 구분할 수 있어요. iOS '색상 없이 구별' 접근성 설정을 켜면 자동으로 표시됩니다.": {
-    "v": "Kategorian värit näkyvät aina. Kun otat tämän käyttöön, näkyvät myös fraasin tyypin (pohja, kombo, suojattu) kuvakkeet, reunat ja symbolit. Asetus kytkeytyy automaattisesti päälle, kun iOS:n 'Erottele ilman väriä' on käytössä.",
+    "v": "Luokan värit näkyvät aina. Kun otat tämän käyttöön, näkyvät myös fraasin tyypin (pohja, kombo, suojattu) kuvakkeet, reunat ja symbolit. Asetus kytkeytyy automaattisesti päälle, kun iOS:n ”Erottele ilman väriä” on käytössä.",
     "src": "3f94e9394b"
   },
   "카테고리 심볼": {
-    "v": "Kategorian symboli",
+    "v": "Luokan symboli",
     "src": "ce85e167e9"
   },
   "카테고리 아이콘": {
-    "v": "Kategoriakuvakkeet",
+    "v": "Luokkakuvakkeet",
     "src": "b4e825af99"
   },
   "카테고리 아이콘은 카테고리 관리 안에서 바로 고를 수 있어요": {
-    "v": "Kategoriakuvakkeet valitaan nyt Hallitse kategorioita -näkymässä",
+    "v": "Luokkakuvakkeet valitaan nyt Hallitse luokkia -näkymässä",
     "src": "a62a5e433c"
   },
   "카테고리 이동": {
-    "v": "Siirrä kategoriaan",
+    "v": "Siirrä luokkaan",
     "src": "4901728167"
   },
   "카테고리 이름": {
-    "v": "Kategorian nimi",
+    "v": "Luokan nimi",
     "src": "1a2f817505"
   },
   "카테고리 정리": {
-    "v": "Siivoa kategoriat",
+    "v": "Siivoa luokat",
     "src": "df765ac7d4"
   },
   "카테고리 정리하기": {
-    "v": "Siivoa kategoriat",
+    "v": "Siivoa luokat",
     "src": "a22eb45263"
   },
   "카테고리 추가": {
-    "v": "Lisää kategoria",
+    "v": "Lisää luokka",
     "src": "8cfc65c32a"
   },
   "카테고리 칸과 단축어 카드에 보일 아이콘을 고릅니다. 이모지나 사진에서 올린 그림도 쓸 수 있어요.": {
-    "v": "Valitse kategoriaruutujen ja fraasikorttien kuvake. Voit käyttää myös emojia tai kuvaa Kuvista.",
+    "v": "Valitse luokkaruutujen ja fraasikorttien kuvake. Voit käyttää myös emojia tai kuvaa Kuvista.",
     "src": "33175ea015"
   },
   "카테고리 칸에 내용 미리보기": {
@@ -11305,19 +11309,19 @@
     "src": "e4a1701714"
   },
   "카테고리 탭과 좌우 넘기기가 처음부터 보여요": {
-    "v": "Kategoriavälilehdet ja pyyhkäisysivutus näkyvät heti alusta",
+    "v": "Luokkavälilehdet ja pyyhkäisysivutus näkyvät heti alusta",
     "src": "bc7c435286"
   },
   "카테고리가 많아졌어요": {
-    "v": "Kategorioita on paljon",
+    "v": "Luokkia on paljon",
     "src": "6666e760ce"
   },
   "카테고리가 생성되고 고른 단축어가 모두 이동됩니다.": {
-    "v": "Kategoria luodaan ja kaikki valitut fraasit siirretään siihen.",
+    "v": "Luokka luodaan ja kaikki valitut fraasit siirretään siihen.",
     "src": "996d1fdcb7"
   },
   "카테고리가 생성되고 이 단축어가 바로 이동됩니다.": {
-    "v": "Kategoria luodaan ja tämä fraasi siirretään siihen heti.",
+    "v": "Luokka luodaan ja tämä fraasi siirretään siihen heti.",
     "src": "06520f69c0"
   },
   "카테고리가 저절로 늘어나지 않아요. 이제 직접 만드실 때만 생겨요": {
@@ -11386,8 +11390,8 @@
   },
   "칸마다 따로 셉니다. 켰는데 안 떴다면 아직 안 불러냈거나 전체 접근 없이 써서 흔적이 안 남은 거예요. 꺼내 쓴 설치는 키보드든 앱 안 복사든 실제로 쓴 사람이에요. 새 지표를 안 보낸 옛 기록 %d개는 뺐어요.": {
     "v": {
-      "one": "Jokainen vaihe lasketaan erikseen. Päällä, mutta ei näkynyt tarkoittaa, ettei sitä ole vielä avattu tai että sitä käytettiin ilman Täyttä käyttöoikeutta, jolloin jälkiä ei jäänyt. Käytti fraasia laskee kaikki, jotka käyttivät sitä oikeasti, näppäimistöllä tai kopioimalla sovelluksessa. %d vanha tietue ilman uusia mittareita jätettiin pois.",
-      "other": "Jokainen vaihe lasketaan erikseen. Päällä, mutta ei näkynyt tarkoittaa, ettei sitä ole vielä avattu tai että sitä käytettiin ilman Täyttä käyttöoikeutta, jolloin jälkiä ei jäänyt. Käytti fraasia laskee kaikki, jotka käyttivät sitä oikeasti, näppäimistöllä tai kopioimalla sovelluksessa. %d vanhaa tietuetta ilman uusia mittareita jätettiin pois."
+      "one": "Jokainen vaihe lasketaan erikseen. Päällä, mutta ei näkynyt tarkoittaa, ettei sitä ole vielä avattu tai että sitä käytettiin ilman täyttä pääsyä, jolloin jälkiä ei jäänyt. Käytti fraasia laskee kaikki, jotka käyttivät sitä oikeasti, näppäimistöllä tai kopioimalla sovelluksessa. %d vanha tietue ilman uusia mittareita jätettiin pois.",
+      "other": "Jokainen vaihe lasketaan erikseen. Päällä, mutta ei näkynyt tarkoittaa, ettei sitä ole vielä avattu tai että sitä käytettiin ilman täyttä pääsyä, jolloin jälkiä ei jäänyt. Käytti fraasia laskee kaikki, jotka käyttivät sitä oikeasti, näppäimistöllä tai kopioimalla sovelluksessa. %d vanhaa tietuetta ilman uusia mittareita jätettiin pois."
     },
     "src": "b626346872"
   },
@@ -11444,8 +11448,8 @@
     "src": "17fa569c64"
   },
   "켜면 앱에서 단축어를 눌렀을 때 복사하지 않고 편집 · 삭제 메뉴를 열어요. 복사는 길게 눌러서 해요. 키보드는 그대로예요.": {
-    "v": "Kun tämä on päällä, Fraasin napautus apissa ei kopioi sitä vaan avaa muokkaus- ja poistovalikon. Kopioi painamalla pitkään. Näppäimistö toimii kuten ennen.",
-    "src": "2ed3bdc2e7"
+    "v": "Kun tämä on päällä, fraasin napautus sovelluksessa ei kopioi sitä vaan avaa muokkaus- ja poistovalikon. Kopioi painamalla pitkään. Näppäimistö toimii kuten ennen.",
+    "src": "22920c6ff0"
   },
   "켜셨다면 키보드를 한 번 띄우면 바로 '켜짐'으로 바뀌어요. iOS가 키보드가 뜰 때만 알려 줘서요.": {
     "v": "Jos otit sen käyttöön, avaa näppäimistö kerran, niin tila vaihtuu heti arvoon Päällä. iOS kertoo meille vain, kun näppäimistö avautuu.",
@@ -11496,7 +11500,7 @@
     "src": "e992042397"
   },
   "콤보로 묶기": {
-    "v": "Niputa kombaksi",
+    "v": "Niputa komboksi",
     "src": "2f26e033f1"
   },
   "콤보를 배우는 자리를 다시 만들었어요. 값을 넣고 보내고, 오른쪽 화살표로 값을 바꾸고, 다시 넣고 보내는 데까지 데려가요": {
@@ -11504,7 +11508,7 @@
     "src": "7e5b461185"
   },
   "콤보를 앱에서 바로 고칠 수 있어요": {
-    "v": "Kombot voi muokata suoraan appissa",
+    "v": "Kombot voi muokata suoraan sovelluksessa",
     "src": "14685ca83c"
   },
   "콤보를 키보드에서 값 하나씩 골라 넣을 수 있어요": {
@@ -11620,7 +11624,7 @@
   },
   "클립보드는 설정 > 내 데이터로, 사용 기록은 탭으로 자리를 바꿨어요": {
     "v": "Leikepöytä siirtyi kohtaan Asetukset › Omat tiedot, ja Käyttö on nyt välilehti.",
-    "src": "8743e35ef0"
+    "src": "e59165761a"
   },
   "클립보드에 복사": {
     "v": "Kopioi leikepöydälle",
@@ -11670,8 +11674,8 @@
     "src": "a0a9a38d77"
   },
   "클립키보드예요. 자주 쓰는 글을 단축어로 담아 두고 키보드에서 바로 넣는 앱이에요. 화면 맨 위에는 지금 보는 카테고리 이름이 있고, 두 번 탭하면 다른 카테고리를 고를 수 있어요. 오른쪽 위 추가 단추로 새 단축어를 만들어요.": {
-    "v": "Tämä on ClipKeyboard. Tallenna usein käyttämäsi tekstit fraaseiksi ja lisää ne suoraan näppäimistöltä. Näytön ylälaidassa on kategorian nimi, jota katsot. Kaksoisnapauta sitä valitaksesi toisen kategorian. Luo uusi fraasi oikean yläkulman Lisää-painikkeella.",
-    "src": "7ca620198a"
+    "v": "Tämä on ClipKeyboard. Tallenna usein käyttämäsi tekstit fraaseiksi ja lisää ne suoraan näppäimistöltä. Näytön ylälaidassa on luokan nimi, jota katsot. Kaksoisnapauta sitä valitaksesi toisen luokan. Luo uusi fraasi oikean yläkulman Lisää-painikkeella.",
+    "src": "9c4b8ed31b"
   },
   "키 개수·높이·글자 크기·색을 취향대로 바꿀 수 있어요. 한 화면에 여덟 개를 띄우는 사람도 있습니다.": {
     "v": "Näppäinten määrän, korkeuden, tekstikoon ja värit voit valita itse. Jotkut mahtuttavat yhdelle näytölle kahdeksan näppäintä.",
@@ -11682,7 +11686,7 @@
     "src": "d57baead37"
   },
   "키 컬러": {
-    "v": "Näppäinväri",
+    "v": "Korostusväri",
     "src": "15eaab3734"
   },
   "키 크기와 개수": {
@@ -11719,7 +11723,7 @@
   },
   "키보드 검색에서 한글이 흩어지던 문제 수정, 이제 정확히 조합돼 찾아져요": {
     "v": "Korjattu: korealainen teksti hajosi näppäimistön haussa, nyt se yhdistyy ja löytyy oikein",
-    "src": "38763963ab"
+    "src": "7a96e40eab"
   },
   "키보드 검색창에 한글을 칠 때 글자가 깨지던 것을 고쳤어요": {
     "v": "Korjattu: korealainen teksti meni rikki näppäimistön hakukentässä",
@@ -11770,11 +11774,11 @@
     "src": "4e2ac94f06"
   },
   "키보드 목록에서 '클립키보드'를 탭": {
-    "v": "Napauta näppäimistöluettelossa 'ClipKeyboard'",
+    "v": "Napauta näppäimistöluettelossa ”ClipKeyboard”",
     "src": "a814060f7e"
   },
   "키보드 목록에서 ClipKeyboard를 탭한 후, '전체 접근 허용'을 켜주세요.\n앱에 저장한 단축어를 키보드가 꺼내 오려면 필요해요. 치시는 글자는 기기 밖으로 보내지 않아요.": {
-    "v": "Napauta näppäimistöluettelossa ClipKeyboard ja ota sitten käyttöön 'Salli täysi pääsy'.\nNäppäimistö tarvitsee sen hakeakseen sovellukseen tallennetut fraasit. Kirjoittamasi teksti ei poistu laitteesta.",
+    "v": "Napauta näppäimistöluettelossa ClipKeyboard ja ota sitten käyttöön ”Salli täysi käyttöoikeus”.\nNäppäimistö tarvitsee sen hakeakseen sovellukseen tallennetut fraasit. Kirjoittamasi teksti ei poistu laitteesta.",
     "src": "c58bbb62f3"
   },
   "키보드 미리보기": {
@@ -11930,7 +11934,7 @@
     "src": "995c6c6937"
   },
   "키보드를 켜면 어느 앱에서든 바로 넣을 수 있어요": {
-    "v": "Kun näppäimistö on päällä, voit lisätä fraaseja missä tahansa apissa",
+    "v": "Kun näppäimistö on päällä, voit lisätä fraaseja missä tahansa sovelluksessa",
     "src": "edb589de36"
   },
   "키보드를 켜면 어디서든 이 화면이 올라와요": {
@@ -11938,7 +11942,7 @@
     "src": "2578359f7c"
   },
   "키보드를 켜야 어느 앱에서든 단축어를 넣을 수 있어요": {
-    "v": "Ota näppäimistö käyttöön, niin voit lisätä fraaseja missä tahansa apissa",
+    "v": "Ota näppäimistö käyttöön, niin voit lisätä fraaseja missä tahansa sovelluksessa",
     "src": "80b12dbbdf"
   },
   "키보드를 켠 것이 확인될 때까지 안내가 다시 떠요. 닫기만 해서는 끝나지 않아요": {
@@ -11946,7 +11950,7 @@
     "src": "4a2de17028"
   },
   "키보드를 켠 비율이 이 앱에서 가장 중요한 숫자예요. 앱만 깔고 키보드를 안 켰다면 핵심 가치를 아직 못 받은 거예요.": {
-    "v": "Näppäimistön käyttöönottaneiden osuus on tämän apin tärkein luku. Jos appi on asennettu mutta näppäimistöä ei ole otettu käyttöön, olennainen hyöty on vielä saamatta.",
+    "v": "Näppäimistön käyttöönottaneiden osuus on tämän sovelluksen tärkein luku. Jos sovellus on asennettu mutta näppäimistöä ei ole otettu käyttöön, olennainen hyöty on vielä saamatta.",
     "src": "a70dc47775"
   },
   "키보드를 켠 사용자": {
@@ -11954,7 +11958,7 @@
     "src": "a9f021b9e6"
   },
   "키보드를 한 번만 켜 두면 돼요": {
-    "v": "Näppäimistö kannattaa ottaa käyttöön vain kerran",
+    "v": "Näppäimistö tarvitsee ottaa käyttöön vain kerran",
     "src": "fe70292c7c"
   },
   "키보드를 한 번에 설정해요": {
@@ -11970,7 +11974,7 @@
     "src": "2d6c797474"
   },
   "키보드에 이 버튼들이 서 있어서, 어느 앱에서든 한 번에 넣어요": {
-    "v": "Painikkeet ovat näppäimistössäsi, joten voit lisätä ne mihin tahansa appiin yhdellä napautuksella",
+    "v": "Painikkeet ovat näppäimistössäsi, joten voit lisätä ne mihin tahansa sovellukseen yhdellä napautuksella",
     "src": "ff00a43929"
   },
   "키보드에 지우기 키가 생겼어요. 오타 하나를 고치려고 다른 키보드로 건너갈 일이 없어요": {
@@ -12000,7 +12004,7 @@
     "src": "d8f968c6f3"
   },
   "키보드에서 '최근'을 보려면 전체 접근 허용을 켜 주세요": {
-    "v": "Jos haluat nähdä Viimeisimmät näppäimistöllä, ota käyttöön Salli täysi pääsy",
+    "v": "Jos haluat nähdä Viimeisimmät näppäimistöllä, ota käyttöön Salli täysi käyttöoikeus",
     "src": "f789b143d3"
   },
   "키보드에서 길게 누르면 값이 크게 보여요": {
@@ -12128,14 +12132,14 @@
   },
   "탭을 숨긴 카테고리의 단축어가 어디에도 보이지 않던 문제를 고쳤어요. 갈 수 있는 탭이 없으면 기본 탭에 모여요": {
     "v": "Korjattu fraasit, jotka eivät näkyneet missään piilotetun luokan sisällä. Jos fraasille ei ole omaa välilehteä, se kerätään Perus-välilehteen.",
-    "src": "9c508e6139"
+    "src": "19502808be"
   },
   "탭을 한 번 더 누르면 단축어 목록과 키보드 화면이 오가요": {
     "v": "Kun napautat välilehteä uudelleen, vaihdat fraasilistan ja näppäimistön välillä.",
     "src": "ab9a46b4dc"
   },
   "탭하면 PIN 인증 후 붙여넣기합니다": {
-    "v": "Napauta, niin liitetään PIN-tunnuksen vahvistuksen jälkeen.",
+    "v": "Napauta, niin liitetään PIN-koodin vahvistuksen jälkeen.",
     "src": "c892fa2679"
   },
   "탭하면 Pro 업그레이드 보기": {
@@ -12227,7 +12231,7 @@
     "src": "294fd5c4f7"
   },
   "탭하면 한 번에 정리하기 열기": {
-    "v": "Avaa kerralla lisäämisen",
+    "v": "Avaa Tuo kerralla -toiminnon",
     "src": "56fda1a0f2"
   },
   "탭하여 Combo에 포함하거나 제외합니다": {
@@ -12279,7 +12283,7 @@
     "src": "f3ade67284"
   },
   "텍스트 인식 중...": {
-    "v": "Tunnistetaan tekstiä...",
+    "v": "Tunnistetaan tekstiä…",
     "src": "473c9c36f6"
   },
   "텍스트 인식 중…": {
@@ -12295,7 +12299,7 @@
     "src": "303d4aba2b"
   },
   "템플릿 → 있는 걸 템플릿으로 바꾸기 → 콤보까지 차례로 익혀요(\"나중에\"를 고르면 다시 묻지 않아요)": {
-    "v": "Pohjat, olemassa olevan muuttaminen pohjaksi ja sitten kombot: yksi kerrallaan (jos valitset \"Myöhemmin\", emme kysy uudelleen)",
+    "v": "Pohjat, olemassa olevan muuttaminen pohjaksi ja sitten kombot: yksi kerrallaan (jos valitset ”Myöhemmin”, emme kysy uudelleen)",
     "src": "03b7adf5f2"
   },
   "템플릿 개수 제한": {
@@ -12323,7 +12327,7 @@
     "src": "7adc72fa65"
   },
   "템플릿 불러오는 중...": {
-    "v": "Ladataan pohjaa...",
+    "v": "Ladataan pohjaa…",
     "src": "9720630b35"
   },
   "템플릿 빈칸": {
@@ -12459,7 +12463,7 @@
     "src": "73e5429e64"
   },
   "페르소나를 처음이 아니라 써 보고 나서 여쭤봐요. 단축어를 두 개 만드셨거나 카테고리를 하나 만드셨을 때 한 번만요": {
-    "v": "Kysymme persoonastasi vasta, kun olet käyttänyt appia, emme heti ensimmäisellä näytöllä. Vain kerran, kun olet tehnyt kaksi fraasia tai yhden luokan",
+    "v": "Kysymme persoonastasi vasta, kun olet käyttänyt sovellusta, emme heti ensimmäisellä näytöllä. Vain kerran, kun olet tehnyt kaksi fraasia tai yhden luokan",
     "src": "6f8d643d93"
   },
   "페이월 노출": {
@@ -12479,7 +12483,7 @@
     "src": "1acbfc68d1"
   },
   "편집을 완료하고 미리보기에 반영합니다": {
-    "v": "Valmistele muokkaus ja päivitä esikatselu.",
+    "v": "Viimeistelee muokkauksen ja päivittää esikatselun.",
     "src": "a1af6b7c81"
   },
   "펼치려면 두 번 탭하세요": {
@@ -12616,7 +12620,7 @@
   },
   "하나만 계속 쓰는 사람": {
     "v": "Yhtä fraasia paljon käyttävä",
-    "src": "4e5d7ccdf5"
+    "src": "b8bcdd82cc"
   },
   "하나만 쓰는": {
     "v": "Yhden fraasin",
@@ -12707,7 +12711,7 @@
     "src": "94e2032acf"
   },
   "한 단축어에 여러 값: \"내용 더 넣기\"로 담고, 기존 단축어에서 값 가져오기도 가능": {
-    "v": "Useita arvoja yhteen fraasiin: lisää ne kohdalla \"Lisää sisältöä\" tai hae arvot olemassa olevista fraaseista",
+    "v": "Useita arvoja yhteen fraasiin: lisää ne kohdalla ”Lisää sisältöä” tai hae arvot olemassa olevista fraaseista",
     "src": "0321cda730"
   },
   "한 달 동안 안 썼다. 먼저 말을 거는 자리가 전부 꺼진다.": {
@@ -12747,7 +12751,7 @@
     "src": "0cf520aa8d"
   },
   "한 사람은 한 무리에만 들어가요(합이 전체와 같아요). 위에서부터 걸리는 첫 무리로 정해져요. '만들고 안 쓴 사람'이 크면 키보드를 켜는 데까지 못 간 거고, '쌓아만 두는 사람'이 크면 만드는 것보다 꺼내 쓰는 게 어려운 거예요.": {
-    "v": "Jokainen kuuluu vain yhteen ryhmään (summa on kaikki yhteensä). Ryhmä määräytyy ylhäältä ensimmäisen osuvan mukaan. Suuri \"loi mutta ei käyttänyt\" tarkoittaa, ettei näppäimistöä oteta käyttöön. Suuri \"kerääjät\" tarkoittaa, että käyttö on vaikeampaa kuin luonti.",
+    "v": "Jokainen kuuluu vain yhteen ryhmään (summa on kaikki yhteensä). Ryhmä määräytyy ylhäältä ensimmäisen osuvan mukaan. Suuri ”loi mutta ei käyttänyt” tarkoittaa, ettei näppäimistöä oteta käyttöön. Suuri ”kerääjät” tarkoittaa, että käyttö on vaikeampaa kuin luonti.",
     "src": "65f0506867"
   },
   "한 시간을 벌었어요": {
@@ -12784,7 +12788,7 @@
   },
   "한꺼번에 가져올 때 저장하기 전에 키보드 모습으로 보여줘요. 키를 눌러 뺄 것만 빼면 돼요": {
     "v": "Erätuonti näyttää esikatselun näppäimistönä ennen tallennusta. Napauta näppäintä jättääksesi sen pois",
-    "src": "57b22ef807"
+    "src": "5b106062b0"
   },
   "한꺼번에 가져옴": {
     "v": "Tuotu kerralla",
@@ -12852,7 +12856,7 @@
   },
   "현재 데이터를 iCloud에 백업합니다": {
     "v": "Varmuuskopioi nykyiset tiedot iCloudiin",
-    "src": "724c3b0ae1"
+    "src": "c4b21fd222"
   },
   "현재 선택됨": {
     "v": "Valittuna nyt",
@@ -12875,7 +12879,7 @@
     "src": "a8a5c40b7b"
   },
   "홈 화면 앱 이름과 아이콘을 바로잡았어요": {
-    "v": "Korjasin aloitusnäytön sovelluksen nimen ja kuvakkeen",
+    "v": "Korjattu sovelluksen nimi ja kuvake Koti-valikossa",
     "src": "6175548b99"
   },
   "홈 화면 작성 가이드 카드를 닫으면 조용히 사라져요": {
@@ -12891,7 +12895,7 @@
     "src": "3ba292333c"
   },
   "화면 색조에서 옅게 섞여 있던 노란 기를 걷어냈어요. 삭제·저장·주의를 알리는 빨강·초록·노랑과 갈래 색은 그대로예요": {
-    "v": "Väripaletin vaalea keltainen sävy on poistettu. Poiston, tallennuksen ja varoitusten punainen, vihreä ja keltainen säilyvät, samoin teemojen värit",
+    "v": "Väripaletin vaalea keltainen sävy on poistettu. Poiston, tallennuksen ja varoitusten punainen, vihreä ja keltainen säilyvät, samoin luokkien värit",
     "src": "5a3d1b741d"
   },
   "화면 오른쪽 위에서 쓸어내려 제어 센터를 열어요": {
@@ -12911,7 +12915,7 @@
     "src": "b46669de5b"
   },
   "화면이 둘이라고 알려 드릴 때 위의 버튼과 아래 탭이 함께 빛나요. 콤보 키에서 잘려 나가던 물결도 고쳤어요": {
-    "v": "Kun kerromme, että tässä on kaksi näkymää, ylänäppäin ja alatabi hehkuvat yhdessä. Kombo-näppäimen aaltoilu ei enää leikkaudu pois.",
+    "v": "Kun kerromme, että tässä on kaksi näkymää, yläpainike ja alavälilehti hehkuvat yhdessä. Kombo-näppäimen aaltoilu ei enää leikkaudu pois.",
     "src": "459064740b"
   },
   "확인": {

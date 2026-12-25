@@ -12,5 +12,5 @@
 /* Camera permission (bulk import OCR) */
 "NSCameraUsageDescription" = "Απαιτείται πρόσβαση στην κάμερα για τη σάρωση καρτών ή εγγράφων και την αναγνώριση του κειμένου τους.";
 
-/* Face ID permission (secure memos) */
-"NSFaceIDUsageDescription" = "Απαιτείται Face ID για πρόσβαση στις ασφαλείς σημειώσεις.";
+/* Face ID permission (secure snippets) */
+"NSFaceIDUsageDescription" = "Απαιτείται Face ID για πρόσβαση στις ασφαλείς φράσεις.";

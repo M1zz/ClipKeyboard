@@ -43496,7 +43496,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Passinumerossa on 6–9 kirjainta ja numeroa"
+            "value" : "Passinumerossa on 6-9 kirjainta ja numeroa"
           }
         },
         "fr" : {
@@ -44921,7 +44921,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "움직임 줄이기"
+            "value" : "동작 줄이기"
           }
         },
         "nb" : {
@@ -45076,7 +45076,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "움직임 줄이기를 켜면 화면 효과가 차분해져요."
+            "value" : "동작 줄이기를 켜면 화면 효과가 차분해져요."
           }
         },
         "nb" : {
@@ -50936,7 +50936,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Puhelinnumerossa on 7–15 numeroa"
+            "value" : "Puhelinnumerossa on 7-15 numeroa"
           }
         },
         "fr" : {
