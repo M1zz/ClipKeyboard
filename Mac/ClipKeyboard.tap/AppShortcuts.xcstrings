@@ -42,7 +42,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopioi ${memo} ${applicationName}illa"
+            "value" : "Kopioi ${memo} sovelluksella ${applicationName}"
           }
         },
         "fr" : {
@@ -138,7 +138,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用${applicationName}拷貝${memo}"
+            "value" : "用${applicationName}複製${memo}"
           }
         },
         "ar" : {
@@ -190,7 +190,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopioi fraasi ${applicationName}ista"
+            "value" : "Kopioi fraasi sovelluksesta ${applicationName}"
           }
         },
         "fr" : {
@@ -286,7 +286,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "從${applicationName}拷貝短語"
+            "value" : "從${applicationName}複製短語"
           }
         },
         "ar" : {
@@ -338,7 +338,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikä on ${memo} ${applicationName}ssa"
+            "value" : "Mikä on ${memo} sovelluksessa ${applicationName}"
           }
         },
         "fr" : {
@@ -350,7 +350,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apa ${memo} aku di ${applicationName}"
+            "value" : "Apa ${memo} saya di ${applicationName}"
           }
         },
         "it" : {
@@ -486,7 +486,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kerro ${memo} ${applicationName}sta"
+            "value" : "Kerro ${memo} sovelluksesta ${applicationName}"
           }
         },
         "fr" : {
@@ -634,7 +634,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hae fraasi ${applicationName}sta"
+            "value" : "Hae fraasi sovelluksesta ${applicationName}"
           }
         },
         "fr" : {

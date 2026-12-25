@@ -53,7 +53,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lisää pikamuistiinpano ${applicationName}iin"
+            "value" : "Lisää pikamuistiinpano sovellukseen ${applicationName}"
           }
         },
         "fr" : {
@@ -205,7 +205,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tallenna leikepöytä ${applicationName}iin"
+            "value" : "Tallenna leikepöytä sovellukseen ${applicationName}"
           }
         },
         "fr" : {
@@ -289,7 +289,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lưu bộ nhớ tạm vào ${applicationName}"
+            "value" : "Lưu bảng tạm vào ${applicationName}"
           }
         },
         "zh-Hans" : {
@@ -358,7 +358,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopioi ${memo} ${applicationName}ista"
+            "value" : "Kopioi ${memo} sovelluksesta ${applicationName}"
           }
         },
         "fr" : {
@@ -454,7 +454,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "從${applicationName}拷貝${memo}"
+            "value" : "從${applicationName}複製${memo}"
           }
         }
       }
@@ -501,7 +501,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopioi ${memo} ${applicationName}illa"
+            "value" : "Kopioi ${memo} sovelluksella ${applicationName}"
           }
         },
         "fr" : {
@@ -597,7 +597,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用${applicationName}拷貝${memo}"
+            "value" : "用${applicationName}複製${memo}"
           }
         }
       }
@@ -644,7 +644,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopioi fraasi ${applicationName}ista"
+            "value" : "Kopioi fraasi sovelluksesta ${applicationName}"
           }
         },
         "fr" : {
@@ -740,7 +740,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "從${applicationName}拷貝短語"
+            "value" : "從${applicationName}複製短語"
           }
         }
       }
@@ -787,7 +787,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uusi pikamuistiinpano ${applicationName}issa"
+            "value" : "Uusi pikamuistiinpano sovelluksessa ${applicationName}"
           }
         },
         "fr" : {
@@ -900,7 +900,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otevři schránku ${applicationName}"
+            "value" : "Otevři Doručené v ${applicationName}"
           }
         },
         "da" : {
@@ -932,13 +932,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abre la bandeja de ${applicationName}"
+            "value" : "Abre Recibidos de ${applicationName}"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avaa ${applicationName}in saapuneet"
+            "value" : "Avaa sovelluksen ${applicationName} saapuneet"
           }
         },
         "fr" : {
@@ -956,7 +956,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apri la posta in arrivo di ${applicationName}"
+            "value" : "Apri In arrivo di ${applicationName}"
           }
         },
         "ja" : {
@@ -986,7 +986,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otwórz skrzynkę ${applicationName}"
+            "value" : "Otwórz Odebrane w ${applicationName}"
           }
         },
         "pt-BR" : {
@@ -1051,7 +1051,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ulož do schránky ${applicationName}"
+            "value" : "Ulož do Doručených v ${applicationName}"
           }
         },
         "da" : {
@@ -1075,13 +1075,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guarda en la bandeja de ${applicationName}"
+            "value" : "Guarda en Recibidos de ${applicationName}"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tallenna ${applicationName}in saapuneisiin"
+            "value" : "Tallenna sovelluksen ${applicationName} saapuneisiin"
           }
         },
         "fr" : {
@@ -1099,7 +1099,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salva nella posta in arrivo di ${applicationName}"
+            "value" : "Salva in In arrivo di ${applicationName}"
           }
         },
         "ja" : {
@@ -1129,7 +1129,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zapisz w skrzynce ${applicationName}"
+            "value" : "Zapisz w Odebranych w ${applicationName}"
           }
         },
         "pt-BR" : {
@@ -1224,7 +1224,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tallenna kopioimani ${applicationName}iin"
+            "value" : "Tallenna kopioimani sovellukseen ${applicationName}"
           }
         },
         "fr" : {
@@ -1320,7 +1320,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "把我拷貝的內容存到${applicationName}"
+            "value" : "把我複製的內容存到${applicationName}"
           }
         }
       }
@@ -1366,7 +1366,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikä on ${memo} ${applicationName}ssa"
+            "value" : "Mikä on ${memo} sovelluksessa ${applicationName}"
           }
         },
         "fr" : {
@@ -1378,7 +1378,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apa ${memo} aku di ${applicationName}"
+            "value" : "Apa ${memo} saya di ${applicationName}"
           }
         },
         "it" : {
@@ -1508,7 +1508,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kerro ${memo} ${applicationName}sta"
+            "value" : "Kerro ${memo} sovelluksesta ${applicationName}"
           }
         },
         "fr" : {
@@ -1650,7 +1650,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hae fraasi ${applicationName}sta"
+            "value" : "Hae fraasi sovelluksesta ${applicationName}"
           }
         },
         "fr" : {
