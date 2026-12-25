@@ -115,6 +115,10 @@ struct HelpSettingsView: View {
     /// 처리방침 주소는 App Store Connect 에 등록한 것과 같아야 한다.
     private var legalSection: some View {
         Section {
+            // 내 데이터는 어디에 - 사용 기록 보내기를 끄는 스위치가 여기 있다 (LeeoKit).
+            FoldLink(destination: LeeoDataPromiseView<ClipKeyboardSpec>()) {
+                Label(LeeoDataPromiseText.entry, systemImage: AppSymbol.lockShield)
+            }
             if let url = URL(string: Constants.inAppWebURL(Constants.privacyPolicyURL)) {
                 Link(destination: url) {
                     Label(NSLocalizedString("개인정보 처리방침", comment: "Privacy policy settings entry"),
