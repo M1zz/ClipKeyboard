@@ -47,7 +47,7 @@ for L in "$@"; do
   xcrun simctl launch "$D" $BID -AppleLanguages "($L)" -AppleLocale "$L" \
     -snippetsTabStyle.v1 keyboard -ScreenshotScene warmup \
     -startedFresh.v444 NO -firstShortcut.done.v1 YES -tutorialChaptersDone.v1 YES \
-    -keyboardStageOffered.v1 YES -didYouKnow.optOut.v1 YES -ghostSuggestionsOff_v1 YES \
+    -keyboardStageOffered.v1 YES -didYouKnow.optOut.v1 YES -ghostSuggestionsOff_v1 YES -defaultSamplesInserted_v1 YES -demoSampleOfferResolved_v1 YES \
     -AppleKeyboards '("com.Ysoup.TokenMemo.ClipKeyboardExtension")' >/dev/null
   sleep 6
   xcrun simctl terminate "$D" $BID 2>/dev/null || true
@@ -62,7 +62,7 @@ for L in "$@"; do
   xcrun simctl launch "$D" $BID -AppleLanguages "($L)" -AppleLocale "$L" \
     -snippetsTabStyle.v1 keyboard -ScreenshotScene demo \
     -startedFresh.v444 NO -firstShortcut.done.v1 YES -tutorialChaptersDone.v1 YES \
-    -keyboardStageOffered.v1 YES -didYouKnow.optOut.v1 YES -ghostSuggestionsOff_v1 YES \
+    -keyboardStageOffered.v1 YES -didYouKnow.optOut.v1 YES -ghostSuggestionsOff_v1 YES -defaultSamplesInserted_v1 YES -demoSampleOfferResolved_v1 YES \
     -AppleKeyboards '("com.Ysoup.TokenMemo.ClipKeyboardExtension")' >/dev/null
   # 앱이 뜨는 데 3~5초, 한 바퀴가 18초쯤이다. 마지막 장면을 조금 더 담는다
   sleep 27

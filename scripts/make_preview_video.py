@@ -61,6 +61,50 @@ COPY = {
            ("Clip Keyboard", "Frasi rapide · Appunti")],
     "pt-BR": ["Responda na hora com um modelo", "Dados da conta com um toque", "Cole o código de rastreio que você copiou",
               ("Clip Keyboard", "Frases rápidas · Área de transferência")],
+    "cs": ["Odpovězte hned pomocí šablony",
+           "Číslo účtu jedním ťuknutím",
+           "Zkopírované číslo zásilky hned vložíte",
+           ("Clip Keyboard", "Hotové texty · Schránka")],
+    "da": ["Svar med det samme med en skabelon",
+           "Kontooplysninger med ét tryk",
+           "Indsæt det kopierede sporingsnummer",
+           ("Clip Keyboard", "Hurtige svar · Udklipsholder")],
+    "el": ["Άμεση απάντηση με πρότυπο",
+           "Στοιχεία λογαριασμού με ένα πάτημα",
+           "Επικολλήστε τον αριθμό αποστολής",
+           ("Clip Keyboard", "Έτοιμες φράσεις · Πρόχειρο")],
+    "fi": ["Vastaa heti valmiilla pohjalla",
+           "Tilitiedot yhdellä napautuksella",
+           "Liitä kopioimasi seurantanumero",
+           ("Clip Keyboard", "Vakiotekstit · Leikepöytä")],
+    "id": ["Langsung balas dengan templat",
+           "Nomor rekening sekali ketuk",
+           "Tempel nomor resi yang tadi disalin",
+           ("Clip Keyboard", "Balas cepat · Papan klip")],
+    "nb": ["Svar med en gang med en mal",
+           "Kontoopplysninger med ett trykk",
+           "Lim inn sporingsnummeret du kopierte",
+           ("Clip Keyboard", "Hurtigsvar · Utklippstavle")],
+    "nl": ["Antwoord meteen met een sjabloon",
+           "Rekeninggegevens in één tik",
+           "Plak het gekopieerde trackingnummer",
+           ("Clip Keyboard", "Snelle antwoorden · Klembord")],
+    "pl": ["Odpowiedz od razu z szablonu",
+           "Numer konta jednym stuknięciem",
+           "Wklej skopiowany numer przesyłki",
+           ("Clip Keyboard", "Gotowe teksty · Schowek")],
+    "sv": ["Svara direkt med en mall",
+           "Kontouppgifter med ett tryck",
+           "Klistra in spårningsnumret du kopierade",
+           ("Clip Keyboard", "Snabbsvar · Urklipp")],
+    "tr": ["Şablonla hemen yanıtlayın",
+           "Hesap bilgileri tek dokunuşla",
+           "Kopyaladığınız takip numarasını yapıştırın",
+           ("Clip Keyboard", "Hazır mesajlar · Pano")],
+    "ar": ["ردّ فورًا بقالب جاهز",
+           "بيانات الحساب بلمسة واحدة",
+           "ألصق رقم التتبع الذي نسخته",
+           ("Clip Keyboard", "ردود جاهزة · الحافظة")],
 }
 
 # 자막은 화면 위 제목 자리에 띠로 얹는다. 가운데는 말풍선이 차지한다.
@@ -110,6 +154,11 @@ BASE_CSS = """
 html, body { margin:0; width:886px; height:1920px; background:transparent; overflow:hidden;
   font-family:-apple-system, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", "Thonburi", sans-serif; }
 """
+# 헤드리스 Chrome 은 -apple-system 을 못 찾아 한글 글꼴로 그린다. 거기에 없는 악센트 글자만 튀므로 그 언어 글꼴을 앞에 둔다
+if LANG in {"cs", "da", "el", "fi", "id", "nb", "nl", "pl", "sv", "tr"}:
+    BASE_CSS += 'html, body { font-family:"Helvetica Neue", sans-serif; }\n'
+if LANG == "ar":      # 오른쪽부터 쓰고, 자간을 주면 이어 쓰는 글자가 끊긴다
+    BASE_CSS += 'html, body { font-family:"Geeza Pro", sans-serif; direction:rtl; } .line, .name { letter-spacing:0 !important; }\n'
 
 
 def caption_html(line: str) -> str:
