@@ -165,4 +165,21 @@ struct CursorAndClipboardTokenTests {
                     "\(token)이 autoVariableTokens에 없으면 입력 폼이 뜬다")
         }
     }
+
+    /// 넣기 단추는 카탈로그의 번역된 토큰을 꽂는다. 어느 언어로 꽂았든 값으로 바뀌어야 한다.
+    @Test("단추가 넣는 토큰은 모든 언어에서 자동 변수다")
+    func everyLocalizedTokenIsRecognized() throws {
+        let languages = Bundle.main.localizations.filter { $0 != "Base" }
+        #expect(languages.count > 20)
+        for language in languages {
+            let path = try #require(Bundle.main.path(forResource: language, ofType: "lproj"))
+            let bundle = try #require(Bundle(path: path))
+            for key in ["{날짜}", "{시간}", "{클립보드}", "{커서}"] {
+                let token = bundle.localizedString(forKey: key, value: nil, table: nil)
+                // `{data}` 는 그 언어로 쓸 때만 날짜다 — 다른 언어에서는 사용자의 빈칸 이름이다.
+                if token == "{data}" { continue }
+                #expect(TemplateVariableProcessor.autoVariableTokens.contains(token), "\(language): \(token)")
+            }
+        }
+    }
 }

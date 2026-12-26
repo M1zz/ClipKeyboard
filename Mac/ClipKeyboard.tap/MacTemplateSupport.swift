@@ -17,9 +17,25 @@ enum TemplateVariableProcessor {
     static let userCurrencyKey = DefaultsKey.userCurrency
 
     /// 모든 자동 변수 토큰. 커스텀 플레이스홀더 추출 시 이 집합은 제외한다.
-    static let autoVariableTokens: Set<String> = [
-        "{날짜}", "{date}",
-        "{시간}", "{time}",
+    /// 날짜 · 시간 토큰의 모든 언어 철자 — iPhone 의 넣기 단추가 번역된 토큰을 넣고 그 글이 Mac 으로 온다.
+    /// `TemplateVariableProcessor` 의 목록과 같아야 한다.
+    /// ⚠️ 이탈리아어 · 폴란드어 · 포르투갈어의 날짜는 `{data}` 다. 다른 언어에서는 흔한 빈칸 이름이라
+    ///    목록에 박지 않고, **지금 화면 언어가 그렇게 쓸 때만** 날짜로 본다.
+    static let dateTokens: [String] = {
+        let current = NSLocalizedString("{날짜}", comment: "Date token variable")
+        return dateSpellings.contains(current) ? dateSpellings : dateSpellings + [current]
+    }()
+    private static let dateSpellings: [String] = [
+        "{날짜}", "{date}", "{Datum}", "{dato}", "{datum}", "{fecha}", "{ngày}", "{päivämäärä}",
+        "{tanggal}", "{tarih}", "{ημερομηνία}", "{дата}", "{التاريخ}", "{วันที่}", "{日付}", "{日期}"
+    ]
+    static let timeTokens: [String] = [
+        "{시간}", "{time}", "{Uhrzeit}", "{aika}", "{giờ}", "{godzina}", "{heure}", "{hora}", "{ora}",
+        "{saat}", "{tid}", "{tijd}", "{waktu}", "{čas}", "{ώρα}", "{время}", "{الوقت}", "{เวลา}",
+        "{时间}", "{時刻}", "{時間}"
+    ]
+
+    static let autoVariableTokens: Set<String> = Set(dateTokens + timeTokens + [
         "{연도}", "{year}",
         "{월}", "{month}",
         "{일}", "{day}",
@@ -28,7 +44,7 @@ enum TemplateVariableProcessor {
         "{currency}", "{통화}",
         "{greeting_time}", "{인사}",
         "{city}", "{도시}"
-    ]
+    ])
 
     /// 자동 변수(날짜/시간/타임존 등)를 치환. 커스텀 플레이스홀더는 그대로 둔다.
     static func process(_ text: String, at reference: Date = Date()) -> String {
@@ -45,8 +61,6 @@ enum TemplateVariableProcessor {
         dateFormatter.dateFormat = "HH:mm:ss"
         let isoTime = dateFormatter.string(from: reference)
 
-        let dateTokens = ["{날짜}", "{date}"]
-        let timeTokens = ["{시간}", "{time}"]
         let yearTokens = ["{연도}", "{year}"]
         let monthTokens = ["{월}", "{month}"]
         let dayTokens = ["{일}", "{day}"]

@@ -31,14 +31,13 @@ struct TemplateEditSheet: View {
     @State private var autoVarTipToken: String?
 
     /// 날짜 토큰 - 자동(오늘) 대신 사용자가 오늘/내일/다음 주/2주 뒤/직접 선택할 수 있다.
-    private static let dateTokens: Set<String> = ["{날짜}", "{date}"]
     private var dateTokensInTemplate: [String] {
-        Self.dateTokens.filter { memo.value.contains($0) }
+        TemplateVariableProcessor.dateTokens.filter { memo.value.contains($0) }
     }
     /// 날짜를 제외한 자동 변수(시간·타임존 등) - 그대로 자동 입력되며 탭 시 안내만 표시.
     private var autoVarsInTemplate: [String] {
         TemplateVariableProcessor.autoVariableTokens
-            .subtracting(Self.dateTokens)
+            .subtracting(TemplateVariableProcessor.dateTokens)
             .filter { memo.value.contains($0) }
     }
 

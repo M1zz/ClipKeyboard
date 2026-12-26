@@ -1379,7 +1379,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar a '%@'"
+            "value" : "Añadir a '%@'"
           }
         },
         "fi" : {
@@ -1952,7 +1952,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar una frase a la categoría '%@'"
+            "value" : "Añadir una frase a la categoría '%@'"
           }
         },
         "fi" : {
@@ -3687,7 +3687,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca el botón '+' para agregar frases o texto simple que podrás usar fácilmente desde iMessage, Mail u otras apps."
+            "value" : "Toca el botón '+' para añadir frases o texto simple que podrás usar fácilmente desde iMessage, Mail u otras apps."
           }
         },
         "fi" : {
@@ -13715,7 +13715,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar %@"
+            "value" : "Añadir %@"
           }
         },
         "fi" : {
@@ -16161,7 +16161,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregado desde %@"
+            "value" : "Añadido desde %@"
           }
         },
         "fi" : {
@@ -41239,7 +41239,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionado 🌐 para cambiar"
+            "value" : "Mantén pulsado 🌐 para cambiar"
           }
         },
         "fi" : {
@@ -42724,7 +42724,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "📋 Se agregó un nuevo elemento de %@"
+            "value" : "📋 Se añadió un nuevo elemento de %@"
           }
         },
         "fi" : {
@@ -45767,7 +45767,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un video vertical de 3 segundos que puedes enviar a donde quieras."
+            "value" : "Un vídeo vertical de 3 segundos que puedes enviar a donde quieras."
           }
         },
         "fi" : {
@@ -45910,7 +45910,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingresa el PIN de 4 dígitos"
+            "value" : "Introduce el PIN de 4 dígitos"
           }
         },
         "fi" : {
@@ -48651,7 +48651,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar"
+            "value" : "Añadir"
           }
         },
         "fi" : {
@@ -48800,7 +48800,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar nuevo"
+            "value" : "Añadir nuevo"
           }
         },
         "fi" : {
@@ -48949,7 +48949,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar nota"
+            "value" : "Añadir nota"
           }
         },
         "fi" : {
@@ -49247,7 +49247,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega tus propias categorías o quita las que no uses. Los valores predeterminados varían según la región."
+            "value" : "Añade tus propias categorías o quita las que no uses. Los valores predeterminados varían según la región."
           }
         },
         "fi" : {
@@ -63466,7 +63466,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El plan gratuito ahora tiene un límite de 5 elementos. Lo que ya guardaste se conserva, pero para agregar más tendrás que mejorar tu plan o eliminar algunos."
+            "value" : "El plan gratuito ahora tiene un límite de 5 elementos. Lo que ya guardaste se conserva, pero para añadir más tendrás que mejorar tu plan o eliminar algunos."
           }
         },
         "fi" : {
@@ -68659,7 +68659,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Con el respaldo de iCloud activado, en un celular nuevo recuperas todo. El respaldo solo se guarda en tu cuenta de iCloud."
+            "value" : "Con el respaldo de iCloud activado, en un móvil nuevo recuperas todo. El respaldo solo se guarda en tu cuenta de iCloud."
           }
         },
         "fi" : {
@@ -72273,7 +72273,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Puedes agregarlo en Ajustes de iOS > General > Teclado"
+            "value" : "Puedes añadirlo en Ajustes de iOS > General > Teclado"
           }
         },
         "fi" : {
@@ -73151,7 +73151,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega el teclado ClipKeyboard en los Ajustes del iPhone. Solo tienes que hacerlo una vez."
+            "value" : "Añade el teclado ClipKeyboard en los Ajustes del iPhone. Solo tienes que hacerlo una vez."
           }
         },
         "fi" : {
@@ -75078,7 +75078,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionado para arrastrar y reordenar. Desliza a la izquierda para eliminar (los protegidos no se pueden eliminar)."
+            "value" : "Mantén pulsado para arrastrar y reordenar. Desliza a la izquierda para eliminar (los protegidos no se pueden eliminar)."
           }
         },
         "fi" : {
@@ -81919,7 +81919,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abre la app, entra a los ajustes de campos y agrega valores para '%@'"
+            "value" : "Abre la app, entra a los ajustes de campos y añade valores para '%@'"
           }
         },
         "fi" : {
@@ -103355,7 +103355,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si está activado, al presionar Enter en la ventana de la barra de menús se copia y se pega en la app al frente. Si no, Enter solo copia (usa ⌥Enter para pegar)."
+            "value" : "Si está activado, al pulsar Enter en la ventana de la barra de menús se copia y se pega en la app al frente. Si no, Enter solo copia (usa ⌥Enter para pegar)."
           }
         },
         "fi" : {
@@ -108808,7 +108808,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar al final del valor"
+            "value" : "Añadir al final del valor"
           }
         },
         "fi" : {
@@ -109523,7 +109523,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingresa un valor"
+            "value" : "Introduce un valor"
           }
         },
         "fi" : {
@@ -109810,7 +109810,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar valor"
+            "value" : "Añadir valor"
           }
         },
         "fi" : {
@@ -110096,7 +110096,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se agregó a los valores"
+            "value" : "Se añadió a los valores"
           }
         },
         "fi" : {
@@ -110526,7 +110526,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega valores y llámalos con { } en una frase"
+            "value" : "Añade valores y llámalos con { } en una frase"
           }
         },
         "fi" : {
@@ -111254,7 +111254,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingresa un valor"
+            "value" : "Introduce un valor"
           }
         },
         "fi" : {
@@ -111397,7 +111397,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingresa un valor"
+            "value" : "Introduce un valor"
           }
         },
         "fi" : {
@@ -111827,7 +111827,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aún no hay valores.\nAgrégalos al usar la plantilla."
+            "value" : "Aún no hay valores.\nAñádelos al usar la plantilla."
           }
         },
         "fi" : {
@@ -126148,13 +126148,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Todas las funciones estuvieron abiertas sin costo. El plan gratuito se aplica en %d día. Tus frases guardadas no se borran."
+                  "value" : "Todas las funciones estuvieron abiertas sin coste. El plan gratuito se aplica en %d día. Tus frases guardadas no se borran."
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Todas las funciones estuvieron abiertas sin costo. El plan gratuito se aplica en %d días. Tus frases guardadas no se borran."
+                  "value" : "Todas las funciones estuvieron abiertas sin coste. El plan gratuito se aplica en %d días. Tus frases guardadas no se borran."
                 }
               }
             }
@@ -126445,7 +126445,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todas las funciones estuvieron abiertas sin costo. Ahora se aplica el plan gratuito. Tus frases guardadas no se borran."
+            "value" : "Todas las funciones estuvieron abiertas sin coste. Ahora se aplica el plan gratuito. Tus frases guardadas no se borran."
           }
         },
         "fi" : {
@@ -132478,7 +132478,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar funciones"
+            "value" : "Añadir funciones"
           }
         },
         "fi" : {
@@ -136545,7 +136545,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionado para copiar"
+            "value" : "Mantén pulsado para copiar"
           }
         },
         "fi" : {
@@ -136688,7 +136688,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionado para abrir la lista de teclados, con emoji incluido"
+            "value" : "Mantén pulsado para abrir la lista de teclados, con emoji incluido"
           }
         },
         "fi" : {
@@ -136831,7 +136831,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantener presionado para seleccionar, copiar, volver y pegar. Todo ese trámite."
+            "value" : "Mantener pulsado para seleccionar, copiar, volver y pegar. Todo ese trámite."
           }
         },
         "fi" : {
@@ -140430,7 +140430,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega al menos una parte de fecha u hora"
+            "value" : "Añade al menos una parte de fecha u hora"
           }
         },
         "fi" : {
@@ -144461,7 +144461,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar más contenido"
+            "value" : "Añadir más contenido"
           }
         },
         "fi" : {
@@ -144611,7 +144611,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar contenido"
+            "value" : "Añadir contenido"
           }
         },
         "fi" : {
@@ -145040,7 +145040,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si agregas más contenido, se vuelve una frase tipo pila"
+            "value" : "Si añades más contenido, se vuelve una frase tipo pila"
           }
         },
         "fi" : {
@@ -145326,7 +145326,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si agregas más contenido, se vuelve una pila. Se escribe en orden desde el teclado."
+            "value" : "Si añades más contenido, se vuelve una pila. Se escribe en orden desde el teclado."
           }
         },
         "fi" : {
@@ -147067,7 +147067,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La foto que agregaste se eliminará. El original en tu fototeca no se toca."
+            "value" : "La foto que añadiste se eliminará. El original en tu fototeca no se toca."
           }
         },
         "fi" : {
@@ -149105,7 +149105,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Júntalas en una sola tecla que ingresa el siguiente valor en cada toque"
+            "value" : "Júntalas en una sola tecla que introduce el siguiente valor en cada toque"
           }
         },
         "fi" : {
@@ -150535,7 +150535,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca para insertar. Mantén presionado para copiar al portapapeles"
+            "value" : "Toca para insertar. Mantén pulsado para copiar al portapapeles"
           }
         },
         "fi" : {
@@ -151107,7 +151107,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca para agregar una frase con este nombre"
+            "value" : "Toca para añadir una frase con este nombre"
           }
         },
         "fi" : {
@@ -151250,7 +151250,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca para agregar con este nombre"
+            "value" : "Toca para añadir con este nombre"
           }
         },
         "fi" : {
@@ -151393,7 +151393,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca para llenar y agregar"
+            "value" : "Toca para llenar y añadir"
           }
         },
         "fi" : {
@@ -151536,7 +151536,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca para probar a agregar"
+            "value" : "Toca para probar a añadir"
           }
         },
         "fi" : {
@@ -158342,7 +158342,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ingresa el siguiente valor en orden"
+            "value" : "introduce el siguiente valor en orden"
           }
         },
         "fi" : {
@@ -161078,7 +161078,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se agregaron %1$d frases y se actualizaron %2$d (%3$d en total).\nSe importaron %4$d pilas, %5$d imágenes y %6$d categorías."
+            "value" : "Se añadieron %1$d frases y se actualizaron %2$d (%3$d en total).\nSe importaron %4$d pilas, %5$d imágenes y %6$d categorías."
           }
         },
         "fi" : {
@@ -167756,7 +167756,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca una vez una frase de la lista para escuchar la categoría, el título y el contenido. Toca dos veces para copiarla al portapapeles.\n\nDesliza hacia arriba o abajo para elegir más acciones, como «Agregar a favoritos» o «Eliminar»."
+            "value" : "Toca una vez una frase de la lista para escuchar la categoría, el título y el contenido. Toca dos veces para copiarla al portapapeles.\n\nDesliza hacia arriba o abajo para elegir más acciones, como «Añadir a favoritos» o «Eliminar»."
           }
         },
         "fi" : {
@@ -170475,7 +170475,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar frase"
+            "value" : "Añadir frase"
           }
         },
         "fi" : {
@@ -174936,7 +174936,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionada una frase para copiarla"
+            "value" : "Mantén pulsada una frase para copiarla"
           }
         },
         "fi" : {
@@ -175085,7 +175085,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionada una frase para convertirla en plantilla"
+            "value" : "Mantén pulsada una frase para convertirla en plantilla"
           }
         },
         "fi" : {
@@ -175812,7 +175812,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Al crear una frase, toca Escanear texto, toma una foto y pasa el dedo sobre la parte que necesitas. Solo ese texto entra como valor: el número de cuenta de una libreta, o el teléfono de una tarjeta de presentación."
+            "value" : "Al crear una frase, toca Escanear texto, haz una foto y pasa el dedo sobre la parte que necesitas. Solo ese texto entra como valor: el número de cuenta de una libreta, o el teléfono de una tarjeta de presentación."
           }
         },
         "fi" : {
@@ -176682,7 +176682,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si marcas una frase como segura, se abre solo con Face ID. Si prestas tu celular un momento, esa no se ve."
+            "value" : "Si marcas una frase como segura, se abre solo con Face ID. Si prestas tu móvil un momento, esa no se ve."
           }
         },
         "fi" : {
@@ -177255,7 +177255,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega frases a tus favoritos"
+            "value" : "Añade frases a tus favoritos"
           }
         },
         "fi" : {
@@ -177404,7 +177404,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se pudieron agregar las frases. Inténtalo de nuevo más tarde."
+            "value" : "No se pudieron añadir las frases. Inténtalo de nuevo más tarde."
           }
         },
         "fi" : {
@@ -177547,7 +177547,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Al agregar una frase, primero aparece un espacio vacío y el editor se abre encima. Así ves dónde quedará."
+            "value" : "Al añadir una frase, primero aparece un espacio vacío y el editor se abre encima. Así ves dónde quedará."
           }
         },
         "fi" : {
@@ -178983,7 +178983,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar 5 respuestas listas"
+            "value" : "Añadir 5 respuestas listas"
           }
         },
         "fi" : {
@@ -179126,7 +179126,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se agregaron 5 respuestas"
+            "value" : "Se añadieron 5 respuestas"
           }
         },
         "fi" : {
@@ -185595,7 +185595,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingresa el mismo PIN una vez más."
+            "value" : "Introduce el mismo PIN una vez más."
           }
         },
         "fi" : {
@@ -186024,7 +186024,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reducir movimiento: actívalo en ajustes, agrega a favoritos → confirma que el corazón se desvanece sin moverse."
+            "value" : "Reducir movimiento: actívalo en ajustes, añade a favoritos → confirma que el corazón se desvanece sin moverse."
           }
         },
         "fi" : {
@@ -199581,7 +199581,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reconoce el texto de una captura de notas o de una foto de tarjeta y lo agrega al campo de arriba. En fotos de tarjeta, detecta el número y la fecha de vencimiento automáticamente."
+            "value" : "Reconoce el texto de una captura de notas o de una foto de tarjeta y lo añade al campo de arriba. En fotos de tarjeta, detecta el número y la fecha de vencimiento automáticamente."
           }
         },
         "fi" : {
@@ -203637,7 +203637,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada categoría termina con una tarjeta para agregar"
+            "value" : "Cada categoría termina con una tarjeta para añadir"
           }
         },
         "fi" : {
@@ -205079,7 +205079,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca la lista con dos dedos para abrir la selección. También está en el panel al mantener presionada una tarjeta"
+            "value" : "Toca la lista con dos dedos para abrir la selección. También está en el panel al mantener pulsada una tarjeta"
           }
         },
         "fi" : {
@@ -217460,7 +217460,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ahora puedes agregar y borrar tu propia imagen de fondo desde Ajustes. Antes solo estaba en el selector de la lista"
+            "value" : "Ahora puedes añadir y borrar tu propia imagen de fondo desde Ajustes. Antes solo estaba en el selector de la lista"
           }
         },
         "fi" : {
@@ -221347,7 +221347,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No hay datos para respaldar. Agrega una frase e inténtalo de nuevo."
+            "value" : "No hay datos para respaldar. Añade una frase e inténtalo de nuevo."
           }
         },
         "fi" : {
@@ -222068,7 +222068,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Presiona"
+            "value" : "Pulsa"
           }
         },
         "fi" : {
@@ -228412,7 +228412,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingresa el PIN de seguridad"
+            "value" : "Introduce el PIN de seguridad"
           }
         },
         "fi" : {
@@ -228984,7 +228984,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingresa el PIN para bloquear las frases seguras."
+            "value" : "Introduce el PIN para bloquear las frases seguras."
           }
         },
         "fi" : {
@@ -233717,7 +233717,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copia, presiona el botón y úsalo desde el teclado"
+            "value" : "Copia, pulsa el botón y úsalo desde el teclado"
           }
         },
         "fi" : {
@@ -233860,7 +233860,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copia y solo presiona el botón"
+            "value" : "Copia y solo pulsa el botón"
           }
         },
         "fi" : {
@@ -234438,7 +234438,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pone la tecla de pegar en la fila superior. Mantén presionado para elegir solo la parte que necesitas."
+            "value" : "Pone la tecla de pegar en la fila superior. Mantén pulsado para elegir solo la parte que necesitas."
           }
         },
         "fi" : {
@@ -234581,7 +234581,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Inserta lo que copiaste. Mantén presionado para elegir solo la parte que necesitas."
+            "value" : "Inserta lo que copiaste. Mantén pulsado para elegir solo la parte que necesitas."
           }
         },
         "fi" : {
@@ -242669,7 +242669,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionada la tecla de pegar para insertar solo la parte que necesitas de lo que copiaste."
+            "value" : "Mantén pulsada la tecla de pegar para insertar solo la parte que necesitas de lo que copiaste."
           }
         },
         "fi" : {
@@ -246277,7 +246277,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionado un espacio vacío y toca «Agregar un control»"
+            "value" : "Mantén pulsado un espacio vacío y toca «Añadir un control»"
           }
         },
         "fi" : {
@@ -248366,7 +248366,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar campo"
+            "value" : "Añadir campo"
           }
         },
         "fi" : {
@@ -257723,7 +257723,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toma una foto y desliza el dedo sobre el texto que necesitas. Solo esa parte pasa como valor, por ejemplo solo el número de cuenta de una foto de tu libreta bancaria"
+            "value" : "Haz una foto y desliza el dedo sobre el texto que necesitas. Solo esa parte pasa como valor, por ejemplo solo el número de cuenta de una foto de tu libreta bancaria"
           }
         },
         "fi" : {
@@ -259740,7 +259740,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega el nuevo valor a la lista."
+            "value" : "Añade el nuevo valor a la lista."
           }
         },
         "fi" : {
@@ -261320,7 +261320,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega más contenido en una frase nueva para crear una pila"
+            "value" : "Añade más contenido en una frase nueva para crear una pila"
           }
         },
         "fi" : {
@@ -262036,7 +262036,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar categoría nueva"
+            "value" : "Añadir categoría nueva"
           }
         },
         "fi" : {
@@ -262179,7 +262179,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar a categoría nueva"
+            "value" : "Añadir a categoría nueva"
           }
         },
         "fi" : {
@@ -262915,7 +262915,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¿Agregar una variable nueva?"
+            "value" : "¿Añadir una variable nueva?"
           }
         },
         "fi" : {
@@ -263059,7 +263059,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El nuevo perfil agrega sus categorías recomendadas. Las que ya tienes se conservan."
+            "value" : "El nuevo perfil añade sus categorías recomendadas. Las que ya tienes se conservan."
           }
         },
         "fi" : {
@@ -263495,7 +263495,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Recién agregado"
+            "value" : "Recién añadido"
           }
         },
         "fi" : {
@@ -263638,7 +263638,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega un valor nuevo"
+            "value" : "Añade un valor nuevo"
           }
         },
         "fi" : {
@@ -264068,7 +264068,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar nuevo teclado…"
+            "value" : "Añadir nuevo teclado…"
           }
         },
         "fi" : {
@@ -267051,7 +267051,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se ingresaron dos valores distintos"
+            "value" : "Se introdujeron dos valores distintos"
           }
         },
         "fi" : {
@@ -269310,13 +269310,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Agregar %d línea seleccionada"
+                  "value" : "Añadir %d línea seleccionada"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Agregar %d líneas seleccionadas"
+                  "value" : "Añadir %d líneas seleccionadas"
                 }
               }
             }
@@ -272628,7 +272628,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En Ajustes, toca General ▸ Teclado ▸ Teclados ▸ Agregar teclado nuevo"
+            "value" : "En Ajustes, toca General ▸ Teclado ▸ Teclados ▸ Añadir teclado nuevo"
           }
         },
         "fi" : {
@@ -283121,7 +283121,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar pila"
+            "value" : "Añadir pila"
           }
         },
         "fi" : {
@@ -290969,7 +290969,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Convierte tu tiempo ahorrado en un video vertical de 3 segundos para tu historia"
+            "value" : "Convierte tu tiempo ahorrado en un vídeo vertical de 3 segundos para tu historia"
           }
         },
         "fi" : {
@@ -291404,7 +291404,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vista previa del video con el tiempo que ahorraste"
+            "value" : "Vista previa del vídeo con el tiempo que ahorraste"
           }
         },
         "fi" : {
@@ -292424,7 +292424,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca una frase en el teclado de abajo. Mantén presionado para copiarla."
+            "value" : "Toca una frase en el teclado de abajo. Mantén pulsado para copiarla."
           }
         },
         "fi" : {
@@ -292722,7 +292722,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega valores abajo"
+            "value" : "Añade valores abajo"
           }
         },
         "fi" : {
@@ -297211,7 +297211,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aún no hay historial de cambios. Al agregar, editar o eliminar frases, el estado anterior se guarda aquí automáticamente (últimos 10)."
+            "value" : "Aún no hay historial de cambios. Al añadir, editar o eliminar frases, el estado anterior se guarda aquí automáticamente (últimos 10)."
           }
         },
         "fi" : {
@@ -302952,7 +302952,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar un valor en la app"
+            "value" : "Añadir un valor en la app"
           }
         },
         "fi" : {
@@ -303530,7 +303530,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aunque reinstales la app o uses un celular nuevo, no se descargan datos de iCloud hasta que actives la sincronización"
+            "value" : "Aunque reinstales la app o uses un móvil nuevo, no se descargan datos de iCloud hasta que actives la sincronización"
           }
         },
         "fi" : {
@@ -305270,7 +305270,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El historial de copiado de la app y lo que guardas desde el teclado quedan en un solo lugar. Toca para escribirlo, mantén presionado para copiarlo."
+            "value" : "El historial de copiado de la app y lo que guardas desde el teclado quedan en un solo lugar. Toca para escribirlo, mantén pulsado para copiarlo."
           }
         },
         "fi" : {
@@ -308258,7 +308258,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "agregar idioma, teclado, coreano, inglés, japonés, chino, globo, agregar teclado"
+            "value" : "añadir idioma, teclado, coreano, inglés, japonés, chino, globo, añadir teclado"
           }
         },
         "fi" : {
@@ -310438,7 +310438,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lo que escribes aquí no sale de tu celular"
+            "value" : "Lo que escribes aquí no sale de tu móvil"
           }
         },
         "fi" : {
@@ -316633,7 +316633,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Creando tu video"
+            "value" : "Creando tu vídeo"
           }
         },
         "fi" : {
@@ -316776,7 +316776,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Corregimos dos casos en que la app podía cerrarse sola: al crear un video y al escribir"
+            "value" : "Corregimos dos casos en que la app podía cerrarse sola: al crear un vídeo y al escribir"
           }
         },
         "fi" : {
@@ -316919,7 +316919,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se pudo crear el video"
+            "value" : "No se pudo crear el vídeo"
           }
         },
         "fi" : {
@@ -317205,7 +317205,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Envía un recibo o un video a donde quieras con un solo botón de compartir."
+            "value" : "Envía un recibo o un vídeo a donde quieras con un solo botón de compartir."
           }
         },
         "fi" : {
@@ -317348,7 +317348,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Los recibos y videos ahora muestran primero el conteo medido y después el tiempo estimado, para que distingas cuál es cuál."
+            "value" : "Los recibos y vídeos ahora muestran primero el conteo medido y después el tiempo estimado, para que distingas cuál es cuál."
           }
         },
         "fi" : {
@@ -321858,7 +321858,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige un valor con la flecha derecha; si tocas el lado izquierdo, ingresas tu PIN y se pega"
+            "value" : "Elige un valor con la flecha derecha; si tocas el lado izquierdo, introduces tu PIN y se pega"
           }
         },
         "fi" : {
@@ -322430,7 +322430,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las imágenes que subas también se pueden elegir para otras frases y categorías. Mantén presionada una para eliminarla."
+            "value" : "Las imágenes que subas también se pueden elegir para otras frases y categorías. Mantén pulsada una para eliminarla."
           }
         },
         "fi" : {
@@ -332330,7 +332330,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esta app no tiene servidor. Tus números de cuenta y de identificación están solo en este celular, y ni nosotros podemos verlos. Sin servidor que vulnerar, no hay por dónde."
+            "value" : "Esta app no tiene servidor. Tus números de cuenta y de identificación están solo en este móvil, y ni nosotros podemos verlos. Sin servidor que vulnerar, no hay por dónde."
           }
         },
         "fi" : {
@@ -333188,7 +333188,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega este idioma al teclado"
+            "value" : "Añade este idioma al teclado"
           }
         },
         "fi" : {
@@ -336066,7 +336066,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tócala. Se ingresa tal como está escrita."
+            "value" : "Tócala. Se introduce tal como está escrita."
           }
         },
         "fi" : {
@@ -343060,7 +343060,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar frase con imagen"
+            "value" : "Añadir frase con imagen"
           }
         },
         "fi" : {
@@ -344648,7 +344648,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar imagen"
+            "value" : "Añadir imagen"
           }
         },
         "fi" : {
@@ -345371,7 +345371,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega una imagen"
+            "value" : "Añade una imagen"
           }
         },
         "fi" : {
@@ -348657,7 +348657,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ya puedes traer tus frases directo desde el teclado.\nAbre el teclado y mantén presionado 🌐 para cambiar a ClipKeyboard."
+            "value" : "Ya puedes traer tus frases directo desde el teclado.\nAbre el teclado y mantén pulsado 🌐 para cambiar a ClipKeyboard."
           }
         },
         "fi" : {
@@ -355400,7 +355400,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No es necesario escribir nada ahora. Puedes agregar más en la app cuando quieras."
+            "value" : "No es necesario escribir nada ahora. Puedes añadir más en la app cuando quieras."
           }
         },
         "fi" : {
@@ -357304,7 +357304,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Categorías que se agregarán"
+            "value" : "Categorías que se añadirán"
           }
         },
         "fi" : {
@@ -358176,7 +358176,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Los elementos con el candado activado se guardan cifrados como frases seguras. Mantén presionado un elemento para unirlo en una pila con el de arriba o separarla."
+            "value" : "Los elementos con el candado activado se guardan cifrados como frases seguras. Mantén pulsado un elemento para unirlo en una pila con el de arriba o separarla."
           }
         },
         "fi" : {
@@ -362942,7 +362942,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionado y arrastra para mover"
+            "value" : "Mantén pulsado y arrastra para mover"
           }
         },
         "fi" : {
@@ -374888,7 +374888,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregarlo al Centro de control"
+            "value" : "Añadirlo al Centro de control"
           }
         },
         "fi" : {
@@ -375031,7 +375031,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "También puedes agregarlo al Centro de control"
+            "value" : "También puedes añadirlo al Centro de control"
           }
         },
         "fi" : {
@@ -375603,7 +375603,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El Centro de control y los widgets ahora copian sin abrir la app. Prueba agregar el botón \"Copiar valor\" al Centro de control"
+            "value" : "El Centro de control y los widgets ahora copian sin abrir la app. Prueba a añadir el botón \"Copiar valor\" al Centro de control"
           }
         },
         "fi" : {
@@ -380643,7 +380643,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar frase a favoritos"
+            "value" : "Añadir frase a favoritos"
           }
         },
         "fi" : {
@@ -381373,7 +381373,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar a favoritos"
+            "value" : "Añadir a favoritos"
           }
         },
         "fi" : {
@@ -381516,7 +381516,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La animación del corazón al agregar a favoritos sigue el ajuste 'Reducir movimiento'. Si está activado, solo se usa un desvanecimiento, sin movimiento ni escala."
+            "value" : "La animación del corazón al añadir a favoritos sigue el ajuste 'Reducir movimiento'. Si está activado, solo se usa un desvanecimiento, sin movimiento ni escala."
           }
         },
         "fi" : {
@@ -381945,7 +381945,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aún no hay frases favoritas.\nMantén presionada una frase para agregarla a favoritos."
+            "value" : "Aún no hay frases favoritas.\nMantén pulsada una frase para añadirla a favoritos."
           }
         },
         "fi" : {
@@ -382231,7 +382231,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionado el globo para ir directo al teclado de emojis. Puedes usar otros teclados también"
+            "value" : "Mantén pulsado el globo para ir directo al teclado de emojis. Puedes usar otros teclados también"
           }
         },
         "fi" : {
@@ -389758,7 +389758,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca para escribir, mantén presionado para copiar: dentro de la app"
+            "value" : "Toca para escribir, mantén pulsado para copiar: dentro de la app"
           }
         },
         "fi" : {
@@ -395634,7 +395634,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¿Agregamos tu primera frase?"
+            "value" : "¿Añadimos tu primera frase?"
           }
         },
         "fi" : {
@@ -398062,7 +398062,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar ejemplos"
+            "value" : "Añadir ejemplos"
           }
         },
         "fi" : {
@@ -402370,7 +402370,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar"
+            "value" : "Añadir"
           }
         },
         "fi" : {
@@ -402513,7 +402513,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se pudo agregar"
+            "value" : "No se pudo añadir"
           }
         },
         "fi" : {
@@ -404385,7 +404385,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El video de Avisar a tus amigos ahora muestra en grande su equivalente en lugar del tiempo ahorrado: correr 12.5 km, 8 episodios, 3 libros, 4 maratones"
+            "value" : "El vídeo de Avisar a tus amigos ahora muestra en grande su equivalente en lugar del tiempo ahorrado: correr 12.5 km, 8 episodios, 3 libros, 4 maratones"
           }
         },
         "fi" : {
@@ -404534,7 +404534,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Al tocar Avisar a tus amigos, primero ves el video y luego decides si lo envías"
+            "value" : "Al tocar Avisar a tus amigos, primero ves el vídeo y luego decides si lo envías"
           }
         },
         "fi" : {
@@ -406828,7 +406828,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tomar una foto"
+            "value" : "Hacer una foto"
           }
         },
         "fi" : {
@@ -409584,7 +409584,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar categoría"
+            "value" : "Añadir categoría"
           }
         },
         "fi" : {
@@ -412189,7 +412189,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar a categoría"
+            "value" : "Añadir a categoría"
           }
         },
         "fi" : {
@@ -412475,7 +412475,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si agregas desde una categoría, se guarda en esa categoría"
+            "value" : "Si añades desde una categoría, se guarda en esa categoría"
           }
         },
         "fi" : {
@@ -415720,7 +415720,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si lo activas, al tocar una frase en la app no se copia, se abre el menú para editar y eliminar. Mantén presionado para copiar. El teclado sigue igual."
+            "value" : "Si lo activas, al tocar una frase en la app no se copia, se abre el menú para editar y eliminar. Mantén pulsado para copiar. El teclado sigue igual."
           }
         },
         "fi" : {
@@ -416438,7 +416438,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar combo"
+            "value" : "Añadir combo"
           }
         },
         "fi" : {
@@ -421296,7 +421296,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar ClipKeyboard"
+            "value" : "Añadir ClipKeyboard"
           }
         },
         "fi" : {
@@ -422555,7 +422555,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esto es ClipKeyboard. Guarda como frases el texto que usas seguido y escríbelo directo desde el teclado. Arriba en la pantalla está el nombre de la categoría que estás viendo. Toca dos veces para elegir otra categoría. Con el botón Agregar, arriba a la derecha, creas una frase nueva."
+            "value" : "Esto es ClipKeyboard. Guarda como frases el texto que usas seguido y escríbelo directo desde el teclado. Arriba en la pantalla está el nombre de la categoría que estás viendo. Toca dos veces para elegir otra categoría. Con el botón Añadir, arriba a la derecha, creas una frase nueva."
           }
         },
         "fi" : {
@@ -423276,7 +423276,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las teclas se ven más gruesas y se hunden al presionarlas."
+            "value" : "Las teclas se ven más gruesas y se hunden al pulsarlas."
           }
         },
         "fi" : {
@@ -423419,7 +423419,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionada una tecla y el valor llena el teclado. Las frases bloqueadas no muestran su valor."
+            "value" : "Mantén pulsada una tecla y el valor llena el teclado. Las frases bloqueadas no muestran su valor."
           }
         },
         "fi" : {
@@ -424147,7 +424147,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregado a Recientes del teclado: %@"
+            "value" : "Añadido a Recientes del teclado: %@"
           }
         },
         "fi" : {
@@ -428767,7 +428767,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar teclado"
+            "value" : "Añadir teclado"
           }
         },
         "fi" : {
@@ -429196,7 +429196,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "activar teclado, agregar teclado, instalar"
+            "value" : "activar teclado, añadir teclado, instalar"
           }
         },
         "fi" : {
@@ -431503,7 +431503,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega el teclado"
+            "value" : "Añade el teclado"
           }
         },
         "fi" : {
@@ -434505,7 +434505,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionado en el teclado para ver el valor en grande"
+            "value" : "Mantén pulsado en el teclado para ver el valor en grande"
           }
         },
         "fi" : {
@@ -435186,7 +435186,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén presionada una frase en el teclado y va al portapapeles en vez de escribirse. Útil cuando vas a pegar en otro lado."
+            "value" : "Mantén pulsada una frase en el teclado y va al portapapeles en vez de escribirse. Útil cuando vas a pegar en otro lado."
           }
         },
         "fi" : {
@@ -437202,7 +437202,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Solo cambian el grosor y la sensación al presionar. El color se elige aparte, abajo."
+            "value" : "Solo cambian el grosor y la sensación al pulsar. El color se elige aparte, abajo."
           }
         },
         "fi" : {
@@ -439491,7 +439491,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca para agregar o quitar este valor"
+            "value" : "Toca para añadir o quitar este valor"
           }
         },
         "fi" : {
@@ -439777,7 +439777,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca para llenar el contenido y agregarlo"
+            "value" : "Toca para llenar el contenido y añadirlo"
           }
         },
         "fi" : {
@@ -440933,7 +440933,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca para ingresar varios valores en orden"
+            "value" : "Toca para introducir varios valores en orden"
           }
         },
         "fi" : {
@@ -441654,7 +441654,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca para más opciones, mantén presionado para copiar al portapapeles"
+            "value" : "Toca para más opciones, mantén pulsado para copiar al portapapeles"
           }
         },
         "fi" : {
@@ -441940,7 +441940,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca para copiar al portapapeles, mantén presionado para más opciones"
+            "value" : "Toca para copiar al portapapeles, mantén pulsado para más opciones"
           }
         },
         "fi" : {
@@ -446261,7 +446261,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingresar plantilla"
+            "value" : "Introducir plantilla"
           }
         },
         "fi" : {
@@ -446553,7 +446553,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar plantilla"
+            "value" : "Añadir plantilla"
           }
         },
         "fi" : {
@@ -447132,7 +447132,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega 4 ejemplos (plantilla, pila y frase + plantilla) para probarlos. Tus frases actuales no se tocan."
+            "value" : "Añade 4 ejemplos (plantilla, pila y frase + plantilla) para probarlos. Tus frases actuales no se tocan."
           }
         },
         "fi" : {
@@ -452490,7 +452490,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si pierdes el celular, tus frases se quedan"
+            "value" : "Si pierdes el móvil, tus frases se quedan"
           }
         },
         "fi" : {
@@ -458993,7 +458993,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Borra un carácter. Mantén presionado para seguir borrando."
+            "value" : "Borra un carácter. Mantén pulsado para seguir borrando."
           }
         },
         "fi" : {
@@ -459279,7 +459279,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Varios valores en una frase: guárdalos con \"Agregar más contenido\" o trae valores de frases que ya tienes"
+            "value" : "Varios valores en una frase: guárdalos con \"Añadir más contenido\" o trae valores de frases que ya tienes"
           }
         },
         "fi" : {
@@ -461293,7 +461293,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega una fila más, para ver las frases sin desplazarte."
+            "value" : "Añade una fila más, para ver las frases sin desplazarte."
           }
         },
         "fi" : {
@@ -470399,7 +470399,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Número de celular"
+            "value" : "Número de móvil"
           }
         },
         "fi" : {
@@ -475407,7 +475407,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se pudo guardar el video. Inténtalo de nuevo"
+            "value" : "No se pudo guardar el vídeo. Inténtalo de nuevo"
           }
         },
         "fi" : {
@@ -475550,7 +475550,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se puede leer este video"
+            "value" : "No se puede leer este vídeo"
           }
         },
         "fi" : {
@@ -475693,7 +475693,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Los videos pueden durar hasta 3 minutos"
+            "value" : "Los vídeos pueden durar hasta 3 minutos"
           }
         },
         "fi" : {
@@ -475836,7 +475836,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El video es muy grande. Elige uno más corto"
+            "value" : "El vídeo es muy grande. Elige uno más corto"
           }
         },
         "fi" : {
@@ -475979,7 +475979,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El video no está en este dispositivo. Los videos no se sincronizan con iCloud"
+            "value" : "El vídeo no está en este dispositivo. Los vídeos no se sincronizan con iCloud"
           }
         },
         "fi" : {
@@ -476122,7 +476122,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El video es muy grande para copiarlo desde el teclado. Tócalo en la app para copiarlo"
+            "value" : "El vídeo es muy grande para copiarlo desde el teclado. Tócalo en la app para copiarlo"
           }
         },
         "fi" : {
@@ -476265,7 +476265,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se pudo copiar el video"
+            "value" : "No se pudo copiar el vídeo"
           }
         },
         "fi" : {
@@ -476408,7 +476408,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Video"
+            "value" : "Vídeo"
           }
         },
         "fi" : {
@@ -476551,7 +476551,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Frase de video"
+            "value" : "Frase de vídeo"
           }
         },
         "fi" : {
@@ -476694,7 +476694,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Video copiado · Pégalo"
+            "value" : "Vídeo copiado · Pégalo"
           }
         },
         "fi" : {
@@ -476837,7 +476837,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Video adjunto"
+            "value" : "Vídeo adjunto"
           }
         },
         "fi" : {
@@ -476980,7 +476980,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Video adjunto · %@"
+            "value" : "Vídeo adjunto · %@"
           }
         },
         "fi" : {
@@ -477123,7 +477123,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Adjuntar un video"
+            "value" : "Adjuntar un vídeo"
           }
         },
         "fi" : {
@@ -477266,7 +477266,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hasta 3 minutos. Al tocar la frase, se copia el video"
+            "value" : "Hasta 3 minutos. Al tocar la frase, se copia el vídeo"
           }
         },
         "fi" : {
@@ -477409,7 +477409,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preparando el video…"
+            "value" : "Preparando el vídeo…"
           }
         },
         "fi" : {
@@ -477552,7 +477552,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guarda los videos que envías seguido, tócalos en el teclado para copiarlos y pégalos en el chat."
+            "value" : "Guarda los vídeos que envías seguido, tócalos en el teclado para copiarlos y pégalos en el chat."
           }
         },
         "fi" : {
@@ -477695,7 +477695,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Videos en tus otros dispositivos"
+            "value" : "Vídeos en tus otros dispositivos"
           }
         },
         "fi" : {
@@ -477838,7 +477838,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Por ahora, el video solo está en el dispositivo donde lo agregaste. Lo pasaremos a tus otros dispositivos con iCloud."
+            "value" : "Por ahora, el vídeo solo está en el dispositivo donde lo añadiste. Lo pasaremos a tus otros dispositivos con iCloud."
           }
         },
         "fi" : {
@@ -479234,7 +479234,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "autocompletar, diccionario personal, agregar palabras, palabras sugeridas"
+            "value" : "autocompletar, diccionario personal, añadir palabras, palabras sugeridas"
           }
         },
         "fi" : {
@@ -479377,7 +479377,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar palabras (separadas por comas)"
+            "value" : "Añadir palabras (separadas por comas)"
           }
         },
         "fi" : {
@@ -483415,13 +483415,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Se agregó %d a Por ordenar"
+                  "value" : "Se añadió %d a Por ordenar"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Se agregaron %d a Por ordenar"
+                  "value" : "Se añadieron %d a Por ordenar"
                 }
               }
             }
@@ -483699,7 +483699,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Échales un vistazo y agrega a tus frases solo las que quieras"
+            "value" : "Échales un vistazo y añade a tus frases solo las que quieras"
           }
         },
         "fi" : {
@@ -484608,7 +484608,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar todas"
+            "value" : "Añadir todas"
           }
         },
         "fi" : {
@@ -484751,7 +484751,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desliza para borrar lo que no necesites y agrega el resto a tus frases"
+            "value" : "Desliza para borrar lo que no necesites y añade el resto a tus frases"
           }
         },
         "fi" : {
@@ -484894,7 +484894,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar a mis frases"
+            "value" : "Añadir a mis frases"
           }
         },
         "fi" : {
@@ -485335,7 +485335,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escanéalo con la cámara del otro celular y se abre de inmediato."
+            "value" : "Escanéalo con la cámara del otro móvil y se abre de inmediato."
           }
         },
         "fi" : {
@@ -489095,7 +489095,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lo que ya creaste sigue funcionando. Para agregar más, actualiza tu plan"
+            "value" : "Lo que ya creaste sigue funcionando. Para añadir más, actualiza tu plan"
           }
         },
         "fi" : {

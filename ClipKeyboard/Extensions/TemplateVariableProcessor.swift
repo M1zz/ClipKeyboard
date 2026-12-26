@@ -446,15 +446,37 @@ enum TemplateVariableProcessor {
     //    토큰 문구를 카탈로그에서 바꾸거나 언어를 늘리면 여기도 같이 늘린다.
 
     /// `{날짜}` 의 모든 언어 철자.
-    static let dateTokens: [String] = ["{날짜}", "{date}", "{日期}", "{дата}"]
+    /// ⚠️ 이탈리아어 · 폴란드어 · 포르투갈어의 날짜는 `{data}` 다. 다른 언어에서는 흔한 빈칸 이름이라
+    ///    목록에 박지 않고, **지금 화면 언어가 그렇게 쓸 때만** 날짜로 본다.
+    static let dateTokens: [String] = {
+        let current = NSLocalizedString("{날짜}", comment: "Date token variable")
+        return dateSpellings.contains(current) ? dateSpellings : dateSpellings + [current]
+    }()
+    private static let dateSpellings: [String] = [
+        "{날짜}", "{date}", "{Datum}", "{dato}", "{datum}", "{fecha}", "{ngày}", "{päivämäärä}",
+        "{tanggal}", "{tarih}", "{ημερομηνία}", "{дата}", "{التاريخ}", "{วันที่}", "{日付}", "{日期}"
+    ]
     /// `{시간}` 의 모든 언어 철자.
-    static let timeTokens: [String] = ["{시간}", "{time}", "{时间}", "{時間}", "{время}"]
+    static let timeTokens: [String] = [
+        "{시간}", "{time}", "{Uhrzeit}", "{aika}", "{giờ}", "{godzina}", "{heure}", "{hora}", "{ora}",
+        "{saat}", "{tid}", "{tijd}", "{waktu}", "{čas}", "{ώρα}", "{время}", "{الوقت}", "{เวลา}",
+        "{时间}", "{時刻}", "{時間}"
+    ]
 
     /// 클립보드 토큰.
-    static let clipboardTokens: [String] = ["{clipboard}", "{클립보드}", "{剪贴板}", "{剪貼簿}", "{буфер}"]
+    static let clipboardTokens: [String] = [
+        "{클립보드}", "{clipboard}", "{Zwischenablage}", "{appunti}", "{bảng tạm}", "{klembord}",
+        "{leikepöytä}", "{pano}", "{papan klip}", "{portapapeles}", "{presse-papiers}", "{schowek}",
+        "{schránka}", "{udklipsholder}", "{urklipp}", "{utklippstavle}", "{área de transferência}",
+        "{πρόχειρο}", "{буфер}", "{الحافظة}", "{คลิปบอร์ด}", "{クリップボード}", "{剪貼簿}", "{剪贴板}"
+    ]
 
     /// 커서 위치 토큰.
-    static let cursorTokens: [String] = ["{cursor}", "{커서}", "{光标}", "{光標}", "{курсор}"]
+    static let cursorTokens: [String] = [
+        "{커서}", "{cursor}", "{光標}", "{Cursor}", "{con trỏ}", "{curseur}", "{cursore}", "{imleç}",
+        "{kohdistin}", "{kursor}", "{kurzor}", "{markör}", "{markør}", "{δρομέας}", "{курсор}",
+        "{المؤشر}", "{เคอร์เซอร์}", "{カーソル}", "{光标}", "{游標}"
+    ]
 
     /// All auto-variable tokens the processor substitutes. Callers that extract
     /// custom placeholders should skip anything in this set.

@@ -31,7 +31,7 @@ struct TemplateInputSheet: View {
 
     /// 템플릿에 든 날짜 토큰 - 자동(오늘) 대신 선택 가능.
     private var dateTokensInInput: [String] {
-        ["{날짜}", "{date}"].filter { originalText.contains($0) }
+        TemplateVariableProcessor.dateTokens.filter { originalText.contains($0) }
     }
 
     /// 현재 입력값 기준 결합 미리보기.

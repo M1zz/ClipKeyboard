@@ -63,6 +63,7 @@ struct ClipKeyboardAppShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: AddQuickNoteIntent(),
             phrases: [
+                "Write a quick note in \(.applicationName)",
                 "Add a quick note to \(.applicationName)",
                 "Save to \(.applicationName) inbox",
                 "New quick note in \(.applicationName)"
@@ -73,6 +74,7 @@ struct ClipKeyboardAppShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: CaptureClipboardIntent(),
             phrases: [
+                "Save my clipboard to \(.applicationName)",
                 "Capture clipboard in \(.applicationName)",
                 "Save what I copied to \(.applicationName)"
             ],
@@ -82,6 +84,7 @@ struct ClipKeyboardAppShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: CopyClipMemoIntent(),
             phrases: [
+                "Copy one of my snippets from \(.applicationName)",
                 "Copy \(\.$memo) from \(.applicationName)",
                 "Copy \(\.$memo) with \(.applicationName)",
                 "Copy a snippet from \(.applicationName)"
@@ -92,6 +95,7 @@ struct ClipKeyboardAppShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: GetClipMemoValueIntent(),
             phrases: [
+                "Read me a snippet from \(.applicationName)",
                 "What’s my \(\.$memo) in \(.applicationName)",
                 "Tell me \(\.$memo) from \(.applicationName)",
                 "Get a snippet from \(.applicationName)"
@@ -102,6 +106,7 @@ struct ClipKeyboardAppShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: OpenQuickNoteInboxIntent(),
             phrases: [
+                "Show my inbox in \(.applicationName)",
                 "Open \(.applicationName) inbox"
             ],
             shortTitle: "Open Inbox",

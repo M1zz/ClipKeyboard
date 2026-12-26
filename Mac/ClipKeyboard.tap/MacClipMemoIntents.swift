@@ -192,6 +192,7 @@ struct ClipKeyboardTapShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: CopyClipMemoIntent(),
             phrases: [
+                "Copy one of my snippets from \(.applicationName)",
                 "Copy \(\.$memo) with \(.applicationName)",
                 "Copy a snippet from \(.applicationName)"
             ],
@@ -201,6 +202,7 @@ struct ClipKeyboardTapShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: GetClipMemoValueIntent(),
             phrases: [
+                "Read me a snippet from \(.applicationName)",
                 "What’s my \(\.$memo) in \(.applicationName)",
                 "Tell me \(\.$memo) from \(.applicationName)",
                 "Get a snippet from \(.applicationName)"
