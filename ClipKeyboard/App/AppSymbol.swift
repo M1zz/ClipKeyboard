@@ -187,7 +187,6 @@ enum AppSymbol {
     static let wifi = "wifi"
     static let personTextRectangle = "person.text.rectangle"
     static let barcode = "barcode"
-    static let ticket = "ticket"
     static let eyeSlash = "eye.slash"
     static let tramFill = "tram.fill"
     static let trash = "trash"
