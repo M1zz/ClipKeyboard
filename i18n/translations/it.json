@@ -8867,6 +8867,10 @@
     "v": "Cartelli del Wi-Fi",
     "src": "aa1d287b09"
   },
+  "와이파이에 바로 연결하고 QR 안내판까지 만들려면 마이파이": {
+    "v": "Connettiti subito e crea un cartello con QR con MyFi",
+    "src": "31deeb1068"
+  },
   "완료": {
     "v": "Fine",
     "src": "040e0a44be"

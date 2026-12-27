@@ -150,6 +150,9 @@ struct Constants {
     /// Mac 앱 페이지. Mac 에서 열면 App Store 앱이 그 페이지로 열린다.
     static let macAppStoreURL = "https://apps.apple.com/app/id\(macAppStoreID)"
 
+    /// 마이파이(`com.leeo.wifisnap`)의 App Store 페이지. 와이파이에 연결하고 QR 안내판을 만드는 우리 앱.
+    static let myFiAppStoreURL = "https://apps.apple.com/app/id6793472383"
+
     /// 개발자 이메일
     static let developerEmail = "leeo@kakao.com"
 

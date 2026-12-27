@@ -26,6 +26,13 @@ enum PhotoGuide {
         let title: String
         let detail: String
         var needsPro = false
+        /// 이 일을 더 깊이 하는 우리 앱. 줄 안에 한 줄로 선다.
+        var more: More?
+    }
+
+    struct More {
+        let title: String
+        let url: String
     }
 
     /// 사진을 읽는 세 길.
@@ -65,7 +72,10 @@ enum PhotoGuide {
             .init(id: "wifi", systemImage: AppSymbol.wifi,
                   title: NSLocalizedString("와이파이 안내", comment: "Photo guide: kind of photo, a Wi-Fi sign at a cafe or hotel"),
                   detail: NSLocalizedString("QR 코드에 든 비밀번호도, 글로 적힌 비밀번호도 찾아요.",
-                                            comment: "Photo guide: finds the Wi-Fi password whether it is inside a QR code or written as text")),
+                                            comment: "Photo guide: finds the Wi-Fi password whether it is inside a QR code or written as text"),
+                  more: .init(title: NSLocalizedString("와이파이에 바로 연결하고 QR 안내판까지 만들려면 마이파이",
+                                                       comment: "Photo guide link under the Wi-Fi row, opens the App Store page of our other app: to connect to the Wi-Fi right away and make a QR sign, get MyFi. The app is called 마이파이 in Korean and MyFi in every other language"),
+                              url: Constants.myFiAppStoreURL)),
             .init(id: "contact", systemImage: AppSymbol.personTextRectangle,
                   title: NSLocalizedString("명함", comment: "Photo guide: kind of photo, a business card"),
                   detail: NSLocalizedString("전화번호, 이메일, 링크, 주소를 찾아요.",
@@ -164,13 +174,23 @@ struct PhotoGuideView: View {
                 Text(item.detail)
                     .font(.body)
                     .foregroundColor(theme.textMuted)
+                if let more = item.more, let url = URL(string: more.url) {
+                    Link(destination: url) {
+                        Text("\(more.title) \(Image(systemName: AppSymbol.arrowUpForwardApp))")
+                            .font(.body.weight(.semibold))
+                            .multilineTextAlignment(.leading)
+                    }
+                    .buttonStyle(.borderless)   // 줄 전체가 아니라 이 글만 눌린다
+                    .padding(.top, 4)
+                }
             }
             .fixedSize(horizontal: false, vertical: true)
         } icon: {
             Image(systemName: item.systemImage)
         }
         .padding(.vertical, 4)
-        .accessibilityElement(children: .combine)
+        // 링크가 든 줄은 합치지 않는다. 합치면 VoiceOver 로 링크만 따로 고를 수 없다.
+        .accessibilityElement(children: item.more == nil ? .combine : .contain)
     }
 
     #if os(iOS)

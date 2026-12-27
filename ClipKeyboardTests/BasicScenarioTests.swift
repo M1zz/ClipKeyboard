@@ -1816,6 +1816,8 @@ final class BasicScenarioTests: XCTestCase {
                 XCTFail("\(kind.id): 안내에 더한 종류가 실제로 읽히는지 보기를 더한다")
             }
         }
+        // 와이파이를 더 잘 쓰고 싶은 사람은 마이파이로 간다(2026-12 앱 주인 요청).
+        XCTAssertEqual(PhotoGuide.kinds.filter { $0.more != nil }.map(\.id), ["wifi"])
         // 공유로 읽는 것만 Pro 다. 앱 안에서 찍어 만드는 길은 누구나 쓴다.
         XCTAssertEqual(PhotoGuide.ways.filter(\.needsPro).map(\.id), ["share"])
         // 설정에서 이름으로도, "OCR" 로도 찾는다.

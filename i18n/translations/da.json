@@ -8870,6 +8870,10 @@
     "v": "Wi-Fi-skilte",
     "src": "aa1d287b09"
   },
+  "와이파이에 바로 연결하고 QR 안내판까지 만들려면 마이파이": {
+    "v": "Opret forbindelse med det samme, og lav et QR-skilt med MyFi",
+    "src": "31deeb1068"
+  },
   "완료": {
     "v": "Færdig",
     "src": "040e0a44be"

@@ -497922,6 +497922,155 @@
           }
         }
       }
+    },
+    "와이파이에 바로 연결하고 QR 안내판까지 만들려면 마이파이" : {
+      "comment" : "Photo guide link under the Wi-Fi row, opens the App Store page of our other app: to connect to the Wi-Fi right away and make a QR sign, get MyFi. The app is called 마이파이 in Korean and MyFi in every other language",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اتصل فورًا وأنشئ لافتة برمز QR باستخدام MyFi"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připojte se hned a vytvořte cedulku s QR kódem v MyFi"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opret forbindelse med det samme, og lav et QR-skilt med MyFi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direkt verbinden und QR-Aushang erstellen mit MyFi"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Συνδεθείτε αμέσως και φτιάξτε πινακίδα QR με το MyFi"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect right away and make a QR sign with MyFi"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conéctate al momento y crea un cartel con QR con MyFi"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yhdistä heti ja tee QR-kyltti MyFi-apilla"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connectez-vous aussitôt et créez une affichette QR avec MyFi"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Langsung terhubung dan buat papan QR dengan MyFi"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connettiti subito e crea un cartello con QR con MyFi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すぐに接続して QR の案内板も作るなら MyFi"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "와이파이에 바로 연결하고 QR 안내판까지 만들려면 마이파이"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koble til med en gang og lag et QR-skilt med MyFi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meteen verbinden en een QR-bordje maken met MyFi"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Połącz się od razu i zrób tabliczkę z kodem QR w MyFi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conecte na hora e crie uma placa com QR code no MyFi"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сразу подключиться и сделать табличку с QR-кодом: MyFi"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anslut direkt och gör en QR-skylt med MyFi"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เชื่อมต่อได้ทันทีและทำป้ายคิวอาร์โค้ดด้วย MyFi"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hemen bağlanmak ve QR tabelası yapmak için MyFi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kết nối ngay và làm bảng mã QR với MyFi"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "想直接连接并制作二维码告示牌，请用 MyFi"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "想直接連線並製作 QR Code 告示牌，請用 MyFi"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"
