@@ -5,7 +5,7 @@ cd "$(dirname "$0")/.."
 OUT=$(mktemp -d)
 trap 'rm -rf "$OUT"' EXIT
 swiftc -O scripts/photo-bench/main.swift \
-  ClipKeyboardShareExtension/PhotoReader.swift Shared/CardPhotoParser.swift Shared/PhotoValueFinder.swift \
+  ClipKeyboardShareExtension/PhotoReader.swift Shared/CardPhotoParser.swift Shared/PhotoValueFinder.swift Shared/TicketPhotoParser.swift \
   $(git ls-files | grep -E '^(ClipKeyboard|Shared)/.*/?(ShortcutSuggester|CardDetails|ImageDateFinder)\.swift$') \
   -o "$OUT/bench"
 "$OUT/bench"

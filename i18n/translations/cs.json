@@ -1952,6 +1952,10 @@
     "v": "Navazující zpráva k nabídce (3 dny bez odpovědi)",
     "src": "6ebffa6321"
   },
+  "Pro가 알아서 채워 주는 것": {
+    "v": "Co za vás vyplní Pro",
+    "src": "6851fea2b2"
+  },
   "Pro는 개수 제한 없이 만들고, iCloud 백업과 기기 사이 동기화, 생체인증 잠금을 열어요.": {
     "v": "Pro umožňuje vytvářet bez omezení počtu a odemyká zálohu na iCloud, synchronizaci mezi zařízeními a biometrický zámek.",
     "src": "36fe7a5bd2"
@@ -2698,6 +2702,10 @@
     "v": "Zadejte kanu a vyberte z nabídnutých kandži.",
     "src": "b1d597c248"
   },
+  "가는 날이 다가와요": {
+    "v": "Blíží se datum vaší vstupenky",
+    "src": "739367a87a"
+  },
   "가운데 접기": {
     "v": "Zkrátit uprostřed",
     "src": "3d21906a36"
@@ -3125,6 +3133,10 @@
     "v": "Jít vybírat",
     "src": "1499570ccd"
   },
+  "공연 · 기차 · 비행기 티켓": {
+    "v": "Vstupenky, jízdenky a letenky",
+    "src": "96520d3ddb"
+  },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
     "v": "Klepněte v nabídce sdílení na „Uložit jako frázi“ a uloží se to najednou, bez další obrazovky",
     "src": "e008a1d3ab"
@@ -3132,10 +3144,6 @@
   "공유하기": {
     "v": "Sdílet",
     "src": "d41a8ed041"
-  },
-  "공유하면 찾아 주는 것": {
-    "v": "Co se najde při sdílení",
-    "src": "527f9fe9dd"
   },
   "공유한 사진에 있어도 고를 값으로 내놓지 않아요.": {
     "v": "I když je takové číslo na sdílené fotce, k uložení ho nenabídneme.",
@@ -3352,6 +3360,10 @@
   "글자를 읽으려고 사진을 밖으로 보내지 않아요. 공유한 사진의 카드번호, 계좌번호, 비밀번호는 Face ID로 잠가 담을 수 있어요.": {
     "v": "Fotka se kvůli přečtení textu nikam neposílá. Čísla karet, účtů a hesla ze sdílené fotky lze uložit zamčené pomocí Face ID.",
     "src": "951a1151ce"
+  },
+  "글자를 직접 골라 담기": {
+    "v": "Vybrat text ručně",
+    "src": "9672d36e83"
   },
   "글자를 찾지 못했어요": {
     "v": "Text nenalezen",
@@ -3704,6 +3716,10 @@
   "날짜 형식": {
     "v": "Formát data",
     "src": "11b30e4cec"
+  },
+  "날짜, 장소, 좌석, 예매번호를 찾아요. 알림을 켜 두면 하루 전과 그날 아침에 알려요.": {
+    "v": "Najde datum, místo, sedadlo a číslo rezervace. Se zapnutými oznámeními vás upozorníme den předem a ráno téhož dne.",
+    "src": "43d5833c22"
   },
   "날짜나 시각 조각이 하나는 들어가야 해요": {
     "v": "Přidejte alespoň jednu část data nebo času",
@@ -7052,6 +7068,10 @@
     "v": "Fotka",
     "src": "62462adb75"
   },
+  "사진 골라서 만들기": {
+    "v": "Nová fráze z knihovny fotek",
+    "src": "cfd7057b05"
+  },
   "사진 라이브러리에서 선택": {
     "v": "Vybrat z knihovny fotek",
     "src": "9f1d46915c"
@@ -7151,6 +7171,10 @@
   "사진에서 텍스트 추출": {
     "v": "Extrahovat text z fotky",
     "src": "edfd83dbf8"
+  },
+  "사진으로 만들기": {
+    "v": "Vytvořit z fotky",
+    "src": "34e703f4cf"
   },
   "사진을 가져오지 못했어요": {
     "v": "Fotku se nepodařilo načíst",
@@ -8948,6 +8972,10 @@
     "v": "Např. Pracovní e-mail, Bankovní účet",
     "src": "73426e48fc"
   },
+  "예매번호": {
+    "v": "Číslo rezervace",
+    "src": "a4acd5d602"
+  },
   "예시": {
     "v": "Příklad",
     "src": "84c93ac9f2"
@@ -9590,6 +9618,10 @@
   "이미 저장해 둔 값이에요": {
     "v": "Už uloženo",
     "src": "f3e8452fa3"
+  },
+  "이미 찍어 둔 사진이나 스크린샷으로도 똑같이 만들어요.": {
+    "v": "Stejně poslouží i fotka nebo snímek obrazovky, které už máte.",
+    "src": "78e3319580"
   },
   "이미 켰는데 꺼짐으로 보이면, 아래 칸에서 키보드를 한 번 띄워 보세요.": {
     "v": "Už zapnuto, ale stále je vypnuto? Zobrazte klávesnici jednou v poli níže.",
@@ -10288,6 +10320,10 @@
     "v": "Pauza mezi kapitolami je zkrácena na tři sekundy a klepnutím na odpočet ji přeskočíte",
     "src": "cd09b09662"
   },
+  "장소": {
+    "v": "Místo konání",
+    "src": "02f337da31"
+  },
   "저장": {
     "v": "Uložit",
     "src": "72af799af5"
@@ -10692,6 +10728,10 @@
   "종이에 적힌 건 옮겨 적지 말고 문지르세요": {
     "v": "Co je na papíře, nepřepisujte. Přejeďte po tom.",
     "src": "b5502d7647"
+  },
+  "좌석": {
+    "v": "Sedadlo",
+    "src": "f97215275d"
   },
   "좌우로 넘겨서 다른 기간을 보세요.": {
     "v": "Přejetím do stran zobrazíte další období.",
@@ -12396,6 +12436,10 @@
     "v": "Změňte ikonu zobrazenou na kartě kategorie na klávesnici.",
     "src": "91dbc4a57b"
   },
+  "키보드에서 한 번 누르면 채운 칸이 모두 들어가요. 알림을 켜 두면 하루 전과 그날 아침에 알리고, 지나면 지울지 물어봐요.": {
+    "v": "Jedno klepnutí na klávesnici vloží všechna vyplněná pole. Se zapnutými oznámeními vás upozorníme den předem a ráno téhož dne a po uplynutí data se zeptáme, zda frázi smazat.",
+    "src": "5ff484cd29"
+  },
   "키보드에서 해보기": {
     "v": "Vyzkoušet na klávesnici",
     "src": "dd281e8f60"
@@ -12763,6 +12807,18 @@
   "틀린 카드번호는 저장할 때 알려드려요": {
     "v": "Chybně zadané číslo karty poznáme při uložení",
     "src": "45a7a63cdc"
+  },
+  "티켓": {
+    "v": "Vstupenka",
+    "src": "bbc8bb267f"
+  },
+  "티켓 사진을 단축어로": {
+    "v": "Fráze z fotek vstupenek",
+    "src": "84c08a9a7d"
+  },
+  "티켓이 아니에요": {
+    "v": "Není to vstupenka",
+    "src": "9df6704193"
   },
   "파일 백업": {
     "v": "Záloha do souboru",

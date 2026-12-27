@@ -2573,6 +2573,12 @@
     "comment": "Scenario title: proposal follow-up",
     "h": "6ebffa6321"
   },
+  "Pro가 알아서 채워 주는 것": {
+    "ko": "Pro가 알아서 채워 주는 것",
+    "en": "What Pro fills in for you",
+    "comment": "Photo guide section: what the Pro plan recognizes in a photo and fills in by itself, whether the photo was shared or picked in the app. Keep Pro as is",
+    "h": "6851fea2b2"
+  },
   "Pro는 개수 제한 없이 만들고, iCloud 백업과 기기 사이 동기화, 생체인증 잠금을 열어요.": {
     "ko": "Pro는 개수 제한 없이 만들고, iCloud 백업과 기기 사이 동기화, 생체인증 잠금을 열어요.",
     "en": "Pro lets you make as many as you like and unlocks iCloud Backup, Cross-Device Sync and Biometric Lock.",
@@ -3677,6 +3683,12 @@
     "comment": "Roadmap item detail: kana to kanji conversion candidates",
     "h": "b1d597c248"
   },
+  "가는 날이 다가와요": {
+    "ko": "가는 날이 다가와요",
+    "en": "Your ticket is coming up",
+    "comment": "Local notification title: the day of a saved ticket (concert, movie, train, flight) is tomorrow or today",
+    "h": "739367a87a"
+  },
   "가운데 접기": {
     "ko": "가운데 접기",
     "en": "Shorten the middle",
@@ -4295,6 +4307,12 @@
     "comment": "Did-you-know action: mart",
     "h": "1499570ccd"
   },
+  "공연 · 기차 · 비행기 티켓": {
+    "ko": "공연 · 기차 · 비행기 티켓",
+    "en": "Show, train and flight tickets",
+    "comment": "Photo guide: kind of photo, a ticket for a show, movie, game, train or flight",
+    "h": "96520d3ddb"
+  },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
     "ko": "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요",
     "en": "Tap \"Save as Snippet\" in the share sheet's action list and it's saved in one go, no screen",
@@ -4306,12 +4324,6 @@
     "en": "Share",
     "comment": "Button: share",
     "h": "d41a8ed041"
-  },
-  "공유하면 찾아 주는 것": {
-    "ko": "공유하면 찾아 주는 것",
-    "en": "Found for you when you share",
-    "comment": "Photo guide section: what is found automatically in a shared photo",
-    "h": "527f9fe9dd"
   },
   "공유한 사진에 있어도 고를 값으로 내놓지 않아요.": {
     "ko": "공유한 사진에 있어도 고를 값으로 내놓지 않아요.",
@@ -4606,6 +4618,12 @@
     "en": "Your photo isn't sent anywhere to read its text. Card numbers, account numbers and passwords from a shared photo can be saved locked with Face ID.",
     "comment": "Photo guide note: the photo is not sent anywhere to read its text; card numbers, account numbers and passwords from a shared photo can be saved locked with Face ID",
     "h": "951a1151ce"
+  },
+  "글자를 직접 골라 담기": {
+    "ko": "글자를 직접 골라 담기",
+    "en": "Pick the text myself",
+    "comment": "Photo form button in the app: instead of the values found automatically, swipe over the photo to pick the text by hand",
+    "h": "9672d36e83"
   },
   "글자를 찾지 못했어요": {
     "ko": "글자를 찾지 못했어요",
@@ -5134,6 +5152,12 @@
     "en": "Date format",
     "comment": "Date format setting row title",
     "h": "11b30e4cec"
+  },
+  "날짜, 장소, 좌석, 예매번호를 찾아요. 알림을 켜 두면 하루 전과 그날 아침에 알려요.": {
+    "ko": "날짜, 장소, 좌석, 예매번호를 찾아요. 알림을 켜 두면 하루 전과 그날 아침에 알려요.",
+    "en": "Finds the date, place, seat and booking number. With notifications on, you get a reminder the day before and that morning.",
+    "comment": "Photo guide: from a ticket photo we find date, venue or route, seat and booking number; with notifications on, reminders come the day before and that morning",
+    "h": "43d5833c22"
   },
   "날짜나 시각 조각이 하나는 들어가야 해요": {
     "ko": "날짜나 시각 조각이 하나는 들어가야 해요",
@@ -9953,6 +9977,12 @@
     "comment": "Photo",
     "h": "62462adb75"
   },
+  "사진 골라서 만들기": {
+    "ko": "사진 골라서 만들기",
+    "en": "New Snippet from Photo Library",
+    "comment": "Add menu: pick a photo or screenshot already in the photo library and make a new shortcut from the text in it",
+    "h": "cfd7057b05"
+  },
   "사진 라이브러리에서 선택": {
     "ko": "사진 라이브러리에서 선택",
     "en": "Select from photo library",
@@ -10102,6 +10132,12 @@
     "en": "Extract Text from Photo",
     "comment": "Bulk import: OCR from photo library",
     "h": "edfd83dbf8"
+  },
+  "사진으로 만들기": {
+    "ko": "사진으로 만들기",
+    "en": "Make from a Photo",
+    "comment": "Photo guide button: make a snippet from a photo; opens a menu to take or pick one",
+    "h": "34e703f4cf"
   },
   "사진을 가져오지 못했어요": {
     "ko": "사진을 가져오지 못했어요",
@@ -12731,6 +12767,12 @@
     "comment": "Memo title field placeholder",
     "h": "73426e48fc"
   },
+  "예매번호": {
+    "ko": "예매번호",
+    "en": "Booking number",
+    "comment": "Ticket field label: the booking number",
+    "h": "a4acd5d602"
+  },
   "예시": {
     "ko": "예시",
     "en": "Example",
@@ -13672,6 +13714,12 @@
     "en": "Already kept",
     "comment": "Fill sheet: value already kept",
     "h": "f3e8452fa3"
+  },
+  "이미 찍어 둔 사진이나 스크린샷으로도 똑같이 만들어요.": {
+    "ko": "이미 찍어 둔 사진이나 스크린샷으로도 똑같이 만들어요.",
+    "en": "A photo or screenshot you already have works just the same.",
+    "comment": "Photo guide: the same works with a photo or screenshot you already have",
+    "h": "78e3319580"
   },
   "이미 켰는데 꺼짐으로 보이면, 아래 칸에서 키보드를 한 번 띄워 보세요.": {
     "ko": "이미 켰는데 꺼짐으로 보이면, 아래 칸에서 키보드를 한 번 띄워 보세요.",
@@ -14681,6 +14729,12 @@
     "comment": "Changelog 5.0.3 countdown",
     "h": "cd09b09662"
   },
+  "장소": {
+    "ko": "장소",
+    "en": "Place",
+    "comment": "Ticket field label: the venue, or the route for a train or flight",
+    "h": "02f337da31"
+  },
   "저장": {
     "ko": "저장",
     "en": "Save",
@@ -15280,6 +15334,12 @@
     "en": "Don't retype what's on paper. Swipe it.",
     "comment": "DYK title: photo smear",
     "h": "b5502d7647"
+  },
+  "좌석": {
+    "ko": "좌석",
+    "en": "Seat",
+    "comment": "Ticket field label: the seat",
+    "h": "f97215275d"
   },
   "좌우로 넘겨서 다른 기간을 보세요.": {
     "ko": "좌우로 넘겨서 다른 기간을 보세요.",
@@ -17723,6 +17783,12 @@
     "comment": "Category icon settings footer",
     "h": "91dbc4a57b"
   },
+  "키보드에서 한 번 누르면 채운 칸이 모두 들어가요. 알림을 켜 두면 하루 전과 그날 아침에 알리고, 지나면 지울지 물어봐요.": {
+    "ko": "키보드에서 한 번 누르면 채운 칸이 모두 들어가요. 알림을 켜 두면 하루 전과 그날 아침에 알리고, 지나면 지울지 물어봐요.",
+    "en": "One tap on the keyboard enters all the filled fields. With notifications on, you get a reminder the day before and that morning, and once the date passes we ask whether to delete it.",
+    "comment": "Share sheet footer under the ticket fields: one tap on the keyboard key enters all the filled fields; with notifications on, reminders come the day before and that morning, and after the date the app asks whether to delete it",
+    "h": "5ff484cd29"
+  },
   "키보드에서 해보기": {
     "ko": "키보드에서 해보기",
     "en": "Try it on the keyboard",
@@ -18274,6 +18340,24 @@
     "en": "We catch a mistyped card number",
     "comment": "DYK title: checksum",
     "h": "45a7a63cdc"
+  },
+  "티켓": {
+    "ko": "티켓",
+    "en": "Ticket",
+    "comment": "Default name of a snippet made from a photo of a ticket (concert, movie, train, flight)",
+    "h": "bbc8bb267f"
+  },
+  "티켓 사진을 단축어로": {
+    "ko": "티켓 사진을 단축어로",
+    "en": "Snippets from ticket photos",
+    "comment": "Roadmap item: make a snippet from a photo of a concert, movie, train or flight ticket",
+    "h": "84c08a9a7d"
+  },
+  "티켓이 아니에요": {
+    "ko": "티켓이 아니에요",
+    "en": "Not a ticket",
+    "comment": "Share sheet button: this photo is not a ticket, go back to the plain photo screen",
+    "h": "9df6704193"
   },
   "파일 백업": {
     "ko": "파일 백업",

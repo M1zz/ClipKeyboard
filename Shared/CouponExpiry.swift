@@ -28,13 +28,17 @@ enum CouponExpiry {
         return []
     }
 
-    static func requests(id: String, title: String, expiry: Date, now: Date = Date()) -> [UNNotificationRequest] {
+    /// `isTicket` 이면 티켓의 가는 날이다. 하루 전과 그날 아침에 알린다. 3일 전은 이르다.
+    static func requests(id: String, title: String, expiry: Date, isTicket: Bool = false, now: Date = Date()) -> [UNNotificationRequest] {
         let content = UNMutableNotificationContent()
-        content.title = NSLocalizedString("쿠폰 만료가 다가와요", comment: "Local notification title: a coupon saved as an image shortcut expires soon")
-        let day = expiry.formatted(date: .long, time: .omitted)
+        content.title = isTicket
+            ? NSLocalizedString("가는 날이 다가와요", comment: "Local notification title: the day of a saved ticket (concert, movie, train, flight) is tomorrow or today")
+            : NSLocalizedString("쿠폰 만료가 다가와요", comment: "Local notification title: a coupon saved as an image shortcut expires soon")
+        let hasTime = expiry != Calendar.current.startOfDay(for: expiry)
+        let day = expiry.formatted(date: .long, time: isTicket && hasTime ? .shortened : .omitted)
         content.body = title.isEmpty ? day : "\(title) · \(day)"
         content.sound = .default
-        return fireDates(for: expiry, now: now).enumerated().map { index, fireDate in
+        return fireDates(for: expiry, leads: isTicket ? [1, 0] : [3, 1], now: now).enumerated().map { index, fireDate in
             let parts = Calendar.current.dateComponents([.year, .month, .day, .hour, .minute], from: fireDate)
             return UNNotificationRequest(identifier: "\(identifierPrefix)\(id).\(index)", content: content,
                                          trigger: UNCalendarNotificationTrigger(dateMatching: parts, repeats: false))
@@ -42,8 +46,8 @@ enum CouponExpiry {
     }
 
     /// 알림을 건다. 알림을 허용하지 않았으면 조용히 실패한다. 허용은 앱이 묻는다.
-    static func schedule(id: String, title: String, expiry: Date) async {
-        for request in requests(id: id, title: title, expiry: expiry) {
+    static func schedule(id: String, title: String, expiry: Date, isTicket: Bool = false) async {
+        for request in requests(id: id, title: title, expiry: expiry, isTicket: isTicket) {
             try? await UNUserNotificationCenter.current().add(request)
         }
     }

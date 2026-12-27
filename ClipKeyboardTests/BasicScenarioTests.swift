@@ -26,6 +26,7 @@
 //
 
 import XCTest
+import UserNotifications
 import SwiftUI
 import UniformTypeIdentifiers
 import LeeoKit
@@ -1799,6 +1800,11 @@ final class BasicScenarioTests: XCTestCase {
                 XCTAssertEqual(coupon.code, "991234567801")
                 XCTAssertEqual(coupon.name, "아이스 아메리카노")
                 XCTAssertNotNil(coupon.expiry)
+            case "ticket":
+                let now = try XCTUnwrap(Calendar.current.date(from: DateComponents(year: 2026, month: 12, day: 27)))
+                let ticket = try XCTUnwrap(PhotoValueFinder.find(lines: lines(["모바일 티켓", "일시: 2027.01.15 19:30", "장소: 별빛아트홀", "좌석: 12열 7번", "예매번호: T1234567"]),
+                                                                 codes: [], now: now).ticket)
+                XCTAssertTrue(ticket.isComplete, "\(ticket)")
             case "account":
                 XCTAssertEqual(values(["국민은행 통장", "홍길동 님", "계좌번호 123456-01-123456"]), ["국민 123456-01-123456 홍길동"])
             case "wifi":
@@ -1822,6 +1828,77 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertEqual(PhotoGuide.ways.filter(\.needsPro).map(\.id), ["share"])
         // 설정에서 이름으로도, "OCR" 로도 찾는다.
         XCTAssertTrue(SettingsDirectory.search("OCR").contains { $0.id == "shortcuts.photoGuide" })
+    }
+
+    /// 티켓 사진은 날짜 · 장소 · 좌석 · 예매번호가 채워지고, 가는 날에 맞춰 알린다.
+    func test_티켓_사진은_날짜와_장소와_좌석과_예매번호가_채워진다() throws {
+        func line(_ text: String, _ x: Double, _ y: Double, _ height: Double = 0.02) -> CardPhotoLine {
+            .init(text: text, x: x, y: y, height: height)
+        }
+        let calendar = Calendar.current
+        func moment(_ y: Int, _ m: Int, _ d: Int, _ h: Int = 0, _ min: Int = 0) throws -> Date {
+            try XCTUnwrap(calendar.date(from: DateComponents(year: y, month: m, day: d, hour: h, minute: min)))
+        }
+        let now = try moment(2026, 12, 27, 10)
+        func read(_ lines: [CardPhotoLine]) -> PhotoFindings { PhotoValueFinder.find(lines: lines, codes: [], now: now) }
+
+        // 1. 공연. 예매일과 취소 기한은 가는 날이 아니고, "선물하기" 가 있어도 쿠폰이 아니다
+        let show = read([
+            line("모바일 티켓", 0.1, 0.03, 0.03), line("2027 겨울 콘서트", 0.1, 0.10, 0.05),
+            line("관람일시", 0.1, 0.20), line("2027.01.15(금) 19:30", 0.4, 0.20),
+            line("장소", 0.1, 0.25), line("별빛 체육관", 0.4, 0.25),
+            line("좌석", 0.1, 0.30), line("1층 B구역 12열 7번", 0.4, 0.30),
+            line("예매번호", 0.1, 0.35), line("T1234567890", 0.4, 0.35),
+            line("예매일 2026.12.27", 0.1, 0.40), line("취소가능일 2027.01.14 까지", 0.1, 0.45), line("선물하기", 0.1, 0.90)
+        ])
+        XCTAssertNil(show.coupon)
+        XCTAssertEqual(show.ticket, TicketScan(name: "2027 겨울 콘서트", date: try moment(2027, 1, 15, 19, 30), hasTime: true,
+                                               place: "별빛 체육관", seat: "1층 B구역 12열 7번", code: "T1234567890"))
+
+        // 2. 기차. 해가 없는 날짜는 다가올 날이고, 떠나는 시각을 쓴다
+        let train = try XCTUnwrap(read([
+            line("승차권", 0.1, 0.03, 0.04), line("1월 3일 (일)", 0.1, 0.10), line("KTX 123", 0.1, 0.15),
+            line("서울 → 부산", 0.1, 0.20, 0.05), line("09:00", 0.1, 0.25), line("11:42", 0.6, 0.25),
+            line("호차", 0.1, 0.30), line("5호차", 0.4, 0.30), line("좌석번호", 0.1, 0.35), line("7A", 0.4, 0.35)
+        ]).ticket)
+        XCTAssertEqual(train, TicketScan(name: "KTX 123", date: try moment(2027, 1, 3, 9), hasTime: true,
+                                         place: "서울 → 부산", seat: "5호차 7A"))
+
+        // 3. 비행기. 값이 이름표 아래에 있다. 타는 사람의 이름은 내놓지 않는다
+        let flight = try XCTUnwrap(read([
+            line("BOARDING PASS", 0.1, 0.03, 0.04), line("PASSENGER", 0.1, 0.10), line("HONG/GILDONG", 0.1, 0.13),
+            line("FROM", 0.1, 0.17), line("TO", 0.6, 0.17), line("ICN", 0.1, 0.21, 0.06), line("NRT", 0.6, 0.21, 0.06),
+            line("FLIGHT", 0.1, 0.30), line("DATE", 0.4, 0.30), line("TIME", 0.7, 0.30),
+            line("KE701", 0.1, 0.34), line("15JAN", 0.4, 0.34), line("10:05", 0.7, 0.34),
+            line("GATE", 0.1, 0.40), line("SEAT", 0.4, 0.40), line("23", 0.1, 0.44), line("32A", 0.4, 0.44),
+            line("BOOKING REF", 0.1, 0.50), line("ABC4DE", 0.1, 0.54)
+        ]).ticket)
+        XCTAssertEqual(flight, TicketScan(name: "KE701", date: try moment(2027, 1, 15, 10, 5), hasTime: true,
+                                          place: "ICN → NRT", seat: "32A", code: "ABC4DE"))
+
+        // 4. 영수증 · 숙소 예약 · 지난 표는 티켓이 아니다
+        XCTAssertNil(read([line("별마트", 0.1, 0.05), line("2026.12.27 14:20", 0.1, 0.1), line("주문번호 12345678", 0.1, 0.2)]).ticket)
+        XCTAssertNil(read([line("예약 확정", 0.1, 0.05), line("체크인 2027.01.10 15:00", 0.1, 0.1), line("예약번호 AB12345", 0.1, 0.2)]).ticket)
+        XCTAssertNil(read([line("영화 티켓", 0.1, 0.05), line("2026.11.01 19:00", 0.1, 0.1), line("좌석 G열 3번", 0.1, 0.2)]).ticket)
+
+        // 5. 담는 글은 한 줄에 하나씩, 빈 칸은 줄도 없다
+        let text = train.text(title: "부산 가는 기차").split(separator: "\n")
+        XCTAssertEqual(text.count, 4)
+        XCTAssertEqual(text.first, "부산 가는 기차")
+        XCTAssertEqual(text.last, "5호차 7A")
+
+        // 6. 알림은 하루 전과 그날 아침이고, 쿠폰 만료라고 말하지 않는다
+        let ticketAlerts = CouponExpiry.requests(id: "x", title: "공연", expiry: try moment(2027, 1, 15, 19, 30), isTicket: true, now: now)
+        XCTAssertEqual(ticketAlerts.compactMap { ($0.trigger as? UNCalendarNotificationTrigger)?.dateComponents.day }, [14, 15])
+        let couponAlerts = CouponExpiry.requests(id: "x", title: "커피", expiry: try moment(2027, 1, 15), now: now)
+        XCTAssertNotEqual(ticketAlerts.first?.content.title, couponAlerts.first?.content.title)
+    }
+
+    /// 사진에서 문질러 고른 글은 이름까지 지어져 있어, 맞으면 저장만 누르면 된다.
+    func test_사진에서_고른_글은_이름이_지어져_있다() {
+        XCTAssertEqual(ClipKeyboardListViewModel.suggestedTitle(forText: "hong@example.com"),
+                       ShortcutSuggester.suggest(for: "hong@example.com").title)
+        XCTAssertFalse(ClipKeyboardListViewModel.suggestedTitle(forText: "회의실은 3층 오른쪽 끝입니다").isEmpty)
     }
 
     /// 공유로 담은 카드번호도 앱에서 만든 것처럼 잠긴다. 예전에는 공유로 담으면 파일에 맨글로 놓였다.

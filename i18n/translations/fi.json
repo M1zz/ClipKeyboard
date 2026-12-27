@@ -1862,6 +1862,10 @@
     "v": "Tarjouksen jatkoviesti (3 pv ilman vastausta)",
     "src": "6ebffa6321"
   },
+  "Pro가 알아서 채워 주는 것": {
+    "v": "Mitä Pro täyttää puolestasi",
+    "src": "6851fea2b2"
+  },
   "Pro는 개수 제한 없이 만들고, iCloud 백업과 기기 사이 동기화, 생체인증 잠금을 열어요.": {
     "v": "Pro poistaa määrärajat ja avaa iCloud-varmuuskopioinnin, synkronoinnin laitteiden välillä ja biometrisen lukituksen.",
     "src": "36fe7a5bd2"
@@ -2604,6 +2608,10 @@
     "v": "Kirjoita kana ja valitse kanji-ehdotuksista.",
     "src": "b1d597c248"
   },
+  "가는 날이 다가와요": {
+    "v": "Lippusi päivä lähestyy",
+    "src": "739367a87a"
+  },
   "가운데 접기": {
     "v": "Lyhennä keskeltä",
     "src": "3d21906a36"
@@ -3025,6 +3033,10 @@
     "v": "Valitse itse",
     "src": "1499570ccd"
   },
+  "공연 · 기차 · 비행기 티켓": {
+    "v": "Konsertti-, juna- ja lentoliput",
+    "src": "96520d3ddb"
+  },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
     "v": "Napauta jakoarkin toimintolistasta ”Tallenna fraasiksi”, niin se tallentuu kerralla ilman erillistä näkymää",
     "src": "e008a1d3ab"
@@ -3032,10 +3044,6 @@
   "공유하기": {
     "v": "Jaa",
     "src": "d41a8ed041"
-  },
-  "공유하면 찾아 주는 것": {
-    "v": "Löytyy, kun jaat kuvan",
-    "src": "527f9fe9dd"
   },
   "공유한 사진에 있어도 고를 값으로 내놓지 않아요.": {
     "v": "Vaikka jaetussa kuvassa olisi sellainen, sitä ei tarjota tallennettavaksi.",
@@ -3244,6 +3252,10 @@
   "글자를 읽으려고 사진을 밖으로 보내지 않아요. 공유한 사진의 카드번호, 계좌번호, 비밀번호는 Face ID로 잠가 담을 수 있어요.": {
     "v": "Kuvaa ei lähetetä mihinkään tekstin lukemista varten. Jaetun kuvan korttinumerot, tilinumerot ja salasanat voi tallentaa Face ID:llä lukittuina.",
     "src": "951a1151ce"
+  },
+  "글자를 직접 골라 담기": {
+    "v": "Valitse teksti itse",
+    "src": "9672d36e83"
   },
   "글자를 찾지 못했어요": {
     "v": "Tekstiä ei löytynyt",
@@ -3596,6 +3608,10 @@
   "날짜 형식": {
     "v": "Päivämäärän muoto",
     "src": "11b30e4cec"
+  },
+  "날짜, 장소, 좌석, 예매번호를 찾아요. 알림을 켜 두면 하루 전과 그날 아침에 알려요.": {
+    "v": "Löytää päivän, paikan, istumapaikan ja varausnumeron. Kun ilmoitukset ovat päällä, saat muistutuksen edellisenä päivänä ja samana aamuna.",
+    "src": "43d5833c22"
   },
   "날짜나 시각 조각이 하나는 들어가야 해요": {
     "v": "Lisää vähintään yksi päivämäärän tai ajan osa",
@@ -6890,6 +6906,10 @@
     "v": "Kuva",
     "src": "62462adb75"
   },
+  "사진 골라서 만들기": {
+    "v": "Uusi fraasi kuvakirjastosta",
+    "src": "cfd7057b05"
+  },
   "사진 라이브러리에서 선택": {
     "v": "Valitse kuvakirjastosta",
     "src": "9f1d46915c"
@@ -6989,6 +7009,10 @@
   "사진에서 텍스트 추출": {
     "v": "Pura teksti kuvasta",
     "src": "edfd83dbf8"
+  },
+  "사진으로 만들기": {
+    "v": "Luo kuvasta",
+    "src": "34e703f4cf"
   },
   "사진을 가져오지 못했어요": {
     "v": "Kuvaa ei voitu hakea",
@@ -8770,6 +8794,10 @@
     "v": "Esim. Työsähköposti, Pankkitili",
     "src": "73426e48fc"
   },
+  "예매번호": {
+    "v": "Varausnumero",
+    "src": "a4acd5d602"
+  },
   "예시": {
     "v": "Esimerkki",
     "src": "84c93ac9f2"
@@ -9406,6 +9434,10 @@
   "이미 저장해 둔 값이에요": {
     "v": "Jo tallennettu",
     "src": "f3e8452fa3"
+  },
+  "이미 찍어 둔 사진이나 스크린샷으로도 똑같이 만들어요.": {
+    "v": "Myös valmis kuva tai näyttökuva käy.",
+    "src": "78e3319580"
   },
   "이미 켰는데 꺼짐으로 보이면, 아래 칸에서 키보드를 한 번 띄워 보세요.": {
     "v": "Jos olet jo ottanut sen käyttöön, mutta tila on Pois, avaa näppäimistö kerran alla olevassa kentässä.",
@@ -10094,6 +10126,10 @@
     "v": "Oppaan lukujen välinen tauko on nyt kolme sekuntia, ja laskuria napauttamalla ohitat sen",
     "src": "cd09b09662"
   },
+  "장소": {
+    "v": "Paikka",
+    "src": "02f337da31"
+  },
   "저장": {
     "v": "Tallenna",
     "src": "72af799af5"
@@ -10496,6 +10532,10 @@
   "종이에 적힌 건 옮겨 적지 말고 문지르세요": {
     "v": "Älä kirjoita paperilta uudelleen. Pyyhkäise se.",
     "src": "b5502d7647"
+  },
+  "좌석": {
+    "v": "Istumapaikka",
+    "src": "f97215275d"
   },
   "좌우로 넘겨서 다른 기간을 보세요.": {
     "v": "Pyyhkäise sivulle nähdäksesi muut jaksot.",
@@ -12170,6 +12210,10 @@
     "v": "Vaihda kuvake, joka näkyy luokkavälilehdessä näppäimistössä.",
     "src": "91dbc4a57b"
   },
+  "키보드에서 한 번 누르면 채운 칸이 모두 들어가요. 알림을 켜 두면 하루 전과 그날 아침에 알리고, 지나면 지울지 물어봐요.": {
+    "v": "Yksi napautus näppäimistöllä syöttää kaikki täytetyt kentät. Kun ilmoitukset ovat päällä, saat muistutuksen edellisenä päivänä ja samana aamuna. Päivän mentyä kysymme, poistetaanko fraasi.",
+    "src": "5ff484cd29"
+  },
   "키보드에서 해보기": {
     "v": "Kokeile näppäimistöllä",
     "src": "dd281e8f60"
@@ -12537,6 +12581,18 @@
   "틀린 카드번호는 저장할 때 알려드려요": {
     "v": "Ilmoitamme virheellisestä korttinumerosta tallennettaessa",
     "src": "45a7a63cdc"
+  },
+  "티켓": {
+    "v": "Lippu",
+    "src": "bbc8bb267f"
+  },
+  "티켓 사진을 단축어로": {
+    "v": "Fraaseja lippujen kuvista",
+    "src": "84c08a9a7d"
+  },
+  "티켓이 아니에요": {
+    "v": "Ei ole lippu",
+    "src": "9df6704193"
   },
   "파일 백업": {
     "v": "Tiedostovarmuuskopio",

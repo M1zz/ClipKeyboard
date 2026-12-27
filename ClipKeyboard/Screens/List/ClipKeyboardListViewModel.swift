@@ -1577,6 +1577,13 @@ final class ClipKeyboardListViewModel: ObservableObject {
     ///
     /// 제안기는 모양이 뚜렷한 것(이메일 도메인 · 사이트 · 은행 이름)에 강하고, 분류기는 종류를 더 많이 안다
     /// (여권번호 · 통관번호 …). 제안기가 그냥 글이라 했는데 분류기가 종류를 알면 분류기의 이름을 쓴다.
+    /// 글만 있을 때(사진에서 고른 글)의 이름.
+    static func suggestedTitle(forText text: String) -> String {
+        let classification = ClipboardClassificationService.shared.classify(content: text)
+        return suggestedTitle(for: ShortcutSuggester.suggest(for: text),
+                              detectedType: FreshClipboardPresentation.displayedType(classification.type, confidence: classification.confidence))
+    }
+
     static func suggestedTitle(for suggestion: ShortcutSuggestion, detectedType: ClipboardItemType) -> String {
         let isPlain = suggestion.kind == .text || suggestion.kind == .datedText
         if isPlain && detectedType != .text && detectedType != .image {

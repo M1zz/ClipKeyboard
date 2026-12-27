@@ -220,7 +220,6 @@ struct ClipKeyboardList: View {
     /// + 의 "사진 찍어서 만들기". 값이 서면 사진을 골라 글자를 읽는다(`PhotoTextPicker`).
     @State var photoTextSource: PhotoTextSource?
     /// 줄 목록에서 이어 담는 중인 줄들.
-    @State var photoSnippetDraft = PhotoSnippetDraft()
     #endif
     /// 사진에서 고른 글. 만들기 화면이 이 글을 내용으로 채워서 열린다.
     @State var photoPrefill: String?

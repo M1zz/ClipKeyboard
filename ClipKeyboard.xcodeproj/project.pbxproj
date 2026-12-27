@@ -7,6 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		C7A1000000000000000000F1 /* QuickShortcutSave.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8460217AE452162D125D8E0D /* QuickShortcutSave.swift */; };
+		B44F30A70F4C7B63F1C1EE01 /* PhotoValuesForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E587620CA1FAFB872BC428E /* PhotoValuesForm.swift */; };
+		5F46C99FB1AFB62DAAA6680D /* CardShareForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A3DE85F73D0277A542F67FA /* CardShareForm.swift */; };
+		B1CEB6D27389A3E5960BC7AA /* PhotoReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB8D94EC97EDC7EC6C092AC /* PhotoReader.swift */; };
+		394B357FFFF686945AC20F82 /* ShareSaveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67B2F4789D09E6465657271F /* ShareSaveView.swift */; };
+		F193877B8B690C07EBDBA612 /* ShareSaveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67B2F4789D09E6465657271F /* ShareSaveView.swift */; };
+		EE8FFBC2D7404DC0AFB5036A /* TicketShareForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADA623C7DA5D856F19357B16 /* TicketShareForm.swift */; };
+		ED400B174F58EDB9CC7D4487 /* TicketShareForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADA623C7DA5D856F19357B16 /* TicketShareForm.swift */; };
+		41A1CC01EF4CE657F73BBE64 /* TicketPhotoParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20B12FEEE5B492462722346 /* TicketPhotoParser.swift */; };
+		C708462E1878C3B5C3E8774F /* TicketPhotoParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20B12FEEE5B492462722346 /* TicketPhotoParser.swift */; };
 		A5A2DB28645BBAF9E8BB3329 /* CouponExpiry.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD671AB9F7E0935119554244 /* CouponExpiry.swift */; };
 		DE0C40FF4BC9C46D7C9A7EF7 /* CouponExpiry.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD671AB9F7E0935119554244 /* CouponExpiry.swift */; };
 		3F24DB6EAE7E2F00D195E9FA /* PhotoValueFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63374CF8FA66EA1214A156EB /* PhotoValueFinder.swift */; };
@@ -182,6 +192,7 @@
 		5902BF8EBEF271AC2729F554 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = FFEC102DB0D405F113AF6DC7 /* InfoPlist.strings */; };
 		5AAE55B3A09146619D7A38A7 /* ProBenefitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63C7CC7878D04F4491D10BC2 /* ProBenefitsView.swift */; };
 		5AE1C2D30001PHOTOTXT00000 /* PhotoTextPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE1C2D30002PHOTOTXT00000 /* PhotoTextPicker.swift */; };
+		A27D56DCB370D296C12A0209 /* PhotoSnippetMaker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17D56DCB370D296C12A0209 /* PhotoSnippetMaker.swift */; };
 		5AE1C2D30001SMEAR0000000 /* SmearTextPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE1C2D30002SMEAR0000000 /* SmearTextPickerView.swift */; };
 		5AE1C2D30003PASTE0000001 /* PasteboardReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE1C2D30004PASTE0000002 /* PasteboardReader.swift */; };
 		5AE1C2D30005PASTE0000003 /* PasteboardReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE1C2D30004PASTE0000002 /* PasteboardReader.swift */; };
@@ -499,6 +510,9 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		67B2F4789D09E6465657271F /* ShareSaveView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShareSaveView.swift; sourceTree = "<group>"; };
+		ADA623C7DA5D856F19357B16 /* TicketShareForm.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TicketShareForm.swift; sourceTree = "<group>"; };
+		E20B12FEEE5B492462722346 /* TicketPhotoParser.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TicketPhotoParser.swift; sourceTree = "<group>"; };
 		DD671AB9F7E0935119554244 /* CouponExpiry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CouponExpiry.swift; sourceTree = "<group>"; };
 		63374CF8FA66EA1214A156EB /* PhotoValueFinder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoValueFinder.swift; sourceTree = "<group>"; };
 		4E587620CA1FAFB872BC428E /* PhotoValuesForm.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoValuesForm.swift; sourceTree = "<group>"; };
@@ -662,6 +676,7 @@
 		58VF00012F0000000000000001 /* ValueFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValueFormat.swift; sourceTree = "<group>"; };
 		59F119CAE59775A57E44249A /* EditPattern.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EditPattern.swift; sourceTree = "<group>"; };
 		5AE1C2D30002PHOTOTXT00000 /* PhotoTextPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoTextPicker.swift; sourceTree = "<group>"; };
+		A17D56DCB370D296C12A0209 /* PhotoSnippetMaker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoSnippetMaker.swift; sourceTree = "<group>"; };
 		5AE1C2D30002SMEAR0000000 /* SmearTextPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmearTextPickerView.swift; sourceTree = "<group>"; };
 		5AE1C2D30004PASTE0000002 /* PasteboardReader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PasteboardReader.swift; sourceTree = "<group>"; };
 		5AE1C2D30007PHCAT0000002 /* PlaceholderCatalog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlaceholderCatalog.swift; sourceTree = "<group>"; };
@@ -1036,6 +1051,9 @@
 				BC52DC554D98D4D0C05453B4 /* CardPhotoParser.swift */,
 				DD671AB9F7E0935119554244 /* CouponExpiry.swift */,
 				63374CF8FA66EA1214A156EB /* PhotoValueFinder.swift */,
+				67B2F4789D09E6465657271F /* ShareSaveView.swift */,
+				ADA623C7DA5D856F19357B16 /* TicketShareForm.swift */,
+				E20B12FEEE5B492462722346 /* TicketPhotoParser.swift */,
 				FCDABEB164AFA0FD310AF2C3 /* CardDetails.swift */,
 			);
 			path = Shared;
@@ -1454,6 +1472,7 @@
 				616238CD1282F3D06FC7E36A /* BulkImportKeyPreview.swift */,
 				616238CD1282F3D06FC7E36B /* PhotoValuePicker.swift */,
 				5AE1C2D30002PHOTOTXT00000 /* PhotoTextPicker.swift */,
+				A17D56DCB370D296C12A0209 /* PhotoSnippetMaker.swift */,
 				5AE1C2D30002SMEAR0000000 /* SmearTextPickerView.swift */,
 				616238CD1282F3D06FC7E36D /* ShortcutMartFillView.swift */,
 				616238CD1282F3D06FC7E36C /* ShortcutMartView.swift */,
@@ -1905,6 +1924,9 @@
 				94420F4B75B1BB83301C873C /* CardPhotoParser.swift in Sources */,
 				DE0C40FF4BC9C46D7C9A7EF7 /* CouponExpiry.swift in Sources */,
 				F3141482D89853E56C9A4C81 /* PhotoValueFinder.swift in Sources */,
+				394B357FFFF686945AC20F82 /* ShareSaveView.swift in Sources */,
+				EE8FFBC2D7404DC0AFB5036A /* TicketShareForm.swift in Sources */,
+				41A1CC01EF4CE657F73BBE64 /* TicketPhotoParser.swift in Sources */,
 				0BFC9663A6412BBAC3F2FA4C /* PhotoValuesForm.swift in Sources */,
 				938E894D5B0CD516D51A8698 /* ImageDateFinder.swift in Sources */,
 				C87E03C243570776DCC37481 /* CardDetails.swift in Sources */,
@@ -2139,6 +2161,7 @@
 				0D09EE54F35B63F09270E523 /* BulkImportKeyPreview.swift in Sources */,
 				0D09EE54F35B63F09270E524 /* PhotoValuePicker.swift in Sources */,
 				5AE1C2D30001PHOTOTXT00000 /* PhotoTextPicker.swift in Sources */,
+				A27D56DCB370D296C12A0209 /* PhotoSnippetMaker.swift in Sources */,
 				5AE1C2D30001SMEAR0000000 /* SmearTextPickerView.swift in Sources */,
 				0D09EE54F35B63F09270E526 /* ShortcutMartFillView.swift in Sources */,
 				0D09EE54F35B63F09270E525 /* ShortcutMartView.swift in Sources */,
@@ -2292,6 +2315,13 @@
 				403BDBDE45935F4FCBDDB312 /* CardPhotoParser.swift in Sources */,
 				A5A2DB28645BBAF9E8BB3329 /* CouponExpiry.swift in Sources */,
 				3F24DB6EAE7E2F00D195E9FA /* PhotoValueFinder.swift in Sources */,
+				C7A1000000000000000000F1 /* QuickShortcutSave.swift in Sources */,
+				B44F30A70F4C7B63F1C1EE01 /* PhotoValuesForm.swift in Sources */,
+				5F46C99FB1AFB62DAAA6680D /* CardShareForm.swift in Sources */,
+				B1CEB6D27389A3E5960BC7AA /* PhotoReader.swift in Sources */,
+				F193877B8B690C07EBDBA612 /* ShareSaveView.swift in Sources */,
+				ED400B174F58EDB9CC7D4487 /* TicketShareForm.swift in Sources */,
+				C708462E1878C3B5C3E8774F /* TicketPhotoParser.swift in Sources */,
 				CCF6AA6B247A7F5618BB6D23 /* CardDetails.swift in Sources */,
 				E8460273ADF1F9EB11D24807 /* ImageDateFinder.swift in Sources */,
 				51D03F227B014CA52E5241DA /* ImageDateReminderCenter.swift in Sources */,

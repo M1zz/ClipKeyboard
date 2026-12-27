@@ -37,13 +37,14 @@ struct CouponScan: Equatable {
 }
 
 struct PhotoFindings: Equatable {
+    var ticket: TicketScan?
     var coupon: CouponScan?
     /// 모양을 알아본 값.
     var values: [PhotoValue] = []
     /// 그 밖에 적힌 줄들.
     var otherLines: [PhotoValue] = []
 
-    var isEmpty: Bool { coupon == nil && values.isEmpty && otherLines.isEmpty }
+    var isEmpty: Bool { ticket == nil && coupon == nil && values.isEmpty && otherLines.isEmpty }
 }
 
 enum PhotoValueFinder {
@@ -74,7 +75,10 @@ enum PhotoValueFinder {
             let suggestion = ShortcutSuggester.suggest(for: text)
             others.append(PhotoValue(label: suggestion.title, text: text, isSensitive: suggestion.isSensitive))
         }
-        return PhotoFindings(coupon: coupon(lines: safe, whole: whole, codes: codes, now: now, calendar: calendar),
+        // 티켓을 먼저 본다. 예매 화면의 "선물하기" 단추가 쿠폰을 뜻하는 말로 읽힌다.
+        let ticket = TicketPhotoParser.parse(safe, codes: codes, now: now, calendar: calendar)
+        return PhotoFindings(ticket: ticket,
+                             coupon: ticket == nil ? coupon(lines: safe, whole: whole, codes: codes, now: now, calendar: calendar) : nil,
                              values: values, otherLines: others)
     }
 
@@ -208,7 +212,7 @@ enum PhotoValueFinder {
     // MARK: - 거들기
 
     /// 높이가 같은 토막을 한 줄로 잇는다. 표에서는 이름표와 값이 따로 읽힌다("송장번호"   "1234").
-    private static func joinedRows(_ lines: [CardPhotoLine]) -> [String] {
+    static func joinedRows(_ lines: [CardPhotoLine]) -> [String] {
         var rows: [[CardPhotoLine]] = []
         for line in lines {
             if let last = rows.last?.first, abs(last.y - line.y) < 0.012 {

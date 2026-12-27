@@ -4,11 +4,11 @@
 //
 //  "이미지에서 단축어로" 가 무엇을 해 주는지 한 화면에. 설정 ▸ 단축어에서 온다.
 //
-//  사진을 읽는 길이 셋(+ 메뉴 · 공유 · 한번에 정리)으로 흩어져 있고, 공유가 무엇을 알아보는지는
+//  사진을 읽는 길이 여럿(+ 메뉴 · 공유 · 한번에 정리)으로 흩어져 있고, 공유가 무엇을 알아보는지는
 //  공유해 보기 전에 알 길이 없었다(2026-12 앱 주인 요청).
 //
 //  ⚠️ 여기 적는 것은 **지금 되는 것만**이다. 알아보는 종류를 더하거나 빼면
-//     (`CardPhotoParser` · `PhotoValueFinder`) `PhotoGuide.kinds` 도 같이 고친다.
+//     (`CardPhotoParser` · `TicketPhotoParser` · `PhotoValueFinder`) `PhotoGuide.kinds` 도 같이 고친다.
 //
 
 import SwiftUI
@@ -35,13 +35,17 @@ enum PhotoGuide {
         let url: String
     }
 
-    /// 사진을 읽는 세 길.
+    /// 사진을 읽는 네 길.
     static var ways: [Item] {
         [
             .init(id: "camera", systemImage: AppSymbol.cameraViewfinder,
                   title: NSLocalizedString("사진 찍어서 만들기", comment: "Add menu: take a photo of some text (an account number, an address) and make a new shortcut from the text in it"),
                   detail: NSLocalizedString("단축어 목록의 + 안에 있어요. 찍은 사진에서 필요한 글자 위를 문지르면 그 부분만 담겨요.",
                                             comment: "Photo guide: where New Snippet from Photo is (under + in the snippet list) and what it does: swipe over the text you need and only that part is saved")),
+            .init(id: "library", systemImage: AppSymbol.photoOnRectangleAngled,
+                  title: NSLocalizedString("사진 골라서 만들기", comment: "Add menu: pick a photo or screenshot already in the photo library and make a new shortcut from the text in it"),
+                  detail: NSLocalizedString("이미 찍어 둔 사진이나 스크린샷으로도 똑같이 만들어요.",
+                                            comment: "Photo guide: the same works with a photo or screenshot you already have")),
             .init(id: "share", systemImage: AppSymbol.squareAndArrowUp,
                   title: NSLocalizedString("사진 앱에서 공유하기", comment: "Photo guide: way to start, share a photo from Apple's Photos app"),
                   detail: NSLocalizedString("사진 한 장을 공유하고 ClipKeyboard를 고르면 아래 값들을 알아서 찾아 줘요.",
@@ -54,7 +58,7 @@ enum PhotoGuide {
         ]
     }
 
-    /// 공유한 사진에서 알아보는 것.
+    /// 사진에서 알아서 찾아 채우는 것. 공유한 사진도, 앱에서 고른 사진도 같다.
     static var kinds: [Item] {
         [
             .init(id: "card", systemImage: AppSymbol.creditcard,
@@ -65,6 +69,10 @@ enum PhotoGuide {
                   title: NSLocalizedString("쿠폰 · 기프티콘", comment: "Photo guide: kind of photo, a coupon or mobile gift voucher"),
                   detail: NSLocalizedString("쿠폰 번호, 상품 이름, 만료일을 찾아요. 알림을 켜 두면 만료 3일 전과 하루 전에 알려요.",
                                             comment: "Photo guide: from a coupon photo we find the code, product name and expiry date; with notifications on, reminders come 3 days and 1 day before")),
+            .init(id: "ticket", systemImage: AppSymbol.ticket,
+                  title: NSLocalizedString("공연 · 기차 · 비행기 티켓", comment: "Photo guide: kind of photo, a ticket for a show, movie, game, train or flight"),
+                  detail: NSLocalizedString("날짜, 장소, 좌석, 예매번호를 찾아요. 알림을 켜 두면 하루 전과 그날 아침에 알려요.",
+                                            comment: "Photo guide: from a ticket photo we find date, venue or route, seat and booking number; with notifications on, reminders come the day before and that morning")),
             .init(id: "account", systemImage: AppSymbol.buildingColumns,
                   title: NSLocalizedString("통장", comment: "Photo guide: kind of photo, a bankbook or a slip with bank account details"),
                   detail: NSLocalizedString("은행, 계좌번호, 예금주를 한 줄로 담아요.",
@@ -114,7 +122,7 @@ struct PhotoGuideView: View {
     #if os(iOS)
     @State private var photoSource: PhotoTextSource?
     @State private var isRecognizing = false
-    @State private var draft = PhotoSnippetDraft()
+    @State private var savedName: String?
     /// 사진에서 고른 글. 값이 서면 새 단축어 화면이 뜬다.
     @State private var picked: PickedText?
 
@@ -127,19 +135,27 @@ struct PhotoGuideView: View {
     var body: some View {
         List {
             section(NSLocalizedString("시작하는 곳", comment: "Photo guide section: where to start"), PhotoGuide.ways)
-            section(NSLocalizedString("공유하면 찾아 주는 것", comment: "Photo guide section: what is found automatically in a shared photo"), PhotoGuide.kinds)
+            section(NSLocalizedString("Pro가 알아서 채워 주는 것", comment: "Photo guide section: what the Pro plan recognizes in a photo and fills in by itself, whether the photo was shared or picked in the app. Keep Pro as is"), PhotoGuide.kinds)
             section(NSLocalizedString("알아 두세요", comment: "Photo guide section: good to know"), PhotoGuide.notes)
         }
         .settingsCategoryChrome(title: NSLocalizedString("이미지에서 단축어로", comment: "Photo guide title and settings row: turning the text in an image into a snippet"))
         #if os(iOS)
         .safeAreaInset(edge: .bottom) { tryButton }
-        .photoTextPicker(source: $photoSource, isRecognizing: $isRecognizing,
-                         onPick: { open(draft.pick($0)) },
-                         onAppend: { draft.append($0) },
-                         onLineListClosed: { open(draft.finish()) })
+        .photoSnippetMaker(source: $photoSource, isRecognizing: $isRecognizing,
+                           onText: { open($0) },
+                           onSaved: { name in
+                               // 여기서 알렸다. 목록으로 돌아가 또 알리지 않는다.
+                               AppGroup.defaults?.removeObject(forKey: DefaultsKey.sharedShortcutPendingTitle)
+                               savedName = name
+                           })
+        .alert(String(format: NSLocalizedString("'%@' 단축어로 저장했어요", comment: "Saved clipboard as memo toast"), savedName ?? ""),
+               isPresented: Binding(get: { savedName != nil }, set: { if !$0 { savedName = nil } })) {
+            Button(NSLocalizedString("확인", comment: "Confirm")) {}
+        }
         .sheet(item: $picked) { picked in
             NavigationStack {
-                MemoAdd(insertedValue: picked.text, insertedCategory: "텍스트")
+                MemoAdd(insertedKeyword: ClipKeyboardListViewModel.suggestedTitle(forText: picked.text),
+                        insertedValue: picked.text, insertedCategory: "텍스트")
                     .toolbar {
                         ToolbarItem(placement: .topBarLeading) {
                             Button(NSLocalizedString("취소", comment: "Cancel")) { self.picked = nil }
@@ -197,15 +213,23 @@ struct PhotoGuideView: View {
     // MARK: - 바로 해 보기
 
     private var tryButton: some View {
-        Button {
-            HapticManager.shared.light()
-            photoSource = .preferred
+        Menu {
+            if PhotoTextSource.preferred == .camera {
+                Button { photoSource = .camera } label: {
+                    Label(NSLocalizedString("사진 찍어서 만들기", comment: "Add menu: take a photo of some text (an account number, an address) and make a new shortcut from the text in it"),
+                          systemImage: AppSymbol.cameraViewfinder)
+                }
+            }
+            Button { photoSource = .library } label: {
+                Label(NSLocalizedString("사진 골라서 만들기", comment: "Add menu: pick a photo or screenshot already in the photo library and make a new shortcut from the text in it"),
+                      systemImage: AppSymbol.photoOnRectangleAngled)
+            }
         } label: {
             Group {
                 if isRecognizing {
                     ProgressView().tint(Color.accentForeground)
                 } else {
-                    Text(NSLocalizedString("사진 찍어서 만들기", comment: "Add menu: take a photo of some text (an account number, an address) and make a new shortcut from the text in it"))
+                    Text(NSLocalizedString("사진으로 만들기", comment: "Photo guide button: make a snippet from a photo; opens a menu to take or pick one"))
                 }
             }
             .font(.headline)
@@ -214,7 +238,6 @@ struct PhotoGuideView: View {
             .padding(.vertical, 14)
             .background(Color.accentColor, in: RoundedRectangle(cornerRadius: theme.radiusMd, style: .continuous))
         }
-        .buttonStyle(.squish)
         .disabled(isRecognizing)
         .padding(.horizontal, 20)
         .padding(.vertical, 8)
@@ -222,8 +245,7 @@ struct PhotoGuideView: View {
     }
 
     /// ⚠️ 고르는 시트가 닫히는 중에 다음 시트를 띄우면 삼켜진다. 닫힘을 기다렸다 연다.
-    private func open(_ text: String?) {
-        guard let text else { return }
+    private func open(_ text: String) {
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { picked = PickedText(text: text) }
     }
     #endif

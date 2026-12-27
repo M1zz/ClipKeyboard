@@ -40,6 +40,10 @@ struct PhotoTextPicker: ViewModifier {
     let onAppend: (String) -> Void
     /// 줄 목록이 닫혔다. 이어 담은 줄을 모아 두었다가 이때 쓰는 쪽을 위한 것.
     var onLineListClosed: () -> Void = {}
+    /// 사진을 먼저 받아 갈 곳. nil 이면 바로 글자를 읽어 문지르는 화면으로 간다.
+    var onImage: ((UIImage) -> Void)?
+    /// 이미 고른 사진. 값이 서면 사진을 다시 고르지 않고 문지르는 화면으로 간다.
+    var pickedImage: Binding<UIImage?> = .constant(nil)
 
     /// 읽어낸 줄들. 값이 있으면 줄 목록에서 고르는 시트가 뜬다(문지르기 어려운 사람의 길).
     @State private var recognizedLines: [String]?
@@ -51,9 +55,14 @@ struct PhotoTextPicker: ViewModifier {
         content
             .sheet(item: $source) { source in
                 ImagePickerView(sourceType: source == .camera ? .camera : .photoLibrary) { image in
-                    recognizeText(in: image)
+                    if let image, let onImage { onImage(image) } else { recognizeText(in: image) }
                 }
                 .ignoresSafeArea()
+            }
+            .onChange(of: pickedImage.wrappedValue) { _, image in
+                guard let image else { return }
+                pickedImage.wrappedValue = nil
+                recognizeText(in: image)
             }
             .sheet(item: $smearSource) { source in
                 SmearTextPickerView(

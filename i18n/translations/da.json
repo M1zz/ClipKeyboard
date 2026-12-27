@@ -1862,6 +1862,10 @@
     "v": "Opfølgning på tilbud (3 dage uden svar)",
     "src": "6ebffa6321"
   },
+  "Pro가 알아서 채워 주는 것": {
+    "v": "Det udfylder Pro for dig",
+    "src": "6851fea2b2"
+  },
   "Pro는 개수 제한 없이 만들고, iCloud 백업과 기기 사이 동기화, 생체인증 잠금을 열어요.": {
     "v": "Med Pro kan du oprette ubegrænset, og du får iCloud-backup, synkronisering mellem enheder og biometrisk lås.",
     "src": "36fe7a5bd2"
@@ -2604,6 +2608,10 @@
     "v": "Skriv kana, og vælg blandt kanji-forslag.",
     "src": "b1d597c248"
   },
+  "가는 날이 다가와요": {
+    "v": "Datoen på din billet nærmer sig",
+    "src": "739367a87a"
+  },
   "가운데 접기": {
     "v": "Forkort midten",
     "src": "3d21906a36"
@@ -3025,6 +3033,10 @@
     "v": "Gå og vælg nogle",
     "src": "1499570ccd"
   },
+  "공연 · 기차 · 비행기 티켓": {
+    "v": "Billetter til koncert, tog og fly",
+    "src": "96520d3ddb"
+  },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
     "v": "Tryk på \"Gem som frase\" i delingsarkets handlingsliste, så gemmes det i ét hug, uden skærm",
     "src": "e008a1d3ab"
@@ -3032,10 +3044,6 @@
   "공유하기": {
     "v": "Del",
     "src": "d41a8ed041"
-  },
-  "공유하면 찾아 주는 것": {
-    "v": "Findes, når du deler",
-    "src": "527f9fe9dd"
   },
   "공유한 사진에 있어도 고를 값으로 내놓지 않아요.": {
     "v": "Selvom der er et på det delte billede, bliver det ikke foreslået.",
@@ -3244,6 +3252,10 @@
   "글자를 읽으려고 사진을 밖으로 보내지 않아요. 공유한 사진의 카드번호, 계좌번호, 비밀번호는 Face ID로 잠가 담을 수 있어요.": {
     "v": "Dit billede sendes ikke nogen steder hen for at læse teksten. Kortnumre, kontonumre og adgangskoder fra et delt billede kan gemmes låst med Face ID.",
     "src": "951a1151ce"
+  },
+  "글자를 직접 골라 담기": {
+    "v": "Vælg selv teksten",
+    "src": "9672d36e83"
   },
   "글자를 찾지 못했어요": {
     "v": "Ingen tekst fundet",
@@ -3596,6 +3608,10 @@
   "날짜 형식": {
     "v": "Datoformat",
     "src": "11b30e4cec"
+  },
+  "날짜, 장소, 좌석, 예매번호를 찾아요. 알림을 켜 두면 하루 전과 그날 아침에 알려요.": {
+    "v": "Finder dato, sted, sæde og bookingnummer. Med notifikationer slået til får du besked dagen før og samme morgen.",
+    "src": "43d5833c22"
   },
   "날짜나 시각 조각이 하나는 들어가야 해요": {
     "v": "Tilføj mindst én dato- eller tidsdel",
@@ -6890,6 +6906,10 @@
     "v": "Foto",
     "src": "62462adb75"
   },
+  "사진 골라서 만들기": {
+    "v": "Ny frase fra fotobiblioteket",
+    "src": "cfd7057b05"
+  },
   "사진 라이브러리에서 선택": {
     "v": "Vælg fra fotobibliotek",
     "src": "9f1d46915c"
@@ -6989,6 +7009,10 @@
   "사진에서 텍스트 추출": {
     "v": "Udtræk tekst fra foto",
     "src": "edfd83dbf8"
+  },
+  "사진으로 만들기": {
+    "v": "Opret fra foto",
+    "src": "34e703f4cf"
   },
   "사진을 가져오지 못했어요": {
     "v": "Kunne ikke hente fotoet",
@@ -8770,6 +8794,10 @@
     "v": "fx Arbejdsmail, Bankkonto",
     "src": "73426e48fc"
   },
+  "예매번호": {
+    "v": "Bookingnummer",
+    "src": "a4acd5d602"
+  },
   "예시": {
     "v": "Eksempel",
     "src": "84c93ac9f2"
@@ -9406,6 +9434,10 @@
   "이미 저장해 둔 값이에요": {
     "v": "Allerede gemt",
     "src": "f3e8452fa3"
+  },
+  "이미 찍어 둔 사진이나 스크린샷으로도 똑같이 만들어요.": {
+    "v": "Et foto eller skærmbillede, du allerede har, virker lige så godt.",
+    "src": "78e3319580"
   },
   "이미 켰는데 꺼짐으로 보이면, 아래 칸에서 키보드를 한 번 띄워 보세요.": {
     "v": "Har du allerede slået det til, men ser stadig Fra? Få tastaturet frem én gang i feltet nedenfor.",
@@ -10094,6 +10126,10 @@
     "v": "Pausen mellem kapitlerne er nede på tre sekunder, og et tryk på nedtællingen springer den over",
     "src": "cd09b09662"
   },
+  "장소": {
+    "v": "Sted",
+    "src": "02f337da31"
+  },
   "저장": {
     "v": "Gem",
     "src": "72af799af5"
@@ -10496,6 +10532,10 @@
   "종이에 적힌 건 옮겨 적지 말고 문지르세요": {
     "v": "Skriv ikke af fra papir. Stryg hen over det.",
     "src": "b5502d7647"
+  },
+  "좌석": {
+    "v": "Sæde",
+    "src": "f97215275d"
   },
   "좌우로 넘겨서 다른 기간을 보세요.": {
     "v": "Stryg til siden for at se andre perioder.",
@@ -12170,6 +12210,10 @@
     "v": "Skift det ikon, der vises på kategorifanen på tastaturet.",
     "src": "91dbc4a57b"
   },
+  "키보드에서 한 번 누르면 채운 칸이 모두 들어가요. 알림을 켜 두면 하루 전과 그날 아침에 알리고, 지나면 지울지 물어봐요.": {
+    "v": "Et tryk på tastaturet indsætter alle udfyldte felter. Med notifikationer slået til får du besked dagen før og samme morgen, og når datoen er passeret, spørger vi, om den skal slettes.",
+    "src": "5ff484cd29"
+  },
   "키보드에서 해보기": {
     "v": "Prøv det på tastaturet",
     "src": "dd281e8f60"
@@ -12537,6 +12581,18 @@
   "틀린 카드번호는 저장할 때 알려드려요": {
     "v": "Vi fanger et forkert kortnummer, når du gemmer",
     "src": "45a7a63cdc"
+  },
+  "티켓": {
+    "v": "Billet",
+    "src": "bbc8bb267f"
+  },
+  "티켓 사진을 단축어로": {
+    "v": "Fraser fra billetfotos",
+    "src": "84c08a9a7d"
+  },
+  "티켓이 아니에요": {
+    "v": "Ikke en billet",
+    "src": "9df6704193"
   },
   "파일 백업": {
     "v": "Filbackup",

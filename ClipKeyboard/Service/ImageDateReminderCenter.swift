@@ -134,7 +134,8 @@ final class ImageDateReminderCenter: NSObject, UNUserNotificationCenterDelegate 
             // 잠근 것은 이름을 싣지 않는다. 잠금 화면에 뜬다.
             let requests = memos.flatMap { memo in
                 memo.expiresAt.map {
-                    CouponExpiry.requests(id: memo.id.uuidString, title: memo.isSecure ? "" : memo.title, expiry: $0)
+                    CouponExpiry.requests(id: memo.id.uuidString, title: memo.isSecure ? "" : memo.title, expiry: $0,
+                                          isTicket: memo.category == TicketPhotoParser.category)
                 } ?? []
             }
             await MainActor.run { ImageDateReminderCenter.shared.applyExpiries(requests) }

@@ -308,10 +308,9 @@ extension ClipKeyboardList {
                 Text(offer.preview)
             }
             #if os(iOS)
-            .photoTextPicker(source: $photoTextSource,
-                             onPick: { openAddMemo(fromPhotoText: photoSnippetDraft.pick($0)) },
-                             onAppend: { photoSnippetDraft.append($0) },
-                             onLineListClosed: { openAddMemo(fromPhotoText: photoSnippetDraft.finish()) })
+            .photoSnippetMaker(source: $photoTextSource,
+                               onText: { openAddMemo(fromPhotoText: $0) },
+                               onSaved: { _ in viewModel.consumeSharedShortcutNotice() })
             #endif
             .sheet(isPresented: $showAddTemplateSheet, onDismiss: { viewModel.loadMemos() }) {
                 NavigationStack {
@@ -354,8 +353,9 @@ extension ClipKeyboardList {
                     insertedValue: prefill.suggestion.value,
                     insertedCategory: addMemoSheetCategory.isEmpty ? "텍스트" : addMemoSheetCategory)
         } else if let text = photoPrefill {
-            // + 에서 "사진 찍어서 만들기" 로 고른 글. 이름만 적으면 된다.
-            MemoAdd(insertedValue: text,
+            // + 에서 사진으로 고른 글. 이름도 글의 모양을 보고 지어 둔다. 맞으면 저장만 누르면 된다.
+            MemoAdd(insertedKeyword: ClipKeyboardListViewModel.suggestedTitle(forText: text),
+                    insertedValue: text,
                     insertedCategory: addMemoSheetCategory.isEmpty ? "텍스트" : addMemoSheetCategory)
         } else {
             MemoAdd(insertedCategory: addMemoSheetCategory.isEmpty ? "텍스트" : addMemoSheetCategory)
@@ -400,12 +400,22 @@ extension ClipKeyboardList {
             #if os(iOS)
             // 보고 옮겨 적던 것(계좌번호 · 주소 · 와이파이 비밀번호)을 찍어서 바로 단축어로.
             // 사진은 남지 않고, 필요한 글자만 골라 담는다(2026-12 사용자 요청).
+            if PhotoTextSource.preferred == .camera {
+                Button {
+                    HapticManager.shared.light()
+                    photoTextSource = .camera
+                } label: {
+                    Label(NSLocalizedString("사진 찍어서 만들기", comment: "Add menu: take a photo of some text (an account number, an address) and make a new shortcut from the text in it"),
+                          systemImage: AppSymbol.cameraViewfinder)
+                }
+            }
+            // 이미 찍어 둔 사진 · 스크린샷(티켓 · 쿠폰 · 계좌).
             Button {
                 HapticManager.shared.light()
-                photoTextSource = .preferred
+                photoTextSource = .library
             } label: {
-                Label(NSLocalizedString("사진 찍어서 만들기", comment: "Add menu: take a photo of some text (an account number, an address) and make a new shortcut from the text in it"),
-                      systemImage: AppSymbol.cameraViewfinder)
+                Label(NSLocalizedString("사진 골라서 만들기", comment: "Add menu: pick a photo or screenshot already in the photo library and make a new shortcut from the text in it"),
+                      systemImage: AppSymbol.photoOnRectangleAngled)
             }
             #endif
             Divider()

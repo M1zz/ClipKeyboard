@@ -51,8 +51,10 @@ enum PhotoReader {
             let findings = PhotoValueFinder.find(lines: seen.lines, codes: seen.codes)
             // 값은 적지 않는다. 몇 줄 읽었는지만.
             readLog.info("📷 [PhotoReader] \(Int(size))px 줄 \(seen.lines.count) 바코드 \(seen.codes.count) 카드 \(card != nil) 다 참 \(card?.isComplete == true)")
-            if findings.coupon != nil, card == nil { return PhotoReading(card: nil, findings: findings) }
-            if seen.lines.count + seen.codes.count > mostSeen {
+            if findings.coupon != nil || findings.ticket?.isComplete == true, card == nil { return PhotoReading(card: nil, findings: findings) }
+            // 티켓으로 알아본 번을 못 알아본 번이 덮지 않는다.
+            if (findings.ticket != nil && best.ticket == nil)
+                || (seen.lines.count + seen.codes.count > mostSeen && (findings.ticket != nil || best.ticket == nil)) {
                 mostSeen = seen.lines.count + seen.codes.count
                 best = findings
             }

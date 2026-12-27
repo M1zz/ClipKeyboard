@@ -1862,6 +1862,10 @@
     "v": "Acompanhamento de proposta (3 dias sem resposta)",
     "src": "6ebffa6321"
   },
+  "Pro가 알아서 채워 주는 것": {
+    "v": "O que o Pro preenche por você",
+    "src": "6851fea2b2"
+  },
   "Pro는 개수 제한 없이 만들고, iCloud 백업과 기기 사이 동기화, 생체인증 잠금을 열어요.": {
     "v": "O Pro permite criar quantos quiser e libera o Backup do iCloud, a Sincronização entre dispositivos e o Bloqueio biométrico.",
     "src": "36fe7a5bd2"
@@ -2604,6 +2608,10 @@
     "v": "Digite kana e escolha entre os candidatos de kanji.",
     "src": "b1d597c248"
   },
+  "가는 날이 다가와요": {
+    "v": "A data do seu ingresso está chegando",
+    "src": "739367a87a"
+  },
   "가운데 접기": {
     "v": "Encurtar o meio",
     "src": "3d21906a36"
@@ -3025,6 +3033,10 @@
     "v": "Ir escolher",
     "src": "1499570ccd"
   },
+  "공연 · 기차 · 비행기 티켓": {
+    "v": "Ingressos e passagens de trem e avião",
+    "src": "96520d3ddb"
+  },
   "공유 시트 아래 목록의 '단축어로 저장'을 누르면 화면 없이 한 번에 담겨요": {
     "v": "Toque em \"Salvar como frase\" na lista de ações da folha de compartilhamento e ela é salva de uma vez, sem abrir tela",
     "src": "e008a1d3ab"
@@ -3032,10 +3044,6 @@
   "공유하기": {
     "v": "Compartilhar",
     "src": "d41a8ed041"
-  },
-  "공유하면 찾아 주는 것": {
-    "v": "O que é encontrado ao compartilhar",
-    "src": "527f9fe9dd"
   },
   "공유한 사진에 있어도 고를 값으로 내놓지 않아요.": {
     "v": "Mesmo que haja um na foto compartilhada, ele não é oferecido para salvar.",
@@ -3244,6 +3252,10 @@
   "글자를 읽으려고 사진을 밖으로 보내지 않아요. 공유한 사진의 카드번호, 계좌번호, 비밀번호는 Face ID로 잠가 담을 수 있어요.": {
     "v": "Sua foto não é enviada a lugar nenhum para ler o texto. Números de cartão, de conta e senhas de uma foto compartilhada podem ser salvos bloqueados com Face ID.",
     "src": "951a1151ce"
+  },
+  "글자를 직접 골라 담기": {
+    "v": "Escolher o texto manualmente",
+    "src": "9672d36e83"
   },
   "글자를 찾지 못했어요": {
     "v": "Nenhum texto encontrado",
@@ -3596,6 +3608,10 @@
   "날짜 형식": {
     "v": "Formato da data",
     "src": "11b30e4cec"
+  },
+  "날짜, 장소, 좌석, 예매번호를 찾아요. 알림을 켜 두면 하루 전과 그날 아침에 알려요.": {
+    "v": "Encontra a data, o local, o assento e o número da reserva. Com as notificações ativadas, você recebe um lembrete na véspera e na manhã do dia.",
+    "src": "43d5833c22"
   },
   "날짜나 시각 조각이 하나는 들어가야 해요": {
     "v": "Inclua pelo menos uma parte de data ou hora",
@@ -6887,6 +6903,10 @@
     "v": "Foto",
     "src": "62462adb75"
   },
+  "사진 골라서 만들기": {
+    "v": "Nova frase a partir da fototeca",
+    "src": "cfd7057b05"
+  },
   "사진 라이브러리에서 선택": {
     "v": "Escolher da biblioteca de fotos",
     "src": "9f1d46915c"
@@ -6986,6 +7006,10 @@
   "사진에서 텍스트 추출": {
     "v": "Extrair texto da foto",
     "src": "edfd83dbf8"
+  },
+  "사진으로 만들기": {
+    "v": "Criar a partir de foto",
+    "src": "34e703f4cf"
   },
   "사진을 가져오지 못했어요": {
     "v": "Não foi possível carregar a foto",
@@ -8767,6 +8791,10 @@
     "v": "Ex.: E-mail do trabalho, Conta bancária",
     "src": "73426e48fc"
   },
+  "예매번호": {
+    "v": "Número da reserva",
+    "src": "a4acd5d602"
+  },
   "예시": {
     "v": "Exemplo",
     "src": "84c93ac9f2"
@@ -9403,6 +9431,10 @@
   "이미 저장해 둔 값이에요": {
     "v": "Já salvo",
     "src": "f3e8452fa3"
+  },
+  "이미 찍어 둔 사진이나 스크린샷으로도 똑같이 만들어요.": {
+    "v": "Uma foto ou captura de tela que você já tem também funciona.",
+    "src": "78e3319580"
   },
   "이미 켰는데 꺼짐으로 보이면, 아래 칸에서 키보드를 한 번 띄워 보세요.": {
     "v": "Já ativou, mas ainda aparece como desativado? Abra o teclado uma vez no campo abaixo.",
@@ -10091,6 +10123,10 @@
     "v": "A pausa entre os capítulos do tutorial caiu para três segundos, e tocar na contagem pula a espera",
     "src": "cd09b09662"
   },
+  "장소": {
+    "v": "Local",
+    "src": "02f337da31"
+  },
   "저장": {
     "v": "Salvar",
     "src": "72af799af5"
@@ -10493,6 +10529,10 @@
   "종이에 적힌 건 옮겨 적지 말고 문지르세요": {
     "v": "Não digite de novo o que está no papel. Deslize o dedo sobre ele.",
     "src": "b5502d7647"
+  },
+  "좌석": {
+    "v": "Assento",
+    "src": "f97215275d"
   },
   "좌우로 넘겨서 다른 기간을 보세요.": {
     "v": "Deslize para os lados para ver outros períodos.",
@@ -12164,6 +12204,10 @@
     "v": "Altera o ícone exibido na aba de categoria no teclado.",
     "src": "91dbc4a57b"
   },
+  "키보드에서 한 번 누르면 채운 칸이 모두 들어가요. 알림을 켜 두면 하루 전과 그날 아침에 알리고, 지나면 지울지 물어봐요.": {
+    "v": "Um toque no teclado insere todos os campos preenchidos. Com as notificações ativadas, você recebe um lembrete na véspera e na manhã do dia e, depois da data, perguntamos se quer apagar.",
+    "src": "5ff484cd29"
+  },
   "키보드에서 해보기": {
     "v": "Experimentar no teclado",
     "src": "dd281e8f60"
@@ -12531,6 +12575,18 @@
   "틀린 카드번호는 저장할 때 알려드려요": {
     "v": "Avisamos se o número do cartão estiver errado",
     "src": "45a7a63cdc"
+  },
+  "티켓": {
+    "v": "Ingresso",
+    "src": "bbc8bb267f"
+  },
+  "티켓 사진을 단축어로": {
+    "v": "Frases a partir de fotos de ingressos",
+    "src": "84c08a9a7d"
+  },
+  "티켓이 아니에요": {
+    "v": "Não é um ingresso",
+    "src": "9df6704193"
   },
   "파일 백업": {
     "v": "Backup em arquivo",
