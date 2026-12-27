@@ -176,7 +176,7 @@ struct CursorAndClipboardTokenTests {
             let bundle = try #require(Bundle(path: path))
             for key in ["{날짜}", "{시간}", "{클립보드}", "{커서}"] {
                 let token = bundle.localizedString(forKey: key, value: nil, table: nil)
-                // `{data}` 는 그 언어로 쓸 때만 날짜다 — 다른 언어에서는 사용자의 빈칸 이름이다.
+                // `{data}` 는 그 언어로 쓸 때만 날짜다 - 다른 언어에서는 사용자의 빈칸 이름이다.
                 if token == "{data}" { continue }
                 #expect(TemplateVariableProcessor.autoVariableTokens.contains(token), "\(language): \(token)")
             }

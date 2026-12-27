@@ -17,7 +17,7 @@ enum TemplateVariableProcessor {
     static let userCurrencyKey = DefaultsKey.userCurrency
 
     /// 모든 자동 변수 토큰. 커스텀 플레이스홀더 추출 시 이 집합은 제외한다.
-    /// 날짜 · 시간 토큰의 모든 언어 철자 — iPhone 의 넣기 단추가 번역된 토큰을 넣고 그 글이 Mac 으로 온다.
+    /// 날짜 · 시간 토큰의 모든 언어 철자 - iPhone 의 넣기 단추가 번역된 토큰을 넣고 그 글이 Mac 으로 온다.
     /// `TemplateVariableProcessor` 의 목록과 같아야 한다.
     /// ⚠️ 이탈리아어 · 폴란드어 · 포르투갈어의 날짜는 `{data}` 다. 다른 언어에서는 흔한 빈칸 이름이라
     ///    목록에 박지 않고, **지금 화면 언어가 그렇게 쓸 때만** 날짜로 본다.
