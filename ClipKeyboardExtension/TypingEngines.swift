@@ -12,6 +12,40 @@
 
 import UIKit
 
+// MARK: - 방금 넣은 것 되돌리기
+
+/// 한 번 눌러 통째로 넣은 글. 잘못 눌렀을 때 그 글만 걷고 원래 글로 돌아간다.
+///
+/// 왜: 자판 위 칩은 맨 윗줄 키 바로 위에 선다. 잘못 누르면 긴 글이 통째로 들어가는데, 걷어 낼 길이
+/// 한 글자씩 지우는 것뿐이었다(2026-12 사용자 의견).
+struct InsertionUndo: Equatable {
+    let id = UUID()
+    /// 실제로 들어간 글. 지우기로 지운 만큼 줄어든다.
+    var text: String
+    /// 넣은 뒤 캐럿이 글 끝에서 얼마나 앞에 섰는가(`{커서}` · 배운 자리).
+    var caretFromEnd = 0
+    /// 넣으면서 지운 낱말. 되돌리면 다시 적는다.
+    var replacedWord = ""
+    /// 단축어면 그 id. 센 것도 함께 무른다.
+    var memoID: UUID?
+
+    /// 캐럿 앞 · 뒤에 있어야 할 글.
+    var head: String { String(text.dropLast(caretFromEnd)) }
+    var tail: String { String(text.suffix(caretFromEnd)) }
+
+    /// 넣은 글이 캐럿 자리에 그대로 있는가. 캐럿을 옮겼거나 글이 바뀌었으면 엉뚱한 글을 지우게 되므로 되돌리지 않는다.
+    ///
+    /// ⚠️ 입력칸은 캐럿 앞뒤를 지금 문단만, 길면 잘라서 준다. 받은 만큼만 견준다.
+    func matches(before: String?, after: String?) -> Bool {
+        let before = before ?? "", after = after ?? ""
+        let headFits = head.isEmpty || before.hasSuffix(head)
+            || (before.isEmpty ? head.last == "\n" : head.hasSuffix(before))
+        let tailFits = tail.isEmpty || after.hasPrefix(tail)
+            || (after.isEmpty ? tail.first == "\n" : tail.hasPrefix(after))
+        return headFits && tailFits
+    }
+}
+
 // MARK: - 입력칸
 
 /// 자판 → 입력칸. 진짜 키보드는 `KeyboardViewController`, 키보드 탭의 무대는 `InAppKeyboardHost` 가 구현한다.
@@ -36,6 +70,8 @@ protocol TypingInputProxy: AnyObject {
     /// 커서를 글자 수만큼 옮긴다(왼쪽은 음수). 스페이스를 누른 채 옆으로 밀 때 쓴다.
     func moveCursor(by offset: Int)
     func clearAll()
+    /// 방금 통째로 넣은 글을 걷고 원래 글로 돌린다. 그 글이 그 자리에 없으면 아무것도 지우지 않고 false.
+    func undoInsertion(_ undo: InsertionUndo) -> Bool
 
     /// 조합 중인 글을 `shown` 에서 `text` 로 바꿔 보인다. 진짜 키보드는 밑줄 친 글(marked text)로 보이고,
     /// 밑줄을 못 그리는 입력칸(무대 · 시험)은 기본 구현처럼 지웠다 다시 쓴다.
@@ -52,6 +88,8 @@ protocol TypingInputProxy: AnyObject {
 }
 
 extension TypingInputProxy {
+    func undoInsertion(_ undo: InsertionUndo) -> Bool { false }
+
     /// 밑줄이 없는 입력칸: 앞부분이 같으면 다른 부분만 지우고 쓴다.
     func setComposingText(_ text: String, replacing shown: String) {
         let old = Array(shown)

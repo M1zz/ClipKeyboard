@@ -137,6 +137,63 @@ struct InAppKeyboardHostTests {
         #expect(host.caret == host.text.count - " 드림".count)
     }
 
+    // MARK: - 방금 넣은 것 되돌리기 (2026-12 사용자: "실수로 넣고 돌릴 방법이 없어")
+
+    @Test("잘못 넣은 단축어를 되돌리면 넣기 전 글 그대로다. 칩이 지운 낱말도 돌아온다")
+    func undoRestoresWhatWasThere() async throws {
+        let host = InAppKeyboardHost(typesOut: false)
+        host.insertText("내일 ")
+        host.documentState.replacedWord = "주소"
+        NotificationCenter.default.post(name: .addTextEntry, object: "서울시 {커서}선물로 12\n3층",
+                                        userInfo: ["memoId": UUID()])
+        await settle()
+        let undo = try #require(host.documentState.undo)
+        #expect(host.undoInsertion(undo))
+        #expect(host.text == "내일 주소")
+        #expect(host.caret == 5)
+        #expect(host.documentState.undo == nil)
+    }
+
+    @Test("지우기를 먼저 눌렀어도 남은 만큼을 한 번에 걷는다")
+    func undoAfterBackspace() async throws {
+        let host = InAppKeyboardHost(typesOut: false)
+        host.insertText("앞 ")
+        NotificationCenter.default.post(name: .addTextEntry, object: "잘못 넣은 글", userInfo: ["memoId": UUID()])
+        await settle()
+        host.deleteBackward()
+        host.deleteBackward()
+        let undo = try #require(host.documentState.undo)
+        #expect(host.undoInsertion(undo))
+        #expect(host.text == "앞 ")
+    }
+
+    @Test("이어서 글을 치면 되돌리기는 사라진다. 친 글까지 지우지 않게")
+    func typingEndsUndo() async {
+        let host = InAppKeyboardHost(typesOut: false)
+        NotificationCenter.default.post(name: .addTextEntry, object: "안녕하세요", userInfo: ["memoId": UUID()])
+        await settle()
+        host.insertText("!")
+        #expect(host.documentState.undo == nil)
+    }
+
+    @Test("캐럿 자리에 그 글이 없으면 되돌리지 않는다. 입력칸이 잘라 준 문단만으로도 알아본다")
+    func undoOnlyMatchesItsOwnText() {
+        let undo = InsertionUndo(text: "서울시 중구\n선물로 12")
+        #expect(undo.matches(before: "집: 서울시 중구\n선물로 12", after: nil))
+        #expect(undo.matches(before: "선물로 12", after: "뒤의 글"))
+        #expect(!undo.matches(before: "선물로 12 그리고", after: nil))
+        #expect(!undo.matches(before: nil, after: nil))
+    }
+
+    @Test("치던 손이 칩을 스치면 받지 않고, 한 박자 쉬고 누르면 받는다")
+    func strayTapWhileTyping() {
+        let saved = StrayTap.lastKeyTouch
+        defer { StrayTap.lastKeyTouch = saved }
+        StrayTap.lastKeyTouch = 100
+        #expect(StrayTap.isLikely(now: 100.2))
+        #expect(!StrayTap.isLikely(now: 100.6))
+    }
+
     @Test("사용자가 채워야 할 변수가 있으면 **바로 넣지 않는다**, 물어보러 간다")
     func placeholderDefersInsertion() async {
         let host = InAppKeyboardHost()

@@ -324,6 +324,17 @@ struct ShortcutLearningTests {
         #expect(ShortcutLearning.memoIDs(for: "주소는", in: table) == [office, home])
     }
 
+    @Test("되돌리면 센 것도 무른다. 잘못 누른 칩이 더 자주 서지 않게")
+    func undoUnlearns() {
+        let id = UUID()
+        var table = ShortcutLearning.noting([:], key: "주소", memoID: id)
+        table = ShortcutLearning.noting(table, key: "주소", memoID: id)
+        #expect(ShortcutLearning.memoIDs(for: "주소", in: table) == [id])
+        table = ShortcutLearning.unnoting(table, key: "주소", token: id.uuidString)
+        #expect(ShortcutLearning.memoIDs(for: "주소", in: table).isEmpty)
+        #expect(ShortcutLearning.unnoting(table, key: "주소", token: id.uuidString).isEmpty)
+    }
+
     @Test("배운 칩은 잠근 · 템플릿 단축어를 세우지 않는다")
     func learnedPicksSkipLocked() {
         let home = Memo(title: "배송지", value: "서울시 선물로 12")

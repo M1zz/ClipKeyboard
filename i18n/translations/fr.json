@@ -7766,6 +7766,10 @@
     "v": "Exécuter",
     "src": "d3fa3aa776"
   },
+  "실행 취소": {
+    "v": "Annuler",
+    "src": "e4bb9347ec"
+  },
   "심볼": {
     "v": "Symboles",
     "src": "3c555564df"

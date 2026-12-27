@@ -7763,6 +7763,10 @@
     "v": "Voer uit",
     "src": "d3fa3aa776"
   },
+  "실행 취소": {
+    "v": "Herstel",
+    "src": "e4bb9347ec"
+  },
   "심볼": {
     "v": "Symbolen",
     "src": "3c555564df"

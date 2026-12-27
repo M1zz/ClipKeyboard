@@ -118,6 +118,38 @@ extension KeyboardHostKind {
 }
 
 final class KeyboardDocumentState: ObservableObject {
+    /// 지금 되돌릴 수 있는 것. 넣은 뒤 잠깐, 다음 글자를 치기 전까지만 있다.
+    @Published private(set) var undo: InsertionUndo?
+    /// 칩이 지운 낱말. 바로 뒤에 넣는 글(`noteInserted`)이 가져간다.
+    var replacedWord = ""
+
+    /// 되돌리기가 서 있는 시간. 알아채고 누르기에 넉넉하되, 자리를 오래 차지하지 않게.
+    static let undoWindow: TimeInterval = 6
+
+    /// 글을 통째로 넣었다. **넣은 뒤에** 부른다(넣는 길이 앞의 되돌리기를 거둔다).
+    func noteInserted(_ text: String, caretFromEnd: Int = 0, memoID: UUID? = nil) {
+        let next = InsertionUndo(text: text, caretFromEnd: caretFromEnd, replacedWord: replacedWord, memoID: memoID)
+        replacedWord = ""
+        guard !text.isEmpty else { return }
+        undo = next
+        DispatchQueue.main.asyncAfter(deadline: .now() + Self.undoWindow) { [weak self] in
+            if self?.undo?.id == next.id { self?.undo = nil }
+        }
+    }
+
+    /// 넣은 글을 지우기로 한 글자 지웠다. 잘못 넣은 것을 보면 손이 지우기부터 간다. 남은 만큼을 한 번에 걷게 둔다.
+    func noteDeleted() {
+        guard var next = undo else { return }
+        guard next.caretFromEnd == 0, next.text.count > 1 else { undo = nil; return }
+        next.text.removeLast()
+        undo = next
+    }
+
+    /// 글을 치거나 캐럿을 옮겼다. 글자마다 불리므로 있을 때만 알린다.
+    func dropUndo() {
+        if undo != nil { undo = nil }
+    }
+
     /// 호스트 텍스트 필드에 입력된 텍스트가 있는지.
     /// false면 KeyboardView의 X(clear all) 버튼 등 텍스트가 있어야 의미있는 UI를 숨김.
     @Published var hasText: Bool = false

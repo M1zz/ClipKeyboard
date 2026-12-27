@@ -864,7 +864,7 @@ struct KeyboardView: View {
                     text: text,
                     theme: theme,
                     onInsert: { picked in
-                        typingProxy?.insertText(picked)
+                        insertWhole(picked)
                         clipboardPickerText = nil
                     },
                     onClose: { clipboardPickerText = nil }
@@ -985,7 +985,7 @@ struct KeyboardView: View {
             if let at = clipboardLongPressAt, Date().timeIntervalSince(at) < 0.8 { return }
             guard let text = clipboardTextForInsert() else { return }
             KeyboardHaptics.tap()
-            proxy.insertText(text)
+            insertWhole(text)
         } label: {
             Image(systemName: AppSymbol.docOnClipboard)
                 .font(.system(size: controlKeyIconSize, weight: .semibold))
@@ -1382,7 +1382,7 @@ struct KeyboardView: View {
                         fontSize: CGFloat(buttonFontSize),
                         isFiltering: !searchQuery.isEmpty,
                         needsFullAccess: false,
-                        onInsert: { row in typingProxy?.insertText(row.text) },
+                        onInsert: { row in insertWhole(row.text) },
                         onCopy: { row in copyClipToClipboard(row.text) },
                         onDelete: deleteDraft,
                         onSave: { row in resumeDraftInApp(row.id) },
@@ -2314,10 +2314,22 @@ struct KeyboardView: View {
                 onSaveCopied: saveCopiedOffer,
                 selectedText: documentState.selectedText,
                 onSaveSelection: saveTextAsSnippet,
+                showsUndo: documentState.undo != nil,
+                onUndo: undoLastInsertion,
                 stripFold: stripFold
             )
         } else {
+            // 단축어 판에서는 줄을 끼워 넣지 않고 아래 구석에 겹친다. 줄이 밀리면 다음 키를 또 잘못 누른다.
             memoModeContent
+                .overlay(alignment: .bottomTrailing) {
+                    if documentState.undo != nil, !isReorderMode, !templateInputState.isShowing {
+                        UndoInsertionChip(label: theme.accentFg, fill: theme.accent, height: 36, action: undoLastInsertion)
+                            .padding(.trailing, 12)
+                            .padding(.bottom, 4)
+                            .transition(.opacity)
+                    }
+                }
+                .animation(.easeOut(duration: 0.18), value: documentState.undo)
         }
     }
 
@@ -2327,10 +2339,37 @@ struct KeyboardView: View {
             // 친 낱말은 이미 지웠다. 그 낱말로 배운다(지운 뒤의 앞 글로 배우지 않게).
             if let step = pick.step { insertStackStep(memo, step: step); return }
             if !pick.typed.isEmpty { ShortcutLearning.note(pick.typed.lowercased(), memoID: memo.id) }
+            // 되돌리면 친 낱말도 돌아와야 한다. 넣기가 막혔으면(기간 지남 등) 남기지 않는다.
+            documentState.replacedWord = pick.typed
             insertMemo(memo, learns: pick.typed.isEmpty)
+            documentState.replacedWord = ""
         } else {
-            typingProxy?.insertText(pick.text)
+            insertWhole(pick.text, replacing: pick.typed)
         }
+    }
+
+    /// 단축어가 아닌 글을 한 번에 넣는다. 단축어처럼 되돌릴 수 있다.
+    private func insertWhole(_ text: String, replacing word: String = "") {
+        guard let proxy = typingProxy else { return }
+        proxy.insertText(text)
+        documentState.replacedWord = word
+        documentState.noteInserted(text)
+    }
+
+    /// 되돌리기를 눌렀다. 넣은 글을 걷고, 그 단축어를 썼다고 센 것도 무른다.
+    private func undoLastInsertion() {
+        guard let undo = documentState.undo, typingProxy?.undoInsertion(undo) == true else {
+            KeyboardHaptics.notify(.warning)
+            return
+        }
+        KeyboardHaptics.tap()
+        guard let memoID = undo.memoID else { return }
+        ShortcutLearning.undoLast(memoID: memoID)
+        ContextSuggest.undoLast(memoID: memoID)
+        lastInserted = nil
+        renderCache.quickRowKey = nil
+        do { try MemoStore.shared.undoLastUse(of: memoID) }
+        catch { print("⚠️ [KeyboardView.undoLastInsertion] 쓴 기록을 되돌리지 못함: \(error)") }
     }
 
     private func setInputMode(_ mode: KeyboardInputMode) {
@@ -2378,7 +2417,7 @@ struct KeyboardView: View {
 
     /// '최근' 의 한 줄을 넣었다. 같은 글을 몇 번 넣었는지 센다(`FrequentClips`).
     private func insertRecentClip(_ row: KeyboardShelfRow) {
-        typingProxy?.insertText(row.text)
+        insertWhole(row.text)
         frequentLedger = FrequentClips.recordingUse(of: row.text, in: frequentLedger)
         FrequentClips.save(frequentLedger, to: AppGroup.defaults)
     }
@@ -2559,9 +2598,9 @@ struct KeyboardView: View {
 
     /// 칩을 눌렀다. 그대로 넣고, 이 복사 번호는 다시 세우지 않는다.
     private func pasteCopiedText() {
-        guard let offer = copiedOffer, let proxy = typingProxy else { return }
+        guard let offer = copiedOffer else { return }
         KeyboardHaptics.tap()
-        proxy.insertText(offer.text)
+        insertWhole(offer.text)
         CopiedPasteOffer.markConsumed(offer.changeCount)
         withAnimation(.easeOut(duration: 0.18)) { copiedOffer = nil }
     }

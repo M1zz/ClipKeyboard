@@ -11243,6 +11243,12 @@
     "comment": "Execute combo action",
     "h": "d3fa3aa776"
   },
+  "실행 취소": {
+    "ko": "실행 취소",
+    "en": "Undo",
+    "comment": "Keyboard chip shown for a few seconds after a snippet is inserted: Undo, removes the inserted text",
+    "h": "e4bb9347ec"
+  },
   "심볼": {
     "ko": "심볼",
     "en": "Symbols",
@@ -13470,10 +13476,10 @@
     "h": "be86093563"
   },
   "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 제어로 부를 수 있어요": {
-    "ko": "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 명령로 부를 수 있어요",
+    "ko": "이름만 없던 버튼들에 이름을 붙여 보이스오버와 음성 명령으로 부를 수 있어요",
     "en": "Unlabeled buttons now have names for VoiceOver and Voice Control",
     "comment": "Changelog 5.0.0 a11y labels",
-    "h": "2c2f9b5d76"
+    "h": "c66bf795e9"
   },
   "이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.": {
     "ko": "이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.",

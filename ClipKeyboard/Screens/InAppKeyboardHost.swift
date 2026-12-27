@@ -138,13 +138,17 @@ final class InAppKeyboardHost: ObservableObject, TypingInputProxy {
     // MARK: - TypingInputProxy (자판이 두드리는 자리)
 
     nonisolated func insertText(_ text: String) {
-        MainActor.assumeIsolated { insert(text) }
+        MainActor.assumeIsolated {
+            documentState.dropUndo()
+            insert(text)
+        }
     }
 
     nonisolated func deleteBackward() {
         MainActor.assumeIsolated {
             // 흐르는 중에 지우면 뒤에서 글자가 계속 밀려 들어와 지운 티가 안 난다.
             flushTyping()
+            documentState.noteDeleted()
             guard caret > 0 else { return }
             let idx = self.text.index(self.text.startIndex, offsetBy: caret - 1)
             self.text.remove(at: idx)
@@ -172,6 +176,7 @@ final class InAppKeyboardHost: ObservableObject, TypingInputProxy {
 
     nonisolated func cursorRight() {
         MainActor.assumeIsolated {
+            documentState.dropUndo()
             guard caret < text.count else { return }
             caret += 1
         }
@@ -179,6 +184,7 @@ final class InAppKeyboardHost: ObservableObject, TypingInputProxy {
 
     nonisolated func moveCursor(by offset: Int) {
         MainActor.assumeIsolated {
+            documentState.dropUndo()
             caret = min(max(caret + offset, 0), text.count)
         }
     }
@@ -198,7 +204,24 @@ final class InAppKeyboardHost: ObservableObject, TypingInputProxy {
             typingCompletion = nil
             text = ""
             caret = 0
+            documentState.dropUndo()
             syncDocumentState()
+        }
+    }
+
+    nonisolated func undoInsertion(_ undo: InsertionUndo) -> Bool {
+        MainActor.assumeIsolated {
+            flushTyping()   // 흐르는 중에 눌러도 다 들어온 글을 통째로 걷는다
+            documentState.dropUndo()
+            let all = Array(text)
+            guard undo.matches(before: String(all[..<caret]), after: String(all[caret...])) else { return false }
+            let end = caret + undo.caretFromEnd
+            let start = end - undo.text.count
+            guard start >= 0 else { return false }
+            text = String(all[..<start]) + undo.replacedWord + String(all[end...])
+            caret = start + undo.replacedWord.count
+            syncDocumentState()
+            return true
         }
     }
 
@@ -289,13 +312,14 @@ final class InAppKeyboardHost: ObservableObject, TypingInputProxy {
     ///    채우고 온 것도, 잠긴 것을 풀고 온 것도 마지막엔 전부 여기로 모인다.
     /// - Returns: 실제로 들어간 글(커서 토큰을 뺀 것). 듀오 결과 쪽 "방금 복사함" 이 이것을 보인다.
     @discardableResult
-    private func insertResolved(_ processed: String) -> String {
+    private func insertResolved(_ processed: String, memoId: UUID?, after earlier: String = "") -> String {
         let placement = TemplateVariableProcessor.resolveCursor(in: processed)
         typeOut(placement.text) { [weak self] in
             guard let self, placement.needsCursorMove else { return }
             self.caret = max(0, self.caret - placement.offsetFromEnd)
         }
         KeyboardHaptics.stamp()
+        documentState.noteInserted(earlier + placement.text, caretFromEnd: placement.offsetFromEnd, memoID: memoId)
         return placement.text
     }
 
@@ -400,7 +424,7 @@ final class InAppKeyboardHost: ObservableObject, TypingInputProxy {
 
         let custom = customPlaceholders(in: raw)
         if custom.isEmpty {
-            let inserted = insertResolved(processVariables(in: raw))
+            let inserted = insertResolved(processVariables(in: raw), memoId: memoId)
             trackUse(memoId: memoId, copiedText: inserted)
         } else {
             // 값을 물어봐야 한다 - 오버레이는 KeyboardView가 띄우고,
@@ -443,10 +467,10 @@ final class InAppKeyboardHost: ObservableObject, TypingInputProxy {
         // 템플릿을 문구에 붙여 쓴 경우(base + 템플릿) - 본문 뒤에 이어 붙인다.
         if let baseId = info["baseMemoId"] as? UUID,
            let base = (try? MemoStore.shared.load(type: .memo))?.first(where: { $0.id == baseId }) {
-            let inserted = insertResolved(base.value.isEmpty ? processed : "\(base.value)\n\(processed)")
+            let inserted = insertResolved(base.value.isEmpty ? processed : "\(base.value)\n\(processed)", memoId: baseId)
             trackUse(memoId: baseId, copiedText: inserted)
         } else {
-            let inserted = insertResolved(processed)
+            let inserted = insertResolved(processed, memoId: info["memoId"] as? UUID)
             trackUse(memoId: info["memoId"] as? UUID, copiedText: inserted)
         }
     }
@@ -462,26 +486,27 @@ final class InAppKeyboardHost: ObservableObject, TypingInputProxy {
         // 키가 아직 동기화되지 않아 암호문이 남았다면 그걸 그대로 타이핑하지 않는다.
         if values.contains(where: { SecureMemoCrypto.isEncrypted($0) }) { return true }
 
-        insertStack(values, interval: memo.stackInterval, index: 0)
+        insertStack(values, interval: memo.stackInterval, index: 0, memoId: memoId)
         trackUse(memoId: memoId)
         return true
     }
 
-    private func insertStack(_ values: [String], interval: TimeInterval, index: Int) {
+    private func insertStack(_ values: [String], interval: TimeInterval, index: Int, memoId: UUID, inserted: String = "") {
         guard index < values.count else { return }
 
         if index < values.count - 1 {
             // 중간 단계에서 캐럿을 옮기면 다음 값이 엉뚱한 자리에 들어간다
             // 커서 토큰은 마지막 단계에서만 살린다(익스텐션과 같은 규칙).
-            insert(TemplateVariableProcessor.resolveCursor(in: processVariables(in: values[index])).text)
+            let step = TemplateVariableProcessor.resolveCursor(in: processVariables(in: values[index])).text
+            insert(step)
             KeyboardHaptics.mediumTap()
             let work = DispatchWorkItem { [weak self] in
-                MainActor.assumeIsolated { self?.insertStack(values, interval: interval, index: index + 1) }
+                MainActor.assumeIsolated { self?.insertStack(values, interval: interval, index: index + 1, memoId: memoId, inserted: inserted + step) }
             }
             stackWorkItems.append(work)
             DispatchQueue.main.asyncAfter(deadline: .now() + interval, execute: work)
         } else {
-            insertResolved(processVariables(in: values[index]))
+            insertResolved(processVariables(in: values[index]), memoId: memoId, after: inserted)
         }
     }
 

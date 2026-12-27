@@ -525,7 +525,9 @@ class KeyboardViewController: UIInputViewController {
     }
 
     /// 콤보 자식 값들을 interval 간격으로 하나씩 입력(정책 A). 자동변수 치환 포함.
-    private func insertStackValuesSequentially(_ values: [String], interval: TimeInterval, index: Int, memoId: UUID? = nil) {
+    /// - Parameter inserted: 앞 단계까지 들어간 글. 되돌리기는 모든 단계를 한 번에 걷는다.
+    private func insertStackValuesSequentially(_ values: [String], interval: TimeInterval, index: Int, memoId: UUID? = nil,
+                                               inserted: String = "") {
         guard index < values.count else { return }
 
         if index < values.count - 1 {
@@ -535,11 +537,12 @@ class KeyboardViewController: UIInputViewController {
             textDocumentProxy.insertText(processed)
             KeyboardHaptics.mediumTap()
             DispatchQueue.main.asyncAfter(deadline: .now() + interval) { [weak self] in
-                self?.insertStackValuesSequentially(values, interval: interval, index: index + 1, memoId: memoId)
+                self?.insertStackValuesSequentially(values, interval: interval, index: index + 1, memoId: memoId,
+                                                    inserted: inserted + processed)
             }
         } else {
             // 마지막 항목 - 여기서만 커서 위치를 반영하고 날인으로 마무리.
-            insertProcessedText(values[index], memoId: memoId)
+            insertProcessedText(values[index], memoId: memoId, after: inserted)
             // 마지막 값에서만 넘긴다(중간 단계는 위 분기라 여기 오지 않는다).
             returnToPreviousKeyboardIfWanted(after: .snippetFinished)
         }
@@ -832,6 +835,7 @@ class KeyboardViewController: UIInputViewController {
         // 앱이 입력칸을 바꿨으면(보내고 비우기 등) 밑줄 글은 이미 확정됐다.
         // 칸이 텅 비었으면 바로 놓는다. 한 글자만 쳐서 보내면 아래 검사로는 앞 글이 같아 보여 못 가린다.
         if !proxy.hasText, (proxy.documentContextBeforeInput ?? "").isEmpty, (proxy.documentContextAfterInput ?? "").isEmpty {
+            documentState.dropUndo()
             // 친 줄이 있었는데 칸이 비었다: 앱의 보내기 단추로 보낸 것이다.
             finishTypingLine()
             dropComposing()
@@ -1019,8 +1023,8 @@ class KeyboardViewController: UIInputViewController {
     /// 자동 변수 치환 → 커서 위치 해석 → 삽입 → 캐럿 되돌리기 → 날인 순.
     /// 삽입 지점이 여러 곳(일반·템플릿·attached)이라 여기로 모아 두지 않으면
     /// 커서 토큰이 어떤 경로에서만 동작하는 사태가 난다.
-    private func insertProcessedText(_ raw: String, memoId: UUID? = nil) {
-        insertResolvedText(processTemplateVariables(in: raw), memoId: memoId)
+    private func insertProcessedText(_ raw: String, memoId: UUID? = nil, after earlier: String = "") {
+        insertResolvedText(processTemplateVariables(in: raw), memoId: memoId, after: earlier)
     }
 
     /// 치환이 이미 끝난 텍스트를 커서 토큰만 해석해서 넣는다.
@@ -1028,7 +1032,8 @@ class KeyboardViewController: UIInputViewController {
     ///
     /// `memoId` 가 있으면 캐럿 자리를 **배우고 써먹는다**(`CursorMemory`).
     /// 토큰이 이미 있으면 배우지도 쓰지도 않는다. 사용자가 직접 정한 자리가 언제나 이긴다.
-    private func insertResolvedText(_ processed: String, memoId: UUID? = nil) {
+    /// `earlier` 는 같은 스택에서 먼저 들어간 글이다(되돌릴 때 함께 걷는다).
+    private func insertResolvedText(_ processed: String, memoId: UUID? = nil, after earlier: String = "") {
         let resolved = TemplateVariableProcessor.resolveCursor(in: processed)
         let text = resolved.text
         // 넣기 **전**의 캐럿 앞뒤. 나중에 고쳐진 구간을 잘라낼 울타리로 쓴다.
@@ -1050,6 +1055,7 @@ class KeyboardViewController: UIInputViewController {
             textDocumentProxy.adjustTextPosition(byCharacterOffset: -offsetFromEnd)
         }
         KeyboardHaptics.stamp()
+        documentState.noteInserted(earlier + text, caretFromEnd: offsetFromEnd, memoID: memoId)
 
         beginCaretWatchIfNeeded(memoId: memoId,
                                 insertedText: text,
@@ -1216,6 +1222,7 @@ extension KeyboardViewController: TypingInputProxy {
     /// 자체 입력은 host의 textDidChange를 거치지 않으므로 hasText를 명시적으로 갱신.
     func insertText(_ text: String) {
         // ⚠️ 키마다 불리는 길이라 로그를 남기지 않는다(빨리 칠 때 그만큼 늦는다).
+        documentState.dropUndo()
         if !composingShown.isEmpty { finishComposingText() }
         textDocumentProxy.insertText(text)
         updateHasTextState()
@@ -1238,6 +1245,7 @@ extension KeyboardViewController: TypingInputProxy {
     }
     /// 한 글자 삭제
     func deleteBackward() {
+        documentState.noteDeleted()
         if !composingShown.isEmpty { finishComposingText() }
         textDocumentProxy.deleteBackward()
         updateHasTextState()
@@ -1246,6 +1254,7 @@ extension KeyboardViewController: TypingInputProxy {
     /// 짓는 낱말을 밑줄 친 글로 보인다. 기본 키보드처럼 낱말 아래에 밑줄이 생기고,
     /// 키 하나에 입력칸을 한 번만 건드린다.
     func setComposingText(_ text: String, replacing shown: String) {
+        documentState.dropUndo()
         // 밑줄 밖에 있던 글(캐럿 앞). 캐럿을 옮겼는지 가릴 때 쓴다(`composingLostIfCaretMoved`).
         let before = textDocumentProxy.documentContextBeforeInput ?? ""
         contextBeforeComposing = before.hasSuffix(composingShown) ? String(before.dropLast(composingShown.count)) : before
@@ -1287,6 +1296,7 @@ extension KeyboardViewController: TypingInputProxy {
     /// 엔터 입력
     func insertNewline() {
         print("⌨️ [TypingProxy.insertNewline]")
+        documentState.dropUndo()
         // 리턴으로 줄이 끝났다(보내기든 줄바꿈이든). 엔진은 이미 조합을 확정했다.
         trackTypingLine()
         finishTypingLine()
@@ -1312,7 +1322,24 @@ extension KeyboardViewController: TypingInputProxy {
                          for: .allTouchEvents)
     }
 
+    /// 지우기 전에 캐럿을 넣은 글 끝으로 보낸다(`{커서}` 로 가운데에 섰을 수 있다).
+    func undoInsertion(_ undo: InsertionUndo) -> Bool {
+        let proxy = textDocumentProxy
+        documentState.dropUndo()
+        guard undo.matches(before: proxy.documentContextBeforeInput, after: proxy.documentContextAfterInput) else { return false }
+        // 넣은 글에서 캐럿 자리 · 고친 자리를 배우던 것도 그만둔다.
+        caretWatch = nil
+        editWatch = nil
+        cancelEditSettleTimer()
+        if !undo.tail.isEmpty { proxy.adjustTextPosition(byCharacterOffset: undo.tail.utf16.count) }
+        for _ in undo.text { proxy.deleteBackward() }
+        if !undo.replacedWord.isEmpty { proxy.insertText(undo.replacedWord) }
+        updateHasTextState()
+        return true
+    }
+
     func cursorRight() {
+        documentState.dropUndo()
         textDocumentProxy.adjustTextPosition(byCharacterOffset: 1)
     }
 
@@ -1321,6 +1348,7 @@ extension KeyboardViewController: TypingInputProxy {
     /// ⚠️ 줄 첫머리에서는 앞 글이 비어 온다(입력칸은 지금 문단만 준다). 그때는 한 칸씩 가서 줄을 넘는다.
     func moveCursor(by offset: Int) {
         guard offset != 0 else { return }
+        documentState.dropUndo()
         let proxy = textDocumentProxy
         let units: Int
         if offset < 0 {
@@ -1342,6 +1370,7 @@ extension KeyboardViewController: TypingInputProxy {
     func clearAll() {
         // 지우기 단추로 비운 줄은 보낸 말이 아니다.
         typingLine = nil
+        documentState.dropUndo()
         guard let before = textDocumentProxy.documentContextBeforeInput, !before.isEmpty else { return }
         for _ in before { textDocumentProxy.deleteBackward() }
         updateHasTextState()

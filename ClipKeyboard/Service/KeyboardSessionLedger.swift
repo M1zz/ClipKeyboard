@@ -550,8 +550,27 @@ enum ShortcutLearning {
         defaults?.dictionary(forKey: DefaultsKey.keyboardLearnedPicks) as? Table ?? [:]
     }
 
+    /// 마지막으로 센 짝. 잘못 눌러 되돌리면 센 것도 무른다. 안 그러면 잘못 누른 칩이 더 자주 선다.
+    private static var lastNoted: (key: String, memoID: UUID)?
+
+    /// 짝 하나를 도로 뺀다. **순수 함수.**
+    static func unnoting(_ table: Table, key: String, token: String) -> Table {
+        var next = table
+        guard let count = next[key]?[token] else { return table }
+        next[key]?[token] = count > 1 ? count - 1 : nil
+        if next[key]?.isEmpty == true { next[key] = nil }
+        return next
+    }
+
+    static func undoLast(memoID: UUID) {
+        guard let last = lastNoted, last.memoID == memoID else { return }
+        lastNoted = nil
+        defaults?.set(unnoting(table, key: last.key, token: memoID.uuidString), forKey: DefaultsKey.keyboardLearnedPicks)
+    }
+
     static func note(_ key: String, memoID: UUID) {
         guard KeyboardPrefs.learnsPicks.value() else { return }
+        lastNoted = (key, memoID)
         defaults?.set(noting(table, key: key, memoID: memoID), forKey: DefaultsKey.keyboardLearnedPicks)
     }
 
@@ -717,9 +736,20 @@ enum ContextSuggest {
     static var follows: Table { defaults?.dictionary(forKey: DefaultsKey.keyboardLearnedFollows) as? Table ?? [:] }
     static var places: Table { defaults?.dictionary(forKey: DefaultsKey.keyboardLearnedPlaces) as? Table ?? [:] }
 
+    /// 마지막으로 세기 바로 전의 표. 잘못 눌러 되돌리면 이것으로 돌아간다.
+    private static var beforeLast: (token: String, follows: Table, places: Table)?
+
+    static func undoLast(memoID: UUID) {
+        guard let before = beforeLast, parse(before.token)?.memoID == memoID else { return }
+        beforeLast = nil
+        defaults?.set(before.follows, forKey: DefaultsKey.keyboardLearnedFollows)
+        defaults?.set(before.places, forKey: DefaultsKey.keyboardLearnedPlaces)
+    }
+
     /// 넣은 것을 센다. 켜 둔 사람만(`KeyboardPrefs.learnsPicks`, 낱말 뒤 배우기와 같은 스위치다).
     static func note(token: String, last: Last?, signature: String?, now: Date = Date()) {
         guard KeyboardPrefs.learnsPicks.value() else { return }
+        beforeLast = (token, follows, places)
         defaults?.set(notingFollow(follows, last: last, token: token, now: now), forKey: DefaultsKey.keyboardLearnedFollows)
         if let signature {
             defaults?.set(noting(places, key: signature, token: token), forKey: DefaultsKey.keyboardLearnedPlaces)

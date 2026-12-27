@@ -225,6 +225,9 @@ struct TypingKeyboardPanel: View {
     /// 입력칸에서 골라 둔 글. 있으면 띠에 "단축어로 저장" 칩이 선다(`SaveSelectionChipView`).
     var selectedText: String? = nil
     var onSaveSelection: (String) -> Void = { _ in }
+    /// 방금 통째로 넣은 것이 있다. 띠 맨 앞에 되돌리기가 선다.
+    var showsUndo = false
+    var onUndo: () -> Void = {}
     /// 띠가 비면 키보드를 낮춘다(`KeyboardStripFold`).
     @ObservedObject var stripFold: KeyboardStripFold = .inert
 
@@ -352,6 +355,7 @@ struct TypingKeyboardPanel: View {
             && alternates == nil
             && session.candidates.isEmpty
             && !showsShortcutChips
+            && !showsUndo
             && copiedOffer == nil
             && selectedText == nil
             && !(language.needsConversionDictionary && (session.dictionaryMissing || session.conversionStarted))
@@ -368,6 +372,15 @@ struct TypingKeyboardPanel: View {
             candidateStrip
         } else {
             HStack(spacing: 8) {
+                if showsUndo {
+                    UndoInsertionChip(label: style.label, fill: style.fill(.letter, pressed: false),
+                                      height: min(32, metrics.stripHeight - 10)) {
+                        guard !StrayTap.isLikely() else { return }
+                        session.engine?.commit()
+                        onUndo()
+                        session.refresh()
+                    }
+                }
                 TypedShortcutRow(word: session.typedWord, picks: shortcutPicks, learned: learnedPicks,
                                  onShowingChips: { showsShortcutChips = $0 }) { picks in
                     shortcutChips(picks, metrics: metrics)
@@ -379,6 +392,7 @@ struct TypingKeyboardPanel: View {
                                             muted: theme.textMuted,
                                             height: min(32, metrics.stripHeight - 10),
                                             action: {
+                                                guard !StrayTap.isLikely() else { return }
                                                 session.engine?.commit()
                                                 onPasteCopied()
                                                 session.refresh()
@@ -422,6 +436,7 @@ struct TypingKeyboardPanel: View {
             HStack(spacing: 6) {
                 ForEach(Array(picks.enumerated()), id: \.offset) { _, pick in
                     Button {
+                        guard !StrayTap.isLikely() else { return }
                         KeyboardHaptics.tap()
                         session.engine?.commit()
                         for _ in 0..<pick.typed.count { proxy.deleteBackward() }
@@ -1243,6 +1258,54 @@ struct NativeReturnGlyph {
         }
     }
 }
+// MARK: - 치다가 띠를 스친 손가락
+
+/// 글자를 치던 손이 맨 윗줄 키를 노리다 바로 위의 칩을 누른 것인가(2026-12 사용자 의견).
+///
+/// 칩은 치는 도중에 갑자기 선다. 보고 고른 손은 마지막 키에서 한 박자 쉬지만, 치던 손은 쉬지 않는다.
+/// 그 사이에 들어온 누르기는 받지 않는다. 긴 글이 잘못 들어가는 것이 한 번 더 누르는 것보다 훨씬 번거롭다.
+/// ⚠️ 한자 후보 줄에는 쓰지 않는다. 거기서는 치자마자 고르는 것이 보통이다.
+enum StrayTap {
+    static let window: TimeInterval = 0.4
+    /// 마지막으로 키에 손이 닿은 때(`UITouch.timestamp`, 켜진 뒤로 흐른 시간).
+    static var lastKeyTouch: TimeInterval = -.infinity
+
+    static func isLikely(now: TimeInterval = ProcessInfo.processInfo.systemUptime) -> Bool {
+        now - lastKeyTouch < window
+    }
+}
+
+// MARK: - 되돌리기 칩
+
+/// 방금 넣은 글을 걷는 칩. 자판의 띠와 단축어 판이 같은 것을 쓴다.
+struct UndoInsertionChip: View {
+    let label: Color
+    let fill: Color
+    let height: CGFloat
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            HStack(spacing: 6) {
+                Image(systemName: AppSymbol.arrowUturnBackward)
+                    .accessibilityHidden(true)
+                Text(NSLocalizedString("실행 취소", comment: "Keyboard chip shown for a few seconds after a snippet is inserted: Undo, removes the inserted text"))
+                    .lineLimit(1)
+            }
+            .font(.body.weight(.semibold))
+            .foregroundColor(label)
+            .padding(.horizontal, 12)
+            .frame(height: height)
+            .background(fill)
+            .clipShape(Capsule())
+            .frame(minHeight: 44)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.squish)
+        .fixedSize()
+    }
+}
+
 // MARK: - 치면 떠오르는 단축어
 
 /// 커서 앞 낱말. 이것만 지켜보는 띠 한 칸이 다시 그려진다.
@@ -1730,6 +1793,7 @@ final class KeyTouchView: UIView {
 
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
         for next in touches {
+            StrayTap.lastKeyTouch = next.timestamp
             Self.live?.finish()
             touch = next
             start = next.location(in: self)

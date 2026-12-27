@@ -526,12 +526,16 @@ class MemoStore: ObservableObject {
 
     // MARK: - Clip Count
 
+    /// 마지막으로 쓴 단축어의 쓰기 전 · 뒤 모습(`undoLastUse`). 메모리에만 둔다.
+    private var lastUse: (before: Memo, after: Memo)?
+
     /// - Parameter copiedText: 실제로 클립보드에 들어간 글. 콤보처럼 **여러 값 중 하나**를
     ///   골라 쓰는 경우 메모 본문만 봐서는 무엇이 복사됐는지 알 수 없어서 호출자가 알려준다.
     ///   (붙여넣기 연습이 "복사한 그것"과 맞는지 볼 때 쓴다.)
     func incrementClipCount(for memoId: UUID, copiedText: String? = nil) throws {
         var memos = try load(type: .memo)
         if let index = memos.firstIndex(where: { $0.id == memoId }) {
+            let before = memos[index]
             memos[index].clipCount += 1
             memos[index].lastUsedAt = Date()
             let used = memos[index]
@@ -549,6 +553,7 @@ class MemoStore: ObservableObject {
             } else {
                 try save(memos: memos, type: .memo, change: .usage)
             }
+            lastUse = (before, memos[index])
             // 일일 카운트 + 평생 절약 시간 + 월 원장 갱신 (메모 길이 기반)
             KeyboardUsageTracker.recordMemoUse(value: used.value,
                                                type: used.autoDetectedType,
@@ -582,6 +587,25 @@ class MemoStore: ObservableObject {
                            MemoUsedKey.isImage: used.contentType == .image]
             )
         }
+    }
+
+    /// 방금 넣은 것을 되돌렸다. 쓴 횟수 · 쓴 때를 돌려놓고, 쓰면 지우기면 빠져나간 줄도 돌려준다.
+    /// ⚠️ 그 사이 본문이 바뀌었으면(편집 · 동기화) 본문은 건드리지 않는다.
+    func undoLastUse(of memoId: UUID) throws {
+        guard let use = lastUse, use.before.id == memoId else { return }
+        lastUse = nil
+        var memos = try load(type: .memo)
+        guard let index = memos.firstIndex(where: { $0.id == memoId }) else { return }
+        memos[index].clipCount = max(0, memos[index].clipCount - 1)
+        memos[index].lastUsedAt = use.before.lastUsedAt
+        let returnsLine = use.before.value != use.after.value
+            && memos[index].value == use.after.value && memos[index].usedLines == use.after.usedLines
+        if returnsLine {
+            memos[index].value = use.before.value
+            memos[index].usedLines = use.before.usedLines
+            memos[index].lastEdited = Date()
+        }
+        try save(memos: memos, type: .memo, change: returnsLine ? .content : .usage)
     }
 
     /// 쓰면 지우기 단축어를 **넣지 않고 복사만** 한 길(길게 눌러 복사 · Siri · 메뉴)에서 부른다.
