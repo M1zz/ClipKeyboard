@@ -309,6 +309,7 @@
 		CAF1B3E88B0D503417882A0B /* KeyLabelTruncation.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF7D374184C74DA684E7CC89 /* KeyLabelTruncation.swift */; };
 		CAPT02338691788037886333 /* CaptureClipboardIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAPF08121046781592177660 /* CaptureClipboardIntent.swift */; };
 		CAPT03344186028773257723 /* ActionButtonGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAPF02124872219370368914 /* ActionButtonGuideView.swift */; };
+		CAFA03344186028773257723 /* PhotoGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAFB02124872219370368914 /* PhotoGuideView.swift */; };
 		CAPT05227483827168128135 /* ClipboardCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAPF03703213076876277430 /* ClipboardCapture.swift */; };
 		CARDSURFACE00000000AAA2 /* MemoCardSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = CARDSURFACE00000000AAA1 /* MemoCardSurface.swift */; };
 		CATEGORYHOME0000000FF2 /* CategoryHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CATEGORYHOME0000000FF1 /* CategoryHomeView.swift */; };
@@ -793,6 +794,7 @@
 		C8DF20ED1A4C7E6BF4875D4B /* UsageProfileSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageProfileSettingsView.swift; sourceTree = "<group>"; };
 		C9C914F1F19D6D8E01B2B8E8 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		CAPF02124872219370368914 /* ActionButtonGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionButtonGuideView.swift; sourceTree = "<group>"; };
+		CAFB02124872219370368914 /* PhotoGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoGuideView.swift; sourceTree = "<group>"; };
 		CAPF03703213076876277430 /* ClipboardCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardCapture.swift; sourceTree = "<group>"; };
 		CAPF08121046781592177660 /* CaptureClipboardIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureClipboardIntent.swift; sourceTree = "<group>"; };
 		CARDSURFACE00000000AAA1 /* MemoCardSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoCardSurface.swift; sourceTree = "<group>"; };
@@ -1396,6 +1398,7 @@
 				FA742FE263F64F3C85FEAEFC /* SettingsDirectory.swift */,
 				58FA00022F0000000000000002 /* FullAccessGuideView.swift */,
 				CAPF02124872219370368914 /* ActionButtonGuideView.swift */,
+				CAFB02124872219370368914 /* PhotoGuideView.swift */,
 				58PB00022F0000000000000002 /* PaywallPlans.swift */,
 				FDC201306E1F4FE094DC76F4 /* ShortcutsSettingsView.swift */,
 				C7A69055FDB74D70A07714CB /* AppearanceSettingsView.swift */,
@@ -2063,6 +2066,7 @@
 				6FA5A116155E49F899A4D13A /* SettingsDirectory.swift in Sources */,
 				58FA00012F0000000000000001 /* FullAccessGuideView.swift in Sources */,
 				CAPT03344186028773257723 /* ActionButtonGuideView.swift in Sources */,
+				CAFA03344186028773257723 /* PhotoGuideView.swift in Sources */,
 				58PB00012F0000000000000001 /* PaywallPlans.swift in Sources */,
 				CF493815B00448E38477E06A /* ShortcutsSettingsView.swift in Sources */,
 				AF4C3A056C3F419A9EAC8892 /* AppearanceSettingsView.swift in Sources */,

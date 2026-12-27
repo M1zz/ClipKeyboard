@@ -91,6 +91,11 @@ struct ShortcutsSettingsView: View {
     /// 이미지에 적힌 날짜를 읽어 미리 알리기(`ImageDateReminderCenter`).
     private var imageDateSection: some View {
         Section {
+            // 사진에서 무엇을 읽어 주는지, 어디서 시작하는지.
+            FoldLink(destination: PhotoGuideView()) {
+                Label(NSLocalizedString("이미지에서 단축어로", comment: "Photo guide title and settings row: turning the text in an image into a snippet"),
+                      systemImage: AppSymbol.textViewfinder)
+            }
             Toggle(isOn: $imageDateReminders) {
                 Label(NSLocalizedString("이미지 속 날짜 알림", comment: "Settings toggle: read dates written in image shortcuts (coupon expiry, reservations) and send a reminder before that date"),
                       systemImage: AppSymbol.calendarBadgeClock)

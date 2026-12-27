@@ -1779,6 +1779,49 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertTrue(find([]).isEmpty)
     }
 
+    /// 설정의 안내(`PhotoGuide`)에 적힌 종류는 정말로 읽힌다. 종류를 더하면 여기에도 보기를 더해야 통과한다.
+    func test_이미지에서_단축어로_안내에_적힌_것은_실제로_읽힌다() throws {
+        func lines(_ texts: [String]) -> [CardPhotoLine] {
+            texts.enumerated().map { .init(text: $1, x: 0.1, y: 0.1 + Double($0) * 0.1) }
+        }
+        func values(_ texts: [String], _ codes: [PhotoCode] = []) -> [String] {
+            PhotoValueFinder.find(lines: lines(texts), codes: codes).values.map(\.text)
+        }
+        for kind in PhotoGuide.kinds {
+            switch kind.id {
+            case "card":
+                let card = try XCTUnwrap(CardPhotoParser.parse(lines(["4111 1111 1111 1111", "12/28 123"])))
+                XCTAssertEqual([card.number, card.expiry, card.cvc], ["4111-1111-1111-1111", "12/28", "123"])
+            case "coupon":
+                let now = try XCTUnwrap(Calendar.current.date(from: DateComponents(year: 2026, month: 12, day: 24)))
+                let coupon = try XCTUnwrap(PhotoValueFinder.find(lines: lines(["아이스 아메리카노", "쿠폰번호 991234567801", "유효기간 2027년 03월 31일"]),
+                                                                 codes: [], now: now).coupon)
+                XCTAssertEqual(coupon.code, "991234567801")
+                XCTAssertEqual(coupon.name, "아이스 아메리카노")
+                XCTAssertNotNil(coupon.expiry)
+            case "account":
+                XCTAssertEqual(values(["국민은행 통장", "홍길동 님", "계좌번호 123456-01-123456"]), ["국민 123456-01-123456 홍길동"])
+            case "wifi":
+                XCTAssertEqual(values([], [.init(payload: "WIFI:T:WPA;S:Cafe;P:hello1234;;", isQR: true)]), ["hello1234"])
+                XCTAssertEqual(values(["비밀번호: hello1234"]), ["hello1234"])
+            case "contact":
+                let found = values(["010-1234-5678", "hong@example.com", "https://example.com/hong", "서울특별시 강남구 테헤란로 123"])
+                for part in ["010-1234-5678", "hong@example.com", "example.com/hong", "테헤란로 123"] {
+                    XCTAssertTrue(found.contains { $0.contains(part) }, "\(part) 를 못 찾는다: \(found)")
+                }
+            case "code":
+                XCTAssertEqual(values(["송장번호 6401-2345-6789", "예약번호 AB12345"], [.init(payload: "8801234567893", isQR: false)]),
+                               ["8801234567893", "6401-2345-6789", "AB12345"])
+            default:
+                XCTFail("\(kind.id): 안내에 더한 종류가 실제로 읽히는지 보기를 더한다")
+            }
+        }
+        // 공유로 읽는 것만 Pro 다. 앱 안에서 찍어 만드는 길은 누구나 쓴다.
+        XCTAssertEqual(PhotoGuide.ways.filter(\.needsPro).map(\.id), ["share"])
+        // 설정에서 이름으로도, "OCR" 로도 찾는다.
+        XCTAssertTrue(SettingsDirectory.search("OCR").contains { $0.id == "shortcuts.photoGuide" })
+    }
+
     /// 공유로 담은 카드번호도 앱에서 만든 것처럼 잠긴다. 예전에는 공유로 담으면 파일에 맨글로 놓였다.
     func test_공유로_담은_카드번호는_잠기고_못_잠그면_저장하지_않는다() throws {
         let text = "신한카드\n4111 1111 1111 1111\n12/28\nCVC 123"

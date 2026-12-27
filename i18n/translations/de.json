@@ -1883,6 +1883,10 @@
     "v": "Als QR-Code anzeigen",
     "src": "ff57a1e3d4"
   },
+  "QR 코드에 든 비밀번호도, 글로 적힌 비밀번호도 찾아요.": {
+    "v": "Findet das Passwort, egal ob im QR-Code oder ausgeschrieben.",
+    "src": "073fa27bd7"
+  },
   "Quick Note": {
     "v": "Notiz",
     "src": "93ac90fa22"
@@ -3026,6 +3030,14 @@
     "v": "Teilen",
     "src": "d41a8ed041"
   },
+  "공유하면 찾아 주는 것": {
+    "v": "Wird beim Teilen erkannt",
+    "src": "527f9fe9dd"
+  },
+  "공유한 사진에 있어도 고를 값으로 내놓지 않아요.": {
+    "v": "Auch wenn eine auf dem geteilten Foto steht, wird sie nicht zum Sichern angeboten.",
+    "src": "93b95f7655"
+  },
   "과도한 디스크 쓰기": {
     "v": "Zu viele Schreibzugriffe",
     "src": "1bd28227c7"
@@ -3114,6 +3126,10 @@
       "other": "Und %d weitere Texte"
     },
     "src": "4f976d759d"
+  },
+  "그 밖의 번호": {
+    "v": "Weitere Nummern",
+    "src": "7b8f01f4aa"
   },
   "그 아래로 단축어가 이어져요. 두 번 탭하면 복사되고, 위아래로 쓸어 더 보기를 고르면 편집과 삭제를 할 수 있어요.": {
     "v": "Darunter folgen deine Textbausteine. Tippe zweimal, um einen zu kopieren, oder wische nach oben oder unten und wähle Mehr, um ihn zu bearbeiten oder zu löschen.",
@@ -3221,6 +3237,10 @@
   "글자 크기를 키워도 잘리지 않고 보기 좋게 다시 배치돼요.": {
     "v": "Bei größerer Schrift ordnet sich alles sauber neu an und nichts wird abgeschnitten.",
     "src": "b8fb6d24e0"
+  },
+  "글자를 읽으려고 사진을 밖으로 보내지 않아요. 공유한 사진의 카드번호, 계좌번호, 비밀번호는 Face ID로 잠가 담을 수 있어요.": {
+    "v": "Dein Foto wird zum Lesen des Textes nirgendwohin gesendet. Kartennummern, Kontonummern und Passwörter aus einem geteilten Foto kannst du mit Face ID geschützt sichern.",
+    "src": "951a1151ce"
   },
   "글자를 찾지 못했어요": {
     "v": "Kein Text gefunden",
@@ -4358,6 +4378,10 @@
     "v": "Tippe in der Liste einmal auf einen Textbaustein, um Kategorie, Titel und Inhalt vorgelesen zu bekommen. Doppeltippen kopiert in die Zwischenablage.\n\nWische nach oben oder unten, um weitere Aktionen wie „Zu Favoriten“ oder „Löschen“ zu wählen.",
     "src": "e8e86546d9"
   },
+  "단축어 목록의 + 안에 있어요. 찍은 사진에서 필요한 글자 위를 문지르면 그 부분만 담겨요.": {
+    "v": "Zu finden unter + in der Liste der Textbausteine. Foto aufnehmen, über den gewünschten Text wischen, und nur dieser Teil wird gesichert.",
+    "src": "0af2a3e7cf"
+  },
   "단축어 무제한": {
     "v": "Unbegrenzt Textbausteine",
     "src": "2f32f85c37"
@@ -5332,6 +5356,10 @@
   "며칠에 한 번, 아직 모르실 만한 기능을 하나씩 알려드려요": {
     "v": "Alle paar Tage eine Funktion, die du vielleicht noch nicht kennst",
     "src": "36a974e8f4"
+  },
+  "명함": {
+    "v": "Visitenkarten",
+    "src": "bf3e690295"
   },
   "명함 인사": {
     "v": "Vorstellung mit Visitenkarte",
@@ -6883,9 +6911,21 @@
     "v": "Nummern und Text aus einem Foto auswählen ist eine Pro-Funktion.",
     "src": "14c34f6efb"
   },
+  "사진 앱에서 공유하기": {
+    "v": "Aus der App „Fotos“ teilen",
+    "src": "7ffbf63b8f"
+  },
   "사진 찍어서 만들기": {
     "v": "Textbaustein aus Foto",
     "src": "7336ea90a4"
+  },
+  "사진 한 장을 공유하고 ClipKeyboard를 고르면 아래 값들을 알아서 찾아 줘요.": {
+    "v": "Teile ein Foto und wähle ClipKeyboard. Die Angaben unten werden automatisch gefunden.",
+    "src": "b69a2850b6"
+  },
+  "사진, OCR, 스캔, 카메라, 글자 인식, 카드, 명함, 쿠폰, 통장": {
+    "v": "Foto, Bild, OCR, scannen, Kamera, Texterkennung, Karte, Visitenkarte, Gutschein, Konto",
+    "src": "9055acb928"
   },
   "사진·카메라에서 텍스트를 인식해 가져오기, 카드 사진은 번호와 유효기간만": {
     "v": "Text aus Fotos oder der Kamera importieren, bei Kartenfotos nur Nummer und Ablaufdatum",
@@ -7588,6 +7628,10 @@
     "v": "Sendungsnummer",
     "src": "c4c03c0f89"
   },
+  "송장번호, 예약번호, 바코드, QR 코드를 찾아요.": {
+    "v": "Findet Sendungsnummern, Buchungsnummern, Barcodes und QR-Codes.",
+    "src": "bef2b2e5e3"
+  },
   "수량": {
     "v": "Menge",
     "src": "67dd065908"
@@ -7720,6 +7764,10 @@
     "v": "Los geht’s",
     "src": "563875b777"
   },
+  "시작하는 곳": {
+    "v": "So geht’s los",
+    "src": "1dadd98c9a"
+  },
   "시작하다 문제가 생겨도 다음 실행은 열려요": {
     "v": "Wenn beim Start etwas schiefgeht, öffnet sich der nächste Start trotzdem",
     "src": "2f119a762d"
@@ -7735,6 +7783,10 @@
   "신규 사용자": {
     "v": "Neue Nutzer",
     "src": "14cced0c33"
+  },
+  "신용카드 · 체크카드": {
+    "v": "Kredit- und Debitkarten",
+    "src": "8579ad6790"
   },
   "신원 확인": {
     "v": "Identität",
@@ -8152,6 +8204,10 @@
     "v": "Mit aktivierten Mitteilungen wirst du 3 Tage und 1 Tag vorher erinnert. Danach ist es nicht mehr nutzbar, und du wirst gefragt, ob es gelöscht werden soll.",
     "src": "b6c41ac43d"
   },
+  "알아 두세요": {
+    "v": "Gut zu wissen",
+    "src": "8aebb00897"
+  },
   "알아본 모양: %@": {
     "v": "Erkannt als: %@",
     "src": "3be7170fdd"
@@ -8535,6 +8591,10 @@
     "v": "Reisen",
     "src": "9685ff0913"
   },
+  "역시 + 안에 있어요. 메모 스크린샷처럼 글이 많은 사진을 읽어 여러 단축어로 나눠 담아요.": {
+    "v": "Auch unter +. Liest Fotos mit viel Text, etwa einen Screenshot deiner Notizen, und teilt sie in mehrere Textbausteine auf.",
+    "src": "03a356723c"
+  },
   "연 구독": {
     "v": "Jährlich",
     "src": "51f6ac9317"
@@ -8803,6 +8863,10 @@
     "v": "Optionsbeschreibung",
     "src": "1e2d5f7ca4"
   },
+  "와이파이 안내": {
+    "v": "WLAN-Aushänge",
+    "src": "aa1d287b09"
+  },
   "완료": {
     "v": "Fertig",
     "src": "040e0a44be"
@@ -8931,6 +8995,10 @@
     "v": "Gültig bis",
     "src": "7c10a154df"
   },
+  "은행, 계좌번호, 예금주를 한 줄로 담아요.": {
+    "v": "Sichert Bank, Kontonummer und Kontoinhaber in einer Zeile.",
+    "src": "3578b8241f"
+  },
   "음성 명령": {
     "v": "Sprachsteuerung",
     "src": "223ccee328"
@@ -8993,6 +9061,10 @@
   "이 기기 밖으로 내보내지 않아요": {
     "v": "Das verlässt dieses Gerät nicht",
     "src": "5458cf0b70"
+  },
+  "이 기기 안에서 읽어요": {
+    "v": "Wird auf diesem Gerät gelesen",
+    "src": "1849cb8f28"
   },
   "이 기기는 Apple Intelligence를 지원하지 않아요": {
     "v": "Dieses Gerät unterstützt Apple Intelligence nicht",
@@ -9435,6 +9507,10 @@
   "이미지에서 날짜를 찾았어요. %@ 전에 알려 드릴게요": {
     "v": "Datum im Bild gefunden. Wir erinnern dich vor dem %@",
     "src": "c7351d555b"
+  },
+  "이미지에서 단축어로": {
+    "v": "Vom Bild zum Textbaustein",
+    "src": "50d22a42b2"
   },
   "이미지에서 인식한 텍스트예요. 단축어 값으로 담을 줄을 골라주세요.": {
     "v": "Aus dem Bild erkannter Text. Wähle die Zeilen für den Wert des Textbausteins.",
@@ -10234,6 +10310,10 @@
     "v": "Telefonnummer",
     "src": "3e771ae891"
   },
+  "전화번호, 이메일, 링크, 주소를 찾아요.": {
+    "v": "Findet Telefonnummern, E-Mail-Adressen, Links und Anschriften.",
+    "src": "3996d2e504"
+  },
   "전화번호는 숫자 7~15자리예요": {
     "v": "Telefonnummern haben 7 bis 15 Ziffern",
     "src": "dfe791dc2a"
@@ -10421,6 +10501,10 @@
   "주간 보고": {
     "v": "Wochenbericht",
     "src": "911c30d9d3"
+  },
+  "주민등록번호는 찾아 주지 않아요": {
+    "v": "Koreanische Personennummern bleiben außen vor",
+    "src": "ac00cb8bd9"
   },
   "주소": {
     "v": "Adresse",
@@ -11205,6 +11289,10 @@
     "v": "Sieht nach Kartennummer aus. Sperren?",
     "src": "28daf579e7"
   },
+  "카드번호, 유효기간, CVC를 칸에 채워요. 키보드에서 누를 때마다 차례로 들어가요.": {
+    "v": "Füllt Kartennummer, Ablaufdatum und CVC aus. Jedes Tippen auf der Tastatur gibt die nächste Angabe ein.",
+    "src": "2067fa6081"
+  },
   "카드번호·IBAN·사업자등록번호는 검사식이 있어요. 한 자리를 잘못 적었으면 저장하기 전에 짚어 드립니다.": {
     "v": "Kartennummern, IBANs und Steuernummern haben eine Prüfziffer. Wenn du dich bei einer Ziffer vertippst, sagen wir es dir vor dem Sichern.",
     "src": "f295fae985"
@@ -11516,6 +11604,10 @@
     "v": "Nimm auf der Tastatur jeweils einen Wert aus einer Kombo",
     "src": "2c5dba2c04"
   },
+  "쿠폰 · 기프티콘": {
+    "v": "Gutscheine und Coupons",
+    "src": "33c492d62f"
+  },
   "쿠폰 만료 미리 알림": {
     "v": "Gutschein-Ablauf erinnern",
     "src": "23bb4e43fd"
@@ -11527,6 +11619,10 @@
   "쿠폰 번호": {
     "v": "Gutscheinnummer",
     "src": "9099032d2f"
+  },
+  "쿠폰 번호, 상품 이름, 만료일을 찾아요. 알림을 켜 두면 만료 3일 전과 하루 전에 알려요.": {
+    "v": "Findet Code, Produktname und Ablaufdatum. Mit aktivierten Mitteilungen wirst du 3 Tage und 1 Tag vorher erinnert.",
+    "src": "837ce7e193"
   },
   "쿠폰, 기프티콘, 만료, 유효기간, 알림, 날짜, 글자 인식": {
     "v": "Gutschein, Coupon, Geschenkkarte, Ablauf, Gültigkeit, Erinnerung, Benachrichtigung, Datum, Texterkennung, OCR",
@@ -12400,6 +12496,10 @@
     "v": "Zollnummer",
     "src": "33e261da2b"
   },
+  "통장": {
+    "v": "Bankverbindung",
+    "src": "67f175f75e"
+  },
   "통화": {
     "v": "Währung",
     "src": "f770573ad5"
@@ -12784,6 +12884,10 @@
     "v": "Koreanische Eingabe",
     "src": "b3d2056a5e"
   },
+  "한국어와 영어 글자를 읽어요": {
+    "v": "Liest koreanischen und englischen Text",
+    "src": "981e86ec19"
+  },
   "한꺼번에 가져올 때 저장하기 전에 키보드 모습으로 보여줘요. 키를 눌러 뺄 것만 빼면 돼요": {
     "v": "Beim Sammelimport siehst du vor dem Speichern eine Tastaturvorschau. Tippe auf Tasten, die du weglassen willst",
     "src": "5b106062b0"
@@ -13031,6 +13135,10 @@
   "휴면": {
     "v": "Inaktiv",
     "src": "1f2314554b"
+  },
+  "흐리거나 작은 글자는 틀리게 읽을 수 있어요. 담기 전에 한 번 확인해 주세요.": {
+    "v": "Unscharfer oder kleiner Text kann falsch gelesen werden. Wirf vor dem Sichern kurz einen Blick darauf.",
+    "src": "201ff3ced4"
   },
   "힌트 (선택)": {
     "v": "Hinweis (optional)",

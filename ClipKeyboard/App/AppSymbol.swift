@@ -182,6 +182,12 @@ enum AppSymbol {
     /// 사진 속 글자를 읽어 값으로 넣는 자리에 쓴다(일괄 가져오기·단축어 내용).
     static let textViewfinder = "text.viewfinder"
     static let cameraViewfinder = "camera.viewfinder"
+    static let creditcard = "creditcard"
+    static let buildingColumns = "building.columns"
+    static let wifi = "wifi"
+    static let personTextRectangle = "person.text.rectangle"
+    static let barcode = "barcode"
+    static let eyeSlash = "eye.slash"
     static let tramFill = "tram.fill"
     static let trash = "trash"
     static let trashCircleFill = "trash.circle.fill"
