@@ -14,6 +14,183 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.53.1
+
+### 앱스토어 (한국어)
+
+키보드에서 실수로 스친 항목은 입력되지 않아요
+잘못 넣은 글은 한 번에 되돌릴 수 있어요
+Siri에게 더 편한 말로 부탁할 수 있어요
+문구를 더 자연스럽게 다듬었어요
+
+### App Store (en-US)
+
+Brushing an item no longer inserts it
+Undo a wrong insert in one tap
+Ask Siri in more natural ways
+Wording reads more naturally throughout
+
+### App Store (en-GB)
+
+Brushing an item no longer inserts it
+Undo a wrong insert in one tap
+Ask Siri in more natural ways
+Wording reads more naturally throughout
+
+### App Store (zh-Hans)
+
+不小心划过的项目不会被输入
+输错的内容可一键撤销
+可以用更自然的说法让 Siri 帮忙
+界面文字更自然、更好读
+
+### App Store (zh-Hant)
+
+不小心滑過的項目不會被輸入
+輸錯的內容可一鍵還原
+可以用更自然的說法請 Siri 幫忙
+介面文字更自然、更好讀
+
+### App Store (Russian)
+
+Случайно задетые элементы не вставляются
+Отмена ошибочной вставки одним касанием
+Просите Siri более естественными фразами
+Тексты в приложении стали естественнее
+
+### App Store (ja)
+
+かすっただけの項目は入力されません
+間違えた入力はワンタップで取り消せます
+Siriにもっと自然な言い方で頼めます
+表示の言葉をより自然に整えました
+
+### App Store (es-MX)
+
+Lo que rozas sin querer ya no se inserta
+Deshaz una inserción errónea con un toque
+Pídeselo a Siri con frases más naturales
+Los textos ahora suenan más naturales
+
+### App Store (de-DE)
+
+Versehentliches Streifen fügt nichts ein
+Falsche Eingabe mit einem Tipp rückgängig
+Bitte Siri mit natürlicheren Sätzen
+Texte in der App klingen jetzt natürlicher
+
+### App Store (Thai)
+
+รายการที่เผลอปัดโดนจะไม่ถูกป้อน
+ยกเลิกข้อความที่ใส่ผิดได้ในแตะเดียว
+สั่ง Siri ด้วยคำพูดที่เป็นธรรมชาติขึ้น
+ปรับข้อความในแอปให้อ่านเป็นธรรมชาติขึ้น
+
+### App Store (Vietnamese)
+
+Mục lỡ chạm lướt qua sẽ không được chèn
+Hoàn tác nội dung chèn nhầm chỉ một chạm
+Nhờ Siri bằng những câu nói tự nhiên hơn
+Câu chữ trong ứng dụng tự nhiên hơn
+
+### App Store (fr-FR)
+
+Un élément effleuré n'est plus inséré
+Annulez une insertion erronée d'un geste
+Parlez à Siri plus naturellement
+Des textes plus naturels dans toute l'app
+
+### App Store (Italian)
+
+Sfiorare un elemento non lo inserisce più
+Annulla un inserimento errato con un tocco
+Chiedi a Siri con frasi più naturali
+Testi più naturali in tutta l'app
+
+### App Store (pt-BR)
+
+Toques sem querer não inserem mais nada
+Desfaça uma inserção errada com um toque
+Peça à Siri com frases mais naturais
+Textos mais naturais em todo o app
+
+### App Store (Czech)
+
+Omylem zavaděná položka se už nevloží
+Chybné vložení vrátíte jedním klepnutím
+Řekněte si Siri přirozenějšími větami
+Texty v aplikaci znějí přirozeněji
+
+### App Store (Danish)
+
+Et strejf over et element indsætter intet
+Fortryd en forkert indsættelse med ét tryk
+Spørg Siri med mere naturlige sætninger
+Teksterne i appen lyder mere naturlige
+
+### App Store (Greek)
+
+Ό,τι αγγίξετε κατά λάθος δεν εισάγεται
+Αναίρεση λάθος εισαγωγής με ένα άγγιγμα
+Μιλήστε στο Siri με πιο φυσικές φράσεις
+Πιο φυσικά κείμενα σε όλη την εφαρμογή
+
+### App Store (Finnish)
+
+Hipaistu kohde ei enää lisäänny
+Kumoa väärä lisäys yhdellä napautuksella
+Pyydä Siriltä luontevammilla lauseilla
+Sovelluksen tekstit ovat luontevampia
+
+### App Store (Indonesian)
+
+Item tersenggol tidak lagi dimasukkan
+Urungkan sisipan yang salah sekali ketuk
+Minta ke Siri dengan kalimat lebih alami
+Teks di aplikasi kini terasa lebih alami
+
+### App Store (Norwegian Bokmål)
+
+Et streif setter ikke lenger inn noe
+Angre feil innsetting med ett trykk
+Spør Siri med mer naturlige setninger
+Tekstene i appen er mer naturlige
+
+### App Store (Dutch)
+
+Licht aangeraakt wordt niet ingevoegd
+Foute invoeging in één tik ongedaan
+Vraag het Siri met natuurlijkere zinnen
+Teksten in de app lezen nu natuurlijker
+
+### App Store (Polish)
+
+Przypadkowe muśnięcie nic już nie wstawia
+Cofnij błędny wpis jednym stuknięciem
+Poproś Siri bardziej naturalnymi słowami
+Teksty w aplikacji brzmią naturalniej
+
+### App Store (Swedish)
+
+Ett snudd infogar inte längre något
+Ångra en felaktig infogning med ett tryck
+Be Siri med mer naturliga fraser
+Texterna i appen låter mer naturliga
+
+### App Store (Turkish)
+
+Yanlışlıkla değilen öğe artık eklenmiyor
+Yanlış eklemeyi tek dokunuşla geri alın
+Siri'den daha doğal cümlelerle isteyin
+Uygulamadaki metinler artık daha doğal
+
+### App Store (Arabic)
+
+ما تلمسه بالخطأ لم يعد يُدرج
+تراجع عن الإدخال الخاطئ بلمسة واحدة
+اطلب من Siri بعبارات أكثر طبيعية
+نصوص التطبيق أصبحت أكثر سلاسة
+
 ## 2026.52.2
 
 ### 앱스토어 (한국어)
