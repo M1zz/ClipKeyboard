@@ -498071,6 +498071,149 @@
           }
         }
       }
+    },
+    "쓰지 않는 것을 하나 지우면 결제하지 않아도 새로 만들 수 있어요" : {
+      "comment" : "Paywall, shown when a free count limit (snippets, templates, stacks, image snippets) was hit: deleting one you no longer use frees a slot without paying",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "احذف واحدة لم تعد تستخدمها لتنشئ واحدة جديدة دون دفع"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smažte jednu, kterou už nepoužíváte, a novou vytvoříte i bez placení"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slet en, du ikke længere bruger, så kan du lave en ny uden at betale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lösche einen, den du nicht mehr brauchst, dann kannst du ohne Kauf einen neuen anlegen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαγράψτε μία που δεν χρησιμοποιείτε πια και δημιουργήστε νέα χωρίς πληρωμή"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete one you no longer use and you can make a new one without paying"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borra una que ya no uses y podrás crear otra sin pagar"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista yksi, jota et enää käytä, niin voit tehdä uuden maksamatta"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimez-en une que vous n’utilisez plus pour en créer une nouvelle sans payer"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus satu yang sudah tidak dipakai, dan kamu bisa membuat yang baru tanpa bayar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminane una che non usi più e potrai crearne una nuova senza pagare"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使わないものを1つ削除すれば、支払わなくても新しく作れます"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slett en du ikke bruker lenger, så kan du lage en ny uten å betale"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder er een die je niet meer gebruikt en je kunt zonder te betalen een nieuwe maken"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń jedną, której już nie używasz, a nową utworzysz bez płacenia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apague uma que você não usa mais e crie outra sem pagar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалите одну ненужную, и новую можно создать без оплаты"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ta bort en du inte längre använder så kan du skapa en ny utan att betala"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบอันที่ไม่ใช้แล้วออกหนึ่งอัน ก็สร้างใหม่ได้โดยไม่ต้องจ่าย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artık kullanmadığınız birini silerseniz ödeme yapmadan yenisini oluşturabilirsiniz"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa một mục không còn dùng là bạn tạo được mục mới mà không cần trả phí"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删掉一个不用的，不付费也能新建"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪掉一個不用的，不付費也能新建"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

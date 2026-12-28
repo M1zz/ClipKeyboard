@@ -88,11 +88,30 @@ struct PaywallView: View {
     @ViewBuilder
     private var hero: some View {
         if let trigger = triggeredBy {
-            Text(trigger.localizedDescription)
-                .font(.subheadline.weight(.semibold))
-                .foregroundStyle(.secondary)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
+            VStack(spacing: 6) {
+                Text(trigger.localizedDescription)
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                // 개수 한도에 막혔을 때는 돈을 내지 않고 계속 쓰는 길도 말한다.
+                // 한도는 지금 있는 개수로만 세므로(`ProFeatureManager.canAdd…`) 하나 지우면 자리가 난다.
+                if Self.freesUpByDeleting(trigger) {
+                    Text(NSLocalizedString("쓰지 않는 것을 하나 지우면 결제하지 않아도 새로 만들 수 있어요", comment: "Paywall, shown when a free count limit (snippets, templates, stacks, image snippets) was hit: deleting one you no longer use frees a slot without paying"))
+                        .font(.body)
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+        }
+    }
+
+    /// 지우면 자리가 나는 한도인가(개수로 세는 것만). 백업 · 잠금 같은 기능 문턱은 아니다.
+    private static func freesUpByDeleting(_ trigger: ProFeatureManager.LimitType) -> Bool {
+        switch trigger {
+        case .memo, .stack, .template, .imageMemo: return true
+        default: return false
         }
     }
 
