@@ -12890,5 +12890,9 @@
   "🪪 명함": {
     "v": "🪪 Danh thiếp",
     "src": "9becff2df0"
+  },
+  "쓰지 않는 것을 하나 지우면 결제하지 않아도 새로 만들 수 있어요": {
+    "v": "Xóa một mục không còn dùng là bạn tạo được mục mới mà không cần trả phí",
+    "src": "f7ae2c45ee"
   }
 }
