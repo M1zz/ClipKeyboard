@@ -1006,6 +1006,69 @@ struct CursorMoveQueue {
     mutating func settled() { isWaiting = false }
 }
 
+// MARK: - 짓는 글자를 입력칸에 두는 법 (밑줄 → 손이 멎으면 보통 글)
+
+/// 짓는 글자를 입력칸에 어떻게 두었는지 기억하고, 바꿀 때 입력칸에 할 일을 차례로 낸다.
+///
+/// 치는 동안에는 밑줄 친 글(marked text)로 둔다. **손이 멎으면 밑줄을 풀어 보통 글로 둔다**(`settle`).
+/// 이어서 치면 그 글자를 지우고 다시 지으므로 받침 · 획은 그대로 붙는다.
+///
+/// 왜: 아이폰은 밑줄 글이 있는 동안 캐럿을 그 글 안에 가둔다. 마지막 글자를 다음 키까지 밑줄로
+/// 붙들고 있으면, 글을 쓰다 멈춘 사람이 입력칸을 꾹 눌러(돋보기) 캐럿을 옮길 수 없다. 쓴 글 앞이나
+/// 가운데에 낱말을 끼워 넣지 못했다(2026-12 사용자 신고, 실기기에서 재현). 기본 한글 키보드는 밑줄을 쓰지 않는다.
+struct ComposingMark {
+    /// 입력칸에 할 일 하나.
+    enum Step: Equatable {
+        case deleteBackward(Int)
+        /// 밑줄 친 글로 둔다(있던 밑줄 글은 바뀐다).
+        case mark(String)
+        /// 글을 넣는다. 밑줄 글이 있으면 그 자리가 바뀌며 확정된다.
+        case insert(String)
+    }
+
+    /// 입력칸에 보여 둔 짓는 글.
+    private(set) var shown = ""
+    /// 밑줄을 풀어 보통 글로 두었는가.
+    private(set) var isSettled = false
+
+    /// 짓는 글을 `text` 로 바꿔 보인다.
+    mutating func show(_ text: String) -> [Step] {
+        defer { shown = text; isSettled = false }
+        if text.isEmpty {
+            guard !shown.isEmpty else { return [] }
+            // ⚠️ 빈 밑줄 글로 지우지 않는다(앱에 따라 무시한다). 확정한 뒤 그 글자 수만큼 지운다.
+            return (isSettled ? [] : [.insert(shown)]) + [.deleteBackward(shown.count)]
+        }
+        return (isSettled ? [.deleteBackward(shown.count)] : []) + [.mark(text)]
+    }
+
+    /// 손이 멎었다. 밑줄을 풀어 보통 글로 둔다. 짓는 일은 끝나지 않았다.
+    mutating func settle() -> [Step] {
+        guard !shown.isEmpty, !isSettled else { return [] }
+        isSettled = true
+        return [.insert(shown)]
+    }
+
+    /// 짓던 글을 그대로 확정한다.
+    mutating func finish() -> [Step] {
+        defer { shown = ""; isSettled = false }
+        return shown.isEmpty || isSettled ? [] : [.insert(shown)]
+    }
+
+    /// 짓던 글 자리에 `text` 를 넣어 확정한다.
+    mutating func finish(with text: String) -> [Step] {
+        defer { shown = ""; isSettled = false }
+        guard isSettled else { return [.insert(text)] }
+        return text == shown ? [] : [.deleteBackward(shown.count), .insert(text)]
+    }
+
+    /// 입력칸의 글은 그대로 두고 짓던 것을 놓는다. 풀 밑줄이 남아 있으면 true.
+    mutating func drop() -> Bool {
+        defer { shown = ""; isSettled = false }
+        return !shown.isEmpty && !isSettled
+    }
+}
+
 // MARK: - 스페이스를 밀어 커서 옮기기
 
 /// 스페이스를 누른 채 옆으로 민 거리를 옮길 글자 수로 바꾼다(기본 키보드의 트랙패드 자리).

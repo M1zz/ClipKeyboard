@@ -28,7 +28,12 @@ class KeyboardViewController: UIInputViewController {
     private var typingLine: String?
     /// 자판이 밑줄 친 글로 보여 둔 낱말(`setComposingText`). 사람이 캐럿을 옮겨 입력칸이 그 밑줄을
     /// 확정해 버렸는지 가릴 때 본다.
-    private var composingShown = ""
+    private var composingShown: String { composing.shown }
+    /// 짓는 글자를 입력칸에 어떻게 두었는가(밑줄 · 풀어 둔 보통 글). 입력칸에 할 일은 여기서 나온다.
+    private var composing = ComposingMark()
+    /// 손이 멎으면 밑줄을 푼다. 밑줄이 있는 동안에는 입력칸이 캐럿을 못 옮기게 한다(`ComposingMark`).
+    private var composingSettleTimer: Timer?
+    private let composingSettleDelay: TimeInterval = 0.5
     /// 밑줄을 그을 때 캐럿 앞에 있던, 밑줄 밖의 글.
     private var contextBeforeComposing = ""
     /// 캐럿을 옮겼는지는 손이 멎은 뒤에 본다(`composingLostIfCaretMoved`).
@@ -901,8 +906,8 @@ class KeyboardViewController: UIInputViewController {
         caretCheckTimer?.invalidate()
         caretCheckTimer = nil
         guard !composingShown.isEmpty else { return }
-        textDocumentProxy.unmarkText()
-        composingShown = ""
+        composingSettleTimer?.invalidate()
+        if composing.drop() { textDocumentProxy.unmarkText() }
         documentState.composingInterrupted &+= 1
     }
 
@@ -1265,19 +1270,18 @@ extension KeyboardViewController: TypingInputProxy {
         // 밑줄 밖에 있던 글(캐럿 앞). 캐럿을 옮겼는지 가릴 때 쓴다(`composingLostIfCaretMoved`).
         let before = textDocumentProxy.documentContextBeforeInput ?? ""
         contextBeforeComposing = before.hasSuffix(composingShown) ? String(before.dropLast(composingShown.count)) : before
-        if text.isEmpty {
-            // ⚠️ 빈 밑줄 글로 지우지 않는다. 앱에 따라 빈 값을 무시해 옛 글자가 밑줄째 남았다가,
-            //    다음 확정 때 튀어나왔다. 확정한 뒤 그 글자 수만큼 지운다(어느 앱에서나 같은 결과).
-            if !composingShown.isEmpty {
-                let count = composingShown.count
-                finishComposingText()
-                for _ in 0..<count { textDocumentProxy.deleteBackward() }
-            }
-        } else {
-            textDocumentProxy.setMarkedText(text, selectedRange: NSRange(location: (text as NSString).length, length: 0))
+        // ⚠️ 빈 밑줄 글로 지우지 않는다. 앱에 따라 빈 값을 무시해 옛 글자가 밑줄째 남았다가,
+        //    다음 확정 때 튀어나왔다. 확정한 뒤 그 글자 수만큼 지운다(`ComposingMark.show`).
+        applyComposing(composing.show(text))
+        composingSettleTimer?.invalidate()
+        if !text.isEmpty {
             noteTypedOnTypingPanel()
+            // 손이 멎으면 밑줄을 풀어 둔다. 안 그러면 입력칸을 꾹 눌러 캐럿을 옮길 수 없다.
+            composingSettleTimer = Timer.scheduledTimer(withTimeInterval: composingSettleDelay, repeats: false) { [weak self] _ in
+                guard let self else { return }
+                self.applyComposing(self.composing.settle())
+            }
         }
-        composingShown = text
         // 기다리던 검사는 키가 멎을 때까지 다시 미룬다.
         if caretCheckTimer != nil { scheduleCaretCheck() }
         updateHasTextState()
@@ -1289,18 +1293,30 @@ extension KeyboardViewController: TypingInputProxy {
     ///    밑줄이 풀리기 전에 닿아 확정한 글자를 덮어썼다("아니" 를 치면 "니" 만 남음, 2026-10 사용자 신고).
     ///    밑줄 자리에 글을 넣으면 그 자리가 바뀌며 확정된다(기본 입력기가 하는 방식).
     func finishComposingText() {
-        if !composingShown.isEmpty {
-            textDocumentProxy.insertText(composingShown)
-            // 이 확정에 입력칸이 대답하기 전에 커서를 옮기면 그 이동이 사라진다(`CursorMoveQueue`).
-            cursorMoves.hold()
+        composingSettleTimer?.invalidate()
+        applyComposing(composing.finish())
+    }
+
+    /// `ComposingMark` 가 낸 일을 입력칸에 차례로 한다.
+    private func applyComposing(_ steps: [ComposingMark.Step]) {
+        let proxy = textDocumentProxy
+        for step in steps {
+            switch step {
+            case .deleteBackward(let count):
+                for _ in 0..<count { proxy.deleteBackward() }
+            case .mark(let text):
+                proxy.setMarkedText(text, selectedRange: NSRange(location: (text as NSString).length, length: 0))
+            case .insert(let text):
+                proxy.insertText(text)
+                // 이 확정에 입력칸이 대답하기 전에 커서를 옮기면 그 이동이 사라진다(`CursorMoveQueue`).
+                cursorMoves.hold()
+            }
         }
-        composingShown = ""
     }
     /// 밑줄 자리에 `text` 를 넣어 한 번에 확정한다. 밑줄을 먼저 줄이지 않는다(`ComposingText.commit`).
     func finishComposingText(with text: String, replacing shown: String) {
-        textDocumentProxy.insertText(text)
-        cursorMoves.hold()
-        composingShown = ""
+        composingSettleTimer?.invalidate()
+        applyComposing(composing.finish(with: text))
         noteTypedOnTypingPanel()
         updateHasTextState()
         trackTypingLine()
