@@ -307,6 +307,20 @@ final class MemoAddViewModel: ObservableObject {
             || attachedVideoURL != nil || hasMissingVideo
     }
 
+    /// 그림 · 동영상이 붙어 있는가(이 기기에 없는 동영상도 붙은 것이다).
+    var hasAttachment: Bool {
+        !attachedImages.isEmpty || attachedVideoURL != nil || hasMissingVideo
+    }
+
+    /// 내용 칸을 글 상자 하나로만 그려도 되는가. 처음 쓰는 사람의 단순한 화면이 묻는다.
+    ///
+    /// ⚠️ 붙인 것이 있거나 붙이려는 중이면 단순한 화면이어도 원래 내용 칸을 쓴다.
+    ///    글 상자만 그리면 붙인 그림이 보이지 않고, 새로 붙일 길도 없다
+    ///    (2026-12 사용자 신고: 새로 깐 뒤 이미지를 못 붙인다).
+    func showsPlainContent(simple: Bool, attaching: Bool) -> Bool {
+        simple && !attaching && !hasAttachment
+    }
+
     /// 제목이 있는가. 공백만 있으면 목록과 키보드에 이름 없는 키가 선다.
     var hasTitle: Bool {
         !keyword.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
