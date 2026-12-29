@@ -111,6 +111,29 @@ struct InAppKeyboardHostTests {
         #expect(slide.steps(to: -CursorSlide.threshold - CursorSlide.stepWidth * 2) == 1)
     }
 
+    @Test("커서 이동은 입력칸이 대답한 뒤에 다음 것을 보내고, 그동안 민 것은 모아서 한 번에 보낸다")
+    func cursorMovesWaitForTheFieldToAnswer() {
+        var queue = CursorMoveQueue()
+        // 첫 이동은 바로 나간다. 대답이 오기 전에 민 것은 모인다.
+        queue.add(-1)
+        #expect(queue.next() == -1)
+        queue.add(-1)
+        queue.add(-1)
+        #expect(queue.next() == nil)
+        // 대답이 오면 모인 둘이 한 번에 나간다. 하나도 사라지지 않는다.
+        queue.settled()
+        #expect(queue.next() == -2)
+        queue.settled()
+        #expect(queue.next() == nil)
+
+        // 짓던 글자를 확정한 직후에는 그 대답부터 기다린다(실기기에서 첫 이동이 사라지던 자리).
+        queue.hold()
+        queue.add(-3)
+        #expect(queue.next() == nil)
+        queue.settled()
+        #expect(queue.next() == -3)
+    }
+
     // MARK: - 문구 삽입 (KeyboardView가 쏘는 알림 경로)
 
     @Test("문구를 누르면 입력창에 들어간다")

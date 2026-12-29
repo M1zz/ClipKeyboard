@@ -825,6 +825,7 @@ class KeyboardViewController: UIInputViewController {
         // ⚠️ 옵셔널로 부른다. 이 버튼은 `viewDidLoad` 에서 생기는 암시적 언래핑 값인데, 글이 바뀌었다는
         //    알림은 뷰를 만들기 전에도 올 수 있다. 그때 그냥 부르면 nil 을 풀다 죽는다.
         self.nextKeyboardButton?.setTitleColor(textColor, for: [])
+        cursorMoveSettled()
         // SwiftUI 관찰 가능한 hasText 상태 갱신 - clearAll(X) 버튼 표시 여부에 사용
         updateHasTextState()
         updateSelectedText()
@@ -846,6 +847,7 @@ class KeyboardViewController: UIInputViewController {
 
     override func selectionDidChange(_ textInput: UITextInput?) {
         super.selectionDidChange(textInput)
+        cursorMoveSettled()
         scheduleCaretCheck()
         // 커서 이동 시에도 텍스트 존재 여부가 바뀔 수 있어 다시 확인
         updateHasTextState()
@@ -870,6 +872,11 @@ class KeyboardViewController: UIInputViewController {
     }
 
     private let caretCheckDelay: TimeInterval = 0.3
+
+    /// 스페이스를 밀어 옮기는 커서 이동의 줄(`moveCursor`).
+    private var cursorMoves = CursorMoveQueue()
+    private var cursorMoveTimer: Timer?
+    private let cursorMoveReplyWait: TimeInterval = 0.15
 
     /// 낱말을 짓는 중에 사람이 캐럿을 다른 데로 옮기면, 입력칸이 밑줄 친 낱말을 그 자리에 확정한다.
     /// 자판은 그 낱말을 아직 짓는 줄 알아서, 다음 키가 옮긴 자리에 낱말을 통째로 다시 쓴다.
@@ -1282,12 +1289,17 @@ extension KeyboardViewController: TypingInputProxy {
     ///    밑줄이 풀리기 전에 닿아 확정한 글자를 덮어썼다("아니" 를 치면 "니" 만 남음, 2026-10 사용자 신고).
     ///    밑줄 자리에 글을 넣으면 그 자리가 바뀌며 확정된다(기본 입력기가 하는 방식).
     func finishComposingText() {
-        if !composingShown.isEmpty { textDocumentProxy.insertText(composingShown) }
+        if !composingShown.isEmpty {
+            textDocumentProxy.insertText(composingShown)
+            // 이 확정에 입력칸이 대답하기 전에 커서를 옮기면 그 이동이 사라진다(`CursorMoveQueue`).
+            cursorMoves.hold()
+        }
         composingShown = ""
     }
     /// 밑줄 자리에 `text` 를 넣어 한 번에 확정한다. 밑줄을 먼저 줄이지 않는다(`ComposingText.commit`).
     func finishComposingText(with text: String, replacing shown: String) {
         textDocumentProxy.insertText(text)
+        cursorMoves.hold()
         composingShown = ""
         noteTypedOnTypingPanel()
         updateHasTextState()
@@ -1343,23 +1355,46 @@ extension KeyboardViewController: TypingInputProxy {
         textDocumentProxy.adjustTextPosition(byCharacterOffset: 1)
     }
 
-    /// ⚠️ 입력칸은 거리를 UTF-16 단위로 센다. 이모지 하나는 둘이라, 글자 수를 그대로 주면
-    ///    이모지 한가운데에 서거나 덜 간다. 옮길 글자를 읽어 그 길이로 준다.
-    /// ⚠️ 줄 첫머리에서는 앞 글이 비어 온다(입력칸은 지금 문단만 준다). 그때는 한 칸씩 가서 줄을 넘는다.
+    /// 커서를 글자 수만큼 옮긴다. 바로 보내지 않고 차례를 세운다(`CursorMoveQueue`).
     func moveCursor(by offset: Int) {
         guard offset != 0 else { return }
         documentState.dropUndo()
-        let proxy = textDocumentProxy
-        let units: Int
-        if offset < 0 {
-            let before = proxy.documentContextBeforeInput ?? ""
-            units = before.isEmpty ? -1 : -before.suffix(-offset).utf16.count
-        } else {
-            let after = proxy.documentContextAfterInput ?? ""
-            units = after.isEmpty ? 1 : after.prefix(offset).utf16.count
-        }
-        proxy.adjustTextPosition(byCharacterOffset: units)
+        cursorMoves.add(offset)
+        sendNextCursorMove()
     }
+
+    /// ⚠️ 입력칸은 거리를 UTF-16 단위로 센다. 이모지 하나는 둘이라, 글자 수를 그대로 주면
+    ///    이모지 한가운데에 서거나 덜 간다. 옮길 글자를 읽어 그 길이로 준다.
+    /// ⚠️ 줄 첫머리에서는 앞 글이 비어 온다(입력칸은 지금 문단만 준다). 그때는 한 칸씩 가서 줄을 넘는다.
+    private func sendNextCursorMove() {
+        if let offset = cursorMoves.next() {
+            let proxy = textDocumentProxy
+            let units: Int
+            if offset < 0 {
+                let before = proxy.documentContextBeforeInput ?? ""
+                units = before.isEmpty ? -1 : -before.suffix(-offset).utf16.count
+            } else {
+                let after = proxy.documentContextAfterInput ?? ""
+                units = after.isEmpty ? 1 : after.prefix(offset).utf16.count
+            }
+            proxy.adjustTextPosition(byCharacterOffset: units)
+        }
+        // 대답을 알리지 않는 입력칸도 있다. 조금 기다렸다가 다음 것을 보낸다.
+        cursorMoveTimer?.invalidate()
+        cursorMoveTimer = nil
+        guard cursorMoves.isWaiting else { return }
+        cursorMoveTimer = Timer.scheduledTimer(withTimeInterval: cursorMoveReplyWait, repeats: false) { [weak self] _ in
+            self?.cursorMoveSettled()
+        }
+    }
+
+    /// 입력칸이 글 · 캐럿이 바뀌었다고 알렸다. 기다리던 커서 이동이 있으면 다음 것을 보낸다.
+    private func cursorMoveSettled() {
+        guard cursorMoves.isWaiting else { return }
+        cursorMoves.settled()
+        sendNextCursorMove()
+    }
+
     var typingContextBefore: String? {
         textDocumentProxy.documentContextBeforeInput
     }

@@ -125,6 +125,7 @@
 | 키보드 켜기 수업 (새 설치) | 첫 단축어를 담았는데 키보드를 켜라는 말이 없다 · 나중에 다시를 골랐더니 다시는 안 알려 준다 · 켰는데도 켜라는 줄이 남는다 | `BasicScenarioTests/test_키보드_켜기를_미루면_켤_때까지만_목록_위에_남는다` |
 | 기능 넛지 · 기능 더하기 · 졸업 (새 설치) | 단순하게 쓰던 사람이 스택 · 템플릿을 끝내 모른다 · 같은 권유가 계속 뜬다 · 켰는데 목록 · 키보드에 그 자리가 없다 · 1년을 써도 + 메뉴 · 사용 기록을 못 본다 | `BasicScenarioTests/test_쓰는_모습이_부를_때_기능을_한_번만_권하고_켜면_그_자리가_생기고_손에_붙으면_졸업한다` |
 | 단순한 편집 화면에서 이미지 붙이기 (새 설치) | 새로 깐 사람은 편집 화면에 이미지 · 동영상을 붙일 곳이 없다 · 이미지 단축어를 열면 글 상자만 보인다 (2026-12 사용자 신고) | `BasicScenarioTests/test_단순한_편집_화면에서도_이미지를_붙이고_붙인_것이_보인다` |
+| 스페이스를 밀어 문장 가운데로 커서를 옮긴다 | 실기기에서 스페이스를 꾹 눌러 밀어도 커서가 덜 가거나 안 간다(천지인). 글 가운데에 낱말을 끼워 넣을 수 없다 (2026-12 사용자 신고) | `InAppKeyboardHostTests/cursorMovesWaitForTheFieldToAnswer` |
 | 키보드 한글 입력 | 검색창에서 자모가 흩어진다 | `HangulComposerTests/testMultipleSyllables_CommitOnNewInitial` |
 | 업데이트 뒤에도 데이터가 남는다 | 업데이트했더니 단축어가 사라졌다 | `MigrationCompatibilityTests/testOneLegacyItemDoesNotBreakWholeArray` |
 | iCloud 백업과 복원 | 복원했더니 일부 필드가 빠졌다 | `CloudKitBackupIntegrityTests/testBackupThenRestore_PreservesAllMemoFields` |

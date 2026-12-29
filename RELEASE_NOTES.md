@@ -22,6 +22,7 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 잘못 넣은 글은 한 번에 되돌릴 수 있어요
 Siri에게 더 편한 말로 부탁할 수 있어요
 문구를 더 자연스럽게 다듬었어요
+새로 설치해도 이미지를 바로 붙일 수 있어요
 
 ### App Store (en-US)
 
@@ -29,6 +30,7 @@ Brushing an item no longer inserts it
 Undo a wrong insert in one tap
 Ask Siri in more natural ways
 Wording reads more naturally throughout
+Attach images after a fresh install
 
 ### App Store (en-GB)
 
@@ -36,6 +38,7 @@ Brushing an item no longer inserts it
 Undo a wrong insert in one tap
 Ask Siri in more natural ways
 Wording reads more naturally throughout
+Attach images after a fresh install
 
 ### App Store (zh-Hans)
 
@@ -43,6 +46,7 @@ Wording reads more naturally throughout
 输错的内容可一键撤销
 可以用更自然的说法让 Siri 帮忙
 界面文字更自然、更好读
+全新安装后也能添加图片了
 
 ### App Store (zh-Hant)
 
@@ -50,6 +54,7 @@ Wording reads more naturally throughout
 輸錯的內容可一鍵還原
 可以用更自然的說法請 Siri 幫忙
 介面文字更自然、更好讀
+全新安裝後也能加入圖片了
 
 ### App Store (Russian)
 
@@ -57,6 +62,7 @@ Wording reads more naturally throughout
 Отмена ошибочной вставки одним касанием
 Просите Siri более естественными фразами
 Тексты в приложении стали естественнее
+Фото снова можно прикреплять
 
 ### App Store (ja)
 
@@ -64,6 +70,7 @@ Wording reads more naturally throughout
 間違えた入力はワンタップで取り消せます
 Siriにもっと自然な言い方で頼めます
 表示の言葉をより自然に整えました
+新規インストール後も画像を追加できます
 
 ### App Store (es-MX)
 
@@ -71,6 +78,7 @@ Lo que rozas sin querer ya no se inserta
 Deshaz una inserción errónea con un toque
 Pídeselo a Siri con frases más naturales
 Los textos ahora suenan más naturales
+Ya puedes adjuntar imágenes otra vez
 
 ### App Store (de-DE)
 
@@ -78,6 +86,7 @@ Versehentliches Streifen fügt nichts ein
 Falsche Eingabe mit einem Tipp rückgängig
 Bitte Siri mit natürlicheren Sätzen
 Texte in der App klingen jetzt natürlicher
+Bilder lassen sich wieder anhängen
 
 ### App Store (Thai)
 
@@ -85,6 +94,7 @@ Texte in der App klingen jetzt natürlicher
 ยกเลิกข้อความที่ใส่ผิดได้ในแตะเดียว
 สั่ง Siri ด้วยคำพูดที่เป็นธรรมชาติขึ้น
 ปรับข้อความในแอปให้อ่านเป็นธรรมชาติขึ้น
+ติดตั้งใหม่แล้วก็แนบรูปภาพได้อีกครั้ง
 
 ### App Store (Vietnamese)
 
@@ -92,6 +102,7 @@ Mục lỡ chạm lướt qua sẽ không được chèn
 Hoàn tác nội dung chèn nhầm chỉ một chạm
 Nhờ Siri bằng những câu nói tự nhiên hơn
 Câu chữ trong ứng dụng tự nhiên hơn
+Cài mới vẫn thêm được ảnh vào cụm từ
 
 ### App Store (fr-FR)
 
@@ -99,6 +110,7 @@ Un élément effleuré n'est plus inséré
 Annulez une insertion erronée d'un geste
 Parlez à Siri plus naturellement
 Des textes plus naturels dans toute l'app
+Joignez à nouveau des images
 
 ### App Store (Italian)
 
@@ -106,6 +118,7 @@ Sfiorare un elemento non lo inserisce più
 Annulla un inserimento errato con un tocco
 Chiedi a Siri con frasi più naturali
 Testi più naturali in tutta l'app
+Puoi di nuovo allegare immagini
 
 ### App Store (pt-BR)
 
@@ -113,6 +126,7 @@ Toques sem querer não inserem mais nada
 Desfaça uma inserção errada com um toque
 Peça à Siri com frases mais naturais
 Textos mais naturais em todo o app
+Anexe imagens de novo após reinstalar
 
 ### App Store (Czech)
 
@@ -120,6 +134,7 @@ Omylem zavaděná položka se už nevloží
 Chybné vložení vrátíte jedním klepnutím
 Řekněte si Siri přirozenějšími větami
 Texty v aplikaci znějí přirozeněji
+Obrázky lze znovu přikládat
 
 ### App Store (Danish)
 
@@ -127,6 +142,7 @@ Et strejf over et element indsætter intet
 Fortryd en forkert indsættelse med ét tryk
 Spørg Siri med mere naturlige sætninger
 Teksterne i appen lyder mere naturlige
+Du kan igen vedhæfte billeder
 
 ### App Store (Greek)
 
@@ -134,6 +150,7 @@ Teksterne i appen lyder mere naturlige
 Αναίρεση λάθος εισαγωγής με ένα άγγιγμα
 Μιλήστε στο Siri με πιο φυσικές φράσεις
 Πιο φυσικά κείμενα σε όλη την εφαρμογή
+Μπορείτε ξανά να επισυνάπτετε εικόνες
 
 ### App Store (Finnish)
 
@@ -141,6 +158,7 @@ Hipaistu kohde ei enää lisäänny
 Kumoa väärä lisäys yhdellä napautuksella
 Pyydä Siriltä luontevammilla lauseilla
 Sovelluksen tekstit ovat luontevampia
+Kuvia voi taas liittää
 
 ### App Store (Indonesian)
 
@@ -148,6 +166,7 @@ Item tersenggol tidak lagi dimasukkan
 Urungkan sisipan yang salah sekali ketuk
 Minta ke Siri dengan kalimat lebih alami
 Teks di aplikasi kini terasa lebih alami
+Gambar bisa dilampirkan lagi
 
 ### App Store (Norwegian Bokmål)
 
@@ -155,6 +174,7 @@ Et streif setter ikke lenger inn noe
 Angre feil innsetting med ett trykk
 Spør Siri med mer naturlige setninger
 Tekstene i appen er mer naturlige
+Du kan legge ved bilder igjen
 
 ### App Store (Dutch)
 
@@ -162,6 +182,7 @@ Licht aangeraakt wordt niet ingevoegd
 Foute invoeging in één tik ongedaan
 Vraag het Siri met natuurlijkere zinnen
 Teksten in de app lezen nu natuurlijker
+Je kunt weer afbeeldingen toevoegen
 
 ### App Store (Polish)
 
@@ -169,6 +190,7 @@ Przypadkowe muśnięcie nic już nie wstawia
 Cofnij błędny wpis jednym stuknięciem
 Poproś Siri bardziej naturalnymi słowami
 Teksty w aplikacji brzmią naturalniej
+Znów można dodawać obrazy
 
 ### App Store (Swedish)
 
@@ -176,6 +198,7 @@ Ett snudd infogar inte längre något
 Ångra en felaktig infogning med ett tryck
 Be Siri med mer naturliga fraser
 Texterna i appen låter mer naturliga
+Bifoga bilder igen efter ny installation
 
 ### App Store (Turkish)
 
@@ -183,6 +206,7 @@ Yanlışlıkla değilen öğe artık eklenmiyor
 Yanlış eklemeyi tek dokunuşla geri alın
 Siri'den daha doğal cümlelerle isteyin
 Uygulamadaki metinler artık daha doğal
+Yeniden görsel eklenebiliyor
 
 ### App Store (Arabic)
 
@@ -190,6 +214,7 @@ Uygulamadaki metinler artık daha doğal
 تراجع عن الإدخال الخاطئ بلمسة واحدة
 اطلب من Siri بعبارات أكثر طبيعية
 نصوص التطبيق أصبحت أكثر سلاسة
+يمكنك إرفاق الصور مجددًا بعد تثبيت جديد
 
 ## 2026.52.2
 

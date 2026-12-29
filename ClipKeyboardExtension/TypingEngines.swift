@@ -977,6 +977,35 @@ struct KeyTouchModel: Equatable {
     }
 }
 
+// MARK: - 커서 옮기기를 입력칸에 차례로 보내기
+
+/// 커서를 옮기라는 말을 모아 두었다가, 입력칸이 앞의 것에 대답한 뒤에 다음 것을 보낸다.
+///
+/// ⚠️ 실기기의 입력칸은 다른 프로세스라 대답이 늦게 온다. 짓던 글자를 확정한 바로 그 자리에서,
+///    또는 앞의 이동에 대답이 오기 전에 또 옮기라고 하면 그 이동이 사라진다. 시뮬레이터에서는
+///    나지 않는다(2026-12 사용자 신고: 천지인에서 스페이스를 밀어도 커서가 안 간다).
+struct CursorMoveQueue {
+    /// 아직 보내지 않은 글자 수(왼쪽은 음수).
+    private(set) var pending = 0
+    /// 입력칸의 대답을 기다리는 중인가.
+    private(set) var isWaiting = false
+
+    mutating func add(_ offset: Int) { pending += offset }
+
+    /// 방금 글을 넣었다(짓던 글자 확정). 입력칸이 대답할 때까지 옮기지 않는다.
+    mutating func hold() { isWaiting = true }
+
+    /// 지금 보낼 글자 수. 기다리는 중이거나 보낼 것이 없으면 nil. 돌려주면 대답을 기다리기 시작한다.
+    mutating func next() -> Int? {
+        guard !isWaiting, pending != 0 else { return nil }
+        defer { pending = 0; isWaiting = true }
+        return pending
+    }
+
+    /// 입력칸이 대답했다(또는 기다릴 만큼 기다렸다).
+    mutating func settled() { isWaiting = false }
+}
+
 // MARK: - 스페이스를 밀어 커서 옮기기
 
 /// 스페이스를 누른 채 옆으로 민 거리를 옮길 글자 수로 바꾼다(기본 키보드의 트랙패드 자리).
