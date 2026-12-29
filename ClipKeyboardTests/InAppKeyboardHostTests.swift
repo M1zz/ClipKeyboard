@@ -111,6 +111,68 @@ struct InAppKeyboardHostTests {
         #expect(slide.steps(to: -CursorSlide.threshold - CursorSlide.stepWidth * 2) == 1)
     }
 
+    @Test("커서 이동은 입력칸이 대답한 뒤에 다음 것을 보내고, 그동안 민 것은 모아서 한 번에 보낸다")
+    func cursorMovesWaitForTheFieldToAnswer() {
+        var queue = CursorMoveQueue()
+        // 첫 이동은 바로 나간다. 대답이 오기 전에 민 것은 모인다.
+        queue.add(-1)
+        #expect(queue.next() == -1)
+        queue.add(-1)
+        queue.add(-1)
+        #expect(queue.next() == nil)
+        // 대답이 오면 모인 둘이 한 번에 나간다. 하나도 사라지지 않는다.
+        queue.settled()
+        #expect(queue.next() == -2)
+        queue.settled()
+        #expect(queue.next() == nil)
+
+        // 짓던 글자를 확정한 직후에는 그 대답부터 기다린다(실기기에서 첫 이동이 사라지던 자리).
+        queue.hold()
+        queue.add(-3)
+        #expect(queue.next() == nil)
+        queue.settled()
+        #expect(queue.next() == -3)
+    }
+
+    @Test("손이 멎으면 짓던 글자의 밑줄을 풀고, 이어 치면 그 글자에 그대로 붙는다")
+    func composingLetterIsReleasedWhenTheHandRests() {
+        var mark = ComposingMark()
+        // 치는 동안에는 밑줄 글로 둔다. 키 하나에 입력칸을 한 번만 건드린다.
+        do { let got = mark.show("나"); #expect(got == [.mark("나")]) }
+        // 손이 멎으면 밑줄을 푼다. 밑줄이 있는 동안에는 입력칸을 꾹 눌러도 캐럿이 안 옮겨진다.
+        do { let got = mark.settle(); #expect(got == [.insert("나")]) }
+        #expect(mark.isSettled)
+        do { let got = mark.settle(); #expect(got == []) }
+        // 이어서 받침을 치면 풀어 둔 글자를 지우고 다시 짓는다. 글자가 둘로 갈라지지 않는다.
+        do { let got = mark.show("난"); #expect(got == [.deleteBackward(1), .mark("난")]) }
+        #expect(mark.isSettled == false)
+
+        // 풀어 둔 글자는 이미 입력칸에 있다. 확정할 때 한 번 더 넣지 않는다.
+        _ = mark.settle()
+        do { let got = mark.finish(); #expect(got == []) }
+        #expect(mark.shown.isEmpty)
+
+        // 밑줄인 채로 확정하면 그 자리에 넣는다. 다른 글로 확정해도 풀어 둔 것은 지우고 넣는다.
+        _ = mark.show("가")
+        do { let got = mark.finish(); #expect(got == [.insert("가")]) }
+        _ = mark.show("ㄱ"); _ = mark.settle()
+        do { let got = mark.finish(with: "가"); #expect(got == [.deleteBackward(1), .insert("가")]) }
+        _ = mark.show("가"); _ = mark.settle()
+        do { let got = mark.finish(with: "가"); #expect(got == []) }
+
+        // 지워서 비우기: 밑줄이면 확정한 뒤 지우고, 풀어 둔 것이면 지우기만 한다.
+        _ = mark.show("가")
+        do { let got = mark.show(""); #expect(got == [.insert("가"), .deleteBackward(1)]) }
+        _ = mark.show("가"); _ = mark.settle()
+        do { let got = mark.show(""); #expect(got == [.deleteBackward(1)]) }
+
+        // 사람이 캐럿을 옮겨 짓던 것을 놓을 때, 풀어 둔 글자에는 풀 밑줄이 없다(캐럿을 건드리지 않는다).
+        _ = mark.show("가"); _ = mark.settle()
+        do { let got = mark.drop(); #expect(got == false) }
+        _ = mark.show("가")
+        do { let got = mark.drop(); #expect(got) }
+    }
+
     // MARK: - 문구 삽입 (KeyboardView가 쏘는 알림 경로)
 
     @Test("문구를 누르면 입력창에 들어간다")
