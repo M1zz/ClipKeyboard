@@ -474,6 +474,11 @@ struct ContentInputSection: View {
     var coachStep: MemoAddCoachStep?
     /// 사진에서 값을 담았다. 그 값이 여권·카드처럼 가려야 할 것이면 부르는 쪽이 잠금을 켠다.
     var onValueFromPhoto: ((String) -> Void)?
+    /// 열리면서 바로 띄울 고르기. 단순한 화면의 붙이기 메뉴에서 넘어올 때 쓴다. 띄운 뒤 비운다.
+    var pendingAttach: Binding<AttachKind?> = .constant(nil)
+
+    /// 값으로 붙일 수 있는 것.
+    enum AttachKind { case image, video }
 
     @Environment(\.appTheme) private var theme
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -785,6 +790,14 @@ struct ContentInputSection: View {
                     }
                 }
             }
+        }
+        .onAppear {
+            switch pendingAttach.wrappedValue {
+            case .image: showImagePicker = true
+            case .video: showVideoPicker = true
+            case nil: break
+            }
+            pendingAttach.wrappedValue = nil
         }
         .photosPicker(isPresented: $showVideoPicker, selection: $videoPickerItem, matching: .videos)
         .onChange(of: videoPickerItem) { _, item in

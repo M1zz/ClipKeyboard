@@ -1586,6 +1586,29 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertFalse(viewModel.deviceOnly, "사람이 끈 것을 앱이 도로 켠다")
     }
 
+    /// 새로 깐 사람의 단순한 편집 화면에서도 이미지를 붙일 수 있고, 붙인 것이 보인다.
+    func test_단순한_편집_화면에서도_이미지를_붙이고_붙인_것이_보인다() {
+        let viewModel = MemoAddViewModel(memoRepository: MemoRepository())
+
+        // 1. 글만 있으면 글 상자 하나다. 쓰던 사람의 화면은 처음부터 원래 내용 칸이다
+        XCTAssertTrue(viewModel.showsPlainContent(simple: true, attaching: false))
+        XCTAssertFalse(viewModel.showsPlainContent(simple: false, attaching: false))
+
+        // 2. 붙이기를 고른 순간 원래 내용 칸으로 바뀐다(고르기가 거기서 뜬다)
+        XCTAssertFalse(viewModel.showsPlainContent(simple: true, attaching: true),
+                       "붙이기를 골라도 글 상자만 남아 고를 곳이 없다")
+
+        // 3. 붙인 그림이 있으면 다시 열어도 그림이 보인다
+        viewModel.attachedImages = [ImageWrapper(image: UIImage())]
+        XCTAssertTrue(viewModel.hasAttachment)
+        XCTAssertFalse(viewModel.showsPlainContent(simple: true, attaching: false),
+                       "이미지 단축어를 열었는데 글 상자만 보인다")
+
+        // 4. 그림을 떼면 글 상자로 돌아온다
+        viewModel.attachedImages = []
+        XCTAssertTrue(viewModel.showsPlainContent(simple: true, attaching: false))
+    }
+
     /// 카드 사진을 공유하면 카드로 알아보고 칸을 채운다. 번호는 모두 시험용 가짜 값이다.
     func test_카드_사진을_공유하면_번호와_유효기간과_CVC가_채워진다() {
         func line(_ text: String, _ x: Double, _ y: Double) -> CardPhotoLine { .init(text: text, x: x, y: y) }
