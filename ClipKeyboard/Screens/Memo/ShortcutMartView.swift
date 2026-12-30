@@ -68,6 +68,8 @@ struct ShortcutMartView: View {
                 }
             }
             .listStyle(.insetGrouped)
+            // 물러나기: 하나를 담고 돌아오면 진열대 전체가 제자리로 물러나며 맺는다.
+            .leeoPullOut(trigger: addedCount)
             .searchable(text: $query,
                         prompt: NSLocalizedString("어떤 상황인가요?", comment: "Shortcut mart search prompt"))
             .navigationTitle(NSLocalizedString("단축어 마트", comment: "Shortcut mart screen title"))

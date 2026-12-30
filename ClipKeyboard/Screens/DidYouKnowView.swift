@@ -12,6 +12,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 struct DidYouKnowView: View {
     let item: DidYouKnow
@@ -176,6 +177,8 @@ struct DidYouKnowListView: View {
         }
         .navigationTitle(NSLocalizedString("그거 아세요?", comment: "Did you know header"))
         .navigationBarTitleDisplayMode(.inline)
+        // 피사계 심도: 이야기 하나가 올라온 동안 목록이 뒤로 물러난다.
+        .leeoDepth(opened != nil)
         // 하나를 누르면 그 이야기만 따로 올라온다 - 처음 만났을 때와 **같은 화면**이다.
         // 여기서만 다른 모양으로 보여주면 "아까 그거"를 못 알아본다.
         .sheet(item: $opened) { item in
