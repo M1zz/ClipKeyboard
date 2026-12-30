@@ -189,7 +189,7 @@ struct MemoAdd: View {
         .overlay {
             if viewModel.isProcessingOCR {
                 ZStack {
-                    Color.black.opacity(0.4).ignoresSafeArea()
+                    LeeoScrim(dim: 0.4)
                     VStack(spacing: 16) {
                         ProgressView().scaleEffect(1.5).tint(.white)
                         Text(NSLocalizedString("텍스트 인식 중...", comment: "Recognizing text"))

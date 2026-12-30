@@ -193,8 +193,7 @@ struct PaywallView: View {
 
     private var successOverlay: some View {
         ZStack {
-            Color.black.opacity(0.3)
-                .ignoresSafeArea()
+            LeeoScrim(dim: 0.3)
 
             VStack(spacing: 16) {
                 Image(systemName: AppSymbol.checkmarkCircleFill)

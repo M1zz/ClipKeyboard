@@ -63,9 +63,7 @@ struct UsagePassportView: View {
             VStack(alignment: .leading, spacing: 20) {
                 if summary == nil {
                     // 처음 읽는 동안. 화면은 먼저 넘어오고 셈은 메인 밖에서 한다(`reload`).
-                    ProgressView()
-                        .frame(maxWidth: .infinity)
-                        .padding(.top, 80)
+                    LeeoSkeletonRows()
                 } else if let summary, summary.totalUses > 0 {
                     // ⚠️ 축하 카드가 따로 없다. 머리말이 축하를 겸한다 - 둘로 나눠 두었더니
                     //    "세 시간을 벌었어요" 와 "대략 3시간을 아꼈어요" 가 위아래로 나란히

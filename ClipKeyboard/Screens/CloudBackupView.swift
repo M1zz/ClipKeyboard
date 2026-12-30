@@ -7,6 +7,7 @@
 
 import SwiftUI
 import UniformTypeIdentifiers
+import LeeoKit
 
 struct CloudBackupView: View {
     @StateObject private var backupService = CloudKitBackupService.shared
@@ -527,7 +528,7 @@ struct BackupVersionsView: View {
     var body: some View {
         List {
             if isLoading {
-                HStack { Spacer(); ProgressView(); Spacer() }
+                LeeoSkeletonRows(count: 3)
             } else if snapshots.isEmpty {
                 Text(NSLocalizedString("저장된 버전이 없습니다", comment: "No backup versions available"))
                     .foregroundColor(.secondary)

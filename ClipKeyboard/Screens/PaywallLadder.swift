@@ -267,6 +267,8 @@ struct PaywallTemplate<Hero: View>: View {
             // 상품을 못 읽었으면 누를 수 없다. 누른 뒤에 "상품 없음" 을 듣는 것보다 낫다.
             .disabled(buying || item == nil)
             .accessibilityLabel(buying ? NSLocalizedString("처리 중", comment: "Purchase loading state") : ctaTitle)
+            // 결제가 실패해 아래에 이유가 뜰 때 단추를 살짝 흔든다(취소에는 흔들지 않는다 - 이유가 안 뜬다).
+            .leeoShake(trigger: store.errorMessage, when: store.errorMessage != nil)
 
             if let error = store.errorMessage {
                 Text(error).font(.caption).foregroundStyle(.red)

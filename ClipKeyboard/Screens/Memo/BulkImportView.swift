@@ -23,6 +23,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 struct BulkImportView: View {
     @Environment(\.dismiss) private var dismiss
@@ -405,6 +406,7 @@ struct BulkImportView: View {
             } else {
                 Text(String(format: NSLocalizedString("%d개 선택", comment: "Bulk import: bundling selected count"), picked.count))
                     .font(.subheadline.weight(.medium))
+                    .leeoRolling(picked.count)
             }
 
             Spacer()
