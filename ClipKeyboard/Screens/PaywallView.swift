@@ -90,14 +90,14 @@ struct PaywallView: View {
         if let trigger = triggeredBy {
             VStack(spacing: 6) {
                 Text(trigger.localizedDescription)
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
                 // 개수 한도에 막혔을 때는 돈을 내지 않고 계속 쓰는 길도 말한다.
                 // 한도는 지금 있는 개수로만 세므로(`ProFeatureManager.canAdd…`) 하나 지우면 자리가 난다.
                 if Self.freesUpByDeleting(trigger) {
-                    Text(NSLocalizedString("쓰지 않는 것을 하나 지우면 결제하지 않아도 새로 만들 수 있어요", comment: "Paywall, shown when a free count limit (snippets, templates, stacks, image snippets) was hit: deleting one you no longer use frees a slot without paying"))
+                    Text(NSLocalizedString("쓰지 않는 것을 하나 지우면 결제하지 않아도 새로 만들 수 있어요.", comment: "Paywall, shown when a free count limit (snippets, templates, stacks, image snippets) was hit: deleting one you no longer use frees a slot without paying"))
                         .font(.body)
                         .foregroundStyle(.secondary)
                         .multilineTextAlignment(.center)
