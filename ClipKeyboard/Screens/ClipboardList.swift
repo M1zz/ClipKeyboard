@@ -611,6 +611,7 @@ struct FilterChip: View {
                     .fontWeight(isSelected ? .bold : .regular)
                 Text("\(count)")
                     .font(.caption2)
+                    .leeoRolling(count)
                     .padding(.horizontal, 4)
                     .padding(.vertical, 2)
                     .background(isSelected ? Color.white.opacity(0.3) : Color.gray.opacity(0.2))

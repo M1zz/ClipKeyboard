@@ -515,6 +515,7 @@ struct PlaceholderRenameSheet: View {
                         .textInputAutocapitalization(.never)
                         #endif
                         .onSubmit(rename)
+                        .leeoShake(trigger: failure, when: failure != nil)
                 } footer: {
                     if let failure {
                         Text(failure).foregroundColor(theme.danger)
@@ -603,6 +604,7 @@ struct PlaceholderCreateSheet: View {
                         .textInputAutocapitalization(.never)
                         #endif
                         .onSubmit(create)
+                        .leeoShake(trigger: failure, when: failure != nil)
                 } footer: {
                     if let failure {
                         Text(failure).foregroundColor(theme.danger)

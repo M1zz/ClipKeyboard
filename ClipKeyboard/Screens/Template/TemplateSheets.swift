@@ -292,6 +292,7 @@ struct TemplatePlaceholderRow: View {
                     .fontWeight(.semibold)
                 Text(String(format: NSLocalizedString("값 %d개", comment: "Value count"), values.count))
                     .font(.body)
+                    .leeoRolling(values.count)
                     .foregroundColor(theme.textMuted)
             }
             Spacer(minLength: 20)

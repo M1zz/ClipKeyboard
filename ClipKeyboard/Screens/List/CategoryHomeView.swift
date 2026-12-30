@@ -111,6 +111,7 @@ struct CategoryHomeView<Header: View>: View {
                     Spacer(minLength: 4)
                     Text("\(count)")
                         .font(.title3.weight(.bold).monospacedDigit())
+                        .leeoRolling(count)
                         .foregroundStyle(theme.text)
                 }
                 if showsPreview {

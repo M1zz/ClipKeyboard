@@ -114,6 +114,7 @@ struct QuickInsertTokenButton: View {
                 if let valueCount, valueCount > 0 {
                     Text("\(valueCount)")
                         .font(.caption2.weight(.semibold))
+                        .leeoRolling(valueCount)
                         .padding(.horizontal, 5)
                         .padding(.vertical, 1)
                         .background(Capsule().fill(theme.accent.opacity(0.18)))
