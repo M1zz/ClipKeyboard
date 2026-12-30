@@ -15,7 +15,8 @@ struct MacAppIntroView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 24) {
-                heroSection
+                // 스크롤 깊이: 머리 그림은 내용보다 느리게 올라간다.
+                heroSection.leeoScrollDepth(0.5)
                 featuresSection
                 purchaseNote
                 openAppStoreButton

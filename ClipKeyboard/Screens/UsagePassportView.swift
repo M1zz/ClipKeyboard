@@ -69,12 +69,13 @@ struct UsagePassportView: View {
                     //    "세 시간을 벌었어요" 와 "대략 3시간을 아꼈어요" 가 위아래로 나란히
                     //    서서 **같은 말을 두 번** 했다.
                     periodPicker
-                    header(summary)
-                    groundsSection(summary)
-                    shareVideoButton(summary)
-                    receiptButton(summary)
-                    stampsSection(summary)
-                    footnote(summary)
+                    // 컷의 호흡: 아낀 시간(머리말)이 먼저, 근거 · 나머지가 뒤따라 들어온다.
+                    header(summary).leeoStagger(0)
+                    groundsSection(summary).leeoStagger(1)
+                    shareVideoButton(summary).leeoStagger(2)
+                    receiptButton(summary).leeoStagger(3)
+                    stampsSection(summary).leeoStagger(4)
+                    footnote(summary).leeoStagger(5)
                 } else if period != .allTime {
                     // ⚠️ 이 기간에만 없는 것이지 **아무것도 없는 것이 아니다.**
                     //    빈 화면을 그대로 띄우면 몇 달 치 기록이 있는 사람도

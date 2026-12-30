@@ -250,6 +250,8 @@ struct ClipboardList: View {
             }
             .animation(.spring(response: 0.4, dampingFraction: 0.8), value: showToast)
         }
+        // 피사계 심도: 저장 · 번역 · 묶음 시트가 뜬 동안 기록 목록이 뒤로 물러난다.
+        .leeoDepth(showSaveDialog || itemToTranslate != nil || showStackCreation)
         .sheet(isPresented: $showSaveDialog) {
             if let item = itemToSave {
                 SaveToMemoSheet(item: item) { savedSuccessfully in
