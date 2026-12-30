@@ -243,7 +243,7 @@ struct CategoryPickerSheet: View {
                 header: { EmptyView() }
             )
             .background(theme.bg.ignoresSafeArea())
-            .navigationTitle(NSLocalizedString("단축어", comment: "Category home: navigation title"))
+            .navigationTitle(NSLocalizedString("카테고리", comment: "Category"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {

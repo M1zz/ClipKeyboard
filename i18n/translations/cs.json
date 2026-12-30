@@ -13511,5 +13511,9 @@
   "🪪 명함": {
     "v": "🪪 Vizitka",
     "src": "9becff2df0"
+  },
+  "쓰지 않는 것을 하나 지우면 결제하지 않아도 새로 만들 수 있어요": {
+    "v": "Smažte jednu, kterou už nepoužíváte, a novou vytvoříte i bez placení",
+    "src": "f7ae2c45ee"
   }
 }

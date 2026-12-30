@@ -12954,5 +12954,9 @@
   "🪪 명함": {
     "v": "🪪 Kartu Nama",
     "src": "9becff2df0"
+  },
+  "쓰지 않는 것을 하나 지우면 결제하지 않아도 새로 만들 수 있어요": {
+    "v": "Hapus satu yang sudah tidak dipakai, dan kamu bisa membuat yang baru tanpa bayar",
+    "src": "f7ae2c45ee"
   }
 }

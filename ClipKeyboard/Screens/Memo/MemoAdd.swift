@@ -89,6 +89,10 @@ struct MemoAdd: View {
     @AppStorage(DefaultsKey.tutorialMakeOwnCoachSkipped) private var coachSkipped: Bool = false
     /// 기존 단축어를 골라 값으로 가져오는 시트.
     @State private var showStackImport: Bool = false
+    /// 단순한 화면에서 그림 · 동영상을 붙이겠다고 골랐다. 그때부터 원래 내용 칸을 쓴다.
+    @State private var simpleAttaching: Bool = false
+    /// 원래 내용 칸이 열리면서 띄울 고르기(`ContentInputSection.pendingAttach`).
+    @State private var pendingAttach: ContentInputSection.AttachKind?
 
     var body: some View {
         Group {
@@ -480,8 +484,26 @@ struct MemoAdd: View {
                         }
 
                         if simple {
-                            simpleContentSection
+                            if viewModel.showsPlainContent(simple: simple, attaching: simpleAttaching) {
+                                simpleContentSection
+                                    .id("contentField")
+                            } else {
+                                // 그림 · 동영상이 값이면 글 상자 하나로는 못 그린다. 원래 내용 칸을 쓴다.
+                                ContentInputSection(
+                                    value: $viewModel.value,
+                                    selectedCategory: viewModel.selectedCategory,
+                                    isFocused: $isFocused,
+                                    autoDetectedType: $viewModel.autoDetectedType,
+                                    autoDetectedConfidence: $viewModel.autoDetectedConfidence,
+                                    attachedImages: $viewModel.attachedImages,
+                                    attachedVideoURL: $viewModel.attachedVideoURL,
+                                    hasMissingVideo: viewModel.hasMissingVideo,
+                                    onRemoveMissingVideo: { viewModel.removedMissingVideo = true },
+                                    onValueFromPhoto: { viewModel.noteValueFromPhoto($0) },
+                                    pendingAttach: $pendingAttach
+                                )
                                 .id("contentField")
+                            }
                             // 이름으로 짐작한 최근 복사 글(이메일 · 계좌 …). 내용이 비어 있을 때만.
                             ContentPredictionRow(title: viewModel.keyword, value: $viewModel.value)
                                 .padding(.top, -16)
@@ -638,10 +660,14 @@ struct MemoAdd: View {
     /// 단순한 새 단축어의 내용 칸. 글을 쓰거나 붙여넣는 상자 하나뿐이다.
     private var simpleContentSection: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text(NSLocalizedString("붙여넣을 내용", comment: "Memo content label"))
-                .font(.body)
-                .fontWeight(.medium)
-                .foregroundColor(theme.textMuted)
+            HStack(spacing: 8) {
+                Text(NSLocalizedString("붙여넣을 내용", comment: "Memo content label"))
+                    .font(.body)
+                    .fontWeight(.medium)
+                    .foregroundColor(theme.textMuted)
+                Spacer()
+                simpleAttachMenu
+            }
             TextField(NSLocalizedString("예: 서울 마포구 월드컵북로 396", comment: "Simple new snippet: content placeholder"),
                       text: $viewModel.value, axis: .vertical)
                 .font(.body)
@@ -660,6 +686,37 @@ struct MemoAdd: View {
                 .onTapGesture { isFocused = true }
                 .accessibilityLabel(NSLocalizedString("붙여넣을 내용", comment: "Memo content label"))
         }
+    }
+
+    /// 글 대신 그림 · 동영상을 값으로 붙이는 길. 고르면 원래 내용 칸으로 바뀌며 고르기가 뜬다.
+    ///
+    /// ⚠️ 단순한 화면이라고 이 길까지 빼면, 새로 깐 사람은 이미지 단축어를 만들 곳이 없다
+    ///    (2026-12 사용자 신고). 글자 읽기 같은 나머지 길은 원래 내용 칸의 메뉴에 있다.
+    private var simpleAttachMenu: some View {
+        Menu {
+            Button {
+                pendingAttach = .image
+                simpleAttaching = true
+            } label: {
+                Label(NSLocalizedString("이미지 붙이기", comment: "Attach image row title"),
+                      systemImage: AppSymbol.photoBadgePlus)
+            }
+            Button {
+                pendingAttach = .video
+                simpleAttaching = true
+            } label: {
+                Label(NSLocalizedString("동영상 붙이기", comment: "Attach video row title"),
+                      systemImage: AppSymbol.videoBadgePlus)
+            }
+        } label: {
+            Image(systemName: AppSymbol.plus)
+                .font(.subheadline.weight(.semibold))
+                .foregroundColor(theme.accent)
+                .frame(width: 30, height: 30)
+                .background(Circle().fill(theme.accentSoft))
+                .contentShape(Circle())
+        }
+        .accessibilityLabel(NSLocalizedString("이미지 붙이기", comment: "Attach image row title"))
     }
 
     private var titleInputSection: some View {

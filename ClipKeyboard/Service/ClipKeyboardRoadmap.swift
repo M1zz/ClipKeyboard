@@ -37,11 +37,6 @@ extension ClipKeyboardSpec {
               title: NSLocalizedString("동영상 단축어", comment: "Roadmap item: save a video as a shortcut and copy it from the keyboard"),
               detail: NSLocalizedString("자주 보내는 동영상을 담아 두고 키보드에서 누르면 복사돼요. 대화창에 붙여넣어 보내요.", comment: "Roadmap item detail: video shortcuts are copied, then pasted into the chat")),
 
-        .init(id: "photo.ticket", status: .building,
-              title: NSLocalizedString("티켓 사진을 단축어로", comment: "Roadmap item: make a snippet from a photo of a concert, movie, train or flight ticket"),
-              detail: NSLocalizedString("날짜, 장소, 좌석, 예매번호를 찾아요. 알림을 켜 두면 하루 전과 그날 아침에 알려요.",
-                                        comment: "Photo guide: from a ticket photo we find date, venue or route, seat and booking number; with notifications on, reminders come the day before and that morning")),
-
         // MARK: 다음에 만들어요
         .init(id: "snippet.video.sync", status: .planned,
               title: NSLocalizedString("다른 기기에서도 동영상 단축어", comment: "Roadmap item: sync video shortcuts' video files through iCloud"),

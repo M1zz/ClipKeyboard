@@ -14,6 +14,385 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다.
 
 **확인**: `DeployBar --reponotes 클립키보드 5.0.8` 로 무엇을 읽어 가는지 미리 볼 수 있다.
 
+## 2026.53.2
+
+### 앱스토어 (한국어)
+
+Pro는 티켓 사진에서 날짜와 좌석을 채워요
+알림을 켜면 하루 전과 그날 아침에 알려요
+찍어 둔 사진을 골라 단축어를 만들어요
+사진에서 고른 글에 이름도 지어 드려요
+
+### App Store (en-US)
+
+Pro fills in date and seat from tickets
+Reminders a day before and that morning
+Pick a saved photo to make a snippet
+Text picked from a photo gets a name
+
+### App Store (en-GB)
+
+Pro fills in date and seat from tickets
+Reminders a day before and that morning
+Pick a saved photo to make a snippet
+Text picked from a photo gets a name
+
+### App Store (zh-Hans)
+
+Pro 可从票的照片中填入日期和座位
+开启通知后，前一天和当天早上会提醒
+可从相册选照片来新建短语
+从照片中选取的文字会自动取名
+
+### App Store (zh-Hant)
+
+Pro 可從票的照片中填入日期和座位
+開啟通知後，前一天和當天早上會提醒
+可從相簿選照片來新增短語
+從照片中選取的文字會自動命名
+
+### App Store (Russian)
+
+Pro берёт дату и место с фото билета
+Напомним за день и утром того же дня
+Создавайте фразы из готовых фото
+Тексту с фото сразу подбирается название
+
+### App Store (ja)
+
+Proはチケットの写真から日付と座席を入力
+通知をオンにすると前日と当日の朝にお知らせ
+保存済みの写真を選んで定型文を作れます
+写真から選んだ文字に名前も付きます
+
+### App Store (es-MX)
+
+Pro toma fecha y asiento de tu boleto
+Te avisamos un día antes y esa mañana
+Crea frases con fotos que ya tienes
+El texto de la foto ya trae un título
+
+### App Store (de-DE)
+
+Pro liest Datum und Platz vom Ticketfoto
+Erinnerung am Vortag und am Morgen
+Textbausteine aus vorhandenen Fotos
+Text aus Fotos bekommt einen Namen
+
+### App Store (Thai)
+
+Pro เติมวันที่และที่นั่งจากรูปตั๋วให้
+เตือนก่อนหนึ่งวันและเช้าวันงาน
+เลือกรูปที่มีอยู่มาสร้างข้อความด่วนได้
+ข้อความที่เลือกจากรูปมีชื่อให้เลย
+
+### App Store (Vietnamese)
+
+Pro điền ngày và số ghế từ ảnh chụp vé
+Nhắc trước một ngày và sáng hôm đó
+Chọn ảnh có sẵn để tạo cụm từ
+Chữ chọn từ ảnh được đặt tên sẵn
+
+### App Store (fr-FR)
+
+Pro lit date et place sur vos billets
+Rappel la veille et le matin même
+Créez à partir de vos photos existantes
+Le texte choisi sur la photo a un titre
+
+### App Store (Italian)
+
+Pro legge data e posto dal biglietto
+Promemoria il giorno prima e al mattino
+Crea frasi dalle foto che hai già
+Il testo preso dalla foto ha un nome
+
+### App Store (pt-BR)
+
+O Pro lê data e assento do ingresso
+Lembrete na véspera e na manhã do dia
+Crie frases com fotos que você já tem
+O texto escolhido na foto já ganha nome
+
+### App Store (Czech)
+
+Pro vyplní datum i místo z fotky lístku
+Připomenutí den předem a ráno v ten den
+Vytvořte frázi z uložené fotky
+Text vybraný z fotky dostane i název
+
+### App Store (Danish)
+
+Pro finder dato og plads på billetten
+Påmindelse dagen før og samme morgen
+Lav fraser ud fra fotos, du allerede har
+Tekst valgt i et foto får et navn
+
+### App Store (Greek)
+
+Το Pro βρίσκει ημερομηνία και θέση
+Υπενθύμιση μια μέρα πριν και το πρωί
+Φτιάξτε φράσεις από έτοιμες φωτογραφίες
+Το κείμενο της φωτογραφίας παίρνει όνομα
+
+### App Store (Finnish)
+
+Pro poimii lipun kuvasta ajan ja paikan
+Muistutus päivää ennen ja samana aamuna
+Luo fraaseja tallennetuista kuvista
+Kuvasta valittu teksti saa nimen
+
+### App Store (Indonesian)
+
+Pro mengisi tanggal dan kursi dari tiket
+Pengingat sehari sebelumnya dan pagi itu
+Buat frasa dari foto yang sudah ada
+Teks dari foto langsung diberi nama
+
+### App Store (Norwegian Bokmål)
+
+Pro finner dato og sete på billetten
+Påminnelse dagen før og samme morgen
+Lag fraser fra bilder du allerede har
+Tekst valgt i et bilde får et navn
+
+### App Store (Dutch)
+
+Pro haalt datum en stoel van je ticket
+Herinnering de dag ervoor en die ochtend
+Maak fragmenten van bestaande foto's
+Tekst uit een foto krijgt een naam
+
+### App Store (Polish)
+
+Pro odczyta datę i miejsce z biletu
+Przypomnienie dzień wcześniej i rano
+Twórz frazy ze zdjęć, które już masz
+Tekst wybrany ze zdjęcia dostaje nazwę
+
+### App Store (Swedish)
+
+Pro hittar datum och plats på biljetten
+Påminnelse dagen före och samma morgon
+Skapa fraser från foton du redan har
+Text som väljs i ett foto får ett namn
+
+### App Store (Turkish)
+
+Pro biletten tarihi ve koltuğu doldurur
+Bir gün önce ve o sabah hatırlatır
+Kayıtlı fotoğraflardan ifade oluşturun
+Fotoğraftan seçilen metne ad da verilir
+
+### App Store (Arabic)
+
+يملأ Pro التاريخ والمقعد من صورة التذكرة
+تذكير قبل يوم وفي صباح اليوم نفسه
+أنشئ عبارة من صورة محفوظة لديك
+النص المختار من الصورة يحصل على اسم
+
+## 2026.53.1
+
+### 앱스토어 (한국어)
+
+키보드에서 실수로 스친 항목은 입력되지 않아요
+잘못 넣은 글은 한 번에 되돌릴 수 있어요
+Siri에게 더 편한 말로 부탁할 수 있어요
+새로 설치해도 이미지를 바로 붙일 수 있어요
+글 중간으로 커서를 옮겨 끼워 넣을 수 있어요
+
+### App Store (en-US)
+
+Brushing an item no longer inserts it
+Undo a wrong insert in one tap
+Ask Siri in more natural ways
+Attach images after a fresh install
+Move the cursor mid-text to insert words
+
+### App Store (en-GB)
+
+Brushing an item no longer inserts it
+Undo a wrong insert in one tap
+Ask Siri in more natural ways
+Attach images after a fresh install
+Move the cursor mid-text to insert words
+
+### App Store (zh-Hans)
+
+不小心划过的项目不会被输入
+输错的内容可一键撤销
+可以用更自然的说法让 Siri 帮忙
+全新安装后也能添加图片了
+可把光标移到文字中间插入内容
+
+### App Store (zh-Hant)
+
+不小心滑過的項目不會被輸入
+輸錯的內容可一鍵還原
+可以用更自然的說法請 Siri 幫忙
+全新安裝後也能加入圖片了
+可把游標移到文字中間插入內容
+
+### App Store (Russian)
+
+Случайно задетые элементы не вставляются
+Отмена ошибочной вставки одним касанием
+Просите Siri более естественными фразами
+Фото снова можно прикреплять
+Курсор можно ставить в середину текста
+
+### App Store (ja)
+
+かすっただけの項目は入力されません
+間違えた入力はワンタップで取り消せます
+Siriにもっと自然な言い方で頼めます
+新規インストール後も画像を追加できます
+文の途中にカーソルを移して入力できます
+
+### App Store (es-MX)
+
+Lo que rozas sin querer ya no se inserta
+Deshaz una inserción errónea con un toque
+Pídeselo a Siri con frases más naturales
+Ya puedes adjuntar imágenes otra vez
+Mueve el cursor a mitad del texto
+
+### App Store (de-DE)
+
+Versehentliches Streifen fügt nichts ein
+Falsche Eingabe mit einem Tipp rückgängig
+Bitte Siri mit natürlicheren Sätzen
+Bilder lassen sich wieder anhängen
+Cursor mitten im Text platzieren
+
+### App Store (Thai)
+
+รายการที่เผลอปัดโดนจะไม่ถูกป้อน
+ยกเลิกข้อความที่ใส่ผิดได้ในแตะเดียว
+สั่ง Siri ด้วยคำพูดที่เป็นธรรมชาติขึ้น
+ติดตั้งใหม่แล้วก็แนบรูปภาพได้อีกครั้ง
+ย้ายเคอร์เซอร์ไปกลางข้อความเพื่อแทรกได้
+
+### App Store (Vietnamese)
+
+Mục lỡ chạm lướt qua sẽ không được chèn
+Hoàn tác nội dung chèn nhầm chỉ một chạm
+Nhờ Siri bằng những câu nói tự nhiên hơn
+Cài mới vẫn thêm được ảnh vào cụm từ
+Đưa con trỏ vào giữa câu để chèn chữ
+
+### App Store (fr-FR)
+
+Un élément effleuré n'est plus inséré
+Annulez une insertion erronée d'un geste
+Parlez à Siri plus naturellement
+Joignez à nouveau des images
+Placez le curseur au milieu du texte
+
+### App Store (Italian)
+
+Sfiorare un elemento non lo inserisce più
+Annulla un inserimento errato con un tocco
+Chiedi a Siri con frasi più naturali
+Puoi di nuovo allegare immagini
+Sposta il cursore in mezzo al testo
+
+### App Store (pt-BR)
+
+Toques sem querer não inserem mais nada
+Desfaça uma inserção errada com um toque
+Peça à Siri com frases mais naturais
+Anexe imagens de novo após reinstalar
+Mova o cursor para o meio do texto
+
+### App Store (Czech)
+
+Omylem zavaděná položka se už nevloží
+Chybné vložení vrátíte jedním klepnutím
+Řekněte si Siri přirozenějšími větami
+Obrázky lze znovu přikládat
+Kurzor lze přesunout doprostřed textu
+
+### App Store (Danish)
+
+Et strejf over et element indsætter intet
+Fortryd en forkert indsættelse med ét tryk
+Spørg Siri med mere naturlige sætninger
+Du kan igen vedhæfte billeder
+Flyt markøren ind midt i teksten
+
+### App Store (Greek)
+
+Ό,τι αγγίξετε κατά λάθος δεν εισάγεται
+Αναίρεση λάθος εισαγωγής με ένα άγγιγμα
+Μιλήστε στο Siri με πιο φυσικές φράσεις
+Μπορείτε ξανά να επισυνάπτετε εικόνες
+Μετακινήστε τον κέρσορα μέσα στο κείμενο
+
+### App Store (Finnish)
+
+Hipaistu kohde ei enää lisäänny
+Kumoa väärä lisäys yhdellä napautuksella
+Pyydä Siriltä luontevammilla lauseilla
+Kuvia voi taas liittää
+Siirrä kohdistin keskelle tekstiä
+
+### App Store (Indonesian)
+
+Item tersenggol tidak lagi dimasukkan
+Urungkan sisipan yang salah sekali ketuk
+Minta ke Siri dengan kalimat lebih alami
+Gambar bisa dilampirkan lagi
+Pindahkan kursor ke tengah teks
+
+### App Store (Norwegian Bokmål)
+
+Et streif setter ikke lenger inn noe
+Angre feil innsetting med ett trykk
+Spør Siri med mer naturlige setninger
+Du kan legge ved bilder igjen
+Flytt markøren midt i teksten
+
+### App Store (Dutch)
+
+Licht aangeraakt wordt niet ingevoegd
+Foute invoeging in één tik ongedaan
+Vraag het Siri met natuurlijkere zinnen
+Je kunt weer afbeeldingen toevoegen
+Zet de cursor midden in de tekst
+
+### App Store (Polish)
+
+Przypadkowe muśnięcie nic już nie wstawia
+Cofnij błędny wpis jednym stuknięciem
+Poproś Siri bardziej naturalnymi słowami
+Znów można dodawać obrazy
+Kursor można ustawić w środku tekstu
+
+### App Store (Swedish)
+
+Ett snudd infogar inte längre något
+Ångra en felaktig infogning med ett tryck
+Be Siri med mer naturliga fraser
+Bifoga bilder igen efter ny installation
+Flytta markören mitt i texten
+
+### App Store (Turkish)
+
+Yanlışlıkla değilen öğe artık eklenmiyor
+Yanlış eklemeyi tek dokunuşla geri alın
+Siri'den daha doğal cümlelerle isteyin
+Yeniden görsel eklenebiliyor
+İmleci metnin ortasına taşıyabilirsiniz
+
+### App Store (Arabic)
+
+ما تلمسه بالخطأ لم يعد يُدرج
+تراجع عن الإدخال الخاطئ بلمسة واحدة
+اطلب من Siri بعبارات أكثر طبيعية
+يمكنك إرفاق الصور مجددًا بعد تثبيت جديد
+حرّك المؤشر إلى وسط النص للإضافة
+
 ## 2026.52.2
 
 ### 앱스토어 (한국어)
