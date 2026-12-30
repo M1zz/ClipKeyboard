@@ -718,27 +718,27 @@ struct ProFeatureManager {
             switch self {
             case .memo:
                 // 산 칸까지 더한 **지금 이 사람의** 한도를 말한다.
-                return String(format: NSLocalizedString("무료 버전에서는 최대 %d개의 단축어를 저장할 수 있습니다.", comment: "Memo limit desc"), memoLimit)
+                return String(format: NSLocalizedString("무료 버전에서는 최대 %d개의 단축어를 저장할 수 있어요.", comment: "Memo limit desc"), memoLimit)
             case .stack:
-                return String(format: NSLocalizedString("무료 버전에서는 최대 %d개의 스택을 만들 수 있습니다.", comment: "Combo limit desc"), freeStackLimit)
+                return String(format: NSLocalizedString("무료 버전에서는 최대 %d개의 스택을 만들 수 있어요.", comment: "Combo limit desc"), freeStackLimit)
             case .template:
-                return String(format: NSLocalizedString("무료 버전에서는 최대 %d개의 템플릿을 사용할 수 있습니다.", comment: "Template limit desc"), freeTemplateLimit)
+                return String(format: NSLocalizedString("무료 버전에서는 최대 %d개의 템플릿을 사용할 수 있어요.", comment: "Template limit desc"), freeTemplateLimit)
             case .clipboardHistory:
-                return String(format: NSLocalizedString("무료 버전에서는 최근 %d개의 클립보드 기록만 저장됩니다.", comment: "Clipboard limit desc"), freeClipboardHistoryLimit)
+                return String(format: NSLocalizedString("무료 버전에서는 최근 %d개의 클립보드 기록만 저장돼요.", comment: "Clipboard limit desc"), freeClipboardHistoryLimit)
             case .cloudBackup:
-                return NSLocalizedString("Pro 버전에서 iCloud 백업을 사용할 수 있습니다.", comment: "Cloud backup desc")
+                return NSLocalizedString("Pro 버전에서 iCloud 백업을 사용할 수 있어요.", comment: "Cloud backup desc")
             case .biometricLock:
-                return NSLocalizedString("Pro 버전에서 Face ID/Touch ID 잠금을 사용할 수 있습니다.", comment: "Biometric desc")
+                return NSLocalizedString("Pro 버전에서 Face ID/Touch ID 잠금을 사용할 수 있어요.", comment: "Biometric desc")
             case .themeCustomization:
-                return NSLocalizedString("Pro 버전에서 테마를 변경할 수 있습니다.", comment: "Theme desc")
+                return NSLocalizedString("Pro 버전에서 테마를 변경할 수 있어요.", comment: "Theme desc")
             case .imageMemo:
-                return String(format: NSLocalizedString("무료 버전에서는 최대 %d개의 이미지 단축어를 저장할 수 있습니다.", comment: "Image memo limit desc"), freeImageMemoLimit)
+                return String(format: NSLocalizedString("무료 버전에서는 최대 %d개의 이미지 단축어를 저장할 수 있어요.", comment: "Image memo limit desc"), freeImageMemoLimit)
             case .deviceSync:
-                return NSLocalizedString("같은 iCloud 계정의 다른 기기에서도 같은 단축어를 쓸 수 있습니다.", comment: "Device sync desc")
+                return NSLocalizedString("같은 iCloud 계정의 다른 기기에서도 같은 단축어를 쓸 수 있어요.", comment: "Device sync desc")
             case .qrShare:
-                return NSLocalizedString("Pro 버전에서 링크 · 연락처를 QR 코드로 보여 줄 수 있습니다.", comment: "QR share paywall desc")
+                return NSLocalizedString("Pro 버전에서 링크 · 연락처를 QR 코드로 보여 줄 수 있어요.", comment: "QR share paywall desc")
             case .cardDetails:
-                return NSLocalizedString("Pro 버전에서 카드번호와 유효기간, 비밀번호 앞 2자리를 한 키로 넣을 수 있습니다.", comment: "Paywall description for card details: one key enters the card number, the expiry date and the first two PIN digits in turn")
+                return NSLocalizedString("Pro 버전에서 카드번호와 유효기간, 비밀번호 앞 2자리를 한 키로 넣을 수 있어요.", comment: "Paywall description for card details: one key enters the card number, the expiry date and the first two PIN digits in turn")
             }
         }
     }
