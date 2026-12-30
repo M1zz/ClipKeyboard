@@ -130,7 +130,7 @@ struct MemoAddCoachBar: View {
                     .accessibilityHidden(true)
 
                 Text(line)
-                    .font(.subheadline.weight(.bold))
+                    .font(.body.weight(.bold))
                     .fixedSize(horizontal: false, vertical: true)
                     .multilineTextAlignment(.leading)
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -139,7 +139,7 @@ struct MemoAddCoachBar: View {
             HStack(spacing: 14) {
                 // 걸음 세기 - 몇 개 남았는지 보이면 끝이 있다는 걸 안다.
                 Text(verbatim: stepCount)
-                    .font(.caption.weight(.heavy))
+                    .font(.body.weight(.heavy))
                     .monospacedDigit()
                     .opacity(0.75)
                     .accessibilityLabel(String(format: NSLocalizedString("%1$d단계 중 %2$d단계",
@@ -150,7 +150,7 @@ struct MemoAddCoachBar: View {
 
                 Button(action: onSkip) {
                     Text(NSLocalizedString("안내 끄기", comment: "Turn off the new snippet coach"))
-                        .font(.footnote.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .opacity(0.85)
                 }
                 .buttonStyle(.squish)
@@ -163,7 +163,7 @@ struct MemoAddCoachBar: View {
                 } label: {
                     HStack(spacing: 5) {
                         Text(step.nextTitle)
-                            .font(.subheadline.weight(.bold))
+                            .font(.body.weight(.bold))
                         Image(systemName: AppSymbol.chevronForward)
                             .font(.caption2.weight(.black))
                     }

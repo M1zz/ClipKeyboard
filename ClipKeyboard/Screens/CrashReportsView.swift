@@ -105,7 +105,7 @@ struct CrashReportsView: View {
         .overlay(alignment: .bottom) {
             if let copiedNotice {
                 Text(copiedNotice)
-                    .font(.footnote.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(.white)
                     .padding(.horizontal, 14)
                     .padding(.vertical, 8)
@@ -175,7 +175,7 @@ struct CrashReportsView: View {
                     HStack {
                         Text(report.kindLabel).font(.body.weight(.medium)).foregroundColor(theme.text)
                         Spacer()
-                        Text(report.appVersion).font(.caption).foregroundColor(theme.textMuted)
+                        Text(report.appVersion).font(.body).foregroundColor(theme.textMuted)
                         // 이 진단 하나만 복사 - 콜스택을 펼쳐 손으로 긁지 않아도 된다.
                         Button {
                             copy(report.copyText, label: NSLocalizedString("복사", comment: "Copy"))
@@ -188,18 +188,18 @@ struct CrashReportsView: View {
                         .accessibilityLabel(NSLocalizedString("이 진단 복사", comment: "Copy this diagnostic"))
                     }
                     Text("\(report.deviceType) · iOS \(report.osVersion)")
-                        .font(.caption).foregroundColor(theme.textMuted)
+                        .font(.body).foregroundColor(theme.textMuted)
                     if !report.detail.isEmpty && report.detail != "-" {
-                        Text(report.detail).font(.caption).foregroundColor(theme.textMuted)
+                        Text(report.detail).font(.body).foregroundColor(theme.textMuted)
                     }
                     // 콜스택은 길어서 접어둔다 - 필요할 때만 펼쳐 본다.
                     DisclosureGroup(NSLocalizedString("콜스택", comment: "Call stack disclosure")) {
                         Text(report.stack)
-                            .font(.system(.caption2, design: .monospaced))
+                            .font(.system(.body, design: .monospaced))
                             .foregroundColor(theme.textMuted)
                             .textSelection(.enabled)
                     }
-                    .font(.caption)
+                    .font(.body)
                 }
                 .padding(.vertical, 2)
             }

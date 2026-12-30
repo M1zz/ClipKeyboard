@@ -401,11 +401,11 @@ struct BulkImportView: View {
         HStack(spacing: 12) {
             if picked.isEmpty {
                 Text(NSLocalizedString("함께 쓸 것들을 눌러 고르세요", comment: "Bulk import: bundling empty hint"))
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundColor(.secondary)
             } else {
                 Text(String(format: NSLocalizedString("%d개 선택", comment: "Bulk import: bundling selected count"), picked.count))
-                    .font(.subheadline.weight(.medium))
+                    .font(.body.weight(.medium))
                     .leeoRolling(picked.count)
             }
 
@@ -511,7 +511,7 @@ struct BulkImportView: View {
                         .font(.body.weight(.semibold))
                     if d.isStack {
                         Text(NSLocalizedString("Combo", comment: "Tag: combo"))
-                            .font(.caption2.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundColor(Color("OrangeText"))
                             .padding(.horizontal, 6)
                             .padding(.vertical, 2)
@@ -523,7 +523,7 @@ struct BulkImportView: View {
                     // 콤보 - 단계 값을 번호와 함께 표시 (보안이면 마스킹)
                     ForEach(Array(d.values.enumerated()), id: \.offset) { i, v in
                         Text("\(i + 1). \(d.isSecure ? String(repeating: "•", count: min(max(v.count, 4), 12)) : v)")
-                            .font(.footnote)
+                            .font(.body)
                             .foregroundColor(.secondary)
                             .lineLimit(1)
                     }
@@ -584,7 +584,7 @@ struct BulkImportView: View {
                 Text(String(format: NSLocalizedString("임시함에 %d개를 넣었어요", comment: "Bulk import success: imported snippets went to the Inbox tab for review. %d is the count"), savedCount ?? 0))
                     .font(.headline)
                 Text(NSLocalizedString("훑어보고 넣을 것만 내 단축어에 추가하세요", comment: "Bulk import success: review imported snippets in the Inbox tab and add the ones you want"))
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .multilineTextAlignment(.center)
             }
@@ -622,7 +622,7 @@ struct BulkImportView: View {
                         .font(.body.weight(.semibold))
                     Text(NSLocalizedString("저장은 다 돼요. 지금 여시면 전부 키보드에 나와요",
                                            comment: "Bulk import: over free limit caption"))
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)

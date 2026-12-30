@@ -476,7 +476,7 @@ struct CardBadge: View {
 
     var body: some View {
         Text(text)
-            .font(.caption.weight(.semibold))
+            .font(.body.weight(.semibold))
             .monospacedDigit()
             .foregroundColor(onColor ? .white : theme.accent)
             .padding(.horizontal, 8)

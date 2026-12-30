@@ -90,7 +90,7 @@ struct QuickNoteWidgetView: View {
                     Image(systemName: "note.text.badge.plus")
                         .font(.title)
                     Text(NSLocalizedString("메모", comment: "Quick note widget title"))
-                        .font(.caption)
+                        .font(.body)
                         .fontWeight(.medium)
                 }
             } else {

@@ -103,14 +103,14 @@ struct CategoryCleanupNotice: View {
         if !empty.isEmpty {
             VStack(alignment: .leading, spacing: 8) {
                 Text(NSLocalizedString("비어 있는 카테고리", comment: "Empty categories section"))
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(.secondary)
 
                 LazyVGrid(columns: [GridItem(.adaptive(minimum: 88), spacing: 6)],
                           alignment: .leading, spacing: 6) {
                     ForEach(empty.prefix(12), id: \.self) { name in
                         Text(name)
-                            .font(.callout)
+                            .font(.body)
                             .lineLimit(1)
                             .truncationMode(.middle)
                             .padding(.horizontal, 10)
@@ -124,7 +124,7 @@ struct CategoryCleanupNotice: View {
                 if empty.count > 12 {
                     Text(String(format: NSLocalizedString("그 밖에 %d개", comment: "More empty categories"),
                                 empty.count - 12))
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundColor(.secondary)
                 }
             }
@@ -139,7 +139,7 @@ struct CategoryCleanupNotice: View {
                 .accessibilityHidden(true)
             Text(NSLocalizedString("정리해도 단축어는 지워지지 않아요. 카테고리를 지우면 그 안에 있던 단축어는 기본 탭으로 옮겨 갑니다.",
                                    comment: "Category cleanup reassurance"))
-                .font(.footnote)
+                .font(.body)
                 .foregroundColor(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
         }

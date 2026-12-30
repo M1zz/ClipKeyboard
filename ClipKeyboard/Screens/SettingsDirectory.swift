@@ -439,7 +439,7 @@ struct SettingsSearchResults: View {
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(entry.title)
                                 Text(entry.path)
-                                    .font(.caption)
+                                    .font(.body)
                                     .foregroundStyle(theme.textMuted)
                             }
                         } icon: {

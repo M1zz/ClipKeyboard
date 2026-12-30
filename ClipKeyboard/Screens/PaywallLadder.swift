@@ -102,7 +102,7 @@ struct PaywallTemplate<Hero: View>: View {
                         Text(p.name).fontWeight(.bold)
                         if p == .pro {
                             Text(NSLocalizedString("추천", comment: "Paywall plan badge: recommended"))
-                                .font(.caption2.weight(.bold))
+                                .font(.body.weight(.bold))
                                 .padding(.horizontal, 6).padding(.vertical, 2)
                                 .background(accent.opacity(selected ? 0.18 : 0.12), in: Capsule())
                                 .foregroundStyle(accent)
@@ -160,7 +160,7 @@ struct PaywallTemplate<Hero: View>: View {
                         Text(title(t)).font(.body.weight(.semibold))
                         if let badge = badge(t) {
                             Text(badge)
-                                .font(.caption2.weight(.bold))
+                                .font(.body.weight(.bold))
                                 .padding(.horizontal, 6).padding(.vertical, 2)
                                 .background(accent, in: Capsule())
                                 .foregroundStyle(theme.accentFg)
@@ -168,7 +168,7 @@ struct PaywallTemplate<Hero: View>: View {
                     }
                     if let caption = caption(t) {
                         Text(caption)
-                            .font(.footnote)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -271,7 +271,7 @@ struct PaywallTemplate<Hero: View>: View {
             .leeoShake(trigger: store.errorMessage, when: store.errorMessage != nil)
 
             if let error = store.errorMessage {
-                Text(error).font(.caption).foregroundStyle(.red)
+                Text(error).font(.body).foregroundStyle(.red)
             }
         }
     }
@@ -287,7 +287,7 @@ struct PaywallTemplate<Hero: View>: View {
         VStack(spacing: 12) {
             if let terms = renewalTerms(product(term)) {
                 Text(terms)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
@@ -319,7 +319,7 @@ struct PaywallTemplate<Hero: View>: View {
             HStack(spacing: 14) { footerButtons }
             VStack(spacing: 6) { footerButtons }
         }
-        .font(.caption)
+        .font(.body)
         .foregroundStyle(.secondary)
         .buttonStyle(.plain)
         .lineLimit(1)
@@ -354,7 +354,7 @@ struct PaywallTemplate<Hero: View>: View {
             PaywallComparisonTable().padding(.top, 12)
         } label: {
             Text(NSLocalizedString("모든 기능 비교", comment: "Paywall: expand the full feature comparison table"))
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundStyle(.secondary)
         }
         .tint(.secondary)

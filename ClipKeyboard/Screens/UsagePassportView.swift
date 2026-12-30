@@ -120,7 +120,7 @@ struct UsagePassportView: View {
                         .font(.body.weight(.semibold))
                         .foregroundColor(theme.text)
                     Text(NSLocalizedString("지금 보고 있는 기간을 한 장으로 뽑아요.", comment: "Button subtitle: refund receipt"))
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                 }
                 Spacer(minLength: 0)
@@ -170,7 +170,7 @@ struct UsagePassportView: View {
                             .foregroundColor(theme.accentFg)
                         Text(NSLocalizedString("3초짜리 세로 영상으로 만들어 어디로든 보낼 수 있어요.",
                                                comment: "Button subtitle: tell friends"))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.accentFg.opacity(0.8))
                     }
                     Spacer(minLength: 0)
@@ -192,7 +192,7 @@ struct UsagePassportView: View {
     private func header(_ summary: UsagePassport.Summary) -> some View {
         VStack(alignment: .leading, spacing: 8) {
             Text(NSLocalizedString("다시 치지 않은 횟수", comment: "Usage passport: headline label"))
-                .font(.caption.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .kerning(0.8)
                 .foregroundColor(theme.textMuted)
 
@@ -259,7 +259,7 @@ struct UsagePassportView: View {
             } label: {
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
                     Text(text)
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                         .fixedSize(horizontal: false, vertical: true)
                         .multilineTextAlignment(.leading)
@@ -329,11 +329,11 @@ struct UsagePassportView: View {
 
             VStack(alignment: .leading, spacing: 2) {
                 Text(stamp.label)
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.text)
                     .lineLimit(1)
                 Text(String(format: NSLocalizedString("%d회", comment: "Usage count suffix"), stamp.useCount))
-                    .font(.caption)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .monospacedDigit()
             }
@@ -358,17 +358,17 @@ struct UsagePassportView: View {
             if let started = summary.coverageStartedAt {
                 Text(String(format: NSLocalizedString("%@부터 센 값이에요.", comment: "Usage passport: coverage note"),
                             coverageDateText(started)))
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
             }
             if summary.unusedShortcuts > 0 {
                 Text(String(format: NSLocalizedString("아직 한 번도 안 쓴 문구가 %d개 있어요.", comment: "Usage passport: unused shortcuts hint"),
                             summary.unusedShortcuts))
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
             }
             Text(NSLocalizedString("이 숫자는 기기 안에서만 계산돼요. 어디에도 보내지 않아요.", comment: "Usage passport: privacy note"))
-                .font(.footnote)
+                .font(.body)
                 .foregroundColor(theme.textFaint)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -404,7 +404,7 @@ struct UsagePassportView: View {
             if let started = summary?.coverageStartedAt {
                 Text(String(format: NSLocalizedString("%@부터 센 값이에요.", comment: "Usage passport: coverage note"),
                             coverageDateText(started)))
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .multilineTextAlignment(.center)
             }
@@ -412,7 +412,7 @@ struct UsagePassportView: View {
                 period = .allTime
             } label: {
                 Text(NSLocalizedString("전체 기간 보기", comment: "Usage passport: see all time"))
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.accent)
             }
             .buttonStyle(.squish)
@@ -512,7 +512,7 @@ struct UsagePassportView: View {
         if sum > 0 {
             VStack(alignment: .leading, spacing: 12) {
                 Text(NSLocalizedString("이 시간은 이렇게 셌어요", comment: "Usage passport: grounds header"))
-                    .font(.caption.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .kerning(0.8)
                     .foregroundColor(theme.textMuted)
 
@@ -570,7 +570,7 @@ struct UsagePassportView: View {
 
                 Text(NSLocalizedString("어림한 값이에요. 같은 문구를 잇달아 쓰면 찾아오는 시간은 한 번만 셉니다.",
                                        comment: "Usage passport: grounds disclaimer"))
-                    .font(.caption)
+                    .font(.body)
                     .foregroundColor(theme.textFaint)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -599,10 +599,10 @@ struct UsagePassportView: View {
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 2) {
                 Text(title)
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(isSubtracted ? theme.textMuted : theme.text)
                 Text(note)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -610,7 +610,7 @@ struct UsagePassportView: View {
             Text(isSubtracted
                  ? String(format: NSLocalizedString("-%@", comment: "Grounds row: subtracted amount"), amount)
                  : amount)
-                .font(.subheadline.weight(.bold))
+                .font(.body.weight(.bold))
                 .monospacedDigit()
                 .foregroundColor(isSubtracted ? theme.textMuted : theme.text)
         }
@@ -629,11 +629,11 @@ struct UsagePassportView: View {
                 ForEach(rows, id: \.0) { kind, count in
                     HStack(spacing: 8) {
                         Text(kind.localizedName)
-                            .font(.caption.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundColor(theme.text)
                         Spacer(minLength: 8)
                         Text(String(format: NSLocalizedString("%d번", comment: "Use count suffix"), count))
-                            .font(.caption)
+                            .font(.body)
                             .monospacedDigit()
                             .foregroundColor(theme.textMuted)
                     }

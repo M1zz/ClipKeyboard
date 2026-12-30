@@ -198,7 +198,7 @@ struct AppearanceSettingsView: View {
                           systemImage: AppSymbol.sparkles)
                 }
                 Text(NSLocalizedString("샘플 단축어와 클립보드 기록을 채워 앱을 바로 체험해 봅니다. 켜는 순간 내 데이터는 안전하게 보관되고, 끄면 그대로 돌아옵니다.", comment: "Demo data section explanation"))
-                    .font(.caption)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .fixedSize(horizontal: false, vertical: true)
             }

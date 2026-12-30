@@ -934,7 +934,7 @@ struct KeyboardView: View {
             Group {
                 if let name {
                     Text(name)
-                        .font(.system(size: 12, weight: .semibold))
+                        .font(.system(.body, weight: .semibold))
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
                         .padding(.horizontal, 9)
@@ -1509,7 +1509,7 @@ struct KeyboardView: View {
             }
             if showImageCopiedToast {
                 Text(NSLocalizedString("이미지 복사됨 · 붙여넣기 하세요", comment: "Image copied toast"))
-                    .font(.footnote.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(.white)
                     .padding(.horizontal, 16)
                     .padding(.vertical, 8)
@@ -1520,7 +1520,7 @@ struct KeyboardView: View {
             }
             if showEmptyClipboardToast {
                 Text(NSLocalizedString("복사해 둔 것이 없어요", comment: "Toast: clipboard is empty"))
-                    .font(.footnote.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(.white)
                     .padding(.horizontal, 16)
                     .padding(.vertical, 8)
@@ -1531,7 +1531,7 @@ struct KeyboardView: View {
             }
             if let draftSavedToast {
                 Text(draftSavedToast)
-                    .font(.footnote.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(.white)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 16)
@@ -1544,7 +1544,7 @@ struct KeyboardView: View {
             }
             if showCopiedToast {
                 Text(NSLocalizedString("복사됨 · 다른 앱에 붙여넣기 하세요", comment: "Copied to clipboard toast (in-app keyboard)"))
-                    .font(.footnote.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(.white)
                     .padding(.horizontal, 16)
                     .padding(.vertical, 8)
@@ -1556,7 +1556,7 @@ struct KeyboardView: View {
             if showSecureCopyBlockedToast {
                 Text(NSLocalizedString("잠긴 단축어라 복사되지 않아요. 눌러서 인증하면 입력돼요.",
                                        comment: "Toast: secure memo cannot be copied by long press"))
-                    .font(.footnote.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(.white)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 16)
@@ -1569,7 +1569,7 @@ struct KeyboardView: View {
             }
             if showPinNotSetToast {
                 Text(NSLocalizedString("앱에서 보안 PIN을 먼저 설정하세요", comment: "Set PIN in app first"))
-                    .font(.footnote.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(.white)
                     .padding(.horizontal, 16)
                     .padding(.vertical, 8)
@@ -1586,7 +1586,7 @@ struct KeyboardView: View {
             if showEditAppliedToast {
                 Text(NSLocalizedString("바꿨어요. 앱에서 다시 손볼 수 있어요.",
                                        comment: "Toast after applying an edit-pattern suggestion"))
-                    .font(.footnote.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(.white)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 16)
@@ -1602,7 +1602,7 @@ struct KeyboardView: View {
                 // 사용자는 자기 키보드가 왜 이러는지 모른다. 그래서 단축어당 딱 한 번.
                 Text(NSLocalizedString("여기서 이어 쓰시길래 커서를 여기 세워 뒀어요. 단축어 편집에서 끌 수 있어요.",
                                        comment: "Toast shown once when a learned caret position is first applied"))
-                    .font(.footnote.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(.white)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 16)
@@ -1617,7 +1617,7 @@ struct KeyboardView: View {
                 // 무엇을 켜야 하는지·어디서 켜는지를 한 줄에 담는다.
                 // 이 토스트가 없으면 클립보드 동작이 조용히 실패해 앱이 고장 난 것처럼 보인다.
                 Text(NSLocalizedString("설정 > 키보드에서 '전체 접근 허용'을 켜주세요", comment: "Full Access required toast"))
-                    .font(.footnote.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(.white)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 16)
@@ -1762,13 +1762,20 @@ struct KeyboardView: View {
                 HStack(spacing: 6) {
                     Image(systemName: AppSymbol.lockFill)
                         .font(.caption2)
-                    Text(NSLocalizedString("진동과 복사한 글 꺼내기가 꺼져 있어요", comment: "Keyboard banner: Full Access is off"))
-                        .font(.caption2.weight(.medium))
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.8)
-                    Spacer(minLength: 4)
-                    Text(NSLocalizedString("켜는 법", comment: "Keyboard banner: how to turn on Full Access"))
-                        .font(.caption2.weight(.semibold))
+                    // 글자가 본문 크기라 좁은 화면에서는 한 줄에 다 서지 않는다. 그때는 "켜는 법" 을 빼고(화살표가 대신 말한다) 안내를 두 줄까지 둔다.
+                    ViewThatFits(in: .horizontal) {
+                        HStack(spacing: 6) {
+                            fullAccessBannerText
+                            Spacer(minLength: 4)
+                            Text(NSLocalizedString("켜는 법", comment: "Keyboard banner: how to turn on Full Access"))
+                                .font(.body.weight(.semibold))
+                                .lineLimit(1)
+                        }
+                        HStack(spacing: 6) {
+                            fullAccessBannerText
+                            Spacer(minLength: 4)
+                        }
+                    }
                     Image(systemName: AppSymbol.chevronForward)
                         .font(.caption2)
                 }
@@ -1795,6 +1802,13 @@ struct KeyboardView: View {
         .background(Color.accentColor.opacity(0.9))
     }
 
+    private var fullAccessBannerText: some View {
+        Text(NSLocalizedString("진동과 복사한 글 꺼내기가 꺼져 있어요", comment: "Keyboard banner: Full Access is off"))
+            .font(.body.weight(.medium))
+            .lineLimit(2)
+            .multilineTextAlignment(.leading)
+    }
+
     // MARK: - Free Upgrade Banner
 
     private var freeUpgradeBanner: some View {
@@ -1806,7 +1820,7 @@ struct KeyboardView: View {
                 Image(systemName: AppSymbol.lockFill)
                     .font(.caption2)
                 Text(upgradeBannerText)
-                    .font(.caption2.weight(.medium))
+                    .font(.body.weight(.medium))
                 Spacer()
                 Image(systemName: AppSymbol.chevronForward)
                     .font(.caption2)
@@ -1852,7 +1866,7 @@ struct KeyboardView: View {
                 Text(searchQuery.isEmpty
                      ? NSLocalizedString("Type to filter…", comment: "Search bar placeholder when active")
                      : searchQuery)
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(searchQuery.isEmpty ? .secondary : .primary)
                     .lineLimit(1)
                 Spacer(minLength: 0)
@@ -1869,7 +1883,7 @@ struct KeyboardView: View {
                 .accessibilityLabel(NSLocalizedString("검색어 지우기", comment: "Clear search"))
             } else {
                 Text(NSLocalizedString("Search snippets", comment: "Search bar idle"))
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(.secondary)
                 Spacer(minLength: 0)
             }
@@ -1907,14 +1921,14 @@ struct KeyboardView: View {
 
             VStack(spacing: 3) {
                 Text(emptyStateTitle)
-                    .font(.footnote.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.text)
                     .multilineTextAlignment(.center)
                     .lineLimit(2)
                     .padding(.horizontal, 16)
 
                 Text(emptyStateSubtitle)
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 20)
@@ -1930,7 +1944,7 @@ struct KeyboardView: View {
                         Image(systemName: AppSymbol.xmarkCircleFill)
                             .font(.caption)
                         Text(escapeAction.label)
-                            .font(.footnote.weight(.semibold))
+                            .font(.body.weight(.semibold))
                     }
                     .foregroundColor(theme.accentFg)
                     .padding(.horizontal, 14)
@@ -2023,7 +2037,7 @@ struct KeyboardView: View {
             searchQuery = hangul.buffer
         } label: {
             Text(letter)
-                .font(.subheadline.weight(.medium))
+                .font(.body.weight(.medium))
                 .foregroundColor(theme.text)
                 .frame(maxWidth: .infinity, minHeight: 28)
                 .background(theme.keycap)
@@ -2107,7 +2121,7 @@ struct KeyboardView: View {
             searchKeyboardLang = (searchKeyboardLang == .english) ? .korean : .english
         } label: {
             Text(searchKeyboardLang == .english ? "한" : "EN")
-                .font(.caption.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundColor(theme.text)
                 .frame(width: 40, height: 28)
                 .background(theme.divider)
@@ -2444,17 +2458,17 @@ struct KeyboardView: View {
         HStack(spacing: 8) {
             VStack(alignment: .leading, spacing: 1) {
                 Text(NSLocalizedString("자주 넣는 글이에요. 단축어로 저장할까요?", comment: "Keyboard recent tab: banner offering to save a clip the user inserted several times as a permanent shortcut"))
-                    .font(.caption.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.text)
                 Text(KeyboardShelfRow(clip: clip).preview.replacingOccurrences(of: "\n", with: " "))
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
             }
             .lineLimit(1)
             .frame(maxWidth: .infinity, alignment: .leading)
             Button { settleFrequentClip(clip, save: true) } label: {
                 Text(NSLocalizedString("저장", comment: "Save button"))
-                    .font(.caption.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(.white)
                     .padding(.horizontal, 12)
                     .frame(height: 28)
@@ -2788,8 +2802,9 @@ struct KeyboardView: View {
                         //    붙여 놓고 보니 **그림은 하는 일이 없었다.** 좁은 판에서 한 칸이
                         //    넓어지는 편이 낫다. 어느 칸인지 말하는 것은 이름 하나로 족하다.
                         // ⚠️ 긴 이름은 한 줄로 자른다. 줄이 바뀌면 키보드 판 높이가 들썩인다.
+                        // 이름은 본문 크기(17pt) 아래로 내려가지 않는다. 칩 높이(28pt)는 그대로다.
                         Text(labelForCategoryKey(key))
-                            .font(.system(size: controlKeyIconSize, weight: isSelected ? .semibold : .medium))
+                            .font(.system(size: max(17, controlKeyIconSize), weight: isSelected ? .semibold : .medium))
                             .lineLimit(1)
                             .truncationMode(.tail)
                             .foregroundColor(isSelected ? .white : theme.keycapLabel)
@@ -2897,8 +2912,8 @@ struct KeyboardView: View {
                 }
                 Text(memo.title.templateAwareAttributed(accent: theme.accent,
                                                         accentSoft: theme.accentSoft,
-                                                        font: .caption.weight(.medium)))
-                    .font(.caption.weight(.medium))
+                                                        font: .body.weight(.medium)))
+                    .font(.body.weight(.medium))
                     .foregroundColor(theme.text)
                     .lineLimit(1)
             }
@@ -3518,7 +3533,7 @@ struct KeyboardView: View {
                                      comment: "Suggestion bar: turn the repeatedly edited spot into a template placeholder")
                  : NSLocalizedString("넣고 나서 매번 같은 곳을 같게 고치시네요. 단축어를 그 값으로 바꿀까요?",
                                      comment: "Suggestion bar: update the snippet itself with the repeated correction"))
-                .font(.caption)
+                .font(.body)
                 .foregroundColor(.white)
                 .fixedSize(horizontal: false, vertical: true)
 
@@ -3528,7 +3543,7 @@ struct KeyboardView: View {
                 EditPattern.markDeclined(for: suggestion.memoId)
                 withAnimation { editSuggestion = nil }
             }
-            .font(.caption)
+            .font(.body)
             .foregroundColor(.white.opacity(0.7))
 
             Button(NSLocalizedString("바꾸기", comment: "Accept the edit-pattern suggestion")) {
@@ -3543,7 +3558,7 @@ struct KeyboardView: View {
                     }
                 }
             }
-            .font(.caption.weight(.semibold))
+            .font(.body.weight(.semibold))
             .foregroundColor(.white)
         }
         .padding(.horizontal, 12)
@@ -3784,13 +3799,13 @@ struct KeyboardView: View {
             VStack(alignment: .leading, spacing: 1) {
                 Text(NSLocalizedString("잠깐 눌렀다 끌면 자리가 바뀌어요",
                                        comment: "Keyboard reorder mode: how to move a key"))
-                    .font(.footnote.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.text)
                 // 바꾼 순서가 앱에도 간다는 걸 **미리** 적는다. 끝난 뒤 알려 주면
                 // 그때는 이미 "여기서만 바뀌나" 하고 앱을 열어 본 뒤다.
                 Text(NSLocalizedString("바꾼 순서는 앱에도 그대로 반영돼요",
                                        comment: "Keyboard reorder mode: the order syncs to the app"))
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
             }
             Spacer(minLength: 0)
@@ -3803,7 +3818,7 @@ struct KeyboardView: View {
             }
             Button(action: exitReorderMode) {
                 Text(NSLocalizedString("완료", comment: "Keyboard reorder mode: done"))
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.accentFg)
                     .padding(.horizontal, 14)
                     .frame(height: 30)
@@ -4048,17 +4063,29 @@ struct KeyboardView: View {
             Color.black.opacity(0.45)
                 .ignoresSafeArea()
 
+            // 글자가 본문 크기라 낮은 키보드에서는 제목까지 서지 않는다. 그때는 제목을 빼고 까닭(또는 틀림 안내)과 숫자판만 둔다.
+            ViewThatFits(in: .vertical) {
+                pinCard(showsTitle: true)
+                pinCard(showsTitle: false)
+            }
+            .padding(.horizontal, 40)
+        }
+    }
+
+    private func pinCard(showsTitle: Bool) -> some View {
             VStack(spacing: 8) {
                 // Header
+                if showsTitle {
                 HStack(spacing: 6) {
                     Image(systemName: AppSymbol.lockFill)
                         .font(.caption.weight(.semibold))
                         .foregroundColor(.orange)
                     Text(NSLocalizedString("보안 PIN 입력", comment: "PIN entry overlay title"))
-                        .font(.footnote.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundColor(.primary)
                 }
                 .padding(.top, 14)
+                }
 
                 // ⚠️ 틀림 안내와 **같은 줄자리**를 쓴다. 키보드 높이 안에 숫자판까지 들어가야 해서
                 //    줄을 하나 더 늘리면 작은 기기에서 아래가 잘린다.
@@ -4067,17 +4094,20 @@ struct KeyboardView: View {
                 // 묻는다. 그 차이를 설명하지 않으면 고장으로 읽힌다(실제로 그런 문의가 왔다).
                 // iOS 가 키보드 익스텐션에 LocalAuthentication 을 안 열어 준다.
                 // 자세한 것은 docs/postmortem/KEYBOARD_FACEID.md
-                if pinEntryWrong {
-                    Text(NSLocalizedString("PIN이 올바르지 않습니다", comment: "PIN wrong error"))
-                        .font(.caption2)
-                        .foregroundColor(.red)
-                } else {
-                    Text(NSLocalizedString("키보드에서는 Face ID를 쓸 수 없어 번호로 엽니다", comment: "PIN entry: why not Face ID"))
-                        .font(.caption2)
-                        .foregroundColor(.secondary)
-                        .multilineTextAlignment(.center)
-                        .padding(.horizontal, 12)
+                Group {
+                    if pinEntryWrong {
+                        Text(NSLocalizedString("PIN이 올바르지 않습니다", comment: "PIN wrong error"))
+                            .foregroundColor(.red)
+                    } else {
+                        Text(NSLocalizedString("키보드에서는 Face ID를 쓸 수 없어 번호로 엽니다", comment: "PIN entry: why not Face ID"))
+                            .foregroundColor(.secondary)
+                    }
                 }
+                .font(.body)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 12)
+                .padding(.top, showsTitle ? 0 : 14)
 
                 // 4-dot indicator
                 HStack(spacing: 14) {
@@ -4114,8 +4144,6 @@ struct KeyboardView: View {
                     .fill(Color(UIColor.systemBackground))
                     .shadow(color: .black.opacity(0.25), radius: 10)
             )
-            .padding(.horizontal, 40)
-        }
     }
 
     private func pinOverlayDigitKey(_ digit: String) -> some View {
@@ -4147,7 +4175,7 @@ struct KeyboardView: View {
             pinEntryWrong = false
         } label: {
             Text(NSLocalizedString("취소", comment: "Cancel"))
-                .font(.footnote.weight(.medium))
+                .font(.body.weight(.medium))
                 .foregroundColor(.secondary)
                 .frame(maxWidth: .infinity)
                 .frame(height: 40)

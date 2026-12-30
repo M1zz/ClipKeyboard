@@ -659,10 +659,10 @@ struct UsageGuideView: View {
                         .accessibilityHidden(true)
                     VStack(alignment: .leading, spacing: 2) {
                         Text(guide.persona.localizedTitle)
-                            .font(.callout.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundColor(theme.text)
                         Text(String(format: NSLocalizedString("%d가지 활용법", comment: "Persona: N use cases"), guide.scenarios.count))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textFaint)
                     }
                     Spacer()
@@ -797,7 +797,7 @@ struct PersonaScenarioCard: View {
                     .foregroundColor(.green)
                     .accessibilityHidden(true)
                 Text(scenario.impact)
-                    .font(.callout)
+                    .font(.body)
                     .foregroundColor(theme.text)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -869,7 +869,7 @@ struct PersonaScenarioCard: View {
 
     private func featureBadge(_ feature: ScenarioFeature) -> some View {
         Text(feature.label)
-            .font(.system(.caption2, weight: .semibold))
+            .font(.system(.body, weight: .semibold))
             .foregroundColor(feature.color)
             .padding(.horizontal, 7)
             .padding(.vertical, 2)

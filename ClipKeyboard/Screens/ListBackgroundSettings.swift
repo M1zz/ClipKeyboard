@@ -101,7 +101,7 @@ struct ListBackgroundSettings: View {
                     Image(systemName: AppSymbol.photoOnRectangleAngled)
                         .font(.title2)
                     Text(NSLocalizedString("내 사진", comment: "Background: my photo"))
-                        .font(.footnote.weight(.medium))
+                        .font(.body.weight(.medium))
                 }
                 .foregroundColor(theme.accent)
             }
@@ -123,7 +123,7 @@ struct ListBackgroundSettings: View {
                     RoundedRectangle(cornerRadius: theme.radiusMd, style: .continuous)
                         .fill(theme.surfaceAlt)
                     Text(label ?? "")
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                 } else {
                     // ⚠️ `Image(name)` 이 아니라 이것을 쓴다. 내 사진은 에셋에 없어서

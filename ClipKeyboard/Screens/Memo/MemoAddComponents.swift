@@ -113,7 +113,7 @@ struct QuickInsertTokenButton: View {
                     .font(.body.weight(.medium))
                 if let valueCount, valueCount > 0 {
                     Text("\(valueCount)")
-                        .font(.caption2.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .leeoRolling(valueCount)
                         .padding(.horizontal, 5)
                         .padding(.vertical, 1)
@@ -191,7 +191,7 @@ struct UsedPlaceholderBar: View {
 
                     Text(NSLocalizedString("누르면 그 빈칸이 들어가고, 예전에 넣어 둔 값도 함께 따라와요",
                                            comment: "Placeholders already in use hint"))
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(theme.textFaint)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -230,7 +230,7 @@ struct PlaceholderValueEditor: View {
                     Text(isNumeric
                          ? NSLocalizedString("숫자 입력", comment: "Numeric placeholder badge")
                          : NSLocalizedString("선택지", comment: "Selection placeholder badge"))
-                        .font(.system(.caption2, weight: .semibold))
+                        .font(.system(.body, weight: .semibold))
                 }
                 .foregroundColor(.secondary)
                 .padding(.horizontal, 7)
@@ -365,7 +365,7 @@ struct SensitiveValueSection: View {
                 Text(deviceOnly
                      ? NSLocalizedString("앱의 iCloud 백업에도, 다른 기기에도 싣지 않아요. 저희에게도 오지 않아요.", comment: "Privacy promise body when kept on this device only: not in the app's iCloud backup, not synced to other devices, never sent to the developer")
                      : NSLocalizedString("iCloud 백업이나 동기화를 켜 두었다면 내 iCloud에만 실려요.", comment: "Privacy promise body when not device-only: if the user turned on iCloud backup or sync, it goes only to the user's own iCloud"))
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -431,13 +431,13 @@ struct SensitiveValueSection: View {
         VStack(alignment: .leading, spacing: 4) {
             HStack(spacing: 4) {
                 Text(label)
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
                 if detailsLocked {
                     Text(verbatim: "Pro")
-                        .font(.caption2.weight(.bold))
+                        .font(.body.weight(.bold))
                         .foregroundColor(theme.accent)
                 }
             }
@@ -562,7 +562,7 @@ struct ContentInputSection: View {
                 HStack(spacing: 8) {
                     ProgressView()
                     Text(NSLocalizedString("사진에서 글자를 읽는 중…", comment: "Recognizing text in photo"))
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                 }
                 .accessibilityElement(children: .combine)
@@ -718,7 +718,7 @@ struct ContentInputSection: View {
                             value = ""
                         } label: {
                             Text(NSLocalizedString("지우기", comment: "Clear sample"))
-                                .font(.caption2)
+                                .font(.body)
                                 .foregroundColor(Color("OrangeText"))
                                 .padding(.horizontal, 8)
                                 .padding(.vertical, 4)

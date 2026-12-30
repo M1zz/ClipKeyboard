@@ -16572,19 +16572,19 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ - %2$@"
+            "value" : "%1$@ ~ %2$@"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ - %2$@"
+            "value" : "%1$@ ~ %2$@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ - %2$@"
+            "value" : "%1$@ ~ %2$@"
           }
         },
         "es" : {
@@ -16596,7 +16596,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ - %2$@"
+            "value" : "%1$@ ~ %2$@"
           }
         },
         "fr" : {
@@ -16614,7 +16614,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ - %2$@"
+            "value" : "%1$@ ~ %2$@"
           }
         },
         "ja" : {
@@ -16638,13 +16638,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ - %2$@"
+            "value" : "%1$@ ~ %2$@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ - %2$@"
+            "value" : "%1$@ ~ %2$@"
           }
         },
         "ru" : {
@@ -16668,7 +16668,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ - %2$@"
+            "value" : "%1$@ ~ %2$@"
           }
         },
         "vi" : {
@@ -469783,146 +469783,146 @@
         }
       }
     },
-    "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:" : {
+    "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:" : {
       "comment" : "Empty state seed content: meeting minutes template. Keep the line breaks and the {placeholders}",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "محضر الاجتماع - {التاريخ}\nالحضور: {الحضور}\n\nجدول الأعمال:\n1.\n2.\n\nالقرارات:\n\nالمهام:"
+            "value" : "محضر الاجتماع: {التاريخ}\nالحضور: {الحضور}\n\nجدول الأعمال:\n1.\n2.\n\nالقرارات:\n\nالمهام:"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zápis z porady - {datum}\nPřítomni: {účastníci}\n\nProgram:\n1.\n2.\n\nRozhodnutí:\n\nÚkoly:"
+            "value" : "Zápis z porady: {datum}\nPřítomni: {účastníci}\n\nProgram:\n1.\n2.\n\nRozhodnutí:\n\nÚkoly:"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mødereferat - {dato}\nDeltagere: {deltagere}\n\nDagsorden:\n1.\n2.\n\nBeslutninger:\n\nOpgaver:"
+            "value" : "Mødereferat: {dato}\nDeltagere: {deltagere}\n\nDagsorden:\n1.\n2.\n\nBeslutninger:\n\nOpgaver:"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Protokoll - {Datum}\nTeilnehmende: {Teilnehmende}\n\nTagesordnung:\n1.\n2.\n\nBeschlüsse:\n\nTo-dos:"
+            "value" : "Protokoll: {Datum}\nTeilnehmende: {Teilnehmende}\n\nTagesordnung:\n1.\n2.\n\nBeschlüsse:\n\nTo-dos:"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πρακτικά σύσκεψης - {ημερομηνία}\nΠαρόντες: {συμμετέχοντες}\n\nΘέματα:\n1.\n2.\n\nΑποφάσεις:\n\nΕνέργειες:"
+            "value" : "Πρακτικά σύσκεψης: {ημερομηνία}\nΠαρόντες: {συμμετέχοντες}\n\nΘέματα:\n1.\n2.\n\nΑποφάσεις:\n\nΕνέργειες:"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Meeting notes - {date}\nAttendees: {attendees}\n\nAgenda:\n1.\n2.\n\nDecisions:\n\nAction items:"
+            "value" : "Meeting notes: {date}\nAttendees: {attendees}\n\nAgenda:\n1.\n2.\n\nDecisions:\n\nAction items:"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Minuta de reunión - {fecha}\nAsistentes: {asistentes}\n\nTemas:\n1.\n2.\n\nAcuerdos:\n\nPendientes:"
+            "value" : "Minuta de reunión: {fecha}\nAsistentes: {asistentes}\n\nTemas:\n1.\n2.\n\nAcuerdos:\n\nPendientes:"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Muistio - {päivämäärä}\nLäsnä: {osallistujat}\n\nAsialista:\n1.\n2.\n\nPäätökset:\n\nTehtävät:"
+            "value" : "Muistio: {päivämäärä}\nLäsnä: {osallistujat}\n\nAsialista:\n1.\n2.\n\nPäätökset:\n\nTehtävät:"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compte rendu - {date}\nParticipants : {participants}\n\nOrdre du jour :\n1.\n2.\n\nDécisions :\n\nActions :"
+            "value" : "Compte rendu: {date}\nParticipants : {participants}\n\nOrdre du jour :\n1.\n2.\n\nDécisions :\n\nActions :"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Notulen rapat - {tanggal}\nPeserta: {peserta}\n\nAgenda:\n1.\n2.\n\nKeputusan:\n\nTindak lanjut:"
+            "value" : "Notulen rapat: {tanggal}\nPeserta: {peserta}\n\nAgenda:\n1.\n2.\n\nKeputusan:\n\nTindak lanjut:"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verbale riunione - {data}\nPartecipanti: {partecipanti}\n\nOrdine del giorno:\n1.\n2.\n\nDecisioni:\n\nAzioni:"
+            "value" : "Verbale riunione: {data}\nPartecipanti: {partecipanti}\n\nOrdine del giorno:\n1.\n2.\n\nDecisioni:\n\nAzioni:"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "議事録 - {日付}\n出席者：{出席者}\n\n議題：\n1.\n2.\n\n決定事項：\n\nアクションアイテム："
+            "value" : "議事録：{日付}\n出席者：{出席者}\n\n議題：\n1.\n2.\n\n決定事項：\n\nアクションアイテム："
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Møtereferat - {dato}\nTil stede: {deltakere}\n\nAgenda:\n1.\n2.\n\nVedtak:\n\nOppgaver:"
+            "value" : "Møtereferat: {dato}\nTil stede: {deltakere}\n\nAgenda:\n1.\n2.\n\nVedtak:\n\nOppgaver:"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Notulen - {datum}\nAanwezig: {aanwezigen}\n\nAgenda:\n1.\n2.\n\nBesluiten:\n\nActiepunten:"
+            "value" : "Notulen: {datum}\nAanwezig: {aanwezigen}\n\nAgenda:\n1.\n2.\n\nBesluiten:\n\nActiepunten:"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Notatka ze spotkania - {data}\nObecni: {uczestnicy}\n\nAgenda:\n1.\n2.\n\nUstalenia:\n\nZadania:"
+            "value" : "Notatka ze spotkania: {data}\nObecni: {uczestnicy}\n\nAgenda:\n1.\n2.\n\nUstalenia:\n\nZadania:"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ata de reunião - {data}\nParticipantes: {participantes}\n\nPauta:\n1.\n2.\n\nDecisões:\n\nPróximos passos:"
+            "value" : "Ata de reunião: {data}\nParticipantes: {participantes}\n\nPauta:\n1.\n2.\n\nDecisões:\n\nPróximos passos:"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Протокол встречи - {дата}\nУчастники: {участники}\n\nПовестка:\n1.\n2.\n\nРешения:\n\nЗадачи:"
+            "value" : "Протокол встречи: {дата}\nУчастники: {участники}\n\nПовестка:\n1.\n2.\n\nРешения:\n\nЗадачи:"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mötesanteckningar - {datum}\nNärvarande: {deltagare}\n\nDagordning:\n1.\n2.\n\nBeslut:\n\nAtt göra:"
+            "value" : "Mötesanteckningar: {datum}\nNärvarande: {deltagare}\n\nDagordning:\n1.\n2.\n\nBeslut:\n\nAtt göra:"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "บันทึกการประชุม - {วันที่}\nผู้เข้าร่วม: {ผู้เข้าร่วม}\n\nวาระ:\n1.\n2.\n\nข้อสรุป:\n\nสิ่งที่ต้องทำ:"
+            "value" : "บันทึกการประชุม: {วันที่}\nผู้เข้าร่วม: {ผู้เข้าร่วม}\n\nวาระ:\n1.\n2.\n\nข้อสรุป:\n\nสิ่งที่ต้องทำ:"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toplantı notları - {tarih}\nKatılımcılar: {katılımcılar}\n\nGündem:\n1.\n2.\n\nKararlar:\n\nYapılacaklar:"
+            "value" : "Toplantı notları: {tarih}\nKatılımcılar: {katılımcılar}\n\nGündem:\n1.\n2.\n\nKararlar:\n\nYapılacaklar:"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Biên bản họp - {ngày}\nThành phần: {người tham dự}\n\nNội dung:\n1.\n2.\n\nQuyết định:\n\nViệc cần làm:"
+            "value" : "Biên bản họp: {ngày}\nThành phần: {người tham dự}\n\nNội dung:\n1.\n2.\n\nQuyết định:\n\nViệc cần làm:"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "会议记录 - {日期}\n参会人：{参会人}\n\n议题：\n1.\n2.\n\n决定事项：\n\n待办事项："
+            "value" : "会议记录：{日期}\n参会人：{参会人}\n\n议题：\n1.\n2.\n\n决定事项：\n\n待办事项："
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "會議記錄 - {日期}\n與會者：{與會者}\n\n議題：\n1.\n2.\n\n決定事項：\n\n待辦事項："
+            "value" : "會議記錄：{日期}\n與會者：{與會者}\n\n議題：\n1.\n2.\n\n決定事項：\n\n待辦事項："
           }
         }
       }

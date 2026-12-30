@@ -56,8 +56,8 @@ struct KeyboardMemoPeek: View {
         HStack(spacing: 8) {
             Text(memo.title.templateAwareAttributed(accent: theme.accent,
                                                     accentSoft: theme.accentSoft,
-                                                    font: .callout.weight(.semibold)))
-                .font(.callout.weight(.semibold))
+                                                    font: .body.weight(.semibold)))
+                .font(.body.weight(.semibold))
                 .foregroundColor(theme.text)
                 .lineLimit(1)
             Spacer(minLength: 0)
@@ -82,7 +82,7 @@ struct KeyboardMemoPeek: View {
                     .foregroundColor(theme.textMuted)
                 Text(NSLocalizedString("잠긴 값이에요. 눌러서 인증하면 입력돼요.",
                                        comment: "Long-press preview: secure memo value is hidden"))
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                 Spacer(minLength: 0)
             }
@@ -97,7 +97,7 @@ struct KeyboardMemoPeek: View {
                         ForEach(Array(memo.stackValues.enumerated()), id: \.offset) { index, value in
                             HStack(alignment: .top, spacing: 8) {
                                 Text("\(index + 1).")
-                                    .font(.system(.footnote, design: .monospaced, weight: .semibold))
+                                    .font(.system(.body, design: .monospaced, weight: .semibold))
                                     .foregroundColor(theme.textFaint)
                                 valueText(value)
                             }
@@ -113,8 +113,8 @@ struct KeyboardMemoPeek: View {
     private func valueText(_ value: String) -> some View {
         Text(value.templateAwareAttributed(accent: theme.accent,
                                            accentSoft: theme.accentSoft,
-                                           font: .callout))
-            .font(.callout)
+                                           font: .body))
+            .font(.body)
             .foregroundColor(theme.text)
             .textSelection(.enabled)
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -136,7 +136,7 @@ struct KeyboardMemoPeek: View {
                         Image(systemName: AppSymbol.docOnDoc)
                         Text(NSLocalizedString("Copy to clipboard", comment: "Context menu: copy"))
                     }
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.accentFg)
                     .frame(maxWidth: .infinity)
                     .frame(height: 42)
@@ -152,7 +152,7 @@ struct KeyboardMemoPeek: View {
                         Image(systemName: AppSymbol.arrowUpArrowDown)
                         Text(NSLocalizedString("순서 바꾸기", comment: "Long-press panel: enter reorder mode"))
                     }
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.text)
                     .frame(maxWidth: .infinity)
                     .frame(height: 42)

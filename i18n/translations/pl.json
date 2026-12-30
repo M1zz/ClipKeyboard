@@ -13400,9 +13400,9 @@
     "v": "Spóźnię się na spotkanie jakieś 10 minut. Przepraszam.",
     "src": "a21827826f"
   },
-  "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
-    "v": "Notatka ze spotkania - {data}\nObecni: {uczestnicy}\n\nAgenda:\n1.\n2.\n\nUstalenia:\n\nZadania:",
-    "src": "87d226215a"
+  "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
+    "v": "Notatka ze spotkania: {data}\nObecni: {uczestnicy}\n\nAgenda:\n1.\n2.\n\nUstalenia:\n\nZadania:",
+    "src": "b80d431cd0"
   },
   "회의실 A": {
     "v": "Sala A",

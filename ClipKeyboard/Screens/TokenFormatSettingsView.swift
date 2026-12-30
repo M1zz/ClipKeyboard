@@ -105,7 +105,7 @@ struct TokenFormatSettingsView<Format: TokenFormat>: View {
                         .foregroundColor(theme.text)
                     if let pattern = option.customPattern {
                         Text(pattern)
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                     }
                 }
@@ -175,7 +175,7 @@ private struct TokenFormatEditor<Format: TokenFormat>: View {
                     if !pattern.isEmpty && !isValid {
                         Label(NSLocalizedString("날짜나 시각 조각이 하나는 들어가야 해요", comment: "Token format editor: invalid pattern hint"),
                               systemImage: AppSymbol.xmarkCircle)
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(.red)
                     }
                 } header: {
@@ -224,7 +224,7 @@ private struct TokenFormatEditor<Format: TokenFormat>: View {
                         pattern += item.pattern
                     } label: {
                         Text(item.label)
-                            .font(.callout)
+                            .font(.body)
                             .lineLimit(1)
                             .minimumScaleFactor(0.8)
                             .padding(.horizontal, 12)

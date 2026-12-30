@@ -117,7 +117,7 @@ struct WhatsNewView: View {
                 Text(title)
                     .font(.headline)
                 Text(detail)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundColor(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
             }

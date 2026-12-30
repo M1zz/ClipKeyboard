@@ -82,7 +82,7 @@ struct BulkImportNudgeBanner: View {
                         .multilineTextAlignment(.leading)
                         .fixedSize(horizontal: false, vertical: true)
                     Text(NSLocalizedString("한 번에 정리하기", comment: "Bulk import CTA"))
-                        .font(.caption.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundColor(.blue)
                 }
                 Spacer(minLength: 8)

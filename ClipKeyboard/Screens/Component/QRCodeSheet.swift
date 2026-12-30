@@ -45,7 +45,7 @@ struct QRCodeSheet: View {
             }
 
             Text(NSLocalizedString("상대 휴대폰 카메라로 찍으면 바로 열려요.", comment: "QR sheet hint: scan with the other phone's camera"))
-                .font(.footnote)
+                .font(.body)
                 .foregroundColor(theme.textMuted)
                 .multilineTextAlignment(.center)
 

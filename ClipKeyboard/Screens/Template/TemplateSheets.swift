@@ -573,7 +573,7 @@ struct TemplateFillSheet: View {
                             .font(.footnote)
                             .foregroundColor(.green)
                         Text(NSLocalizedString("입력될 결과", comment: "Live preview header"))
-                            .font(.footnote.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundColor(theme.textMuted)
                     }
                     Text(previewValue.templateAwareAttributed(theme: theme))
@@ -608,7 +608,7 @@ struct TemplateFillSheet: View {
                         if placeholders.contains(where: { !TemplateVariableProcessor.isNumericToken($0) }) {
                             Text(NSLocalizedString("적은 값은 이번에만 써요. 별을 누르면 다음에도 쓰게 저장돼요",
                                                    comment: "Fill sheet: one-off value hint"))
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundColor(theme.textFaint)
                                 .fixedSize(horizontal: false, vertical: true)
                                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -763,7 +763,7 @@ private struct TemplateFillRow: View {
                                                        comment: "Numeric placeholder: add typed value to saved list"),
                              trimmedValue),
                       systemImage: AppSymbol.plusCircle)
-                    .font(.footnote.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.accent)
                     .padding(.horizontal, 14)
                     .padding(.vertical, 8)
@@ -884,7 +884,7 @@ private struct TemplateFillRow: View {
                         } label: {
                             Label(String(format: NSLocalizedString("다음 %@", comment: "Placeholder chip: next value in a sequence, e.g. next invoice number"), next),
                                   systemImage: AppSymbol.plusCircle)
-                                .font(.footnote.weight(value == next ? .semibold : .regular))
+                                .font(.body.weight(value == next ? .semibold : .regular))
                                 .padding(.horizontal, 14)
                                 .padding(.vertical, 8)
                                 .background(value == next ? theme.accent : theme.accentSoft)
@@ -899,7 +899,7 @@ private struct TemplateFillRow: View {
                             HapticManager.shared.selection()
                         } label: {
                             Text(v)
-                                .font(.footnote.weight(value == v ? .semibold : .regular))
+                                .font(.body.weight(value == v ? .semibold : .regular))
                                 .padding(.horizontal, 14)
                                 .padding(.vertical, 8)
                                 .background(value == v ? theme.accent : Color(UIColor.systemGray5))

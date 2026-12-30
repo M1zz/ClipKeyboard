@@ -119,7 +119,7 @@ struct QuickNoteInboxView: View {
             Text(NSLocalizedString("Your inbox is empty", comment: "Empty inbox title"))
                 .font(.title3.bold())
             Text(NSLocalizedString("Quickly capture anything from the Share Sheet, Shortcuts, or Control Center. Decide later whether to keep it as a keyboard memo.", comment: "Empty inbox description"))
-                .font(.subheadline)
+                .font(.body)
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 32)
@@ -158,13 +158,13 @@ private struct QuickNoteRow: View {
                     .font(.body.weight(.medium))
                     .lineLimit(1)
                 if !note.text.isEmpty {
-                    Text(note.text.templateAwareAttributed(theme: theme, font: .caption))
-                        .font(.caption)
+                    Text(note.text.templateAwareAttributed(theme: theme, font: .body))
+                        .font(.body)
                         .foregroundColor(.secondary)
                         .lineLimit(2)
                 }
                 Text(relativeTime(note.createdAt))
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundColor(.secondary)
             }
             Spacer(minLength: 0)

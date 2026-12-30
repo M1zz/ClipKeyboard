@@ -58,7 +58,7 @@ struct UsageProfileSettingsView: View {
                         .fixedSize(horizontal: false, vertical: true)
                 }
                 Text(summaryDetail)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -109,7 +109,7 @@ struct UsageProfileSettingsView: View {
         Section {
             ForEach(Array(result.evidence.prefix(5).enumerated()), id: \.offset) { _, evidence in
                 Label(evidenceText(evidence), systemImage: evidenceIcon(evidence))
-                    .font(.subheadline)
+                    .font(.body)
             }
         } header: {
             Text(NSLocalizedString("이렇게 알아봤어요", comment: "Usage profile: evidence section header"))
@@ -209,7 +209,7 @@ struct UsageProfileSettingsView: View {
 
     private func effectRow(_ icon: String, _ text: String) -> some View {
         Label(text, systemImage: icon)
-            .font(.subheadline)
+            .font(.body)
             .fixedSize(horizontal: false, vertical: true)
     }
 

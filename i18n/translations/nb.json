@@ -13174,9 +13174,9 @@
     "v": "Jeg blir omtrent 10 minutter forsinket til møtet. Beklager.",
     "src": "a21827826f"
   },
-  "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
-    "v": "Møtereferat - {dato}\nTil stede: {deltakere}\n\nAgenda:\n1.\n2.\n\nVedtak:\n\nOppgaver:",
-    "src": "87d226215a"
+  "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
+    "v": "Møtereferat: {dato}\nTil stede: {deltakere}\n\nAgenda:\n1.\n2.\n\nVedtak:\n\nOppgaver:",
+    "src": "b80d431cd0"
   },
   "회의실 A": {
     "v": "Møterom A",

@@ -110,7 +110,7 @@ struct FullAccessCheckField: View {
                                      comment: "Full Access check: explain why status is still being checked")
                  : NSLocalizedString("이미 켰는데 꺼짐으로 보이면, 아래 칸에서 키보드를 한 번 띄워 보세요.",
                                      comment: "Full Access check: hint when status says off"))
-                .font(.footnote)
+                .font(.body)
                 .foregroundColor(theme.textMuted)
                 .fixedSize(horizontal: false, vertical: true)
             TextField(NSLocalizedString("여기를 누르고 지구본으로 클립키보드 고르기",
@@ -223,7 +223,7 @@ struct FullAccessGuideView: View {
                 .accessibilityHidden(true)
             Text(NSLocalizedString("이름은 iOS가 정한 것이에요. 치는 글자와 단축어 내용은 어디로도 보내지 않고 이 기기에만 남아요.",
                                    comment: "Full Access guide: privacy reassurance"))
-                .font(.footnote)
+                .font(.body)
                 .foregroundColor(theme.textMuted)
                 .fixedSize(horizontal: false, vertical: true)
         }
@@ -243,7 +243,7 @@ struct FullAccessGuideView: View {
     private func stepRow(_ number: Int, _ text: String) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 12) {
             Text("\(number)")
-                .font(.subheadline.weight(.bold))
+                .font(.body.weight(.bold))
                 .foregroundColor(.accentColor)
                 .frame(width: 28, height: 28)
                 .background(Circle().fill(theme.accentSoft))

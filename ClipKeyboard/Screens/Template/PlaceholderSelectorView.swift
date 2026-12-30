@@ -84,7 +84,7 @@ struct PlaceholderSelectorView: View {
                     } else {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(NSLocalizedString("이런 값을 넣어요", comment: "Placeholder examples header"))
-                            .font(.footnote.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundColor(theme.textMuted)
 
                         ScrollView(.horizontal, showsIndicators: false) {
@@ -118,7 +118,7 @@ struct PlaceholderSelectorView: View {
                         }
 
                         Text(NSLocalizedString("예시예요. 누르면 내 값으로 저장돼요.", comment: "Placeholder examples footnote"))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textFaint)
                     }
                     .padding(12)
@@ -436,7 +436,7 @@ struct PlaceholderManagementView: View {
                 Text(summary.isNumeric
                      ? NSLocalizedString("숫자 입력", comment: "Numeric placeholder badge")
                      : NSLocalizedString("선택지", comment: "Selection placeholder badge"))
-                    .font(.caption2.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(summary.isNumeric ? .accentColor : .indigo)
                     .padding(.horizontal, 6)
                     .padding(.vertical, 2)
@@ -445,7 +445,7 @@ struct PlaceholderManagementView: View {
             }
 
             Text(subtitle(summary))
-                .font(.caption)
+                .font(.body)
                 .foregroundColor(summary.isOrphan ? .orange : theme.textMuted)
         }
         .padding(.vertical, 4)
@@ -746,7 +746,7 @@ struct PlaceholderDetailView: View {
                     if !value.sourceMemoTitle.isEmpty {
                         Text(String(format: NSLocalizedString("%@에서 넣음", comment: "Value source memo"),
                                     value.sourceMemoTitle))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textFaint)
                     }
                 }
@@ -790,7 +790,7 @@ struct PlaceholderDetailView: View {
                 Text(NSLocalizedString("저장해 둔 값", comment: "Saved values section"))
                 Spacer()
                 // 값이 둘 이상일 때만 - 하나뿐인 목록에 순서 바꾸기가 서 있으면 누를 것이 없다.
-                if values.count > 1 { EditButton().font(.footnote) }
+                if values.count > 1 { EditButton().font(.body) }
             }
         } footer: {
             Text(NSLocalizedString("이 값들은 이 빈칸을 쓰는 모든 단축어에서 함께 보여요. 끌어서 순서를 바꾸면 채울 때도 그 순서로 보여요.",

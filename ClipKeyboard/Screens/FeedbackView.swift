@@ -52,9 +52,9 @@ struct FeedbackView: View {
     private var mailNotice: some View {
         VStack(alignment: .leading, spacing: 2) {
             Text(NSLocalizedString("지금은 iCloud를 쓸 수 없어요", comment: "Feedback notice title: iCloud is not available, so feedback goes through Mail"))
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
             Text(NSLocalizedString("보내기를 누르면 메일 앱이 열려요. 메일에서 한 번 더 보내야 전달돼요. iCloud에 로그인하면 앱에서 바로 보내져요.", comment: "Feedback notice body: why the Mail app opens when sending feedback, and how to avoid it"))
-                .font(.caption)
+                .font(.body)
                 .foregroundColor(theme.textMuted)
                 .fixedSize(horizontal: false, vertical: true)
         }

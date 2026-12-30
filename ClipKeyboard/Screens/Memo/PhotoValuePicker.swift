@@ -96,7 +96,7 @@ struct PhotoValuePicker: View {
                 VStack(alignment: .leading, spacing: 2) {
                     if let label {
                         Text(label)
-                            .font(.caption.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundColor(.accentColor)
                     }
                     Text(text)

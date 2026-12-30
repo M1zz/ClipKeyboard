@@ -72,7 +72,7 @@ struct TypingLanguagesSettings: View {
                 Section {
                     Text(NSLocalizedString("일본어는 가나까지 칠 수 있어요. 한자 변환은 준비 중이에요.",
                                            comment: "Typing languages: Japanese types kana only for now, kanji conversion is not available yet"))
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }
@@ -118,7 +118,7 @@ struct TypingLanguagesSettings: View {
             if let localized = Locale.current.localizedString(forIdentifier: lang.rawValue),
                localized != lang.nativeName {
                 Text(localized)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         }
@@ -193,7 +193,7 @@ struct OnlyThisKeyboardGuideView: View {
                     ])
                 Text(NSLocalizedString("비밀번호 칸에서는 iOS 가 잠깐 기본 키보드를 띄워요. 앱이 바꿀 수 없는 일이에요.",
                                        comment: "Only-this-keyboard guide: password fields always use the system keyboard"))
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -213,7 +213,7 @@ struct OnlyThisKeyboardGuideView: View {
             ForEach(Array(steps.enumerated()), id: \.offset) { index, text in
                 HStack(alignment: .firstTextBaseline, spacing: 12) {
                     Text(index + 1, format: .number)
-                        .font(.subheadline.weight(.bold))
+                        .font(.body.weight(.bold))
                         .foregroundColor(.accentColor)
                         .frame(width: 28, height: 28)
                         .background(Circle().fill(theme.accentSoft))
@@ -227,7 +227,7 @@ struct OnlyThisKeyboardGuideView: View {
             }
             if let note {
                 Text(note)
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .fixedSize(horizontal: false, vertical: true)
             }

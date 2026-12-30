@@ -630,13 +630,13 @@ struct MemoAdd: View {
                 .accessibilityHidden(true)
             Text(String(format: NSLocalizedString("알아본 모양: %@", comment: "New snippet screen: the content was recognized as this kind and the snippet was set up for it"),
                         Self.kindName(kind)))
-                .font(.footnote)
+                .font(.body)
                 .foregroundColor(theme.textMuted)
             Spacer(minLength: 0)
             Button(NSLocalizedString("되돌리기", comment: "Undo")) {
                 withAnimation(reduceMotion ? nil : .easeOut(duration: 0.2)) { viewModel.undoRecognition() }
             }
-            .font(.footnote.weight(.semibold))
+            .font(.body.weight(.semibold))
         }
     }
 
@@ -765,7 +765,7 @@ struct MemoAdd: View {
                                          isSecure: viewModel.isSecure)
         return VStack(alignment: .leading, spacing: 8) {
             Text(heading)
-                .font(.footnote)
+                .font(.body)
                 .foregroundColor(theme.textMuted)
             BulkImportKeyPreview(drafts: .constant([draft]), bundleSelection: .constant([]))
                 .clipShape(RoundedRectangle(cornerRadius: theme.radiusMd, style: .continuous))
@@ -828,7 +828,7 @@ struct MemoAdd: View {
                         Text(NSLocalizedString("키보드에 표시할 이름과 같이 표시", comment: "Hint keyboard sync toggle"))
                             .font(.body)
                         Text(NSLocalizedString("키보드에서 이름이 잠시 이 힌트로 바뀌었다 돌아와요.", comment: "Hint keyboard sync description"))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textFaint)
                     }
                 }
@@ -1067,7 +1067,7 @@ struct MemoAdd: View {
                     let number = (viewModel.continuations.firstIndex(of: step) ?? 0) + 2
                     HStack(spacing: 8) {
                         Text("\(number).")
-                            .font(.system(.callout, design: .monospaced))
+                            .font(.system(.body, design: .monospaced))
                             .foregroundColor(theme.textFaint)
                         TextField(NSLocalizedString("이어서 입력할 내용", comment: "Continuation field placeholder"),
                                   text: $step.text, axis: .vertical)
@@ -1123,7 +1123,7 @@ struct MemoAdd: View {
                         Image(systemName: "square.stack.3d.up")
                         Text(NSLocalizedString("기존 단축어에서 가져오기", comment: "Import values from existing snippets"))
                     }
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 10)
@@ -1137,7 +1137,7 @@ struct MemoAdd: View {
 
                 if !viewModel.continuations.isEmpty {
                     Text(NSLocalizedString("내용을 이어 더하면 스택이 돼요. 키보드에서 순서대로 입력됩니다.", comment: "Continuation/combo explanation"))
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(theme.textFaint)
                 }
             }
@@ -1201,7 +1201,7 @@ struct MemoAdd: View {
                             showPlaceholderManagement = true
                         } label: {
                             Text(NSLocalizedString("전체 관리", comment: "Manage all placeholder values"))
-                                .font(.footnote.weight(.semibold))
+                                .font(.body.weight(.semibold))
                                 .foregroundColor(.accentColor)
                         }
                         .buttonStyle(.squish)
@@ -1261,12 +1261,12 @@ struct MemoAdd: View {
                     .font(.footnote.weight(.semibold))
                     .foregroundColor(.accentColor)
                 Text(NSLocalizedString("쓸 때 채우는 칸", comment: "Fill-in field label prefix for token bar"))
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.text)
                 if !tokenBarExpanded {
                     Text(NSLocalizedString("이름·날짜처럼 쓸 때마다 달라지는 자리",
                                            comment: "Fill-in field drawer: collapsed subtitle"))
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(theme.textFaint)
                         .lineLimit(1)
                         .truncationMode(.tail)

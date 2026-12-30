@@ -153,8 +153,8 @@ struct FavoriteMemoWidgetView: View {
                 }
                 Text(entry.justCopied
                      ? AttributedString(NSLocalizedString("복사됨", comment: "Widget: copied confirmation"))
-                     : memo.value.widgetTemplateAttributed(font: .caption))
-                    .font(.caption)
+                     : memo.value.widgetTemplateAttributed(font: .body))
+                    .font(.body)
                     .lineLimit(2)
                     .foregroundStyle(.secondary)
             } else {
@@ -166,7 +166,7 @@ struct FavoriteMemoWidgetView: View {
                         .font(.headline)
                 }
                 Text(NSLocalizedString("단축어를 즐겨찾기에 추가하세요", comment: "Add memo to favorites"))
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         }
@@ -188,6 +188,19 @@ struct FavoriteMemoWidgetView: View {
         .widgetURL(copyURL)
     }
 
+    private var emptyFavoritesText: some View {
+        VStack(spacing: 4) {
+            Text(NSLocalizedString("즐겨찾기 없음", comment: "No favorites widget"))
+                .font(.body.weight(.semibold))
+                .foregroundStyle(.secondary)
+            Text(NSLocalizedString("단축어를 즐겨찾기에 추가하세요", comment: "Add memo to favorites"))
+                .font(.body)
+                .foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .multilineTextAlignment(.center)
+    }
+
     // MARK: - 홈화면: Small (탭하면 그 자리에서 복사)
     private var systemSmallView: some View {
         copyTap { smallContent }
@@ -202,14 +215,14 @@ struct FavoriteMemoWidgetView: View {
                             .font(.caption)
                             .foregroundStyle(.pink)
                             .accessibilityHidden(true)
-                        Text(memo.title.widgetTemplateAttributed(font: .subheadline.weight(.semibold)))
-                            .font(.subheadline)
+                        Text(memo.title.widgetTemplateAttributed(font: .body.weight(.semibold)))
+                            .font(.body)
                             .fontWeight(.semibold)
                             .lineLimit(1)
                     }
 
-                    Text(memo.value.widgetTemplateAttributed(font: .caption))
-                        .font(.caption)
+                    Text(memo.value.widgetTemplateAttributed(font: .body))
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .lineLimit(3)
 
@@ -221,28 +234,25 @@ struct FavoriteMemoWidgetView: View {
                             Spacer()
                             Label(NSLocalizedString("복사됨", comment: "Widget: copied confirmation"),
                                   systemImage: "checkmark.circle.fill")
-                                .font(.caption2)
+                                .font(.body)
                                 .foregroundStyle(Color.checkGreen)
                         }
                     }
                 }
             } else {
                 // 즐겨찾기 없는 상태
-                VStack(spacing: 8) {
-                    Spacer()
-                    Image(systemName: "heart.slash")
-                        .font(.title2)
-                        .foregroundStyle(.secondary)
-                        .accessibilityHidden(true)
-                    Text(NSLocalizedString("즐겨찾기 없음", comment: "No favorites widget"))
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-                    Text(NSLocalizedString("단축어를 즐겨찾기에 추가하세요", comment: "Add memo to favorites"))
-                        .font(.caption2)
-                        .foregroundStyle(.tertiary)
-                    Spacer()
+                // 안내 글이 긴 언어에서는 그림을 빼고 글만 둔다.
+                ViewThatFits(in: .vertical) {
+                    VStack(spacing: 8) {
+                        Image(systemName: "heart.slash")
+                            .font(.title2)
+                            .foregroundStyle(.secondary)
+                            .accessibilityHidden(true)
+                        emptyFavoritesText
+                    }
+                    emptyFavoritesText
                 }
-                .frame(maxWidth: .infinity)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
         }
         .widgetURL(copyURL)

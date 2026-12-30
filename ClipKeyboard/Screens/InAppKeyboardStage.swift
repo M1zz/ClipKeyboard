@@ -392,13 +392,13 @@ struct InAppKeyboardStage: View {
                     .font(.title3)
                     .foregroundColor(.accentColor)
                 Text(NSLocalizedString("아직 다른 앱에서는 못 써요", comment: "Keyboard not set up banner title"))
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.text)
                     // 무대는 키보드에 높이를 내주느라 좁다 - 줄여 자르지 말고 줄을 넘긴다(AX5 에서 "…" 로 끊겼다)
                     .fixedSize(horizontal: false, vertical: true)
                 if !dynamicTypeSize.isAccessibilitySize { Spacer(minLength: 0) }
                 Text(NSLocalizedString("켜기", comment: "Turn on the keyboard"))
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(Color.accentForeground)
                     .padding(.horizontal, 14)
                     .padding(.vertical, 7)
@@ -438,17 +438,17 @@ struct InAppKeyboardStage: View {
                     .foregroundColor(theme.warn)
                 VStack(alignment: .leading, spacing: 1) {
                     Text(NSLocalizedString("잠긴 단축어를 열 수 없어요", comment: "Secure PIN missing banner title"))
-                        .font(.subheadline.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundColor(theme.text)
                     Text(NSLocalizedString("잠금 번호를 아직 안 만드셨어요. 만들어야 키보드에서 꺼낼 수 있어요.",
                                            comment: "Secure PIN missing banner body"))
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                         .fixedSize(horizontal: false, vertical: true)
                 }
                 if !dynamicTypeSize.isAccessibilitySize { Spacer(minLength: 0) }
                 Text(NSLocalizedString("만들기", comment: "Create the secure PIN"))
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(Color.accentForeground)
                     .padding(.horizontal, 14)
                     .padding(.vertical, 7)
@@ -531,7 +531,7 @@ struct InAppKeyboardStage: View {
                         .font(.caption.weight(.bold))
                     Text(NSLocalizedString("이제 직접 하나 만들어 보세요. 위의 + 를 누르면 돼요.",
                                            comment: "Make-own cue on the stage"))
-                        .font(.subheadline.weight(.bold))
+                        .font(.body.weight(.bold))
                         .fixedSize(horizontal: false, vertical: true)
                         .multilineTextAlignment(.leading)
                     Spacer(minLength: 0)
@@ -548,14 +548,14 @@ struct InAppKeyboardStage: View {
                         NotificationCenter.postOnMain(name: .openBulkImport, object: nil)
                     } label: {
                         Text(NSLocalizedString("여러 개를 한 번에 옮기기", comment: "Make-own cue: bulk import"))
-                            .font(.footnote.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .underline()
                     }
                     .buttonStyle(.squish)
                     Spacer(minLength: 0)
                     Button(action: onMakeOwnSkipped) {
                         Text(NSLocalizedString("나중에 할게요", comment: "Make-own cue: skip"))
-                            .font(.footnote.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .underline()
                     }
                     .buttonStyle(.squish)
@@ -591,18 +591,18 @@ struct InAppKeyboardStage: View {
                         .font(.caption.weight(.bold))
                     Text(NSLocalizedString("이 탭에는 화면이 둘이에요",
                                            comment: "Switch hint: headline"))
-                        .font(.subheadline.weight(.bold))
+                        .font(.body.weight(.bold))
                     Spacer(minLength: 0)
                     Button(action: onSwitchHintSeen) {
                         Text(NSLocalizedString("알겠어요", comment: "Switch hint: dismiss"))
-                            .font(.footnote.weight(.bold))
+                            .font(.body.weight(.bold))
                             .underline()
                     }
                     .buttonStyle(.squish)
                 }
                 Text(NSLocalizedString("위의 버튼을 누르면 카드 목록으로 갑니다. 만들고 고치는 건 거기서 해요. 아래 키보드 탭을 한 번 더 눌러도 같은 곳을 오갑니다.",
                                        comment: "Switch hint: body"))
-                    .font(.footnote)
+                    .font(.body)
                     .fixedSize(horizontal: false, vertical: true)
                     .multilineTextAlignment(.leading)
             }
@@ -631,17 +631,17 @@ struct InAppKeyboardStage: View {
                         .font(.subheadline.weight(.semibold))
                     Text(NSLocalizedString("서로 다른 값 두 개가 들어갔어요",
                                            comment: "Combo step: confirmation headline"))
-                        .font(.subheadline.weight(.bold))
+                        .font(.body.weight(.bold))
                     Spacer(minLength: 0)
                 }
                 Text(NSLocalizedString("스택 하나에 값을 여러 개 담아 두고, 오른쪽 → 로 골라 쓰는 거예요. 계좌를 여러 개 쓰거나, 같은 안내를 이름만 바꿔 보낼 때 편합니다.",
                                        comment: "Combo step: confirmation body"))
-                    .font(.footnote)
+                    .font(.body)
                     .fixedSize(horizontal: false, vertical: true)
                     .multilineTextAlignment(.leading)
                 Button(action: onStackConfirmed) {
                     Text(NSLocalizedString("확인했어요", comment: "Combo step: confirm button"))
-                        .font(.subheadline.weight(.bold))
+                        .font(.body.weight(.bold))
                         .foregroundColor(Color.accentColor)
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 9)
@@ -690,7 +690,7 @@ struct InAppKeyboardStage: View {
                 Text(tutorialLine
                      ?? NSLocalizedString("들어갔어요. 이제 보내기를 눌러 보세요.",
                                           comment: "Tutorial cue: press send"))
-                    .font(.subheadline.weight(.bold))
+                    .font(.body.weight(.bold))
                     .fixedSize(horizontal: false, vertical: true)
                     .multilineTextAlignment(.center)
                 Image(systemName: "arrow.up")
@@ -709,7 +709,7 @@ struct InAppKeyboardStage: View {
                     .font(.subheadline.weight(.semibold))
                 Text(tutorialLine
                      ?? NSLocalizedString("빛나는 단축어를 눌러 보세요", comment: "Tutorial cue on the stage"))
-                    .font(.subheadline.weight(.bold))
+                    .font(.body.weight(.bold))
                 // 아래를 가리킨다 - 글과 빛나는 키 사이를 눈이 건너갈 길을 만든다.
                 Image(systemName: "arrow.down")
                     .font(.caption.weight(.bold))
@@ -779,8 +779,8 @@ struct InAppKeyboardStage: View {
                 }
                 // 이미지만 보낸 말풍선에는 글칸을 그리지 않는다 - 빈 칸이 남으면 덜 만든 것처럼 보인다.
                 if !message.text.isEmpty {
-                    Text(message.text.templateAwareAttributed(theme: theme, font: .callout))
-                        .font(.callout)
+                    Text(message.text.templateAwareAttributed(theme: theme, font: .body))
+                        .font(.body)
                         .foregroundColor(mine ? Color.accentForeground : theme.text)
                         .padding(.horizontal, 13)
                         .padding(.vertical, 9)
@@ -878,7 +878,7 @@ struct InAppKeyboardStage: View {
                 .frame(width: 44, height: 44)
                 .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
             Text(NSLocalizedString("이미지가 붙었어요. 보내면 올라가요", comment: "Composer attachment hint"))
-                .font(.caption)
+                .font(.body)
                 .foregroundColor(theme.textMuted)
             Spacer(minLength: 0)
             Button {
@@ -947,7 +947,7 @@ struct InAppKeyboardStage: View {
                     }
                 }
             }
-            .font(.callout)
+            .font(.body)
             .frame(maxWidth: .infinity, alignment: .leading)
             // ⚠️ 한 줄짜리 칸이다. 예전에는 46pt(높이 34 + 위아래 6)라 글 한 줄에 비해
             //    빈 위아래가 넓어, 아래 키보드와 나란히 놓으면 이 칸만 부풀어 보였다.
@@ -991,9 +991,9 @@ struct InAppKeyboardStage: View {
             // 보이기만 옮긴다 - host.caret 자체는 건드리지 않는다(입력 위치는 그대로여야 한다).
             let safe = caretCutOutsidePlaceholder(chars: chars, cut: cut)
 
-            var out = String(chars[0..<safe]).templateAwareAttributed(theme: theme, font: .callout)
+            var out = String(chars[0..<safe]).templateAwareAttributed(theme: theme, font: .body)
             out += caretGlyph(on: caretOn)
-            out += String(chars[safe...]).templateAwareAttributed(theme: theme, font: .callout)
+            out += String(chars[safe...]).templateAwareAttributed(theme: theme, font: .body)
             return Text(out)
         }
 

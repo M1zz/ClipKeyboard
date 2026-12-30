@@ -2175,8 +2175,8 @@ struct MemoSearchView: View {
                     .lineLimit(1)
                 let preview = MemoPreviewFormatter.preview(for: memo, resolvedType: memo.autoDetectedType)
                 if !preview.isEmpty {
-                    Text(preview.templateAwareAttributed(theme: theme, font: .subheadline))
-                        .font(.subheadline)
+                    Text(preview.templateAwareAttributed(theme: theme, font: .body))
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                         .lineLimit(1)
                 }

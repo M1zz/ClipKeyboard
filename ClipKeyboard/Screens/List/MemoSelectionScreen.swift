@@ -153,7 +153,7 @@ struct MemoSelectionScreen<Model: MemoSelectionModel>: View {
     private var selectionGrid: some View {
         ScrollView {
             Text(selectionHintText)
-                .font(.footnote)
+                .font(.body)
                 .foregroundColor(.secondary)
                 .frame(maxWidth: .infinity, alignment: .center)
                 .padding(.top, 12)
@@ -169,10 +169,10 @@ struct MemoSelectionScreen<Model: MemoSelectionModel>: View {
                         .font(.largeTitle)
                         .foregroundColor(.secondary)
                     Text(NSLocalizedString("이 카테고리에는 고를 단축어가 없어요", comment: "Selection mode empty state title"))
-                        .font(.subheadline.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundColor(.secondary)
                     Text(NSLocalizedString("다른 카테고리 탭에서 다시 열어 보세요", comment: "Selection mode empty state subtitle"))
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundColor(.secondary)
                 }
                 .frame(maxWidth: .infinity)
@@ -349,7 +349,7 @@ struct BulkSelectionBar: View {
             Image(systemName: systemImage)
                 .font(.subheadline.weight(.semibold))
             Text(text)
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .lineLimit(1)
                 .minimumScaleFactor(0.8)
         }

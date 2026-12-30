@@ -138,7 +138,7 @@ final class SuggestionManager: ObservableObject {
                     feature: .template, persona: .business, categoryKey: "Business / Office"),
         PersonaSeed(stableID: 90014, emoji: "📝",
                     titleKey: "Meeting minutes template",
-                    contentKey: "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:",
+                    contentKey: "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:",
                     feature: .template, persona: .business, categoryKey: "Business / Office"),
         PersonaSeed(stableID: 90015, emoji: "🏖️",
                     titleKey: "Out of office reply",

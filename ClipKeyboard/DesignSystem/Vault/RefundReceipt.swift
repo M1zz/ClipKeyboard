@@ -311,17 +311,17 @@ struct RefundReceiptView: View {
                 .foregroundColor(ink)
 
             Text(NSLocalizedString("환급 영수증", comment: "Refund receipt title"))
-                .font(.system(.caption, design: .monospaced).weight(.bold))
+                .font(.system(.body, design: .monospaced).weight(.bold))
                 .kerning(2)
                 .foregroundColor(inkFaint)
 
             // 기간은 제목만큼 크게 - 나중에 이 종이를 다시 봤을 때 언제 것인지가 먼저 읽혀야 한다.
             Text(receipt.periodLabel)
-                .font(.system(.subheadline, design: .monospaced).weight(.semibold))
+                .font(.system(.body, design: .monospaced).weight(.semibold))
                 .foregroundColor(brand)
 
             Text(issuedText)
-                .font(.system(.caption2, design: .monospaced))
+                .font(.system(.body, design: .monospaced))
                 .foregroundColor(inkFaint)
         }
         .padding(.bottom, 14)
@@ -341,7 +341,7 @@ struct RefundReceiptView: View {
                     Spacer(minLength: 4)
                     Text(RefundReceipt.durationText(seconds: line.earnedSeconds))
                 }
-                .font(.system(.caption, design: .monospaced))
+                .font(.system(.body, design: .monospaced))
                 .foregroundColor(ink)
                 .monospacedDigit()
             }
@@ -352,13 +352,13 @@ struct RefundReceiptView: View {
                                 receipt.remainderCount))
                     Spacer(minLength: 0)
                 }
-                .font(.system(.caption2, design: .monospaced))
+                .font(.system(.body, design: .monospaced))
                 .foregroundColor(inkFaint)
             }
 
             if receipt.lines.isEmpty {
                 Text(NSLocalizedString("아직 환급된 줄이 없어요", comment: "Receipt: empty line items"))
-                    .font(.system(.caption, design: .monospaced))
+                    .font(.system(.body, design: .monospaced))
                     .foregroundColor(inkFaint)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
@@ -380,7 +380,7 @@ struct RefundReceiptView: View {
         VStack(spacing: 6) {
             HStack {
                 Text(NSLocalizedString("다시 치지 않은 횟수", comment: "Receipt: total uses label"))
-                    .font(.system(.caption, design: .monospaced))
+                    .font(.system(.body, design: .monospaced))
                     .foregroundColor(inkFaint)
                 Spacer(minLength: 0)
             }
@@ -396,11 +396,11 @@ struct RefundReceiptView: View {
                 Text(receipt.period == .allTime
                      ? NSLocalizedString("손으로 했다면 (어림)", comment: "Receipt: estimated total label, all time")
                      : NSLocalizedString("이 기간에 손으로 했다면 (어림)", comment: "Receipt: estimated total label, period"))
-                    .font(.system(.caption2, design: .monospaced))
+                    .font(.system(.body, design: .monospaced))
                     .foregroundColor(inkFaint)
                 Spacer(minLength: 4)
                 Text(RefundReceipt.durationText(seconds: receipt.totalSeconds))
-                    .font(.system(.subheadline, design: .monospaced).weight(.bold))
+                    .font(.system(.body, design: .monospaced).weight(.bold))
                     .foregroundColor(ink)
                     .monospacedDigit()
             }

@@ -164,7 +164,7 @@ struct ContentPredictionRow: View {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(String(format: NSLocalizedString("최근 복사한 %@", comment: "Memo add: label above suggested values copied recently. %@ = kind of value, e.g. Email"),
                                     type.localizedName))
-                            .font(.footnote)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                         ScrollView(.horizontal, showsIndicators: false) {
                             HStack(spacing: 8) {
@@ -188,7 +188,7 @@ struct ContentPredictionRow: View {
             value = pick
         } label: {
             Label(shown, systemImage: AppSymbol.docOnClipboard)
-                .font(.subheadline)
+                .font(.body)
                 .lineLimit(1)
                 .frame(maxWidth: 240)
                 .padding(.horizontal, 12)

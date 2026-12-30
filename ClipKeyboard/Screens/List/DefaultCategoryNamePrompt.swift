@@ -42,7 +42,7 @@ struct DefaultCategoryNamePrompt: View {
                         .fixedSize(horizontal: false, vertical: true)
                     if rejected {
                         Text(NSLocalizedString("그 이름은 쓸 수 없어요. 이미 있거나 기본 탭과 같은 이름이에요.", comment: "Rename rejected: name already exists or is reserved"))
-                            .font(.footnote)
+                            .font(.body)
                             .foregroundColor(.red)
                             .fixedSize(horizontal: false, vertical: true)
                     }

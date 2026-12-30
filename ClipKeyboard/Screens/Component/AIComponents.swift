@@ -69,7 +69,7 @@ struct SuggestedActionChips: View {
                     .font(.caption2)
                     .accessibilityHidden(true)
                 Text(action.label)
-                    .font(.caption)
+                    .font(.body)
             }
             .padding(.horizontal, 10)
             .padding(.vertical, 5)

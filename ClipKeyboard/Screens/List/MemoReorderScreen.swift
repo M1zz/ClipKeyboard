@@ -45,7 +45,7 @@ struct MemoReorderScreen<Model: MemoReorderModel>: View {
                 // 끄는 법은 제목과 흔들리는 카드가 이미 말한다.
                 if let scope = viewModel.reorderScopeName {
                     Text(String(format: NSLocalizedString("'%@'의 카드를 끌어 순서를 바꾸세요", comment: "Reorder mode hint scoped to current category"), scope))
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundColor(.secondary)
                         .frame(maxWidth: .infinity, alignment: .center)
                         .padding(.top, 12)
@@ -113,10 +113,10 @@ struct MemoReorderScreen<Model: MemoReorderModel>: View {
                 .font(.largeTitle)
                 .foregroundColor(.secondary)
             Text(NSLocalizedString("이 카테고리에는 순서를 바꿀 단축어가 없어요", comment: "Reorder empty state title"))
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundColor(.secondary)
             Text(NSLocalizedString("다른 카테고리 탭에서 순서 바꾸기를 열어 보세요", comment: "Reorder empty state subtitle"))
-                .font(.footnote)
+                .font(.body)
                 .foregroundColor(.secondary)
         }
         .frame(maxWidth: .infinity)
