@@ -313,7 +313,7 @@ struct ValueFormatStatusLine: View {
                 .font(.caption2.weight(.semibold))
                 .accessibilityHidden(true)
             Text(status.message)
-                .font(.caption)
+                .font(.body)
                 .fixedSize(horizontal: false, vertical: true)
         }
         .foregroundColor(tint)

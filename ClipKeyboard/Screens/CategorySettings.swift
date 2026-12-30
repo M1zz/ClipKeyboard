@@ -243,7 +243,7 @@ struct CategorySettings: View {
                 // 몇 개가 들어 있는지 - 토글을 끄려다 막히기 **전에** 보여야 납득이 된다.
                 if let count = counts[category], count > 0 {
                     Text(String(format: NSLocalizedString("%d개", comment: "count unit"), count))
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(.secondary)
                 }
                 Spacer()

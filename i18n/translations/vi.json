@@ -12835,9 +12835,9 @@
     "v": "Mình sẽ đến họp trễ khoảng 10 phút. Mong mọi người thông cảm.",
     "src": "a21827826f"
   },
-  "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
-    "v": "Biên bản họp - {ngày}\nThành phần: {người tham dự}\n\nNội dung:\n1.\n2.\n\nQuyết định:\n\nViệc cần làm:",
-    "src": "87d226215a"
+  "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
+    "v": "Biên bản họp: {ngày}\nThành phần: {người tham dự}\n\nNội dung:\n1.\n2.\n\nQuyết định:\n\nViệc cần làm:",
+    "src": "b80d431cd0"
   },
   "회의실 A": {
     "v": "Phòng họp A",

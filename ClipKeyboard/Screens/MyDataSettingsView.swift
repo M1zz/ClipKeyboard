@@ -175,7 +175,7 @@ struct MyDataSettingsView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(NSLocalizedString("기기 간 동기화 (베타)", comment: "Cross-device sync section header"))
                         Text(NSLocalizedString("같은 iCloud 계정의 iPhone과 Mac 사이에서 단축어를 자동으로 동기화합니다. Pro 또는 두 대째 상품으로 열리며, 실험적 기능이라 먼저 두 기기에서 잘 맞는지 확인해 보세요. 보안 단축어는 암호화된 채로 동기화됩니다.", comment: "Cross-device sync explanation"))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)
                     }

@@ -44,12 +44,12 @@ struct ChoiceRow<Leading: View>: View {
                         .font(.body.weight(.semibold))
                         .foregroundColor(theme.text)
                     Text(detail)
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(.secondary)
                         .fixedSize(horizontal: false, vertical: true)
                     if let trait {
                         Text(trait)
-                            .font(.caption2)
+                            .font(.body)
                             .foregroundColor(theme.accent)
                     }
                 }

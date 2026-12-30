@@ -159,7 +159,7 @@ struct KeyboardSettingsView: View {
                         Text(NSLocalizedString("자판 버튼 보이기", comment: "Toggle: show the button that switches the keyboard to its own letter keys"))
                         Text(NSLocalizedString("끄면 키보드에서 자판 버튼을 감추고 단축어와 복사한 글만 보여요. 글은 쓰던 키보드로 치면 돼요.",
                                                comment: "Footer for the show typing key toggle: when off, the keyboard shows only snippets and copied text"))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -176,7 +176,7 @@ struct KeyboardSettingsView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(NSLocalizedString("키보드 진동", comment: "Toggle: vibrate when using the keyboard"))
                         Text(NSLocalizedString("끄면 키를 눌러도 진동이 울리지 않아요. 키 소리는 iOS 설정을 따라요.", comment: "Footer for the keyboard vibration toggle. Key click sound follows the iOS system setting."))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -191,7 +191,7 @@ struct KeyboardSettingsView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(NSLocalizedString("단축어 넣고 쓰던 키보드로", comment: "Toggle: switch back to the previous keyboard after inserting a snippet"))
                         Text(NSLocalizedString("단축어를 넣으면 키보드 목록의 다음 키보드로 넘어가요. 보통 쓰던 키보드예요. 이 키보드로 글을 친 뒤에는 넘어가지 않아요.", comment: "Footer for the switch-back-after-snippet toggle. iOS can only go to the next keyboard in the user's list, not the previous one."))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -205,7 +205,7 @@ struct KeyboardSettingsView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(NSLocalizedString("텍스트 대치", comment: "Toggle: apply the iPhone's Text Replacement while typing on this keyboard"))
                         Text(NSLocalizedString("설정 > 일반 > 키보드 > 텍스트 대치에 넣어 둔 단축을 치고 스페이스를 누르면 문구로 바꿔요. 바로 지우기를 누르면 되돌려요. 한 단축에 문구가 여럿이면 위 칩에서 골라요.", comment: "Footer for the text replacement toggle. The chips are the suggestion buttons shown above the keys."))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -220,7 +220,7 @@ struct KeyboardSettingsView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(NSLocalizedString("자주 넣는 단축어 꺼내 주기", comment: "Toggle: the keyboard learns which snippet you insert after a word and suggests it"))
                         Text(NSLocalizedString("어떤 말 뒤에, 무엇 다음에, 어떤 칸에서 어떤 단축어를 넣는지 기기 안에서만 세어 먼저 띄워요. 친 글과 넣은 내용은 남기지 않아요. 끄면 배운 것도 지워요.", comment: "Footer for the learned snippet suggestions toggle: the keyboard counts, on this device only, which snippet is inserted after which word, after which other snippet, and in which kind of text field, then offers it first. Typed text and snippet contents are never recorded"))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -237,7 +237,7 @@ struct KeyboardSettingsView: View {
                         Text(NSLocalizedString("자주 친 말 단축어로 권하기", comment: "Toggle: count phrases typed on the keyboard and suggest saving frequent ones as snippets"))
                         Text(NSLocalizedString("같은 말을 자판으로 세 번 넘게 치면 임시함에 올려 단축어로 만들자고 권해요. 이 아이폰 안에서만 세고, 클립키보드는 따로 쓰는 서버가 없어 어디로도 보내지 않아요. 한 번만 친 말은 글로 남기지 않고, 숫자·이메일·링크가 든 말과 비밀번호·번호 칸은 세지 않아요. 끄면 센 것도 지워요.",
                                                comment: "Footer for the typed phrase suggestions toggle: on-device only, no server, what is never counted"))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -258,7 +258,7 @@ struct KeyboardSettingsView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(NSLocalizedString("빈칸 한 칸씩 채우기", comment: "Compact placeholder filling toggle"))
                         Text(NSLocalizedString("채우는 칸만 펼치고 나머지는 한 줄로 접어요. 빈칸이 여럿이어도 굴리지 않고 다 보입니다. 끄면 전부 펼쳐요.", comment: "Compact placeholder filling footer"))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -273,7 +273,7 @@ struct KeyboardSettingsView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(NSLocalizedString("Apple Intelligence", comment: "AI settings status row title"))
                         Text(NSLocalizedString("클립보드 AI 분류·붙여넣기 앱 제안·번역. 모든 처리는 기기 안에서만 이루어져요.", comment: "AI settings entry footer"))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)
                     }

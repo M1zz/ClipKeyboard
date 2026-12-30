@@ -13168,9 +13168,9 @@
     "v": "Arriverò alla riunione con circa 10 minuti di ritardo. Scusa il disagio.",
     "src": "a21827826f"
   },
-  "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
-    "v": "Verbale riunione - {data}\nPartecipanti: {partecipanti}\n\nOrdine del giorno:\n1.\n2.\n\nDecisioni:\n\nAzioni:",
-    "src": "87d226215a"
+  "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
+    "v": "Verbale riunione: {data}\nPartecipanti: {partecipanti}\n\nOrdine del giorno:\n1.\n2.\n\nDecisioni:\n\nAzioni:",
+    "src": "b80d431cd0"
   },
   "회의실 A": {
     "v": "Sala A",

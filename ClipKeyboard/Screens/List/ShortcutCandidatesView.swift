@@ -258,7 +258,7 @@ struct ShortcutCandidatesView: View {
                 Button(NSLocalizedString("모두 추가", comment: "Candidates tab: add every imported snippet to my snippets")) {
                     acceptImports { try imports.acceptAll() }
                 }
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundColor(theme.accent)
                 .textCase(nil)
             }
@@ -284,7 +284,7 @@ struct ShortcutCandidatesView: View {
                         .lineLimit(1)
                     if !memo.isSecure, !memo.value.isEmpty {
                         Text(memo.value)
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .lineLimit(2)
                     }
@@ -341,7 +341,7 @@ struct ShortcutCandidatesView: View {
                         .lineLimit(2)
                     if let count {
                         Text(String(format: NSLocalizedString("키보드에서 %d번 넣었어요", comment: "Candidates tab: how many times this copied text was inserted from the keyboard. %d is the count"), count))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                     }
                 }
@@ -378,7 +378,7 @@ struct ShortcutCandidatesView: View {
                         .foregroundColor(theme.text)
                         .lineLimit(2)
                     Text(String(format: NSLocalizedString("자판으로 %d번 쳤어요", comment: "Candidates tab: how many times this phrase was typed on the keyboard. %d is the count"), count))
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -415,7 +415,7 @@ struct ShortcutCandidatesView: View {
                         .lineLimit(1)
                     if !draft.isSecure, !draft.keyword.isEmpty, !draft.previewLine.isEmpty {
                         Text(draft.previewLine)
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .lineLimit(1)
                     }
@@ -490,7 +490,7 @@ struct ShortcutCandidatesView: View {
                 .font(.headline)
                 .foregroundColor(theme.text)
             Text(NSLocalizedString("복사한 글, 만들다 만 단축어, 빠른 메모가 여기 모여요. 단축어로 만들 것을 골라 보세요.", comment: "Candidates tab: empty state description"))
-                .font(.subheadline)
+                .font(.body)
                 .foregroundColor(theme.textMuted)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 32)

@@ -38,15 +38,15 @@ struct VerificationSealView: View {
             VStack(alignment: .leading, spacing: 2) {
                 HStack(spacing: 6) {
                     Text(result.stampLabel)
-                        .font(.caption.weight(.bold))
+                        .font(.body.weight(.bold))
                         .kerning(0.6)
                         .foregroundColor(tint)
                     Text(result.subject.displayName)
-                        .font(.caption2)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                 }
                 Text(result.detail)
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .fixedSize(horizontal: false, vertical: true)
             }

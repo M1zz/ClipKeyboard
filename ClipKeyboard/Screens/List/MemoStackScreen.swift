@@ -47,7 +47,7 @@ struct MemoStackScreen<Model: MemoStackModel>: View {
                 Text(memos.count < 2
                      ? NSLocalizedString("묶을 수 있는 단축어가 두 개 이상 필요해요", comment: "Drag to stack screen: fewer than two snippets can be stacked")
                      : NSLocalizedString("카드를 다른 카드 위에 놓으면 그 뒤에 묶여요", comment: "Drag to stack screen hint"))
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(.secondary)
                     .multilineTextAlignment(.center)
                     .frame(maxWidth: .infinity)

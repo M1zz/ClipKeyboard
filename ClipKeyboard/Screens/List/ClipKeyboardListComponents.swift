@@ -35,7 +35,7 @@ struct ProValueNudgeBanner: View {
                         .multilineTextAlignment(.leading)
                         .fixedSize(horizontal: false, vertical: true)
                     Text(NSLocalizedString("Pro 보기", comment: "Pro nudge CTA"))
-                        .font(.caption.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundColor(Color("OrangeText"))
                 }
                 Spacer(minLength: 8)
@@ -118,12 +118,12 @@ struct AccessEndingBanner: View {
                         .multilineTextAlignment(.leading)
                         .fixedSize(horizontal: false, vertical: true)
                     Text(message)
-                        .font(.callout)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                         .multilineTextAlignment(.leading)
                         .fixedSize(horizontal: false, vertical: true)
                     Text(NSLocalizedString("Pro 보기", comment: "Pro nudge CTA"))
-                        .font(.caption.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundColor(Color("OrangeText"))
                         .padding(.top, 2)
                 }
@@ -528,7 +528,7 @@ struct MemoActionSheet: View {
                     .overlay(alignment: .trailing) {
                         if highlightsMakeTemplate {
                             Text(NSLocalizedString("여기예요", comment: "Tutorial pointer in action sheet"))
-                                .font(.caption.weight(.bold))
+                                .font(.body.weight(.bold))
                                 .foregroundColor(Color.accentForeground)
                                 .padding(.horizontal, 8)
                                 .padding(.vertical, 3)

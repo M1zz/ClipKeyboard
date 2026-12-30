@@ -116,7 +116,7 @@ struct CategoryHomeView<Header: View>: View {
                 }
                 if showsPreview {
                     Text(preview)
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(theme.textMuted)
                         .lineLimit(2, reservesSpace: true)
                         .multilineTextAlignment(.leading)
@@ -160,7 +160,7 @@ struct CategoryHomeView<Header: View>: View {
                 Image(systemName: AppSymbol.plus)
                     .font(.title3.weight(.semibold))
                 Text(NSLocalizedString("새 카테고리", comment: "Category home: add category tile"))
-                    .font(.subheadline)
+                    .font(.body)
             }
             .foregroundStyle(theme.textMuted)
             .frame(maxWidth: .infinity, minHeight: tileMinHeight)

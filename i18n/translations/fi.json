@@ -13174,9 +13174,9 @@
     "v": "Myöhästyn kokouksesta noin 10 minuuttia. Pahoittelut.",
     "src": "a21827826f"
   },
-  "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
-    "v": "Muistio - {päivämäärä}\nLäsnä: {osallistujat}\n\nAsialista:\n1.\n2.\n\nPäätökset:\n\nTehtävät:",
-    "src": "87d226215a"
+  "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
+    "v": "Muistio: {päivämäärä}\nLäsnä: {osallistujat}\n\nAsialista:\n1.\n2.\n\nPäätökset:\n\nTehtävät:",
+    "src": "b80d431cd0"
   },
   "회의실 A": {
     "v": "Huone A",

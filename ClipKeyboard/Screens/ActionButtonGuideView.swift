@@ -116,7 +116,7 @@ struct ActionButtonGuideView: View {
                 .foregroundColor(.accentColor)
                 .frame(height: 30)
             Text(title)
-                .font(.footnote.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundColor(theme.text)
                 .multilineTextAlignment(.center)
                 .lineLimit(2)
@@ -168,7 +168,7 @@ struct ActionButtonGuideView: View {
                 .accessibilityAddTraits(.isHeader)
             if let note {
                 Text(note)
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
             }
             ForEach(Array(steps.enumerated()), id: \.offset) { index, text in
@@ -180,7 +180,7 @@ struct ActionButtonGuideView: View {
     private func stepRow(_ number: Int, _ text: String) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 12) {
             Text(number, format: .number)
-                .font(.subheadline.weight(.bold))
+                .font(.body.weight(.bold))
                 .foregroundColor(.accentColor)
                 .frame(width: 28, height: 28)
                 .background(Circle().fill(theme.accentSoft))
@@ -228,7 +228,7 @@ struct ActionButtonGuideView: View {
                 .frame(width: 28)
                 .accessibilityHidden(true)
             Text(text)
-                .font(.subheadline)
+                .font(.body)
                 .foregroundColor(theme.text)
                 .multilineTextAlignment(.leading)
                 .fixedSize(horizontal: false, vertical: true)
@@ -248,7 +248,7 @@ struct ActionButtonGuideView: View {
         VStack(spacing: 8) {
             if let tryResult {
                 Text(ClipboardCapture.message(for: tryResult))
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(isSuccess(tryResult) ? theme.text : .orange)
                     .multilineTextAlignment(.center)
                     .lineLimit(2)

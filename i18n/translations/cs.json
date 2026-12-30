@@ -13400,9 +13400,9 @@
     "v": "Na schůzku přijdu asi o 10 minut později. Omlouvám se.",
     "src": "a21827826f"
   },
-  "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
-    "v": "Zápis z porady - {datum}\nPřítomni: {účastníci}\n\nProgram:\n1.\n2.\n\nRozhodnutí:\n\nÚkoly:",
-    "src": "87d226215a"
+  "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
+    "v": "Zápis z porady: {datum}\nPřítomni: {účastníci}\n\nProgram:\n1.\n2.\n\nRozhodnutí:\n\nÚkoly:",
+    "src": "b80d431cd0"
   },
   "회의실 A": {
     "v": "Místnost A",

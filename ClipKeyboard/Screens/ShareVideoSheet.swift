@@ -97,14 +97,14 @@ struct ShareVideoSheet: View {
                     Button(NSLocalizedString("다시 시도", comment: "Retry button")) {
                         Task { await make() }
                     }
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.accent)
                 }
             } else {
                 VStack(spacing: 10) {
                     ProgressView()
                     Text(NSLocalizedString("영상을 만드는 중이에요", comment: "Share video: rendering"))
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                 }
             }
@@ -138,7 +138,7 @@ struct ShareVideoSheet: View {
                         Image(systemName: AppSymbol.arrowClockwise)
                             .font(.subheadline.weight(.semibold))
                         Text(NSLocalizedString("다른 걸로", comment: "Button: pick another equivalent"))
-                            .font(.subheadline.weight(.semibold))
+                            .font(.body.weight(.semibold))
                     }
                     .foregroundColor(theme.accent)
                     .padding(.vertical, 10)

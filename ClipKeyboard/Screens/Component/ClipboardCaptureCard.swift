@@ -195,7 +195,7 @@ struct ClipboardCaptureCard: View {
             .padding(-14)
             .accessibilityLabel(NSLocalizedString("Dismiss", comment: "Inline capture card: dismiss button"))
         }
-        .font(.caption.weight(.semibold))
+        .font(.body.weight(.semibold))
     }
 
     /// 글을 누르면 제목을 고쳐 저장하는 화면으로. 갈 곳이 없는 무대에서는 글만 보인다.
@@ -218,7 +218,7 @@ struct ClipboardCaptureCard: View {
 
     private var previewText: some View {
         Text(FreshClipboardPresentation.preview(value, type: detectedType))
-            .font(.subheadline.weight(.medium))
+            .font(.body.weight(.medium))
             .foregroundColor(theme.text)
             .lineLimit(3)
             .multilineTextAlignment(.leading)
@@ -234,7 +234,7 @@ struct ClipboardCaptureCard: View {
                     .font(.caption2.weight(.bold))
                     .accessibilityHidden(true)
                 Text(NSLocalizedString("단축어로 저장", comment: "Inline capture card: save as memo (one tap)"))
-                    .font(.footnote.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
             }

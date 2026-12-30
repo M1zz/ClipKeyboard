@@ -103,7 +103,7 @@ extension ClipKeyboardList {
                 Image(systemName: AppSymbol.plus)
                     .font(.caption2.weight(.bold))
                 Text(NSLocalizedString("눌러서 추가해보기", comment: "Ghost memo: tap to try"))
-                    .font(.caption.weight(.semibold))
+                    .font(.body.weight(.semibold))
             }
             .foregroundColor(theme.accent)
             .padding(.horizontal, 10)

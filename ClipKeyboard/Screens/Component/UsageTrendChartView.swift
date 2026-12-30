@@ -197,7 +197,7 @@ struct UsageTrendChartView: View {
         VStack(alignment: .leading, spacing: 2) {
             if let selected = selectedPoint {
                 Text(Self.fullLabel(selected.date, unit: unit))
-                    .font(.caption)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                 HStack(spacing: 8) {
                     Text(String(format: NSLocalizedString("%1$@ %2$d", comment: "Chart readout: metric name and exact value"),
@@ -210,14 +210,14 @@ struct UsageTrendChartView: View {
                         selectedDate = nil
                     } label: {
                         Text(NSLocalizedString("선택 해제", comment: "Chart: clear the selected bar"))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.accent)
                     }
                     .buttonStyle(.squish)
                 }
             } else {
                 Text(visibleRangeText)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                 Text(String(format: NSLocalizedString("이 구간 합계 %1$@ %2$d", comment: "Chart: total in visible range"),
                             metric.localizedName, visiblePoints.reduce(0) { $0 + metric.value($1) }))

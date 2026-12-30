@@ -72,7 +72,7 @@ struct SearchNoResultsView: View {
                 .lineLimit(2)
                 .fixedSize(horizontal: false, vertical: true)
             Text(NSLocalizedString("눌러서 이 이름으로 추가", comment: "Search suggestion card: tap to add with this name"))
-                .font(.caption)
+                .font(.body)
                 .foregroundColor(theme.textFaint)
                 .padding(.top, 4)
         }

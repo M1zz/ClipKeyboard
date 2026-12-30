@@ -202,7 +202,7 @@ struct TemplateInputOverlay: View {
         } label: {
             HStack(spacing: 8) {
                 Text(placeholder.strippingTemplateBraces)
-                    .font(.footnote.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.accent)
                     .padding(.horizontal, 8)
                     .padding(.vertical, 3)
@@ -214,11 +214,11 @@ struct TemplateInputOverlay: View {
 
                 if value.isEmpty {
                     Text(NSLocalizedString("아직 안 골랐어요", comment: "Placeholder not chosen yet"))
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(.secondary)
                 } else {
                     Text(value)
-                        .font(.footnote.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundColor(Color(UIColor.systemGreen))
                         .lineLimit(1)
                         .truncationMode(.middle)
@@ -261,7 +261,7 @@ struct TemplateInputOverlay: View {
                                     KeyboardHaptics.tap()
                                 } label: {
                                     Text(zeros)
-                                        .font(.system(.footnote, design: .monospaced, weight: .semibold))
+                                        .font(.system(.body, design: .monospaced, weight: .semibold))
                                         .lineLimit(1)
                                         .fixedSize()
                                         .frame(height: 36)
@@ -280,7 +280,7 @@ struct TemplateInputOverlay: View {
                         completeInput()
                     } label: {
                         Text(NSLocalizedString("입력하기", comment: "Insert with template button"))
-                            .font(.footnote.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .lineLimit(1)
                             .fixedSize()
                             .foregroundColor(theme.accentFg)
@@ -320,7 +320,7 @@ struct TemplateInputOverlay: View {
 
                 // MARK: 컬러 프리뷰
                 Text(previewText)
-                    .font(.subheadline)
+                    .font(.body)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .padding(10)
                     .background(Color(UIColor.systemGray6))
@@ -340,7 +340,7 @@ struct TemplateInputOverlay: View {
                                     .font(.headline)
                                     .foregroundColor(.primary)
                                 Text(NSLocalizedString("This template has no values to set.\nPlease try again.", comment: "Empty state: no template variables hint"))
-                                    .font(.caption)
+                                    .font(.body)
                                     .foregroundColor(.secondary)
                                     .multilineTextAlignment(.center)
                             }
@@ -423,7 +423,7 @@ struct TemplateInputOverlay: View {
     ///    · 아직 빈칸 - 칩. 여기가 내가 할 일이다.
     ///    셋을 같은 색으로 칠하면 "그래서 내가 뭘 해야 하지"가 화면에서 사라진다.
     private var previewText: AttributedString {
-        let font: Font = .subheadline
+        let font: Font = .body
         var out = AttributedString()
         if !state.baseMemoValue.isEmpty {
             out += state.baseMemoValue.templateAwareAttributed(theme: theme, font: font)
@@ -642,7 +642,7 @@ struct PlaceholderInputView: View {
     private var header: some View {
         HStack(alignment: .firstTextBaseline, spacing: 8) {
             Text(placeholder.strippingTemplateBraces)
-                .font(.footnote.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundColor(theme.accent)
                 .padding(.horizontal, 8)
                 .padding(.vertical, 3)
@@ -656,11 +656,11 @@ struct PlaceholderInputView: View {
 
             if selectedValue.isEmpty {
                 Text(NSLocalizedString("아직 안 골랐어요", comment: "Placeholder not chosen yet"))
-                    .font(.caption)
+                    .font(.body)
                     .foregroundColor(.secondary)
             } else {
                 Text(selectedValue)
-                    .font(.footnote.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(Color(UIColor.systemGreen))
                     .lineLimit(1)
                     .truncationMode(.middle)
@@ -698,7 +698,7 @@ struct PlaceholderInputView: View {
                                 KeyboardHaptics.tap()
                             } label: {
                                 Text(value)
-                                    .font(.caption)
+                                    .font(.body)
                                     .padding(.horizontal, 10)
                                     .padding(.vertical, 4)
                                     .background(selectedValue == value ? theme.accent.opacity(0.2) : Color(UIColor.systemGray5))
@@ -721,7 +721,7 @@ struct PlaceholderInputView: View {
                                                                   comment: "Numeric placeholder: add typed value to saved list"),
                                         selectedValue))
                         }
-                        .font(.caption.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundColor(theme.accent)
                         .lineLimit(1)
                         .fixedSize()
@@ -802,7 +802,7 @@ struct PlaceholderInputView: View {
                 Image(systemName: AppSymbol.plusCircle)
                     .font(compact ? .caption2 : .caption)
                 Text(String(format: NSLocalizedString("다음 %@", comment: "Placeholder chip: next value in a sequence, e.g. next invoice number"), next))
-                    .font(compact ? .caption : .footnote.weight(isSelected ? .semibold : .regular))
+                    .font(compact ? .body : .body.weight(isSelected ? .semibold : .regular))
             }
             .padding(.horizontal, compact ? 10 : 16)
             .padding(.vertical, compact ? 4 : 10)
@@ -831,7 +831,7 @@ struct PlaceholderInputView: View {
                     .font(.caption)
                     .foregroundColor(.orange)
                 Text(NSLocalizedString("No saved values", comment: "Placeholder values empty title"))
-                    .font(.caption)
+                    .font(.body)
                     .fontWeight(.semibold)
                     .foregroundColor(Color("OrangeText"))
             }
@@ -839,14 +839,14 @@ struct PlaceholderInputView: View {
             if hostKind.showsOneOffValueHint {
                 Text(NSLocalizedString("적은 값은 이번에만 써요. 별을 누르면 다음에도 쓰게 저장돼요",
                                        comment: "Fill sheet: one-off value hint"))
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundColor(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
 
                 draftInputRow
             } else {
                 Text(String(format: NSLocalizedString("Open the app to add values for '%@' in placeholder settings", comment: "Placeholder values empty hint"), placeholder.strippingTemplateBraces))
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundColor(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
                 if hostKind.opensAppToAddValue {
@@ -882,7 +882,7 @@ struct PlaceholderInputView: View {
                              placeholder.strippingTemplateBraces),
                       text: $draftValue)
                 .textFieldStyle(.plain)
-                .font(.footnote)
+                .font(.body)
                 .padding(.horizontal, 12)
                 .padding(.vertical, 10)
                 .background(Color(UIColor.systemGray6))
@@ -913,7 +913,7 @@ struct PlaceholderInputView: View {
 
             Button(action: commitDraft) {
                 Text(NSLocalizedString("쓰기", comment: "Use typed value button"))
-                    .font(.footnote.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.accentFg)
                     .padding(.horizontal, 16)
                     .padding(.vertical, 10)
@@ -1007,7 +1007,7 @@ struct PlaceholderInputView: View {
                             KeyboardHaptics.tap()
                         } label: {
                             Text(value)
-                                .font(.footnote.weight(selectedValue == value ? .semibold : .regular))
+                                .font(.body.weight(selectedValue == value ? .semibold : .regular))
                                 .padding(.horizontal, 16)
                                 .padding(.vertical, 10)
                                 .background(selectedValue == value ? theme.accent : Color(UIColor.systemGray5))

@@ -37,7 +37,7 @@ struct AddMemoCard: View {
                     .font(.title2.weight(.medium))
                     .foregroundColor(theme.textFaint)
                 Text(label)
-                    .font(.caption.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(theme.textFaint)
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)

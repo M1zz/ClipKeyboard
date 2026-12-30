@@ -612,7 +612,7 @@ struct FilterChip: View {
                     .font(.body)
                     .fontWeight(isSelected ? .bold : .regular)
                 Text("\(count)")
-                    .font(.caption2)
+                    .font(.body)
                     .leeoRolling(count)
                     .padding(.horizontal, 4)
                     .padding(.vertical, 2)
@@ -671,7 +671,7 @@ struct ClipboardItemRow: View {
                             // 타입 태그
                             HStack(spacing: 4) {
                                 Text(displayType.localizedName)
-                                    .font(.caption2)
+                                    .font(.body)
 
                                 if item.userCorrectedType != nil {
                                     Image(systemName: AppSymbol.checkmarkCircleFill)

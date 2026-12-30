@@ -19235,11 +19235,11 @@
     "comment": "Empty state seed content: meeting delay reply",
     "h": "a21827826f"
   },
-  "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
-    "ko": "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:",
-    "en": "Meeting notes - {date}\nAttendees: {attendees}\n\nAgenda:\n1.\n2.\n\nDecisions:\n\nAction items:",
+  "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
+    "ko": "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:",
+    "en": "Meeting notes: {date}\nAttendees: {attendees}\n\nAgenda:\n1.\n2.\n\nDecisions:\n\nAction items:",
     "comment": "Empty state seed content: meeting minutes template. Keep the line breaks and the {placeholders}",
-    "h": "87d226215a"
+    "h": "b80d431cd0"
   },
   "회의실 A": {
     "ko": "회의실 A",

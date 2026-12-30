@@ -383,7 +383,7 @@ struct UsageStatsView: View {
                         }
                         .frame(height: 4)
                         Text(segment.hint)
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -468,7 +468,7 @@ struct UsageStatsView: View {
                             Spacer()
                             Text(signal.value).font(.body.weight(.medium)).foregroundColor(theme.text)
                         }
-                        Text(signal.hint).font(.caption).foregroundColor(theme.textMuted)
+                        Text(signal.hint).font(.body).foregroundColor(theme.textMuted)
                     }
                     .padding(.vertical, 1)
                     .accessibilityElement(children: .combine)
@@ -561,7 +561,7 @@ struct UsageStatsView: View {
                         Text(String(format: NSLocalizedString("전체 대비 %1$@ · 직전 단계 대비 %2$@",
                                                               comment: "Funnel: conversion rates"),
                                     percent(stage.rateFromTop), percent(stage.rateFromPrevious)))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                     }
                     .padding(.vertical, 2)
@@ -602,7 +602,7 @@ struct UsageStatsView: View {
                                 .foregroundColor(theme.text)
                             Spacer()
                             Text(String(format: NSLocalizedString("설치 %d곳", comment: "Cohort: install count"), row.size))
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundColor(theme.textMuted)
                         }
                         HStack(spacing: 14) {
@@ -625,7 +625,7 @@ struct UsageStatsView: View {
 
     private func retentionCell(_ label: String, _ rate: Double) -> some View {
         VStack(spacing: 2) {
-            Text(label).font(.caption2).foregroundColor(theme.textMuted)
+            Text(label).font(.body).foregroundColor(theme.textMuted)
             Text(percent(rate)).font(.body.weight(.medium)).foregroundColor(theme.text)
         }
     }
@@ -657,7 +657,7 @@ struct UsageStatsView: View {
                             .foregroundColor(theme.text)
                         Text(String(format: NSLocalizedString("%1$d건 · 설치 %2$d곳", comment: "Usage stats: event count and installs"),
                                     event.count, event.installs))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                     }
                     .accessibilityElement(children: .combine)

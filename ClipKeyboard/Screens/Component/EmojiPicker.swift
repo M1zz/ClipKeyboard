@@ -150,7 +150,7 @@ struct CategoryTabButton: View {
                     .font(.system(.title3))
                     .accessibilityHidden(true)
                 Text(category.localizedName)
-                    .font(.caption2)
+                    .font(.body)
             }
             .foregroundColor(isSelected ? .accentColor : .secondary)
             .frame(width: 60)

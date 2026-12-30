@@ -45,7 +45,7 @@ struct ShortcutMartFillView: View {
                     Section {
                         Text(NSLocalizedString("채울 것 없이 바로 쓸 수 있어요.",
                                                comment: "Shortcut mart fill: nothing to fill"))
-                            .font(.callout)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                     }
                 } else {
@@ -84,8 +84,8 @@ struct ShortcutMartFillView: View {
     /// 빈칸 채우기는 그냥 서식 작성이 된다.
     private var previewSection: some View {
         Section {
-            Text(filledValue.templateAwareAttributed(theme: theme, font: .callout))
-                .font(.callout)
+            Text(filledValue.templateAwareAttributed(theme: theme, font: .body))
+                .font(.body)
                 .foregroundColor(theme.text)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.vertical, 4)
@@ -119,7 +119,7 @@ struct ShortcutMartFillView: View {
                                 HapticManager.shared.light()
                             } label: {
                                 Text(saved.value)
-                                    .font(.subheadline)
+                                    .font(.body)
                                     .lineLimit(1)
                                     .padding(.horizontal, 10)
                                     .padding(.vertical, 6)

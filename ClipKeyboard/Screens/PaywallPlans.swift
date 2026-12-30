@@ -218,7 +218,7 @@ struct PaywallComparisonTable: View {
                 header(PaywallPlan.plus.name)
                 header(PaywallPlan.pro.name).foregroundStyle(theme.accent)
             }
-            .font(.subheadline.weight(.semibold))
+            .font(.body.weight(.semibold))
             .padding(.horizontal, 14)
             .padding(.vertical, 12)
             .background(Color(uiColor: .tertiarySystemBackground))
@@ -232,7 +232,7 @@ struct PaywallComparisonTable: View {
                     cell(row.plus, tint: .primary)
                     cell(row.pro, tint: theme.accent)
                 }
-                .font(.subheadline)
+                .font(.body)
                 .padding(.horizontal, 14)
                 .padding(.vertical, 9)
                 .accessibilityElement(children: .ignore)
@@ -250,7 +250,7 @@ struct PaywallComparisonTable: View {
     /// (더 긴 말만 줄어들면 열마다 글자 크기가 달라 보인다.)
     private func header(_ title: String) -> some View {
         Text(title)
-            .font(.footnote.weight(.semibold))
+            .font(.body.weight(.semibold))
             .lineLimit(1)
             .minimumScaleFactor(0.75)
             .frame(width: columnWidth)
@@ -389,7 +389,7 @@ private struct StacksArt: View {
                         .overlay(alignment: .bottomTrailing) {
                             if i == 2 {
                                 Text(verbatim: "1/3")
-                                    .font(.caption.weight(.bold))
+                                    .font(.body.weight(.bold))
                                     .foregroundStyle(.white)
                                     .padding(.horizontal, 8).padding(.vertical, 3)
                                     .background(theme.accent, in: Capsule())

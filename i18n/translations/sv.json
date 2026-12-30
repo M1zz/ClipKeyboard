@@ -13174,9 +13174,9 @@
     "v": "Jag blir ungefär 10 minuter sen till mötet. Ursäkta.",
     "src": "a21827826f"
   },
-  "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
-    "v": "Mötesanteckningar - {datum}\nNärvarande: {deltagare}\n\nDagordning:\n1.\n2.\n\nBeslut:\n\nAtt göra:",
-    "src": "87d226215a"
+  "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
+    "v": "Mötesanteckningar: {datum}\nNärvarande: {deltagare}\n\nDagordning:\n1.\n2.\n\nBeslut:\n\nAtt göra:",
+    "src": "b80d431cd0"
   },
   "회의실 A": {
     "v": "Rum A",

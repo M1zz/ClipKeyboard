@@ -100,7 +100,7 @@ struct UserStageSimulatorView: View {
                         .font(.body.weight(isActive ? .semibold : .regular))
                         .foregroundColor(theme.text)
                     Text(stage.summary)
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                         .fixedSize(horizontal: false, vertical: true)
                 }

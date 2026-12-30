@@ -86,7 +86,7 @@ struct StackPreviewSheet: View {
                     .foregroundColor(theme.textFaint)
                     .accessibilityHidden(true)
                 Text(NSLocalizedString("키보드에서 이 순서로 입력돼요", comment: "Combo preview: typed in this order on the keyboard"))
-                    .font(.caption)
+                    .font(.body)
                     .foregroundColor(theme.textFaint)
             }
             .padding(.horizontal, 20)
@@ -111,14 +111,14 @@ struct StackPreviewSheet: View {
         } label: {
             HStack(alignment: .top, spacing: 12) {
                 Text("\(idx + 1)")
-                    .font(.caption.weight(.bold))
+                    .font(.body.weight(.bold))
                     .foregroundColor(theme.accentFg)
                     .frame(width: 22, height: 22)
                     .background(Circle().fill(theme.accent))
                 VStack(alignment: .leading, spacing: 2) {
                     if isNamed {
                         Text(name)
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .lineLimit(1)
                     }
@@ -228,8 +228,8 @@ struct StackImportSheet: View {
                                             .font(.body)
                                             .foregroundColor(theme.text)
                                             .lineLimit(1)
-                                        Text(memo.value.templateAwareAttributed(theme: theme, font: .caption))
-                                            .font(.caption)
+                                        Text(memo.value.templateAwareAttributed(theme: theme, font: .body))
+                                            .font(.body)
                                             .foregroundColor(theme.textMuted)
                                             .lineLimit(1)
                                     }

@@ -45,7 +45,7 @@ struct DataRecoveryView: View {
                         .foregroundColor(theme.textMuted)
 
                     Text(NSLocalizedString("새 단축어를 만들기 전에 먼저 복원을 시도해 주세요. 지금 저장하면 읽지 못한 파일을 덮어쓸 수 있어요.", comment: "Data recovery warning"))
-                        .font(.callout)
+                        .font(.body)
                         .padding(12)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .background(Color.orange.opacity(0.12))
@@ -69,14 +69,14 @@ struct DataRecoveryView: View {
                     if let quarantinedFile {
                         VStack(alignment: .leading, spacing: 6) {
                             Text(NSLocalizedString("보관된 원본", comment: "Quarantined original file header"))
-                                .font(.footnote.weight(.semibold))
+                                .font(.body.weight(.semibold))
                                 .foregroundColor(theme.textMuted)
                             Text(quarantinedFile)
-                                .font(.system(.footnote, design: .monospaced))
+                                .font(.system(.body, design: .monospaced))
                                 .foregroundColor(theme.textMuted)
                                 .textSelection(.enabled)
                             Text(NSLocalizedString("복구가 어려우면 이 파일명과 함께 문의해 주세요.", comment: "Quarantined file support hint"))
-                                .font(.footnote)
+                                .font(.body)
                                 .foregroundColor(theme.textMuted)
                         }
                         .padding(.top, 8)

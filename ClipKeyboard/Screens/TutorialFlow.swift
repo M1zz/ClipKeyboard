@@ -266,7 +266,7 @@ struct TutorialWelcomeHeader: View {
 
             Text(NSLocalizedString("만드는 법은 나중에 알아도 돼요. 먼저 눌러서 어떤 물건인지부터 보세요.",
                                    comment: "Tutorial welcome: body"))
-                .font(.subheadline)
+                .font(.body)
                 .foregroundColor(theme.textMuted)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
@@ -336,7 +336,7 @@ struct TutorialWelcomeView: View {
                             .frame(width: 26)
                             .accessibilityHidden(true)
                         Text(chapter.introLine)
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundColor(theme.text)
                             .fixedSize(horizontal: false, vertical: true)
                         Spacer(minLength: 0)
@@ -367,7 +367,7 @@ struct TutorialWelcomeView: View {
             // 권유가 아니라 준비 확인("준비되었어요")이고, 이쪽은 미루기다.
             Button(action: onSkip) {
                 Text(NSLocalizedString("지금 말고 다음에 할래요", comment: "Tutorial welcome: skip"))
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .padding(.vertical, 12)
             }
@@ -432,7 +432,7 @@ struct FirstUseCoachChip: View {
             Image(systemName: AppSymbol.handTap)
                 .font(.title3.weight(.bold))
             Text(line)
-                .font(.callout.weight(.bold))
+                .font(.body.weight(.bold))
                 .fixedSize(horizontal: false, vertical: true)
                 .multilineTextAlignment(.leading)
         }
@@ -495,7 +495,7 @@ struct NextChapterCountdown: View {
                             .stroke(theme.accent, style: StrokeStyle(lineWidth: 3, lineCap: .round))
                             .rotationEffect(.degrees(-90))   // 12시 방향에서 줄어들게
                         Text("\(Int(remaining.rounded(.up)))")
-                            .font(.footnote.weight(.bold))
+                            .font(.body.weight(.bold))
                             .monospacedDigit()
                             .foregroundColor(theme.text)
                     }
@@ -503,11 +503,11 @@ struct NextChapterCountdown: View {
 
                     VStack(alignment: .leading, spacing: 1) {
                         Text(NSLocalizedString("다음 튜토리얼까지", comment: "Countdown to the next tutorial chapter"))
-                            .font(.footnote.weight(.medium))
+                            .font(.body.weight(.medium))
                             .foregroundColor(theme.textMuted)
                         // 누를 수 있다는 것은 **적어 주어야** 안다. 원만 돌면 기다리는 표시로 읽힌다.
                         Text(NSLocalizedString("눌러서 바로 넘어가기", comment: "Countdown: tap to skip the wait"))
-                            .font(.caption2.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundColor(theme.accent)
                     }
                 }
@@ -599,13 +599,13 @@ struct TutorialLayoutCard: View {
                 Image(systemName: AppSymbol.arrowUpAndDown)
                     .font(.subheadline.weight(.semibold))
                 Text(NSLocalizedString("키보드 크기를 정해 볼까요", comment: "Layout step: headline"))
-                    .font(.subheadline.weight(.bold))
+                    .font(.body.weight(.bold))
                 Spacer(minLength: 0)
             }
 
             Text(NSLocalizedString("아래 키보드가 바로 따라 바뀝니다. 나중에 설정에서 언제든 다시 바꿀 수 있어요.",
                                    comment: "Layout step: body"))
-                .font(.footnote)
+                .font(.body)
                 .fixedSize(horizontal: false, vertical: true)
 
             Picker(NSLocalizedString("키보드 높이", comment: "Keyboard height section title"),
@@ -619,9 +619,9 @@ struct TutorialLayoutCard: View {
             VStack(alignment: .leading, spacing: 2) {
                 HStack {
                     Text(NSLocalizedString("단축어 높이", comment: "Memo cell height"))
-                        .font(.footnote.weight(.semibold))
+                        .font(.body.weight(.semibold))
                     Spacer()
-                    Text("\(Int(buttonHeight))pt").font(.footnote)
+                    Text("\(Int(buttonHeight))pt").font(.body)
                 }
                 Slider(value: $buttonHeight, in: 32...120, step: 1)
                     .accessibilityLabel(NSLocalizedString("단축어 높이", comment: "Memo cell height"))
@@ -630,7 +630,7 @@ struct TutorialLayoutCard: View {
 
             Button(action: onDone) {
                 Text(NSLocalizedString("이대로 할게요", comment: "Layout step: confirm button"))
-                    .font(.subheadline.weight(.bold))
+                    .font(.body.weight(.bold))
                     .foregroundColor(Color.accentColor)
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 9)

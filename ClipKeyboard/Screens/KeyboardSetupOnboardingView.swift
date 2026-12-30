@@ -513,7 +513,7 @@ private struct KeyboardListIllustration: View {
             // Highlighted row
             HStack {
                 Text(clipKeyboard)
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.accent)
                 Spacer()
                 Image(systemName: AppSymbol.arrowBackwardCircleFill)
@@ -543,7 +543,7 @@ private struct FullAccessIllustration: View {
                     .foregroundColor(theme.accent)
                     .accessibilityHidden(true)
                 Text("ClipKeyboard")
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.text)
                 Spacer()
             }
@@ -555,7 +555,7 @@ private struct FullAccessIllustration: View {
             // Toggle row
             HStack {
                 Text(NSLocalizedString("전체 접근 허용", comment: "Allow Full Access"))
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.text)
                 Spacer()
                 // Animated toggle

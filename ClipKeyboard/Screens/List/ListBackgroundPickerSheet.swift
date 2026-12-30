@@ -106,7 +106,7 @@ struct ListBackgroundPickerSheet: View {
                     Image(systemName: "slash.circle")
                         .font(.title2)
                     Text(NSLocalizedString("없음", comment: "Background: none"))
-                        .font(.footnote.weight(.medium))
+                        .font(.body.weight(.medium))
                 }
                 .foregroundColor(theme.textMuted)
             }
@@ -126,7 +126,7 @@ struct ListBackgroundPickerSheet: View {
                     Image(systemName: AppSymbol.photoOnRectangleAngled)
                         .font(.title2)
                     Text(NSLocalizedString("내 사진", comment: "Background: my photo"))
-                        .font(.footnote.weight(.medium))
+                        .font(.body.weight(.medium))
                 }
                 .foregroundColor(theme.accent)
             }

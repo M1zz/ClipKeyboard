@@ -75,7 +75,7 @@ struct VaultScreen: View {
     private var balance: some View {
         VStack(spacing: 6) {
             Text(NSLocalizedString("지금까지 쌓인 시간", comment: "Vault: balance label"))
-                .font(.caption.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .kerning(0.8)
                 .foregroundColor(theme.textMuted)
 
@@ -106,7 +106,7 @@ struct VaultScreen: View {
     private func periodCard(_ title: String, seconds: Double) -> some View {
         VStack(alignment: .leading, spacing: 4) {
             Text(title)
-                .font(.caption)
+                .font(.body)
                 .foregroundColor(theme.textMuted)
             Text(RefundReceipt.durationText(seconds: seconds))
                 .font(.headline)
@@ -153,7 +153,7 @@ struct VaultScreen: View {
 
     private var footnote: some View {
         Text(NSLocalizedString("기기 안에서만 계산돼요. 어디에도 보내지 않아요.", comment: "Vault: privacy note"))
-            .font(.footnote)
+            .font(.body)
             .foregroundColor(theme.textFaint)
             .frame(maxWidth: .infinity, alignment: .leading)
     }

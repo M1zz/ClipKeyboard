@@ -406,7 +406,7 @@ struct KeyboardClipboardPicker: View {
             tap(piece.id)
         } label: {
             Text(piece.text)
-                .font(.footnote)
+                .font(.body)
                 .lineLimit(1)
                 .foregroundColor(isSelected ? .white : theme.text)
                 .padding(.horizontal, 8)
@@ -446,11 +446,11 @@ struct KeyboardClipboardPicker: View {
             VStack(alignment: .leading, spacing: 1) {
                 if selectedText.isEmpty {
                     Text(NSLocalizedString("시작을 누르고 끝을 누르세요", comment: "Clipboard picker hint: tap start then end"))
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                 } else {
                     Text(selectedText)
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(theme.text)
                         .lineLimit(2)
                 }
@@ -463,7 +463,7 @@ struct KeyboardClipboardPicker: View {
                 focus = pieces.last?.id
             } label: {
                 Text(NSLocalizedString("전체", comment: "Category tab: all"))
-                    .font(.footnote.weight(.medium))
+                    .font(.body.weight(.medium))
                     .foregroundColor(theme.accent)
                     .padding(.horizontal, 10)
                     .padding(.vertical, 7)
@@ -478,7 +478,7 @@ struct KeyboardClipboardPicker: View {
                 onInsert(selectedText)
             } label: {
                 Text(NSLocalizedString("넣기", comment: "Clipboard picker: insert selected text"))
-                    .font(.footnote.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(.white)
                     .padding(.horizontal, 14)
                     .padding(.vertical, 7)
@@ -754,7 +754,7 @@ struct KeyboardRecentClipsPanel: View {
                         Image(systemName: "trash.fill")
                             .font(.subheadline.weight(.semibold))
                         Text(NSLocalizedString("Delete", comment: "Delete button"))
-                            .font(.caption2.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .lineLimit(1)
                     }
                     .foregroundColor(.white)
@@ -946,7 +946,7 @@ struct KeyboardRecentClipsPanel: View {
                  : kind == .drafts
                     ? NSLocalizedString("만들다 만 단축어가 없어요", comment: "Keyboard drafts tab: empty title")
                     : NSLocalizedString("아직 담아 둔 것이 없어요", comment: "Keyboard recent tab: empty title"))
-                .font(.footnote.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundColor(theme.text)
                 .multilineTextAlignment(.center)
             if !isFiltering && kind == .recents {
@@ -957,7 +957,7 @@ struct KeyboardRecentClipsPanel: View {
                      : String(format: NSLocalizedString("복사한 글이 %d일 동안 남아요",
                                                         comment: "What's new 5.1.8 retention title. %d is the number of days"),
                               SmartClipboardHistory.retentionDays))
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 20)

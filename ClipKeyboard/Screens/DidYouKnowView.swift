@@ -26,7 +26,7 @@ struct DidYouKnowView: View {
         VStack(alignment: .leading, spacing: 0) {
             // 머리말 - 이 화면이 무엇인지 한 단어로.
             Text(NSLocalizedString("그거 아세요?", comment: "Did you know header"))
-                .font(.caption.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .kerning(1.2)
                 .foregroundColor(theme.accent)
                 .padding(.top, 26)
@@ -45,7 +45,7 @@ struct DidYouKnowView: View {
                         .foregroundColor(theme.text)
                         .fixedSize(horizontal: false, vertical: true)
                     Text(item.body)
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundColor(theme.textMuted)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -89,7 +89,7 @@ struct DidYouKnowView: View {
                 onClose()
             } label: {
                 Text(NSLocalizedString("이런 안내 그만 볼게요", comment: "Did you know: opt out"))
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundColor(theme.textFaint)
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 12)
@@ -139,10 +139,10 @@ struct DidYouKnowListView: View {
                                 .accessibilityHidden(true)
                             VStack(alignment: .leading, spacing: 4) {
                                 Text(item.title)
-                                    .font(.subheadline.weight(.semibold))
+                                    .font(.body.weight(.semibold))
                                     .foregroundColor(theme.text)
                                 Text(item.body)
-                                    .font(.caption)
+                                    .font(.body)
                                     .foregroundColor(theme.textMuted)
                                     .lineLimit(2)
                             }

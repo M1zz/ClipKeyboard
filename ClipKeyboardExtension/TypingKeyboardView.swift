@@ -415,10 +415,9 @@ struct TypingKeyboardPanel: View {
                     Spacer(minLength: 0)
                     if language.needsConversionDictionary && session.dictionaryMissing {
                         Text(NSLocalizedString("한자 변환은 준비 중이에요", comment: "Typing keyboard, Japanese only: kana to kanji conversion is not available yet"))
-                            .font(.system(size: 11))
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .lineLimit(1)
-                            .minimumScaleFactor(0.7)
                     }
                 }
             }
@@ -445,11 +444,11 @@ struct TypingKeyboardPanel: View {
                     } label: {
                         HStack(spacing: 6) {
                             Text(pick.title)
-                                .font(.system(size: 15, weight: .semibold))
+                                .font(.system(.body, weight: .semibold))
                                 .foregroundColor(style.label)
                             if pick.text != pick.title {
                                 Text(pick.text.replacingOccurrences(of: "\n", with: " "))
-                                    .font(.system(size: 13))
+                                    .font(.body)
                                     .foregroundColor(theme.textMuted)
                             }
                         }

@@ -284,7 +284,7 @@ struct SettingView: View {
                         VStack(alignment: .leading, spacing: 2) {
                             Text(LeeoTipText.entry)
                             Text(LeeoTipText.entrySubtitle)
-                                .font(.footnote)
+                                .font(.body)
                                 .foregroundColor(theme.textMuted)
                             LeeoSupporterBadge(tipJar: tipJar)
                                 .leeoStyle(theme.leeoStyle)
@@ -341,7 +341,7 @@ struct SettingView: View {
             // 버전은 첫 화면 맨 끝에 늘 보인다. 예전에는 "앱 정보" 안쪽에만 있어서
             // "설정에서 앱 버전이 왜 안 보이지"가 됐다. 문의할 때 빌드 번호까지 말할 수 있게 같이 적는다.
             Text("\(NSLocalizedString("버전", comment: "Version label")) \(Self.versionText)")
-                .font(.footnote)
+                .font(.body)
                 .foregroundColor(.secondary)
                 .frame(maxWidth: .infinity)
                 .padding(.top, 12)
@@ -396,7 +396,7 @@ struct SettingView: View {
                     Text(category.title)
                     if let summary = category.summary {
                         Text(summary)
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(theme.textMuted)
                             .lineLimit(1)
                     }
@@ -616,9 +616,9 @@ struct DisplaySettingsView: View {
                         .accessibilityLabel(NSLocalizedString("단축어 높이", comment: "Memo cell height"))
                         .accessibilityValue(String(Int(memoCardHeight)) + "pt")
                     HStack {
-                        Text(NSLocalizedString("작게", comment: "Small")).font(.caption).foregroundColor(.secondary)
+                        Text(NSLocalizedString("작게", comment: "Small")).font(.body).foregroundColor(.secondary)
                         Spacer()
-                        Text(NSLocalizedString("크게", comment: "Large")).font(.caption).foregroundColor(.secondary)
+                        Text(NSLocalizedString("크게", comment: "Large")).font(.body).foregroundColor(.secondary)
                     }
                 }
             }
@@ -802,7 +802,7 @@ struct MemoHistoryView: View {
                                         .font(.body)
                                         .foregroundColor(theme.text)
                                     Text(String(format: NSLocalizedString("단축어 %d개", comment: "Snapshot memo count"), snap.memoCount))
-                                        .font(.caption)
+                                        .font(.body)
                                         .foregroundColor(theme.textMuted)
                                 }
                                 Spacer()
@@ -1163,7 +1163,7 @@ struct KeyColorSettingsView: View {
                     // 가로 스크롤 칸의 위 · 아래 끝에서 고리가 잘린다(사용자 신고).
                     .padding(4)
                 Text(candidate.localizedName)
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundColor(selected ? theme.text : theme.textFaint)
                     .lineLimit(1)
             }
@@ -1182,16 +1182,16 @@ struct KeyColorSettingsView: View {
             // 단축어 카드 한 장 - 갈래 칩이 키컬러를 쓴다.
             VStack(alignment: .leading, spacing: 5) {
                 Text(NSLocalizedString("계좌", comment: "Bank account category name"))
-                    .font(.caption2.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.accent)
                     .padding(.horizontal, 8)
                     .padding(.vertical, 2)
                     .background(Capsule().fill(theme.accentSoft))
                 Text(NSLocalizedString("국민 123456-78-901234", comment: "Key color preview: sample snippet"))
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.text)
                 Text(NSLocalizedString("어제 · 12번 씀", comment: "Key color preview: sample usage line"))
-                    .font(.caption)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -1201,7 +1201,7 @@ struct KeyColorSettingsView: View {
 
             // 주요 버튼 하나 - 키컬러 위에 글자가 읽히는지가 여기서 보인다.
             Text(NSLocalizedString("단축어 만들기", comment: "Key color preview: sample primary button"))
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundColor(theme.accentFg)
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 11)

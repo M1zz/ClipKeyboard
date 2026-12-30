@@ -277,14 +277,14 @@ struct KeyboardLayoutSettings: View {
                         Text(NSLocalizedString("최근 탭", comment: "Show the Recent tab (saved copied text) at the front of the keyboard toggle"))
                         Text(String(format: NSLocalizedString("복사해 둔 글을 키보드 맨 앞 탭에 모아 둡니다. %d일 동안 남아요", comment: "Recent tab toggle description. %d is the number of days items are kept"),
                                     SmartClipboardHistory.retentionDays))
-                            .font(.caption).foregroundColor(.secondary)
+                            .font(.body).foregroundColor(.secondary)
                     }
                 }
                 Toggle(isOn: showRecentBinding) {
                     VStack(alignment: .leading, spacing: 1) {
                         Text(NSLocalizedString("최근 단축어", comment: "Show recent snippets toggle"))
                         Text(NSLocalizedString("최근 사용한 단축어 5개를 상단에 표시합니다", comment: "Recent snippets description"))
-                            .font(.caption).foregroundColor(.secondary)
+                            .font(.body).foregroundColor(.secondary)
                     }
                 }
                 Toggle(isOn: $suggestForField) {
@@ -292,7 +292,7 @@ struct KeyboardLayoutSettings: View {
                         Text(NSLocalizedString("칸에 맞는 단축어 먼저", comment: "Keyboard setting toggle: put shortcuts that match the text field first"))
                         Text(NSLocalizedString("카드번호 · 이메일 · 주소 칸처럼 무엇을 넣는지 알려 주는 칸에서, 맞는 단축어를 맨 앞에 보여 줍니다. 칸에 쓴 글은 읽지 않아요.",
                                                comment: "Keyboard setting description: field-aware suggestions only work where the field says what it wants; typed text is not read"))
-                            .font(.caption).foregroundColor(.secondary)
+                            .font(.body).foregroundColor(.secondary)
                     }
                 }
                 Toggle(isOn: $pasteOffer) {
@@ -307,7 +307,7 @@ struct KeyboardLayoutSettings: View {
                     VStack(alignment: .leading, spacing: 1) {
                         Text(NSLocalizedString("보내기 키", comment: "Show return key toggle"))
                         Text(NSLocalizedString("단축어를 넣은 뒤 키보드를 바꾸지 않고 바로 보냅니다", comment: "Return key description"))
-                            .font(.caption).foregroundColor(.secondary)
+                            .font(.body).foregroundColor(.secondary)
                     }
                 }
                 // 보내기 키를 켠 사람에게만 선다. 끈 키를 꺼낼 수는 없다.
@@ -319,14 +319,14 @@ struct KeyboardLayoutSettings: View {
                     VStack(alignment: .leading, spacing: 1) {
                         Text(NSLocalizedString("붙여넣기 키", comment: "Show clipboard paste key toggle"))
                         Text(NSLocalizedString("복사한 것을 넣는 키를 위줄에 세웁니다. 길게 누르면 필요한 부분만 고를 수 있어요", comment: "Clipboard key description"))
-                            .font(.caption).foregroundColor(.secondary)
+                            .font(.body).foregroundColor(.secondary)
                     }
                 }
                 Toggle(isOn: $showNumberPad) {
                     VStack(alignment: .leading, spacing: 1) {
                         Text(NSLocalizedString("숫자 판 키", comment: "Show number pad key toggle"))
                         Text(NSLocalizedString("붙여넣기 옆에서 숫자 판으로 건너갑니다. 카드번호나 금액 몇 자를 넣으려고 키보드를 바꾸지 않아도 됩니다", comment: "Number pad key description"))
-                            .font(.caption).foregroundColor(.secondary)
+                            .font(.body).foregroundColor(.secondary)
                     }
                 }
             } header: {
@@ -367,7 +367,7 @@ struct KeyboardLayoutSettings: View {
                         customBgColor = .clear; customKeyColor = .clear
                     } label: {
                         Label(NSLocalizedString("색상 초기화", comment: "Reset colors"), systemImage: AppSymbol.arrowUturnBackward)
-                            .foregroundColor(theme.accent).font(.footnote)
+                            .foregroundColor(theme.accent).font(.body)
                     }
                 }
             } header: {
@@ -583,7 +583,7 @@ struct SecurePINSetupView: View {
                         .font(.title3).fontWeight(.semibold)
                     if mismatch {
                         Text(NSLocalizedString("PIN이 일치하지 않습니다. 다시 시도하세요.", comment: "PIN mismatch error"))
-                            .font(.caption).foregroundColor(.red)
+                            .font(.body).foregroundColor(.red)
                     }
                 }
                 .padding(.top, 32)

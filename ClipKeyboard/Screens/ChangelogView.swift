@@ -737,7 +737,7 @@ struct ChangelogView: View {
                         // 지금 쓰고 있는 버전을 표시해 "내 앱이 어디까지 왔는지" 알 수 있게.
                         if entry.version == ChangelogData.currentVersion {
                             Text(NSLocalizedString("사용 중", comment: "Changelog: currently installed version badge"))
-                                .font(.caption2.weight(.semibold))
+                                .font(.body.weight(.semibold))
                                 .padding(.horizontal, 7)
                                 .padding(.vertical, 2)
                                 .background(Color.accentColor.opacity(0.15))
@@ -747,7 +747,7 @@ struct ChangelogView: View {
                         Spacer()
                         if let released = entry.released {
                             Text(released)
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundColor(theme.textMuted)
                         }
                     }

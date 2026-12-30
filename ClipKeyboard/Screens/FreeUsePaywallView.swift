@@ -72,7 +72,7 @@ struct FreeUsePaywallView: View {
         VStack(spacing: 8) {
             if receipt.uses > 0 {
                 Text(String(format: NSLocalizedString("지난 %d일 동안", comment: "Free use paywall: over the last N days"), receipt.days))
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                 Text(String(format: NSLocalizedString("단축어를 %d번 넣었어요", comment: "Free use paywall: inserted N times"), receipt.uses))
                     .font(.title.weight(.bold))
@@ -83,7 +83,7 @@ struct FreeUsePaywallView: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             Text(receiptLine)
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
         }

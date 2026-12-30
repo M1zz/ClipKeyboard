@@ -109,7 +109,7 @@ struct ShortcutMartView: View {
                 // 아직 쓰임새가 뚜렷하지 않은 사람에겐 거를 기준이 없다 - 띠 대신 안내 한 줄.
                 Text(NSLocalizedString("단축어를 몇 개 더 만드시면 쓰임새에 맞는 것부터 보여드려요",
                                        comment: "Shortcut mart: persona not inferred yet hint"))
-                    .font(.caption)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
             }
         }
@@ -134,12 +134,12 @@ struct ShortcutMartView: View {
                     if !item.blanks.isEmpty {
                         Text(String(format: NSLocalizedString("빈칸 %d", comment: "Shortcut mart: blank count"),
                                     item.blanks.count))
-                            .font(.caption.weight(.medium))
+                            .font(.body.weight(.medium))
                             .foregroundColor(theme.textMuted)
                     }
                 }
-                Text(item.example.templateAwareAttributed(theme: theme, font: .callout))
-                    .font(.callout)
+                Text(item.example.templateAwareAttributed(theme: theme, font: .body))
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .lineLimit(3)
                     .multilineTextAlignment(.leading)
@@ -158,7 +158,7 @@ struct ShortcutMartView: View {
 
     private func featureBadge(_ feature: ScenarioFeature) -> some View {
         Text(feature.label)
-            .font(.caption2.weight(.semibold))
+            .font(.body.weight(.semibold))
             .foregroundColor(feature.color)
             .padding(.horizontal, 6)
             .padding(.vertical, 2)
@@ -176,7 +176,7 @@ struct ShortcutMartView: View {
                     .font(.headline)
                 Text(NSLocalizedString("전체로 바꿔서 더 둘러보거나, 직접 하나 만들어도 돼요.",
                                        comment: "Shortcut mart empty message"))
-                    .font(.callout)
+                    .font(.body)
                     .foregroundColor(theme.textMuted)
                     .multilineTextAlignment(.center)
             }

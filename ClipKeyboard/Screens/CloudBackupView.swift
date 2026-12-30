@@ -108,7 +108,7 @@ struct CloudBackupView: View {
                                     .foregroundColor(.secondary)
                                 if let count = backupMemoCount {
                                     Text(String(format: NSLocalizedString("단축어 %d개 백업됨", comment: "Backed-up memo count"), count))
-                                        .font(.caption)
+                                        .font(.body)
                                         .foregroundColor(count == 0 ? .orange : .secondary)
                                 }
                             }
@@ -545,7 +545,7 @@ struct BackupVersionsView: View {
                                         .font(.headline)
                                         .foregroundColor(.primary)
                                     Text(String(format: NSLocalizedString("단축어 %d개", comment: "Memo count in a backup snapshot"), snap.memoCount))
-                                        .font(.caption)
+                                        .font(.body)
                                         .foregroundColor(.secondary)
                                 }
                                 Spacer()

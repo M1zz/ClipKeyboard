@@ -71,7 +71,7 @@ struct ShortcutDistributionChart: View {
                 .annotation(position: .top, alignment: .center) {
                     if bucket.installs > 0 {
                         Text("\(bucket.installs)")
-                            .font(.caption2)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                     }
                 }
@@ -128,7 +128,7 @@ struct ShortcutTypeDonutChart: View {
                                 .font(.title3.weight(.semibold))
                                 .foregroundColor(theme.text)
                             Text(NSLocalizedString("전체", comment: "Donut center: total"))
-                                .font(.caption2)
+                                .font(.body)
                                 .foregroundColor(theme.textMuted)
                         }
                         .position(x: frame.midX, y: frame.midY)
@@ -152,7 +152,7 @@ struct ShortcutTypeDonutChart: View {
                             .font(.body)
                             .foregroundColor(theme.textMuted)
                         Text(String(format: "%.0f%%", share.ratio * 100))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundColor(theme.textMuted)
                             .frame(width: 44, alignment: .trailing)
                     }

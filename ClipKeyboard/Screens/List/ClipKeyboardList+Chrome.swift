@@ -620,7 +620,7 @@ extension ClipKeyboardList {
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 2) {
                 Text(NSLocalizedString("카테고리 심볼", comment: "Nudge: category symbol title"))
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundColor(theme.text)
                 Text(NSLocalizedString("카드 오른쪽 점이 카테고리를 표시해요. 끄시겠어요?", comment: "Nudge: category badge message"))
                     .font(.body)
@@ -633,7 +633,7 @@ extension ClipKeyboardList {
                     withAnimation { showVisualCues = false; showCategoryBadgeNudge = false }
                 } label: {
                     Text(NSLocalizedString("끄기", comment: "Nudge: turn off"))
-                        .font(.caption.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundColor(Color.accentForeground)
                         .padding(.horizontal, 10)
                         .padding(.vertical, 5)

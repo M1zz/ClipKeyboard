@@ -123,7 +123,7 @@ struct SmearTextPickerView: View {
         Label(NSLocalizedString("가져올 글자 위를 손가락으로 쓸어 보세요. 두 손가락으로 벌리면 확대됩니다.",
                                 comment: "Smear picker hint"),
               systemImage: AppSymbol.handTap)
-            .font(.footnote)
+            .font(.body)
             .foregroundColor(theme.textMuted)
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, 16)
@@ -193,7 +193,7 @@ struct SmearTextPickerView: View {
             Text(pickedText.isEmpty
                  ? NSLocalizedString("아직 고른 글자가 없어요", comment: "Smear picker: nothing selected yet")
                  : pickedText)
-                .font(.subheadline)
+                .font(.body)
                 .foregroundColor(pickedText.isEmpty ? theme.textFaint : theme.text)
                 .lineLimit(3)
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -288,7 +288,7 @@ struct SmearTextPickerView: View {
                 Image(systemName: systemImage)
                     .font(.system(size: 15, weight: .medium))
                 Text(title)
-                    .font(.caption2)
+                    .font(.body)
                     .lineLimit(1)
             }
             .frame(minWidth: 46)

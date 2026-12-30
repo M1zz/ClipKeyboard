@@ -13168,9 +13168,9 @@
     "v": "Ich komme etwa 10 Minuten später zum Meeting. Entschuldige die Verspätung.",
     "src": "a21827826f"
   },
-  "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
-    "v": "Protokoll - {Datum}\nTeilnehmende: {Teilnehmende}\n\nTagesordnung:\n1.\n2.\n\nBeschlüsse:\n\nTo-dos:",
-    "src": "87d226215a"
+  "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
+    "v": "Protokoll: {Datum}\nTeilnehmende: {Teilnehmende}\n\nTagesordnung:\n1.\n2.\n\nBeschlüsse:\n\nTo-dos:",
+    "src": "b80d431cd0"
   },
   "회의실 A": {
     "v": "Raum A",

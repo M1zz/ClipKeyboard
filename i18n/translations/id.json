@@ -12843,9 +12843,9 @@
     "v": "Saya akan terlambat sekitar 10 menit ke rapat. Mohon maaf.",
     "src": "a21827826f"
   },
-  "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
-    "v": "Notulen rapat - {tanggal}\nPeserta: {peserta}\n\nAgenda:\n1.\n2.\n\nKeputusan:\n\nTindak lanjut:",
-    "src": "87d226215a"
+  "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
+    "v": "Notulen rapat: {tanggal}\nPeserta: {peserta}\n\nAgenda:\n1.\n2.\n\nKeputusan:\n\nTindak lanjut:",
+    "src": "b80d431cd0"
   },
   "회의실 A": {
     "v": "Ruang A",

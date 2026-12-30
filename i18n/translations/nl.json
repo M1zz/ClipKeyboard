@@ -13165,9 +13165,9 @@
     "v": "Ik ben ongeveer 10 minuten later bij de vergadering. Excuses daarvoor.",
     "src": "a21827826f"
   },
-  "회의록 - {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
-    "v": "Notulen - {datum}\nAanwezig: {aanwezigen}\n\nAgenda:\n1.\n2.\n\nBesluiten:\n\nActiepunten:",
-    "src": "87d226215a"
+  "회의록: {날짜}\n참석: {참석자}\n\n안건:\n1.\n2.\n\n결정사항:\n\n액션 아이템:": {
+    "v": "Notulen: {datum}\nAanwezig: {aanwezigen}\n\nAgenda:\n1.\n2.\n\nBesluiten:\n\nActiepunten:",
+    "src": "b80d431cd0"
   },
   "회의실 A": {
     "v": "Zaal A",
