@@ -10404,9 +10404,9 @@
     "v": "Po uložení vás seznam přesune tam, kde je fráze vidět. Pokud už je vidět, nic se nepohne",
     "src": "082ee3b7cf"
   },
-  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요.": {
-    "v": "Název a obrázek uložených odkazů uvidíte rovnou v seznamu.",
-    "src": "7f7329afcd"
+  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요. 링크마다 그 페이지를 한 번 불러와요.": {
+    "v": "Název a obrázek uložených odkazů uvidíte rovnou v seznamu. Každá stránka se načte jen jednou.",
+    "src": "9eac98c4db"
   },
   "저장할 때 카테고리를 고를 수 있어요. 그 자리에서 새 카테고리도 만들어요": {
     "v": "Při ukládání můžete vybrat kategorii nebo rovnou vytvořit novou",

@@ -9919,9 +9919,9 @@
     "v": "Sau khi lưu, danh sách sẽ đưa bạn đến vị trí có cụm từ đó. Nếu đã hiện sẵn thì màn hình không di chuyển",
     "src": "082ee3b7cf"
   },
-  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요.": {
-    "v": "Xem tiêu đề và hình của các liên kết đã lưu ngay trong danh sách.",
-    "src": "7f7329afcd"
+  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요. 링크마다 그 페이지를 한 번 불러와요.": {
+    "v": "Xem tiêu đề và hình của các liên kết đã lưu ngay trong danh sách. Mỗi trang chỉ được tải một lần.",
+    "src": "9eac98c4db"
   },
   "저장할 때 카테고리를 고를 수 있어요. 그 자리에서 새 카테고리도 만들어요": {
     "v": "Bạn có thể chọn danh mục khi lưu, và tạo danh mục mới ngay tại đó",

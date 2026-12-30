@@ -37,6 +37,13 @@ extension ClipKeyboardSpec {
               title: NSLocalizedString("동영상 단축어", comment: "Roadmap item: save a video as a shortcut and copy it from the keyboard"),
               detail: NSLocalizedString("자주 보내는 동영상을 담아 두고 키보드에서 누르면 복사돼요. 대화창에 붙여넣어 보내요.", comment: "Roadmap item detail: video shortcuts are copied, then pasted into the chat")),
 
+        // 미리 써 보기: 정식으로 낼 때 스위치를 걷어 내고 Pro 에 둔다(`LinkPreviewStore`).
+        .init(id: LinkPreviewStore.featureID, status: .building,
+              title: NSLocalizedString("링크 단축어 미리보기", comment: "Roadmap item: link previews"),
+              detail: NSLocalizedString("저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요. 링크마다 그 페이지를 한 번 불러와요.",
+                                        comment: "Roadmap item detail: link previews show the page title and image in the list; each linked page is loaded once"),
+              preview: true),
+
         // MARK: 다음에 만들어요
         .init(id: "snippet.video.sync", status: .planned,
               title: NSLocalizedString("다른 기기에서도 동영상 단축어", comment: "Roadmap item: sync video shortcuts' video files through iCloud"),
@@ -62,9 +69,6 @@ extension ClipKeyboardSpec {
         .init(id: "sync.conflict", status: .planned,
               title: NSLocalizedString("동기화가 엇갈릴 때 고르는 화면", comment: "Roadmap item: sync conflict picker"),
               detail: NSLocalizedString("두 기기에서 같은 단축어를 고쳤을 때 어느 쪽을 남길지 직접 골라요.", comment: "Roadmap item detail: sync conflict picker")),
-        .init(id: "link.preview", status: .planned,
-              title: NSLocalizedString("링크 단축어 미리보기", comment: "Roadmap item: link previews"),
-              detail: NSLocalizedString("저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요.", comment: "Roadmap item detail: link previews")),
         .init(id: "siri-ai", status: .planned,
               title: NSLocalizedString("앱 이름 없이 Siri에게", comment: "Roadmap item: siri-ai"),
               detail: NSLocalizedString("Siri에게 앱 이름을 말하지 않아도 단축어를 찾아 바로 복사해요.", comment: "Roadmap item detail: siri-ai")),

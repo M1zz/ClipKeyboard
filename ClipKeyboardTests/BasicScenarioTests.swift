@@ -2080,4 +2080,59 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertFalse(plainJSON.contains("deviceOnly"))
     }
 
+    // MARK: - 링크 미리보기 (미리 써 보기)
+
+    /// 저장한 링크가 무슨 페이지인지 목록에서 알아본다. 스위치를 켠 사람만, 링크마다 한 번만 부른다.
+    @MainActor
+    func test_링크_미리보기는_켠_사람에게만_나오고_페이지를_한_번만_부른다() async throws {
+        // 1. 로드맵에 스위치가 있고, 켜기 전에는 꺼져 있다
+        let item = try XCTUnwrap(ClipKeyboardSpec.roadmap.first { $0.id == LinkPreviewStore.featureID })
+        XCTAssertTrue(item.preview)
+        XCTAssertEqual(item.status, .building)
+        XCTAssertFalse(LinkPreviewStore.isOn)
+
+        // 2. 링크 하나뿐인 단축어만 부른다. 보안 · 로그인 정보 · 집 안 기기 주소는 부르지 않는다
+        func link(_ value: String, secure: Bool = false) -> URL? {
+            LinkPreviewStore.link(in: Memo(title: "링크", value: value, isSecure: secure))
+        }
+        let url = try XCTUnwrap(link(" https://example.com/a?b=1\n"))
+        XCTAssertEqual(url.absoluteString, "https://example.com/a?b=1")
+        for other in ["여기 보세요 https://example.com", "http://example.com", "https://me:pw@example.com/", "https://192.168.0.1/",
+                      "https://nas.local/", "https://localhost/", "https://[::1]/", "https://", "example.com"] {
+            XCTAssertNil(link(other), other)
+        }
+        XCTAssertNil(link("https://example.com", secure: true))
+
+        // 3. 한꺼번에 물어도, 앱을 다시 켜도 페이지는 한 번만 부른다
+        let folder = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: folder) }
+        var calls = 0
+        let picture = UIGraphicsImageRenderer(size: CGSize(width: 20, height: 20)).image { $0.fill(CGRect(x: 0, y: 0, width: 20, height: 20)) }
+        let store = LinkPreviewStore(directory: folder) { _ in
+            calls += 1
+            await Task.yield()
+            return LinkPreview(title: "예시 페이지", image: picture)
+        }
+        async let first = store.preview(for: url)
+        async let second = store.preview(for: url)
+        let titles = await [first?.title, second?.title]
+        XCTAssertEqual(titles, ["예시 페이지", "예시 페이지"])
+        XCTAssertEqual(calls, 1)
+        XCTAssertNotNil(store.cached(url))
+
+        let reopened = LinkPreviewStore(directory: folder) { _ in calls += 1; return nil }
+        let saved = await reopened.preview(for: url)
+        XCTAssertEqual(saved?.title, "예시 페이지")
+        XCTAssertNotNil(saved?.image)
+        XCTAssertEqual(calls, 1)
+
+        // 4. 못 받으면 카드는 그대로고, 보일 때마다 다시 두드리지 않는다
+        let gone = try XCTUnwrap(link("https://example.com/gone"))
+        for _ in 0..<2 {
+            let missing = await reopened.preview(for: gone)
+            XCTAssertNil(missing)
+        }
+        XCTAssertEqual(calls, 2)
+    }
+
 }

@@ -193,6 +193,7 @@
 		5AAE55B3A09146619D7A38A7 /* ProBenefitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63C7CC7878D04F4491D10BC2 /* ProBenefitsView.swift */; };
 		5AE1C2D30001PHOTOTXT00000 /* PhotoTextPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE1C2D30002PHOTOTXT00000 /* PhotoTextPicker.swift */; };
 		A27D56DCB370D296C12A0209 /* PhotoSnippetMaker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17D56DCB370D296C12A0209 /* PhotoSnippetMaker.swift */; };
+		B27D56DCB370D296C12A0310 /* LinkPreviewStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B17D56DCB370D296C12A0310 /* LinkPreviewStore.swift */; };
 		5AE1C2D30001SMEAR0000000 /* SmearTextPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE1C2D30002SMEAR0000000 /* SmearTextPickerView.swift */; };
 		5AE1C2D30003PASTE0000001 /* PasteboardReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE1C2D30004PASTE0000002 /* PasteboardReader.swift */; };
 		5AE1C2D30005PASTE0000003 /* PasteboardReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE1C2D30004PASTE0000002 /* PasteboardReader.swift */; };
@@ -677,6 +678,7 @@
 		59F119CAE59775A57E44249A /* EditPattern.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EditPattern.swift; sourceTree = "<group>"; };
 		5AE1C2D30002PHOTOTXT00000 /* PhotoTextPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoTextPicker.swift; sourceTree = "<group>"; };
 		A17D56DCB370D296C12A0209 /* PhotoSnippetMaker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoSnippetMaker.swift; sourceTree = "<group>"; };
+		B17D56DCB370D296C12A0310 /* LinkPreviewStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkPreviewStore.swift; sourceTree = "<group>"; };
 		5AE1C2D30002SMEAR0000000 /* SmearTextPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmearTextPickerView.swift; sourceTree = "<group>"; };
 		5AE1C2D30004PASTE0000002 /* PasteboardReader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PasteboardReader.swift; sourceTree = "<group>"; };
 		5AE1C2D30007PHCAT0000002 /* PlaceholderCatalog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlaceholderCatalog.swift; sourceTree = "<group>"; };
@@ -1308,6 +1310,7 @@
 				58F8FBC02A13C9A400F5446E /* MemoStore.swift */,
 				BDEBF8F82F784128BD3AF5AB /* ClipboardHistoryStore.swift */,
 				450819E64ABC44D590D6E3BC /* ImageStore.swift */,
+				B17D56DCB370D296C12A0310 /* LinkPreviewStore.swift */,
 				VIDEOSTOREFILE0000000001 /* VideoStore.swift */,
 				TIMESAVEDFILE00000000001 /* TimeSavedModel.swift */,
 				TIMEEQUIVFILE00000000001 /* TimeEquivalent.swift */,
@@ -2162,6 +2165,7 @@
 				0D09EE54F35B63F09270E524 /* PhotoValuePicker.swift in Sources */,
 				5AE1C2D30001PHOTOTXT00000 /* PhotoTextPicker.swift in Sources */,
 				A27D56DCB370D296C12A0209 /* PhotoSnippetMaker.swift in Sources */,
+				B27D56DCB370D296C12A0310 /* LinkPreviewStore.swift in Sources */,
 				5AE1C2D30001SMEAR0000000 /* SmearTextPickerView.swift in Sources */,
 				0D09EE54F35B63F09270E526 /* ShortcutMartFillView.swift in Sources */,
 				0D09EE54F35B63F09270E525 /* ShortcutMartView.swift in Sources */,

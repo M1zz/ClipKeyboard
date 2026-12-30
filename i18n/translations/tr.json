@@ -10210,9 +10210,9 @@
     "v": "Kaydettikten sonra liste sizi o ifadenin göründüğü yere götürür. Zaten görünüyorsa ekran kaymaz",
     "src": "082ee3b7cf"
   },
-  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요.": {
-    "v": "Kayıtlı bağlantıların başlığını ve görselini listede hemen görün.",
-    "src": "7f7329afcd"
+  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요. 링크마다 그 페이지를 한 번 불러와요.": {
+    "v": "Kayıtlı bağlantıların başlığını ve görselini listede hemen görün. Her sayfa yalnızca bir kez yüklenir.",
+    "src": "9eac98c4db"
   },
   "저장할 때 카테고리를 고를 수 있어요. 그 자리에서 새 카테고리도 만들어요": {
     "v": "Kaydederken kategori seçebilirsiniz. Yenisini de oracıkta oluşturabilirsiniz",

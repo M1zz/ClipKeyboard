@@ -37,6 +37,29 @@ struct CardTextHalo: ViewModifier {
 
 // MARK: - Memo Image Background Helper
 
+/// 카드를 가득 채우는 사진 한 장. 글자가 읽히도록 위아래에 그늘을 깐다 - **사진이 있을 때만.**
+struct CardPhoto: View {
+    let image: UIImage
+    /// 그늘의 짙기(위 · 가운데 · 아래). 찍은 사진은 옅게, 흰 바탕이 많은 웹페이지 그림은 짙게.
+    var shade: [Double] = [0.15, 0, 0.45]
+
+    /// 흰 그림 위에서도 흰 글자가 읽히는 짙기.
+    static let pageShade: [Double] = [0.6, 0.35, 0.65]
+
+    var body: some View {
+        Color.clear
+            .overlay { Image(uiImage: image).resizable().scaledToFill() }
+            .overlay {
+                LinearGradient(
+                    colors: shade.map { .black.opacity($0) },
+                    startPoint: .top,
+                    endPoint: .bottom
+                )
+            }
+            .clipped()
+    }
+}
+
 /// 이미지 메모용 배경 뷰 - 로딩 중엔 회색 플레이스홀더, 완료 후 풀-블리드 표시
 /// 이미지 단축어 카드의 배경 - 사진과, 그 위에 글자가 읽히게 하는 그늘까지 함께 그린다.
 ///
@@ -76,15 +99,7 @@ struct MemoImageBackground: View {
             // 사진이 오기 전 자리 - 카드 표면색. 배경과 같은 계열이라 튀지 않는다.
             theme.surface
             if let image {
-                Image(uiImage: image)
-                    .resizable()
-                    .scaledToFill()
-                // 글자가 읽히도록 사진 위아래에 그늘 - **사진이 있을 때만.**
-                LinearGradient(
-                    colors: [.black.opacity(0.15), .clear, .black.opacity(0.45)],
-                    startPoint: .top,
-                    endPoint: .bottom
-                )
+                CardPhoto(image: image)
             } else {
                 Image(systemName: AppSymbol.photo)
                     .font(.title3)

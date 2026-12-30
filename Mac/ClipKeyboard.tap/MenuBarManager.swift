@@ -135,8 +135,18 @@ class MenuBarManager: NSObject {
     }
 
     #if DEBUG
-    /// 스크린샷 촬영 모드에서 아이콘을 누르지 않고 팝오버를 연다 (`MacShotMode`).
-    func debugOpenPopover() { openPopover() }
+    /// 스크린샷 촬영 모드에서 팝오버의 내용을 테두리 없는 창에 띄운다 (`MacShotMode`).
+    /// 진짜 팝오버는 메뉴 막대 아이콘에 매달려 있어, 아이콘이 가려졌거나 앱이 앞에 없으면 찍기 전에 닫힌다.
+    func debugOpenPopover() {
+        let window = NSWindow(contentViewController: makePopoverContentController())
+        window.styleMask = [.borderless]
+        window.isOpaque = false
+        window.backgroundColor = .clear
+        window.isReleasedWhenClosed = false
+        window.setContentSize(NSSize(width: 400, height: 500))
+        window.center()
+        window.orderFrontRegardless()
+    }
     #endif
 
     /// 우클릭 시 표시되는 경량 메뉴 (팝오버 대신 간단 액션만 노출).

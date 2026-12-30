@@ -13,6 +13,7 @@
 //     생성자 한 줄에 다 적혀 있고, 그게 이 파일이 존재하는 이유다.
 //
 
+import LeeoKit
 import SwiftUI
 
 struct MemoCardSurface: View {
@@ -49,6 +50,10 @@ struct MemoCardSurface: View {
     @Environment(\.appTheme) private var theme
     /// 설정 ▸ 손쉬운 사용 ▸ 디스플레이 및 텍스트 크기 ▸ 색상 없이 구별.
     @Environment(\.accessibilityDifferentiateWithoutColor) private var differentiateWithoutColor
+
+    /// 미리 써 보기: 링크 단축어에 그 페이지의 제목과 그림을 얹는다(`LinkPreviewStore`). 기본은 꺼짐.
+    @AppStorage(LeeoPreview.key(LinkPreviewStore.featureID)) private var linkPreviewOn = false
+    @State private var loadedLink: LinkPreview?
 
     init(memo: Memo,
          categories: [String],
@@ -91,11 +96,31 @@ struct MemoCardSurface: View {
         }
         // 기간이 지난 것은 흐리게. 쓸 수 없다는 것이 한눈에 보여야 한다.
         .opacity(memo.isExpired ? 0.45 : 1)
+        .task(id: linkURL) {
+            loadedLink = nil
+            // 순서 바꾸기 격자는 새로 부르지 않는다(이미 받은 것만 그린다)
+            guard let linkURL, !lightweight else { return }
+            loadedLink = await LinkPreviewStore.shared.preview(for: linkURL)
+        }
+    }
+
+    // MARK: - 링크 미리보기
+
+    private var linkURL: URL? {
+        linkPreviewOn ? LinkPreviewStore.link(in: memo) : nil
+    }
+
+    private var link: LinkPreview? {
+        guard let linkURL else { return nil }
+        return loadedLink ?? LinkPreviewStore.shared.cached(linkURL)
     }
 
     /// 카드 한 장의 얼굴.
     private func face(imageFileName: String, hasImage: Bool, minHeight: CGFloat) -> some View {
-        let onColor = isColored(hasImage: hasImage)
+        let link = self.link
+        // 페이지 그림도 사진 카드와 같은 규칙을 따른다(흰 글자, 그늘)
+        let hasPhoto = hasImage || link?.image != nil
+        let onColor = isColored(hasImage: hasPhoto)
 
         return VStack(alignment: .leading, spacing: 0) {
             if showsCueRow {
@@ -103,14 +128,21 @@ struct MemoCardSurface: View {
                 Spacer(minLength: 16)
             }
             titleRow(onColor: onColor)
-            if showsContentHint {
+            if let link, !showsCoin {
+                Spacer(minLength: 8)
+                Text(link.title)
+                    .font(.body)
+                    .lineLimit(1)
+                    .foregroundColor(onColor ? .white.opacity(0.85) : .secondary)
+                    .frame(height: ContentHintPreview.zoneHeight)
+            } else if showsContentHint {
                 Spacer(minLength: 8)
                 hintZone(onColor: onColor)
             }
         }
         // 유리 카드 글자 가독성 - 유리는 뒤 배경(사진·색)에 따라 글자가 묻힐 수 있어,
         // 글 내용 뒤에 은은한 할로를 깐다. 언제 까는지는 `textHaloColor` 참고.
-        .modifier(CardTextHalo(color: textHaloColor(hasImage: hasImage, onColor: onColor)))
+        .modifier(CardTextHalo(color: textHaloColor(hasImage: hasPhoto, onColor: onColor)))
         .padding(16)
         // 모든 메모 셀 동일 높이: 제목 2줄(최대 콘텐츠)보다 큰 값으로 floor를 잡아
         // 1줄·2줄 제목 모두 같은 높이로 정렬되게 한다. (제목은 2줄로 제한)
@@ -127,7 +159,11 @@ struct MemoCardSurface: View {
         //    색 정체성(즐겨찾기 분홍·카테고리 색)은 그대로다. 유리의 tint 로 내던 것을
         //    `cardBackground` 가 단색으로 낸다. 같은 규칙, 같은 색이다.
         .background {
-            cardBackground(imageFileName: imageFileName, hasImage: hasImage)
+            if let image = link?.image {
+                CardPhoto(image: image, shade: CardPhoto.pageShade)
+            } else {
+                cardBackground(imageFileName: imageFileName, hasImage: hasImage)
+            }
         }
         .clipShape(RoundedRectangle(cornerRadius: theme.radiusXl, style: .continuous))
         // 카드를 바탕에서 살짝 띄운다. 색이 없는 카드는 바탕과 같은 흰 면이라, 그림자가
@@ -370,6 +406,10 @@ struct MemoCardSurface: View {
     /// 그리드 셀 VoiceOver 합성 라벨 - 제목 + 상태(즐겨찾기/이미지/보안/템플릿/콤보/카테고리).
     static func accessibilityLabel(for memo: Memo, categories: [String]) -> String {
         var parts: [String] = [memo.title]
+        if LinkPreviewStore.isOn, let url = LinkPreviewStore.link(in: memo),
+           let page = LinkPreviewStore.shared.cached(url)?.title {
+            parts.append(page)
+        }
         if memo.isFavorite { parts.append(NSLocalizedString("즐겨찾기", comment: "Category: favorites")) }
         if memo.contentType == .image || memo.contentType == .mixed {
             parts.append(NSLocalizedString("이미지 단축어", comment: "VoiceOver: image memo badge"))

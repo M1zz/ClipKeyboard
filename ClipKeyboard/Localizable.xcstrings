@@ -366662,145 +366662,145 @@
         }
       }
     },
-    "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요." : {
-      "comment" : "Roadmap item detail: link previews",
+    "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요. 링크마다 그 페이지를 한 번 불러와요." : {
+      "comment" : "Roadmap item detail: link previews show the page title and image in the list; each linked page is loaded once",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "اعرض عنوان الروابط المحفوظة وصورتها مباشرةً في القائمة."
+            "value" : "اعرض عنوان الروابط المحفوظة وصورتها مباشرةً في القائمة. تُحمَّل كل صفحة مرة واحدة فقط."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Název a obrázek uložených odkazů uvidíte rovnou v seznamu."
+            "value" : "Název a obrázek uložených odkazů uvidíte rovnou v seznamu. Každá stránka se načte jen jednou."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se titel og billede på gemte links direkte på listen."
+            "value" : "Se titel og billede på gemte links direkte på listen. Hver side indlæses kun én gang."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Titel und Bild gespeicherter Links siehst du direkt in der Liste."
+            "value" : "Titel und Bild gespeicherter Links siehst du direkt in der Liste. Jede verlinkte Seite wird einmal geladen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δείτε τον τίτλο και την εικόνα των αποθηκευμένων συνδέσμων απευθείας στη λίστα."
+            "value" : "Δείτε τον τίτλο και την εικόνα των αποθηκευμένων συνδέσμων απευθείας στη λίστα. Κάθε σελίδα φορτώνεται μία φορά."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "See the title and image of saved links right in the list."
+            "value" : "See the title and image of saved links right in the list. Each linked page is loaded once."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ve el título y la imagen de tus enlaces guardados directo en la lista."
+            "value" : "Ve el título y la imagen de tus enlaces guardados directo en la lista. Cada página se carga una sola vez."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Näet tallennettujen linkkien otsikon ja kuvan suoraan luettelossa."
+            "value" : "Näet tallennettujen linkkien otsikon ja kuvan suoraan luettelossa. Jokainen sivu ladataan vain kerran."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le titre et l’image des liens enregistrés s’affichent directement dans la liste."
+            "value" : "Le titre et l’image des liens enregistrés s’affichent directement dans la liste. Chaque page n’est chargée qu’une seule fois."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Judul dan gambar tautan tersimpan langsung tampil di daftar."
+            "value" : "Judul dan gambar tautan tersimpan langsung tampil di daftar. Setiap halaman dimuat satu kali saja."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vedi il titolo e l'immagine dei link salvati direttamente nell'elenco."
+            "value" : "Vedi il titolo e l'immagine dei link salvati direttamente nell'elenco. Ogni pagina viene caricata una sola volta."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保存したリンクのタイトルと画像を、一覧でそのまま確認できます。"
+            "value" : "保存したリンクのタイトルと画像を、一覧でそのまま確認できます。リンク先のページはそれぞれ一度だけ読み込みます。"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se tittel og bilde for lagrede lenker rett i listen."
+            "value" : "Se tittel og bilde for lagrede lenker rett i listen. Hver side lastes inn bare én gang."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zie de titel en afbeelding van bewaarde links direct in de lijst."
+            "value" : "Zie de titel en afbeelding van bewaarde links direct in de lijst. Elke pagina wordt één keer geladen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tytuł i obraz zapisanych linków zobaczysz od razu na liście."
+            "value" : "Tytuł i obraz zapisanych linków zobaczysz od razu na liście. Każda strona jest wczytywana tylko raz."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Veja o título e a imagem dos links salvos direto na lista."
+            "value" : "Veja o título e a imagem dos links salvos direto na lista. Cada página é carregada uma única vez."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Название и картинка сохранённых ссылок видны прямо в списке."
+            "value" : "Название и картинка сохранённых ссылок видны прямо в списке. Каждая страница загружается один раз."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Titel och bild för sparade länkar visas direkt i listan."
+            "value" : "Titel och bild för sparade länkar visas direkt i listan. Varje sida läses in bara en gång."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ดูชื่อและรูปของลิงก์ที่บันทึกได้ในรายการเลย"
+            "value" : "ดูชื่อและรูปของลิงก์ที่บันทึกได้ในรายการเลย แต่ละหน้าจะโหลดเพียงครั้งเดียว"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kayıtlı bağlantıların başlığını ve görselini listede hemen görün."
+            "value" : "Kayıtlı bağlantıların başlığını ve görselini listede hemen görün. Her sayfa yalnızca bir kez yüklenir."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Xem tiêu đề và hình của các liên kết đã lưu ngay trong danh sách."
+            "value" : "Xem tiêu đề và hình của các liên kết đã lưu ngay trong danh sách. Mỗi trang chỉ được tải một lần."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在列表中直接显示已保存链接的标题和图片。"
+            "value" : "在列表中直接显示已保存链接的标题和图片。每个链接的网页只会加载一次。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在列表中直接顯示已儲存連結的標題和圖片。"
+            "value" : "在列表中直接顯示已儲存連結的標題和圖片。每個連結的網頁只會載入一次。"
           }
         }
       }

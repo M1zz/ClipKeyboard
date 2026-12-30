@@ -10404,9 +10404,9 @@
     "v": "Po zapisaniu lista przeniesie Cię do miejsca, gdzie widać tę frazę. Jeśli już ją widać, nic się nie przesuwa",
     "src": "082ee3b7cf"
   },
-  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요.": {
-    "v": "Tytuł i obraz zapisanych linków zobaczysz od razu na liście.",
-    "src": "7f7329afcd"
+  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요. 링크마다 그 페이지를 한 번 불러와요.": {
+    "v": "Tytuł i obraz zapisanych linków zobaczysz od razu na liście. Każda strona jest wczytywana tylko raz.",
+    "src": "9eac98c4db"
   },
   "저장할 때 카테고리를 고를 수 있어요. 그 자리에서 새 카테고리도 만들어요": {
     "v": "Przy zapisie możesz wybrać kategorię, a nową utworzysz od razu",

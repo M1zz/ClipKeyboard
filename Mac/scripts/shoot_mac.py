@@ -26,6 +26,7 @@ import make_demo_data  # noqa: E402  (데모 단축어 · 클립보드 · 카테
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "docs", "screenshots", "raw")
+RTL = {"ar"}
 
 # (파일 이름, 촬영 모드 화면, 창 크기(pt): None 이면 앱이 정한 크기)
 SCREENS = [
@@ -75,6 +76,9 @@ def shoot(app, locale):
     os.makedirs(out_dir, exist_ok=True)
     binary = os.path.join(app, "Contents", "MacOS", "ClipKeyboard.tap")
     base = [binary, "-AppleLanguages", f"({locale})"] + demo_args(locale)
+    if locale in RTL:
+        # 맥에서 언어를 아랍어로 바꾸면 시스템이 이 둘을 함께 적는다. 언어만 넘기면 화면이 왼쪽부터 놓인다
+        base += ["-AppleTextDirection", "YES", "-NSForceRightToLeftWritingDirection", "YES"]
     for name, screen, size in SCREENS:
         args = base + ["-ClipShotScreen", screen]
         if size:

@@ -9927,9 +9927,9 @@
     "v": "Setelah disimpan, daftar membawa Anda ke tempat Frasa itu terlihat. Jika sudah terlihat, layar tidak bergeser",
     "src": "082ee3b7cf"
   },
-  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요.": {
-    "v": "Judul dan gambar tautan tersimpan langsung tampil di daftar.",
-    "src": "7f7329afcd"
+  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요. 링크마다 그 페이지를 한 번 불러와요.": {
+    "v": "Judul dan gambar tautan tersimpan langsung tampil di daftar. Setiap halaman dimuat satu kali saja.",
+    "src": "9eac98c4db"
   },
   "저장할 때 카테고리를 고를 수 있어요. 그 자리에서 새 카테고리도 만들어요": {
     "v": "Pilih kategori saat menyimpan, dan buat kategori baru langsung di sini",

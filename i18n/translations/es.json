@@ -10210,9 +10210,9 @@
     "v": "Al guardar, la lista te lleva a donde se ve esa frase. Si ya se ve, no se mueve nada",
     "src": "082ee3b7cf"
   },
-  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요.": {
-    "v": "Ve el título y la imagen de tus enlaces guardados directo en la lista.",
-    "src": "7f7329afcd"
+  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요. 링크마다 그 페이지를 한 번 불러와요.": {
+    "v": "Ve el título y la imagen de tus enlaces guardados directo en la lista. Cada página se carga una sola vez.",
+    "src": "9eac98c4db"
   },
   "저장할 때 카테고리를 고를 수 있어요. 그 자리에서 새 카테고리도 만들어요": {
     "v": "Elige una categoría al guardar, o crea una nueva ahí mismo",

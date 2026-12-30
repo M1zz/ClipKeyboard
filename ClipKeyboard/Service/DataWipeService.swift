@@ -122,6 +122,11 @@ enum DataWipeService {
             }
         }
 
+        // ②-2 링크 미리보기로 받아 둔 제목과 그림 (`LinkPreviewStore`). 무엇을 저장했는지의 흔적이다.
+        #if os(iOS)
+        try? fm.removeItem(at: LinkPreviewStore.defaultDirectory)
+        #endif
+
         // ③ App Group UserDefaults
         if let group = AppGroup.defaults {
             for key in groupKeys { group.removeObject(forKey: key) }

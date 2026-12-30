@@ -10210,9 +10210,9 @@
     "v": "Etter lagring tar listen deg dit frasen vises. Vises den allerede, flyttes ingenting",
     "src": "082ee3b7cf"
   },
-  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요.": {
-    "v": "Se tittel og bilde for lagrede lenker rett i listen.",
-    "src": "7f7329afcd"
+  "저장한 링크의 제목과 그림을 목록에서 바로 보여 줘요. 링크마다 그 페이지를 한 번 불러와요.": {
+    "v": "Se tittel og bilde for lagrede lenker rett i listen. Hver side lastes inn bare én gang.",
+    "src": "9eac98c4db"
   },
   "저장할 때 카테고리를 고를 수 있어요. 그 자리에서 새 카테고리도 만들어요": {
     "v": "Velg kategori når du lagrer, og lag en ny med en gang",
