@@ -20,8 +20,11 @@ final class QALocaleTests: XCTestCase {
     // MARK: - 화면 돌기
 
     private func walk(_ locale: QALocale) throws {
+        // 임시함 탭은 복사한 것이 있어야 선다. 바깥에서 복사한 글을 하나 두고 켠다.
+        _ = QA.copyInAnotherApp("qa.locale@example.com")
         let app = QA.makeApp(locale, extra: ["-snippetsTabStyle.v1", "list"])
         app.launch()
+        QA.allowSystemAlert(timeout: 3)
         XCTAssertTrue(app.wait(for: .runningForeground, timeout: 30), "\(locale.code) 에서 앱이 뜨지 않았다")
         QA.dismissLaunchPrompt(app, locale)
         sleep(2)
@@ -99,6 +102,16 @@ final class QALocaleTests: XCTestCase {
             app.swipeUp(); sleep(1)
         }
 
+        // 키보드 미리보기 판: 판을 실행 인자로 정해 다시 켠다(머리 단추는 인자로 못박은 판을 바꾸지 못한다).
+        app.terminate()
+        let stage = QA.makeApp(locale, extra: ["-snippetsTabStyle.v1", "keyboard"])
+        stage.launch()
+        XCTAssertTrue(stage.wait(for: .runningForeground, timeout: 30))
+        QA.dismissLaunchPrompt(stage, locale)
+        sleep(2)
+        QA.dump(stage, "locale-\(locale.code)-stage", in: self)
+        hits += QALocaleCheck.problems(in: stage, locale: locale).map { "[stage] \($0)" }
+
         let joined = hits.joined(separator: "\n")
         QA.note("locale-\(locale.code)-hits", joined, in: self)
         XCTAssertTrue(hits.isEmpty, "\(locale.code) 에서 번역 안 된 글 \(hits.count)건:\n\(joined)")
@@ -125,11 +138,11 @@ enum QALocaleCheck {
     }
 
     static func isUserData(_ s: String) -> Bool {
-        // 시험이 만든 단축어는 꼬리표 숫자(5자리 이상)를 단다. 첫 실행에 한국어로 만들어진 카테고리 '업무' 도 사용자 데이터다.
-        s.range(of: "[0-9]{5,}", options: .regularExpression) != nil || s.contains("업무")
+        // 시험이 만든 단축어는 꼬리표 숫자(5자리 이상)를 단다. 첫 실행에 한국어로 만들어진 카테고리 '업무' · '개인' 도 사용자 데이터다.
+        s.range(of: "[0-9]{5,}", options: .regularExpression) != nil || s.contains("업무") || s == "개인"
             || s.contains("@example.com")
             // 다른 QA 시험이 한국어로 넣어 둔 본문(임시함 · 미리보기에 그대로 보인다)
-            || ["안녕하세요 민수님", "단추 시험 본문", "곧바로 누른 글", "받는 분", "고칠 내용", "다시 켜도 남아야"].contains { s.contains($0) }
+            || ["배송지", "씨앗 본문", "탐색 본문", "쿠폰 본문", "잠금과 무관한 글", "잠금 전에 있던 글", "테헤란로", "종류", "안녕하세요 민수님", "단추 시험 본문", "곧바로 누른 글", "받는 분", "고칠 내용", "다시 켜도 남아야"].contains { s.contains($0) }
     }
 
     static func problems(in app: XCUIApplication, locale: QALocale) -> [String] {

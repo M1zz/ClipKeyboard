@@ -43,6 +43,7 @@ enum QA {
     static let paid = ["-clipkeyboard_is_pro", "YES"]
 
     static func makeApp(_ locale: QALocale, paid: Bool = true, extra: [String] = []) -> XCUIApplication {
+        XCUIDevice.shared.orientation = .portrait
         let app = XCUIApplication()
         app.launchArguments += locale.arguments + returningUser + (paid ? Self.paid : []) + extra
         return app
@@ -50,7 +51,7 @@ enum QA {
 
     /// 실행 1초 뒤 뜰 수 있는 새 소식 안내를 닫는다.
     static func dismissLaunchPrompt(_ app: XCUIApplication, _ locale: QALocale) {
-        let labels = ["나중에", "Later", "Not Now", "لاحقًا", "ليس الآن"]
+        let labels = ["나중에", "Later", "Not Now", "Not now", "لاحقًا", "ليس الآن"]
         for label in labels {
             let b = app.buttons[label].firstMatch
             if b.waitForExistence(timeout: label == labels.first ? 3 : 0.3), b.isHittable { b.tap(); return }
@@ -91,18 +92,28 @@ enum QA {
         return true
     }
 
-    private final class Box: @unchecked Sendable { var value: String? }
+    /// 다른 앱에서 복사한 것처럼 클립보드에 글을 둔다. 뒤에 있는 앱의 클립보드 쓰기는 조용히 버려질 수 있어
+    /// 시험 앱을 잠시 앞에 세우고 쓴다. 읽어 봐서 들어간 것까지 확인한다.
+    static func copyInAnotherApp(_ text: String) -> Bool {
+        let runner = XCUIApplication(bundleIdentifier: Bundle.main.bundleIdentifier ?? "")
+        runner.activate()
+        _ = runner.wait(for: .runningForeground, timeout: 5)
+        sleep(1)
+        UIPasteboard.general.string = text
+        sleep(1)
+        return UIPasteboard.general.string == text
+    }
 
-    /// 클립보드를 읽는다. 실기기에서는 읽을 때 허용 창이 떠서 읽기가 멈추므로, 다른 줄기에서 읽고 여기서 허용을 누른다.
-    static func readPasteboard() -> String? {
-        let box = Box()
-        let done = DispatchSemaphore(value: 0)
-        DispatchQueue.global().async { box.value = UIPasteboard.general.string; done.signal() }
-        for _ in 0..<8 {
-            if done.wait(timeout: .now() + 1.0) == .success { return box.value }
-            allowSystemAlert(timeout: 0.5)
-        }
-        return box.value
+    /// 지금 클립보드에 든 글: 새 단축어 화면의 붙여넣기 단추로 내용 칸에 넣어 읽는다(한국어 화면).
+    /// 시험 앱이 직접 읽으면 "Operation not authorized" 로 막혀 nil 이 나오고, nil 은 "비었다" 와 구별되지 않는다.
+    static func pasteboardViaApp(_ app: XCUIApplication) -> String? {
+        QAFlow.openNewShortcut(app)
+        let paste = app.buttons["붙여넣기"].firstMatch
+        XCTAssertTrue(paste.waitForExistence(timeout: 5), "새 단축어 화면에 붙여넣기 단추가 없다")
+        paste.tap()
+        allowPaste()
+        sleep(1)
+        return QAFlow.bodyField(app).value as? String
     }
 
     /// 다른 앱에서 붙여넣기를 허용할지 묻는 시스템 창이 뜨면 허용한다.

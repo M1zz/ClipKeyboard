@@ -266,6 +266,8 @@ final class QACoreTests: XCTestCase {
         app = XCUIApplication()
         app.launchArguments += QALocale.ko.arguments + ["-snippetsTabStyle.v1", "list"]
         app.launch()
+        // 인자가 없으면 첫 안내가 선다(2026-12 새 안내). 사람처럼 끝까지 지나간다.
+        XCTAssertGreaterThanOrEqual(QAFirstRunTests.passGuide(app), 0, "첫 안내에서 첫 화면까지 가지 못했다")
         QA.dismissLaunchPrompt(app, .ko)
         sleep(2)
         QA.dump(app, "core-noflags-home", in: self)

@@ -107,7 +107,7 @@ final class QAButtonTests: XCTestCase {
         else if app.buttons["키보드 화면"].firstMatch.exists && app.debugDescription != before { app.buttons["키보드 화면"].firstMatch.tap(); sleep(1) }
 
         // + 메뉴 항목
-        for item in ["단축어 마트", "한번에 많은", "빈칸 관리"] {
+        for item in ["단축어 마트", "한번에 많은", "빈칸 관리", "사진 골라서"] {
             let add = app.buttons["단축어 추가"].firstMatch
             guard add.waitForExistence(timeout: 5) else { log.append("✗ + 가 사라졌다"); break }
             add.tap(); sleep(1)

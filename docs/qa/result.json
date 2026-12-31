@@ -1,49 +1,444 @@
 {
-  "date": "2026-12-14",
-  "commit": "57d6b987",
-  "device": "iPhone 16 Plus (실기기, iOS 27.2.1)",
+  "date": "2027-01-01",
+  "commit": "de3263a5",
+  "device": "iPhone 16 Plus 시뮬레이터 (iOS 27.0)",
+  "locales": [
+    "ko",
+    "en-US"
+  ],
   "verdict": "needs-human",
-  "passed": 15,
-  "failed": 1,
-  "skipped": 1,
+  "passed": 33,
+  "failed": 2,
+  "skipped": 8,
   "bugs": [
     {
-      "id": "tap-opens-menu-on-new-card",
-      "title": "방금 만든 카드를 한 번 누르면 복사 대신 메뉴가 뜬다 (설정은 꺼짐, 안내는 '탭하면 바로 복사돼요'). 앱 탓인지 자동 시험 탓인지 손으로 가려야 함",
-      "severity": "high",
+      "id": "address-not-classified",
+      "title": "복사한 주소를 주소로 알아보지 못한다. 스토어 설명은 알아본다고 한다",
+      "severity": "medium",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testAddressesAreClassified",
+      "shot": "docs/qa/shots/bug-address-not-classified.jpg"
+    },
+    {
+      "id": "reorder-handle-covers-title",
+      "title": "순서 바꾸기 화면에서 이동 손잡이가 카드 이름 첫 글자와 자물쇠를 덮는다",
+      "severity": "low",
+      "locale": "all",
+      "test": "ClipKeyboardUITests/QAButtonTests/testHomeButtons",
+      "shot": "docs/qa/shots/bug-reorder-handle-covers-title.jpg"
+    },
+    {
+      "id": "stack-cancel-card-faded",
+      "title": "스택 묶기를 그만두면 끌었던 카드가 흐린 채로 남는다",
+      "severity": "low",
+      "locale": "all",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testStackInsertsInOrder",
+      "shot": "docs/qa/shots/bug-stack-cancel-card-stays-faded.jpg"
+    },
+    {
+      "id": "select-circle-covers-badge",
+      "title": "여러 개 고르기 화면에서 고르기 동그라미가 남은 수 표시와 긴 이름 끝에 겹친다",
+      "severity": "low",
+      "locale": "all",
+      "test": "ClipKeyboardUITests/QAButtonTests/testHomeButtons",
+      "shot": "docs/qa/shots/bug-select-circle-covers-badge.jpg"
+    },
+    {
+      "id": "en-terms-differ",
+      "title": "영어 낱말이 갈린다: 임시함 탭은 To Sort 인데 릴리즈 노트는 inbox, 설정의 보관함도 Inbox. 단축어는 Snippet 인데 마트만 Shortcut Mart",
+      "severity": "low",
+      "locale": "en-US",
+      "test": "ClipKeyboardUITests/QALocaleTests/testEnglish"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "newuser-editor-no-cancel",
+      "title": "처음 쓰는 사람의 만들기 화면에 취소 · 닫기 단추가 없다. 끌어내리면 닫힌다",
+      "severity": "low",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAFirstRunTests/testNewUserKorean",
+      "shot": "docs/qa/shots/bug-newuser-editor-no-cancel.jpg"
+    },
+    {
+      "id": "tap-hint-close-26pt",
+      "title": "탭하면 바로 복사돼요 띠의 닫기가 26pt 로 작다 (지난번 10~16pt 보다는 커졌다)",
+      "severity": "low",
+      "locale": "all",
+      "test": ""
+    }
+  ],
+  "failures": [
+    {
+      "feature": "복사한 글 자동 분류",
+      "what": "전화번호 · 카드번호 · IBAN 은 임시함에서 종류 표시가 붙었는데, 주소만 보통 글로 남았다",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testCopiesAreClassified",
+      "locale": "ko"
+    },
+    {
+      "feature": "복사한 주소 알아보기",
+      "what": "한국 주소 넷과 미국 주소 하나를 복사했는데 다섯 다 임시함에서 보통 글 표시로 남았다",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testAddressesAreClassified",
+      "locale": "ko"
+    }
+  ],
+  "notChecked": [
+    "다른 앱에서 복사한 글 모으기: 시뮬레이터가 붙여넣기 허용 창을 띄우지 못하고 거절해 확인하지 못했다. 앱이 읽으려 한 것은 기록으로 봤다",
+    "다른 앱 안에서 키보드 쓰기: 키보드를 켜는 것이 시스템 설정이라 건드리지 않았고, 화면 시험이 다른 앱 안의 키보드를 다루지 못한다. 앱 안 미리보기로만 봤다",
+    "보안 단축어 풀기: 실물 얼굴이나 기기 암호가 필요하다. 잠겨서 인증을 묻는 데까지만 봤다",
+    "카메라로 찍어 만들기: 시뮬레이터에 카메라가 없다. 사진 보관함에서 고르는 길로만 봤다",
+    "iCloud 백업과 기기 간 동기화: iCloud 계정과 기기 두 대가 필요하다",
+    "결제 · 선물 · 응원: 실제 결제라 누르지 않았다",
+    "만료 알림 · 하루 전 알림: 날짜를 넘겨야 도착한다. 만료일이 저장되는 데까지만 봤다",
+    "나머지 언어 23개: 이번 범위 밖이라 보지 않았다",
+    "위젯 · 제어센터 · Siri 단축어 · 공유 확장 · 아이패드 · 맥 앱",
+    "단축어를 100번 넣은 뒤의 무료 한도 화면",
+    "설정 안쪽 둘째 단계의 단추와 스위치 대부분"
+  ],
+  "checks": [
+    {
+      "area": "핵심 기능",
+      "feature": "첫 안내와 첫 단축어",
+      "what": "새로 깐 앱에서 첫 안내를 끝까지 지나 내 단축어를 만들고 한 번 눌러 복사한 뒤, 강제로 껐다 켜니 안내가 되풀이되지 않고 단축어가 남아 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAFirstRunTests/testNewUserKorean"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "카드 한 번 눌러 복사",
+      "what": "지난번 실패를 다시 봤다. 방금 만든 카드를 바로, 그리고 3초 뒤에 한 번 눌렀고 두 번 다 메뉴가 뜨지 않았다",
+      "result": "pass",
       "locale": "ko",
       "test": "ClipKeyboardUITests/QACoreTests/testTapRightAfterCreateCopies"
     },
     {
-      "id": "decorative-icon-system-labels",
-      "title": "꾸밈 아이콘에 시스템 이름(Time Machine, Itunes U, Macbook)이 VoiceOver 로 읽힌다",
-      "severity": "low",
-      "locale": "all",
-      "test": "ClipKeyboardUITests/QALocaleTests/testArabic"
+      "area": "핵심 기능",
+      "feature": "카드 한 번 눌러 복사",
+      "what": "지난번에 건너뛴 것을 다시 봤다. 실행 인자 없이 켜고 첫 안내를 지난 뒤 카드를 한 번 눌렀고 메뉴가 뜨지 않았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testTapCopiesWithoutLaunchFlags"
     },
     {
-      "id": "tiny-close-buttons",
-      "title": "첫 화면 안내 판의 닫기 단추가 10pt, 16pt 로 작다",
-      "severity": "low",
-      "locale": "all",
+      "area": "핵심 기능",
+      "feature": "카드 한 번 눌러 복사",
+      "what": "카드를 누르고 새 단축어 화면에서 붙여넣으니 그 카드의 글이 그대로 나왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testTapCopiesBody"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "템플릿 빈칸 채우기",
+      "what": "빈칸에 민수를 넣고 복사하니 \"안녕하세요 민수님\" 이 붙여넣어졌다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testTemplateFillsPlaceholder"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "키보드에서 단축어 넣기",
+      "what": "앱 안 키보드 미리보기에서 단축어 키를 누르니 입력칸에 내용이 들어갔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testKeyboardPreviewInsertsShortcut"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "넣은 글 되돌리기",
+      "what": "키보드 미리보기에서 넣은 글을 실행 취소로 한 번에 지웠다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testInsertedTextCanBeUndone"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "목록과 키보드 미리보기 오가기",
+      "what": "첫 화면 머리의 단추로 키보드 미리보기로 갔다가 목록으로 돌아왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testKeyboardButtonOpensStage"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "키보드로 한글 치기",
+      "what": "미리보기 키보드를 자판으로 바꿔 두벌식으로 치니 \"한글\" 이 조합돼 들어갔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/ClipKeyboardUITests/testTypingKeyboardComposesHangul"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "스택 만들고 순서대로 넣기",
+      "what": "카드를 다른 카드 위에 끌어 묶고, 키보드에서 두 번 누르니 두 값이 순서대로 들어갔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testStackInsertsInOrder"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "복사한 글 자동 분류",
+      "what": "전화번호 · 카드번호 · IBAN 은 임시함에서 종류 표시가 붙었는데, 주소만 보통 글로 남았다",
+      "result": "fail",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testCopiesAreClassified"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "복사한 주소 알아보기",
+      "what": "한국 주소 넷과 미국 주소 하나를 복사했는데 다섯 다 임시함에서 보통 글 표시로 남았다",
+      "result": "fail",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testAddressesAreClassified"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "다른 앱에서 복사한 글 모으기",
+      "what": "시뮬레이터가 붙여넣기 허용 창을 띄우지 못하고 거절해 확인하지 못했다. 앱이 읽으려 한 것은 기록으로 봤다",
+      "result": "skip",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testOutsideCopiesAreClassified"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "쓰면 지우기",
+      "what": "세 줄짜리 단축어를 두 번 누르니 첫 줄, 둘째 줄이 차례로 복사됐고 남은 수가 다시 켠 뒤에도 이어졌다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testUseAndEraseGivesOneLineEachTime"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "보안 단축어 잠금",
+      "what": "다시 켠 뒤에도 잠겨 있고, 눌러도 인증을 먼저 물으며 클립보드가 바뀌지 않았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testSecureSnippetNeedsAuthentication"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "사진 골라 단축어 만들기",
+      "what": "글자가 든 사진을 고르니 비밀번호와 전화번호를 찾아 줬고, 고른 전화번호가 다시 켠 뒤 단축어로 남았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testPhotoTextBecomesSnippet"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "단축어 찾기",
+      "what": "본문의 낱말로 찾으니 그 단축어만 나왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testSearchFindsByBody"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "무료로 쓰기",
+      "what": "결제하지 않은 상태로 단축어 12개를 만들었고 막히지 않았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testFreeUserCanMakeMoreThanTen"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "로그인 정보 알아보기",
+      "what": "아이디와 비밀번호를 두 줄로 넣고 이름 칸으로 옮기니 로그인으로 알아봤다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testLoginIsRecognized"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "단축어 마트",
+      "what": "마트에서 정산 요청을 고르고 이거 쓰기를 누르니 다시 켠 첫 화면에 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testMartItemLandsOnHome"
+    },
+    {
+      "area": "저장",
+      "feature": "단축어 만들기",
+      "what": "만든 단축어가 강제로 껐다 켠 목록에 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testCreatedShortcutSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "단축어 고치기",
+      "what": "고친 이름이 다시 켠 뒤에도 남고 옛 이름은 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testEditSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "단축어 지우기",
+      "what": "지운 단축어가 다시 켠 뒤 돌아오지 않았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testDeleteSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "템플릿 값 저장",
+      "what": "별을 눌러 저장한 값이 다시 켠 뒤 고를 수 있게 남았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testTemplateValueRememberedAfterRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "복사 기록",
+      "what": "복사한 이메일이 다시 켠 뒤에도 임시함에 있고 이메일 표시가 붙었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testCopiedEmailLandsInInboxAsEmail"
+    },
+    {
+      "area": "저장",
+      "feature": "설정 저장",
+      "what": "\"카드를 누르면 메뉴 열기\" 를 바꾼 것이 다시 켠 뒤에도 남았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QACoreTests/testSettingToggleSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "일괄 가져오기",
+      "what": "세 줄을 한꺼번에 넣으니 셋으로 나뉘어 임시함에 담겼고 다시 켠 뒤에도 남았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testBulkImportMakesSnippets"
+    },
+    {
+      "area": "저장",
+      "feature": "만료일 저장",
+      "what": "만료일을 켜고 저장한 것이 다시 켠 뒤 수정 화면에도 켜져 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testExpirySurvivesRelaunch"
+    },
+    {
+      "area": "다국어",
+      "feature": "한국어 화면",
+      "what": "첫 화면 · + 메뉴 · 만들기 · 임시함 · 설정 갈래 · 키보드 미리보기를 돌았고 키 이름 노출이나 죽은 화면이 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QALocaleTests/testKorean"
+    },
+    {
+      "area": "다국어",
+      "feature": "영어 화면",
+      "what": "같은 화면을 영어로 돌았고 한글이 섞이거나 키 이름이 보이는 곳이 없었다",
+      "result": "pass",
+      "locale": "en-US",
+      "test": "ClipKeyboardUITests/QALocaleTests/testEnglish"
+    },
+    {
+      "area": "다국어",
+      "feature": "영어 첫 안내",
+      "what": "영어로 새로 깐 앱에서 첫 안내를 끝까지 지났고 한글이 섞이지 않았다",
+      "result": "pass",
+      "locale": "en-US",
+      "test": "ClipKeyboardUITests/QAFirstRunTests/testNewUserEnglish"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 단추",
+      "what": "설정 여섯 갈래의 줄을 하나씩 눌러 열리고 돌아오는지 봤다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAButtonTests/testSettingsButtons"
+    },
+    {
+      "area": "버튼",
+      "feature": "첫 화면 단추",
+      "what": "+ 메뉴와 카드 메뉴의 항목을 하나씩 눌러 열리고 돌아오는지 봤다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAButtonTests/testHomeButtons"
+    },
+    {
+      "area": "버튼",
+      "feature": "단축어 만들기",
+      "what": "저장을 누르니 화면이 닫히고 첫 화면에 카드가 섰다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/ClipKeyboardUITests/testCreatingShortcutShowsItOnHome"
+    },
+    {
+      "area": "버튼",
+      "feature": "단축어 만들기",
+      "what": "만들고 나서도 첫 화면이 밀리지 않고 제자리에 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testListStaysInPlaceAfterCreate"
+    },
+    {
+      "area": "버튼",
+      "feature": "만들기 화면 접근성",
+      "what": "설명 없는 요소 · 작은 단추 자동 점검에 걸린 것이 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/ClipKeyboardUITests/testAddShortcutScreenPassesAccessibilityAudit"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "다른 앱 안에서 키보드 쓰기",
+      "what": "키보드를 켜는 것이 시스템 설정이라 건드리지 않았고, 화면 시험이 다른 앱 안의 키보드를 다루지 못한다. 앱 안 미리보기로만 봤다",
+      "result": "skip",
+      "locale": "",
       "test": ""
     },
     {
-      "id": "en-shortcuts-vs-snippet",
-      "title": "영어 빈 화면만 'shortcuts', 나머지는 'Snippet'",
-      "severity": "low",
-      "locale": "en-US",
+      "area": "핵심 기능",
+      "feature": "보안 단축어 풀기",
+      "what": "실물 얼굴이나 기기 암호가 필요하다. 잠겨서 인증을 묻는 데까지만 봤다",
+      "result": "skip",
+      "locale": "",
+      "test": ""
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "카메라로 찍어 만들기",
+      "what": "시뮬레이터에 카메라가 없다. 사진 보관함에서 고르는 길로만 봤다",
+      "result": "skip",
+      "locale": "",
+      "test": ""
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "iCloud 백업과 기기 간 동기화",
+      "what": "iCloud 계정과 기기 두 대가 필요하다",
+      "result": "skip",
+      "locale": "",
+      "test": ""
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "결제 · 선물 · 응원",
+      "what": "실제 결제라 누르지 않았다",
+      "result": "skip",
+      "locale": "",
+      "test": ""
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "만료 알림 · 하루 전 알림",
+      "what": "날짜를 넘겨야 도착한다. 만료일이 저장되는 데까지만 봤다",
+      "result": "skip",
+      "locale": "",
+      "test": ""
+    },
+    {
+      "area": "다국어",
+      "feature": "나머지 언어 23개",
+      "what": "이번 범위 밖이라 보지 않았다",
+      "result": "skip",
+      "locale": "",
       "test": ""
     }
-  ],
-  "notChecked": [
-    "QACoreTests/testTapCopiesWithoutLaunchFlags (안내 판이 카드를 가려 건너뜀)",
-    "나머지 22개 언어 (범위 밖)",
-    "ko, en-US 의 임시함 화면과 세 언어의 키보드 미리보기 판 그림",
-    "설정 안쪽 둘째 단계의 단추, 스위치 대부분",
-    "처음 쓰는 사람 흐름(온보딩, 튜토리얼), 무료 한도 화면",
-    "스택 만들기와 넣기",
-    "위젯, 제어센터, Siri 단축어, 공유 확장, 아이패드, 맥",
-    "사람: 다른 앱 안 키보드, 바깥에서 복사한 글의 분류, Face ID, 문자 인식(카메라), iCloud 백업과 동기화, 결제"
   ]
 }
