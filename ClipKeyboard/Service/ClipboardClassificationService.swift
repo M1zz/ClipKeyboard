@@ -80,7 +80,7 @@ class ClipboardClassificationService {
         guard !trimmed.isEmpty else { return (.text, 0.0) }
 
         // 높은 신뢰도·구체적인 패턴부터 순서대로 검사 (테이블 기반)
-        // v4.0: Korea-only detectors (detectVehiclePlate, detectAddress)는 우선순위에서 제거
+        // v4.0: Korea-only detector (detectVehiclePlate)는 우선순위에서 제거
         // 글로벌 IBAN/SWIFT/VAT/Crypto/PayPal 우선 배치
         let detectors: [(String) -> (type: ClipboardItemType, confidence: Double)?] = [
             detectIBAN,            // 가장 엄격 (mod-97 체크섬)
@@ -99,6 +99,7 @@ class ClipboardClassificationService {
             detectPhoneStrong,     // E.164 + 한국 010 등 신뢰도 높은 패턴만
             detectBankAccount,     // 한국 전화번호 형식과 겹치는 약한 phone 패턴 전에 시도
             detectPhoneWeak,       // 일반 10~15자리 숫자 (계좌번호 안 매치된 경우만)
+            detectAddress,         // 번호 모양이 모두 아닐 때만
             detectName
         ]
 
@@ -338,8 +339,10 @@ class ClipboardClassificationService {
         return nil
     }
 
-    // NOTE: detectAddress는 v4.0에서 자동분류 우선순위에서 제거됨 (한국 주소 키워드 기반).
-    //       'address' enum case는 사용자 수동 카테고리로 여전히 사용 가능.
+    /// 우편 주소. 단축어 제안과 같은 눈으로 본다 — 한쪽만 알아보면 같은 글을 두 가지로 부르게 된다.
+    private func detectAddress(_ text: String) -> (ClipboardItemType, Double)? {
+        ShortcutSuggester.looksLikeAddress(text) ? (.address, 0.8) : nil
+    }
 
     // MARK: - v4.0 Global Detectors
 
