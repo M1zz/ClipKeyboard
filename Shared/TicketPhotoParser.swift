@@ -214,6 +214,10 @@ enum TicketPhotoParser {
             // 여러 장이면 모두 적는다.
             if !seats.isEmpty { return seats.joined(separator: ", ") }
         }
+        // "Section B  Row 12  Seat 7" 처럼 한 줄에 이어 적힌 영어 좌석
+        if let g = groups(#"(?i)(?:\b(?:section|sec\.?|block)\s*:?\s*([0-9A-Z]{1,6})[\s,·/|]+)?\brow\s*:?\s*([0-9A-Z]{1,4})[\s,·/|]+seats?\s*:?\s*(\d{1,3}[A-Z]?(?:\s*[-,&]\s*\d{1,3}(?![\d:]))*)"#, page.whole) {
+            return [g[0].isEmpty ? nil : "Section \(g[0])", "Row \(g[1])", "Seat \(g[2])"].compactMap { $0 }.joined(separator: ", ")
+        }
         guard let seat = page.value(.seat, where: hasDigit) else { return "" }
         if let car = page.value(.car, where: hasDigit) { return "\(car.contains("호차") ? car : car + "호차") \(seat)" }
         let section = page.value(.section, where: { $0.count <= 6 }), row = page.value(.row, where: { $0.count <= 4 })

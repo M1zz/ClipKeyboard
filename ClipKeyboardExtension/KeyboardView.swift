@@ -3276,7 +3276,11 @@ struct KeyboardView: View {
 
         let proceed = {
             if memo.contentType == .image || memo.contentType == .mixed {
-                copyImageToClipboard(memo: memo)
+                // 글도 담은 그림(티켓 · 기프티콘)은 글을 바로 넣고, 그림은 붙여넣을 수 있게 얹는다.
+                // 그림만 얹으면 "한 번 누르면 채운 칸이 모두 들어가요" 라는 담는 화면의 말과 다르다.
+                let entersText = memo.entersTextWithImage
+                if entersText { insertMemo(memo, bypassTemplate: bypassTemplate) }
+                copyImageToClipboard(memo: memo, textEntered: entersText)
                 return
             }
             if memo.isSecure {
@@ -3396,7 +3400,8 @@ struct KeyboardView: View {
     ///
     ///    파일 바이트를 그대로 건네면 펼치는 일도 인코딩도 없다.
     ///    자세한 것은 `docs/postmortem/KEYBOARD_IMAGE_MEMORY.md`.
-    private func copyImageToClipboard(memo: Memo) {
+    /// - Parameter textEntered: 글은 방금 입력창에 넣었는가. 그러면 그림만 얹는다(붙여넣을 때 글이 두 번 들어가지 않게).
+    private func copyImageToClipboard(memo: Memo, textEntered: Bool = false) {
         guard requireFullAccess() else { return }
         let fileName = memo.imageFileNames.first ?? memo.imageFileName ?? ""
         guard !fileName.isEmpty,
@@ -3404,11 +3409,11 @@ struct KeyboardView: View {
             print("⚠️ [KeyboardView] 이미지 로드 실패: \(memo.title)")
             return
         }
-        // 글도 있으면 **한 항목에 함께** 얹는다(앱의 `finalizeCopy` 와 같다). 받는 앱이 받을 수 있는 쪽을 가져간다.
-        // 예전에는 그림만 얹어서, 기프티콘처럼 번호를 같이 담은 단축어의 번호를 키보드에서 쓸 길이 없었다.
+        // 길게 눌러 복사만 할 때는 글도 **한 항목에 함께** 얹는다(앱의 `finalizeCopy` 와 같다).
+        // 받는 앱이 받을 수 있는 쪽을 가져간다.
         // 잠근 글과 빈칸이 남은 틀은 얹지 않는다. 여기는 인증도 빈칸 채우기도 거치지 않는다.
         var item: [String: Any] = [ImageStore.pasteboardType(fileName: fileName): data]
-        if memo.contentType == .mixed, !memo.isSecure, !memo.isTemplate, !memo.value.isEmpty {
+        if memo.entersTextWithImage, !textEntered {
             item[UTType.utf8PlainText.identifier] = memo.value
         }
         UIPasteboard.general.items = [item]
@@ -3422,7 +3427,8 @@ struct KeyboardView: View {
             NotificationCenter.postOnMain(
                 name: .addImageEntry,
                 object: fileName,
-                userInfo: ["memoId": memo.id]
+                // 글을 넣을 때 이미 쓴 것으로 셌다
+                userInfo: textEntered ? [:] : ["memoId": memo.id]
             )
         }
 
