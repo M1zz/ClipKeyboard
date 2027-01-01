@@ -50,6 +50,7 @@
 		0D09EE54F35B63F09270E524 /* PhotoValuePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 616238CD1282F3D06FC7E36B /* PhotoValuePicker.swift */; };
 		0D09EE54F35B63F09270E525 /* ShortcutMartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 616238CD1282F3D06FC7E36C /* ShortcutMartView.swift */; };
 		0D09EE54F35B63F09270E526 /* ShortcutMartFillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 616238CD1282F3D06FC7E36D /* ShortcutMartFillView.swift */; };
+		A7C41E5D2F9A1B0100000001 /* ShortcutSuggester.swift in Sources */ = {isa = PBXBuildFile; fileRef = E78B5D6AAF30BF07A6D5DAAE /* ShortcutSuggester.swift */; };
 		0FCFC953575E74E863112D19 /* ShortcutSuggester.swift in Sources */ = {isa = PBXBuildFile; fileRef = E78B5D6AAF30BF07A6D5DAAE /* ShortcutSuggester.swift */; };
 		10CDC9E02D7490C9C76EC7DA /* ConversionDictionaryFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBBF89BF05280384DFA22D47 /* ConversionDictionaryFile.swift */; };
 		11527193B51F40B39A530C1D /* MemoRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11527193B51F40B39A530C1C /* MemoRepository.swift */; };
@@ -1951,6 +1952,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A7C41E5D2F9A1B0100000001 /* ShortcutSuggester.swift in Sources */,
 				79189C2161849E1FC43FA3A5 /* DraftStore.swift in Sources */,
 				C0102202028AA53CCE22233C /* SavedDraft.swift in Sources */,
 				998F4EE389DA350FC510ECEA /* AppGroupListFile.swift in Sources */,
@@ -3113,7 +3115,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 4.6.0;
+				minimumVersion = 4.8.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

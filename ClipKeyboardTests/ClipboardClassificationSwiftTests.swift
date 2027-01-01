@@ -40,6 +40,25 @@ struct ClipboardClassificationSwiftTests {
         #expect(result.confidence > 0.0)
     }
 
+    @Test("우편 주소는 주소로 분류된다", arguments: [
+        "서울특별시 강남구 테헤란로 123",
+        "서울 마포구 월드컵북로 396",
+        "경기도 성남시 분당구 판교역로 235, 101동 202호",
+        "부산광역시 해운대구 우동 1408번지",
+        "1600 Amphitheatre Parkway, Mountain View, CA 94043",
+        "350 Fifth Avenue, New York"
+    ])
+    func classifiesAddresses(input: String) {
+        #expect(sut.classify(content: input).type == .address)
+    }
+
+    @Test("주소가 아닌 글은 주소가 되지 않는다", arguments: [
+        "서울 날씨 3도", "내일 강남구에서 만나요", "I have 3 meetings today", "010-1234-5678", "110-123-456789", "서울 가는 길 3시간"
+    ])
+    func keepsOtherTextOutOfAddresses(input: String) {
+        #expect(sut.classify(content: input).type != .address)
+    }
+
     // MARK: - 빈/랜덤 입력
 
     @Test("빈 문자열은 텍스트, confidence 0")

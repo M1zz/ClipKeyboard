@@ -1,6 +1,6 @@
 //
 //  ShortcutSuggester.swift
-//  ClipKeyboard / ClipKeyboardShareExtension / ClipKeyboardActionExtension
+//  ClipKeyboard / ClipKeyboardExtension / ClipKeyboardShareExtension / ClipKeyboardActionExtension
 //
 //  복사하거나 공유한 글을 보고 **단축어로 쓰기 좋은 모습**을 제안한다 - 순수 함수.
 //
@@ -9,8 +9,8 @@
 //  - 값: 쓸 때 걸리적거리는 것을 걷는다(앞뒤 공백 · `mailto:` · `tel:` · 링크의 추적 꼬리표).
 //  - 빈칸: 오늘 날짜가 든 글이면 그 자리를 `{날짜}` 로 바꿔, 내일 써도 맞는 글이 되게 한다.
 //
-//  ⚠️ 익스텐션은 메인 앱의 `ClipboardClassificationService` 를 못 쓴다(타겟이 다르다).
-//     그래서 여기는 Foundation 만 쓰고, 앱 · 공유 확장 · 동작 확장이 **같은 파일**을 컴파일한다.
+//  ⚠️ 공유 · 동작 확장은 메인 앱의 `ClipboardClassificationService` 를 못 쓴다(타겟이 다르다).
+//     그래서 여기는 Foundation 만 쓰고, 앱 · 키보드 · 공유 확장 · 동작 확장이 **같은 파일**을 컴파일한다.
 //     앱에서는 분류기가 더 많은 종류를 안다. 여기가 `.text` 라고 답하면 앱은 분류기의 이름을 쓴다
 //     (`ClipKeyboardListViewModel.clipboardSuggestion`).
 //
@@ -299,11 +299,18 @@ nonisolated enum ShortcutSuggester {
                                   category: "전화번호", isSensitive: false)
     }
 
+    /// 우편 주소로 보이는 글인가. 제안과 임시함 분류(`ClipboardClassificationService`)가 함께 쓴다.
+    ///
+    /// 시 · 도로 시작하는 한국 주소와 번지로 시작하는 영어 주소만 본다. 긴 글 속의 주소는 주소라고 하지 않는다.
+    static func looksLikeAddress(_ text: String) -> Bool {
+        guard text.count <= 120, text.components(separatedBy: .newlines).count <= 3 else { return false }
+        let korean = #"((서울|부산|대구|인천|광주|대전|울산|경기|강원|충북|충남|전북|전남|경북|경남|제주)\s|(특별시|광역시|특별자치시|[가-힣]+도|[가-힣]+시)\s?)[가-힣]+(구|군|시)\s?[가-힣0-9]+(로|길|동|읍|면)\s?\d"#
+        let english = #"\d+\s+[A-Za-z0-9 .]+\s(Street|St\.?|Avenue|Ave\.?|Road|Rd\.?|Boulevard|Blvd\.?|Drive|Dr\.?|Lane|Ln\.?|Parkway|Pkwy\.?)\b"#
+        return matches(korean, text) || matches(english, text)
+    }
+
     private static func address(_ text: String) -> ShortcutSuggestion? {
-        guard text.count <= 120, text.components(separatedBy: .newlines).count <= 3 else { return nil }
-        let korean = matches(#"(특별시|광역시|특별자치시|[가-힣]+도|[가-힣]+시)\s?[가-힣]+(구|군|시)\s?[가-힣0-9]+(로|길|동|읍|면)\s?\d"#, text)
-        let english = matches(#"\d+\s+[A-Za-z0-9 .]+\s(Street|St\.?|Avenue|Ave\.?|Road|Rd\.?|Boulevard|Blvd\.?|Drive|Dr\.?|Lane|Ln\.?)\b"#, text)
-        guard korean || english else { return nil }
+        guard looksLikeAddress(text) else { return nil }
         let name = NSLocalizedString("주소", comment: "Address")
         return ShortcutSuggestion(kind: .address,
                                   title: String(format: NSLocalizedString("내 %@", comment: "Suggested memo title: My <type>"), name),
