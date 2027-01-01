@@ -24,14 +24,25 @@ final class QAFirstRunTests: XCTestCase {
     /// 지나온 단계 수를 돌려준다(0 이면 안내가 뜨지 않은 것).
     static func passGuide(_ app: XCUIApplication, onStep: (Int) -> Void = { _ in }) -> Int {
         var steps = 0
+        var passed = Set<String>()
         for _ in 0..<20 {
             sleep(3)
             let tab = app.tabBars.buttons.firstMatch
             if tab.exists && tab.isHittable { return steps }
-            guard let b = app.buttons.allElementsBoundByIndex.first(where: { $0.exists && $0.isEnabled && $0.isHittable && $0.frame.minY > 300 }) else { continue }
+            let ready = app.buttons.allElementsBoundByIndex.filter { $0.exists && $0.isEnabled && $0.isHittable && $0.frame.minY > 300 }
+            // '더 알아보기' 목록이 덮고 있으면 머리의 닫기로 나온다.
+            let close = app.buttons["xmark"].firstMatch
+            if ready.isEmpty, close.exists, close.isHittable { onStep(steps); close.tap(); steps += 1; continue }
+            // 넓은 단추 아래에 단추가 더 있으면 키보드를 켜는 화면이다(2026.53.2). 처음에는 아래 것('더 알아보기' · '나중에 다시')으로 지나가 본다.
+            // 그러고도 같은 화면이면 위 단추를 눌러 시스템 설정에 갔다가, 아무것도 바꾸지 않고 앱으로 돌아온다.
+            guard let first = ready.first, let last = ready.last else { continue }
+            let fork = first.frame.width > 350 && ready.count > 1
+            let b = fork && !passed.contains(last.label) ? last : first
+            if fork { passed.insert(last.label) }
             onStep(steps)
             b.tap()
             QA.allowSystemAlert(timeout: 1)
+            if app.state != .runningForeground { app.activate() }
             steps += 1
         }
         return -1
@@ -97,5 +108,23 @@ final class QAFirstRunTests: XCTestCase {
     func testNewUserEnglish() throws {
         let hits = try guide(.en)
         XCTAssertTrue(hits.isEmpty, hits.joined(separator: "\n"))
+    }
+
+    /// 영어 첫 안내의 첫 단추 'Next' 를 손가락처럼 자리로 누르면 다음 장면으로 간다.
+    /// (XCUITest 가 눈에 보이는 단추를 누를 수 없다고 답한 적이 있어, 정말 안 눌리는지 가르려는 것.)
+    func testEnglishNextButtonRespondsToTouch() throws {
+        app = XCUIApplication()
+        app.launchArguments += QALocale.en.arguments
+        app.launch()
+        let next = app.buttons["Next"].firstMatch
+        guard next.waitForExistence(timeout: 30) else { throw XCTSkip("첫 안내가 뜨지 않았다. 앱을 지우고 다시 돌려야 한다") }
+        // 'Next' 는 처음부터 화면 계층에 있지만 눈에는 장면이 끝나야(약 10초) 나타난다. 다 나타난 뒤에 누른다.
+        sleep(15)
+        QA.note("first-en-next", "누를 수 있음(hittable): \(next.isHittable)", in: self)
+        QA.dump(app, "first-en-next-before", in: self)
+        next.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+        let gone = next.waitForNonExistence(timeout: 6)
+        QA.dump(app, "first-en-next-after", in: self)
+        XCTAssertTrue(gone, "'Next' 자리를 눌렀는데 다음 장면으로 넘어가지 않는다")
     }
 }

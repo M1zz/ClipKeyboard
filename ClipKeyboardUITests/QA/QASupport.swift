@@ -51,7 +51,7 @@ enum QA {
 
     /// 실행 1초 뒤 뜰 수 있는 새 소식 안내를 닫는다.
     static func dismissLaunchPrompt(_ app: XCUIApplication, _ locale: QALocale) {
-        let labels = ["나중에", "Later", "Not Now", "Not now", "لاحقًا", "ليس الآن"]
+        let labels = ["나중에", "다음에 할게요", "Later", "Not Now", "Not now", "لاحقًا", "ليس الآن"]
         for label in labels {
             let b = app.buttons[label].firstMatch
             if b.waitForExistence(timeout: label == labels.first ? 3 : 0.3), b.isHittable { b.tap(); return }

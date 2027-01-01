@@ -170,6 +170,29 @@ final class QAPromiseTests: XCTestCase {
         XCTAssertFalse(typed.exists, "실행 취소를 눌렀는데 넣은 글이 남아 있다")
     }
 
+    /// 미리보기 키보드를 자판으로 바꿔 두벌식으로 치면 "한글" 이 조합돼 들어간다.
+    /// (기존 시험 testTypingKeyboardComposesHangul 은 안내를 건너뛰는 인자가 모자라 안내 화면에 덮인다.)
+    func testKeyboardTypesHangul() throws {
+        app = QA.makeApp(.ko, extra: ["-snippetsTabStyle.v1", "keyboard", "-keyboardTypingLanguages.v1", "ko,en",
+                                      "-keyboardTypingCurrent.v1", "ko", "-keyboardKoreanLayout", "dubeolsik"])
+        app.launch(); QA.dismissLaunchPrompt(app, .ko)
+        func any(_ label: String) -> XCUIElement {
+            app.descendants(matching: .any).matching(NSPredicate(format: "label == %@", label)).firstMatch
+        }
+        XCTAssertTrue(any("자판").waitForExistence(timeout: 10), "단축어 판에 자판 키가 없다")
+        // 많이 쓴 상태면 켠 지 몇 초 뒤 응원 안내가 올라와 자판을 가린다.
+        if app.buttons["다음에"].firstMatch.waitForExistence(timeout: 6) { app.buttons["다음에"].firstMatch.tap(); sleep(1) }
+        any("자판").tap()
+        XCTAssertTrue(any("ㅎ").waitForExistence(timeout: 5), "자판으로 바뀌지 않았다")
+        for key in ["ㅎ", "ㅏ", "ㄴ", "ㄱ", "ㅡ", "ㄹ"] { any(key).tap() }
+        let typed = app.descendants(matching: .any).matching(NSPredicate(format: "value CONTAINS '한글' OR label == '한글'")).firstMatch
+        let ok = typed.waitForExistence(timeout: 5)
+        QA.dump(app, "promise-hangul", in: self)
+        XCTAssertTrue(ok, "입력칸에 '한글' 이 들어가지 않았다")
+        any("단축어").tap()
+        XCTAssertTrue(any("자판").waitForExistence(timeout: 5), "단축어 판으로 돌아오지 않았다")
+    }
+
     // MARK: - 찾기
 
     /// 찾기에 본문의 낱말을 치면 그 단축어가 나오고, 다른 것은 사라진다.
