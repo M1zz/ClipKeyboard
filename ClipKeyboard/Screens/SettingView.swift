@@ -310,6 +310,8 @@ struct SettingView: View {
             }
             // 보낸 적이 있을 때만 보인다. 답장이 오면 숫자가 붙는다.
             LeeoSentFeedbackRow<ClipKeyboardSpec>()
+            // 베타 테스터 되기 - 조건이 맞는 사람에게만 보인다. 테스트 빌드에서는 테스터 안내가 된다.
+            LeeoBetaRow<ClipKeyboardSpec>()
             // 누르면 App Store 의 리뷰 쓰기 화면이 바로 열린다.
             // ⚠️ 여기서 `requestReview()` 를 부르지 않는다. 그 창은 시스템이 띄울지 말지 정해서
             //    (1년에 세 번, 이미 쓴 사람·TestFlight 는 안 뜸) 눌러도 아무 일이 없을 수 있다.
