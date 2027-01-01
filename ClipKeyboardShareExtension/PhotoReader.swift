@@ -91,8 +91,9 @@ enum PhotoReader {
         let observations = text.results ?? []
         let direction = readingDirection(observations, width: Double(image.width), height: Double(image.height))
         let lines = observations.compactMap { observation -> CardPhotoLine? in
-            guard let string = observation.topCandidates(1).first?.string else { return nil }
-            return line(string, box: observation.boundingBox, direction: direction)
+            let read = observation.topCandidates(3).map(\.string)
+            guard let best = read.first else { return nil }
+            return line(PhotoValueFinder.restoringDroppedLetter(best, others: Array(read.dropFirst())), box: observation.boundingBox, direction: direction)
         }
         let codes = (barcodes.results ?? []).compactMap { observation in
             observation.payloadStringValue.map { PhotoCode(payload: $0, isQR: observation.symbology == .qr) }

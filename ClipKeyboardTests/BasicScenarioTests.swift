@@ -1880,6 +1880,35 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertTrue(SettingsDirectory.search("OCR").contains { $0.id == "shortcuts.photoGuide" })
     }
 
+    /// 글자 인식의 첫째 답이 번호 머리의 글자를 빠뜨리면 다음 답에서 되살린다. 다른 것은 건드리지 않는다.
+    func test_번호_앞에서_빠진_글자를_되살린다() {
+        let restore = PhotoValueFinder.restoringDroppedLetter
+        XCTAssertEqual(restore("예매번호 2701234567", ["예매번호 T2701234567", "예매번 2701234567"]), "예매번호 T2701234567")
+        XCTAssertEqual(restore("2701234567", ["T2701234567"]), "T2701234567")
+        XCTAssertEqual(restore("예매번호 T2701234567", ["예매번호 2701234567"]), "예매번호 T2701234567")
+        // 숫자 · 세로줄과 헷갈리는 글자, 짧은 숫자, 다른 데도 다른 답은 믿지 않는다
+        XCTAssertEqual(restore("쿠폰번호 991234567801", ["쿠폰번호 I991234567801", "쿠폰번호 O991234567801"]), "쿠폰번호 991234567801")
+        XCTAssertEqual(restore("좌석 12", ["좌석 B12"]), "좌석 12")
+        XCTAssertEqual(restore("예매번호 2701234567", ["예매번호 T2701234568"]), "예매번호 2701234567")
+    }
+
+    /// 그림도 함께 담은 티켓은 키보드에서 누르면 글이 들어간다. 잠근 글 · 빈칸 틀 · 그림만 담은 것은 아니다.
+    func test_글도_담은_그림은_누르면_글이_들어간다() {
+        func memo(_ type: ClipboardContentType, value: String = "좌석 12열 7번", secure: Bool = false, template: Bool = false) -> Memo {
+            var memo = Memo(title: "공연", value: value)
+            memo.contentType = type
+            memo.isSecure = secure
+            memo.templateVariables = template ? ["이름"] : []
+            return memo
+        }
+        XCTAssertTrue(memo(.mixed).entersTextWithImage)
+        XCTAssertFalse(memo(.mixed, secure: true).entersTextWithImage)
+        XCTAssertFalse(memo(.mixed, template: true).entersTextWithImage)
+        XCTAssertFalse(memo(.mixed, value: "").entersTextWithImage)
+        XCTAssertFalse(memo(.image).entersTextWithImage)
+        XCTAssertFalse(memo(.text).entersTextWithImage)
+    }
+
     /// 티켓 사진은 날짜 · 장소 · 좌석 · 예매번호가 채워지고, 가는 날에 맞춰 알린다.
     func test_티켓_사진은_날짜와_장소와_좌석과_예매번호가_채워진다() throws {
         func line(_ text: String, _ x: Double, _ y: Double, _ height: Double = 0.02) -> CardPhotoLine {
@@ -1925,6 +1954,15 @@ final class BasicScenarioTests: XCTestCase {
         ]).ticket)
         XCTAssertEqual(flight, TicketScan(name: "KE701", date: try moment(2027, 1, 15, 10, 5), hasTime: true,
                                           place: "ICN → NRT", seat: "32A", code: "ABC4DE"))
+
+        // 3-1. 영어 공연. 좌석이 이름표 없이 한 줄에 이어 적힌다. 나란한 시각을 좌석으로 읽지 않는다
+        func englishSeat(_ text: String) -> String? {
+            read([line("ADMIT ONE", 0.1, 0.03, 0.04), line("Date January 23, 2027 7:30 PM", 0.1, 0.10), line(text, 0.1, 0.30)]).ticket?.seat
+        }
+        XCTAssertEqual(englishSeat("Section B Row 12 Seat 7"), "Section B, Row 12, Seat 7")
+        XCTAssertEqual(englishSeat("SEC 104, ROW G, SEATS 7-8"), "Section 104, Row G, Seat 7-8")
+        XCTAssertEqual(englishSeat("Row 12 Seat 7, 8:00 PM"), "Row 12, Seat 7")
+        XCTAssertEqual(englishSeat("Seat: B12"), "B12")
 
         // 4. 영수증 · 숙소 예약 · 지난 표는 티켓이 아니다
         XCTAssertNil(read([line("별마트", 0.1, 0.05), line("2026.12.27 14:20", 0.1, 0.1), line("주문번호 12345678", 0.1, 0.2)]).ticket)

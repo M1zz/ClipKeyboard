@@ -211,6 +211,19 @@ enum PhotoValueFinder {
 
     // MARK: - 거들기
 
+    /// 번호 앞의 글자 하나를 빠뜨리고 읽었으면 되살린다("2701234567" → "T2701234567").
+    ///
+    /// 글자 인식의 첫째 답이 번호 머리의 글자를 빠뜨리고 둘째 · 셋째 답에는 있는 일이 있다(2027-01 실측).
+    /// 나머지가 똑같고 여섯 자리 넘는 숫자 바로 앞에 대문자 하나만 더 있을 때만 그쪽을 쓴다.
+    /// 숫자나 세로줄과 헷갈리는 I · L · O 는 잘못 더해진 것일 수 있어 믿지 않는다.
+    static func restoringDroppedLetter(_ best: String, others: [String]) -> String {
+        others.first { other in
+            guard other.count == best.count + 1,
+                  let hit = other.range(of: #"(?<![A-Za-z0-9])[A-HJKMNP-Z](?=\d{6})"#, options: .regularExpression) else { return false }
+            return other.replacingCharacters(in: hit, with: "") == best
+        } ?? best
+    }
+
     /// 높이가 같은 토막을 한 줄로 잇는다. 표에서는 이름표와 값이 따로 읽힌다("송장번호"   "1234").
     static func joinedRows(_ lines: [CardPhotoLine]) -> [String] {
         var rows: [[CardPhotoLine]] = []

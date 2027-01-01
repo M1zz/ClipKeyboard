@@ -850,6 +850,12 @@ extension Memo {
         return plain.map { ConsumableLines.lines(in: $0).count }
     }
 
+    /// 글도 함께 담은 그림이라, 키보드에서 누르면 글은 바로 들어가고 그림은 클립보드에 얹힌다.
+    /// 잠근 글과 빈칸이 남은 틀은 아니다. 그 길은 인증도 빈칸 채우기도 거치지 않는다.
+    var entersTextWithImage: Bool {
+        contentType == .mixed && !isSecure && !isTemplate && !value.isEmpty
+    }
+
     /// 쓰면 지우기를 마지막 줄까지 다 썼다. 넣을 것이 없으니 누르면 아무것도 넣지 않는다.
     /// 단축어는 남아 있어 편집 화면에서 쓴 줄을 되살릴 수 있다.
     var isUsedUp: Bool {
