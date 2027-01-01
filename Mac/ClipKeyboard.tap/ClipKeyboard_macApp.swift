@@ -17,6 +17,8 @@ struct ClipKeyboard_macApp: App {
     init() {
         // 백업 금고: 예약된 복원 적용, 업데이트 직전 백업. 저장소를 읽기 전(applicationDidFinishLaunching 보다 앞)에.
         LeeoVault.start(ClipKeyboardTapSpec.self)
+        // 3D 장면: 맥판에는 팁 감사만. 축하 카드와 베타 모집을 붙이지 않은 앱이라 나머지 둘은 뜰 자리가 없다.
+        LeeoStageSwitch.scenes = [.tipThanks]
         // 옛 맥 앱(-tap)을 쓰던 사람: 설정 · 산 사람 표시를 이어받는다. 온보딩 판단보다 먼저 (→ MacHandoff.swift).
         if let adopted = MacHandoff.adopt(), UserDefaults.standard.bool(forKey: "macLaunchAtLogin") {
             // 설정 값만 옮기면 로그인 항목은 비어 있다. 쓰던 대로 켜 둔다.

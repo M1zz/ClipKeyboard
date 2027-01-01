@@ -193,6 +193,14 @@ struct ClipKeyboardApp: App {
         // (클로저 대입뿐이라 여기서 죽을 일이 없다. 실제 전송은 첫 화면 뒤로 미룬다)
         AnalyticsService.eventSink = { UsageReportingService.record(event: $0) }
 
+        // 3D 장면 셋: 팁 감사 · 등급 승급 · 베타 초대 (LeeoKit 4.8). 나머지 순간은 예전 화면 그대로다.
+        LeeoStageSwitch.scenes = [.tipThanks, .gradeUp, .betaWelcome]
+        // 베타 테스터 모집. bootstrap 을 쓰지 않아 여기서 켠다 - 없으면 초대 카드도 지원 기록도 돌지 않는다.
+        // 스토어 스크린샷을 찍을 때는 카드가 끼어들지 않게 켜지 않는다.
+        if UserDefaults.standard.string(forKey: "ScreenshotScene") == nil {
+            LeeoBeta.start(ClipKeyboardSpec.self)
+        }
+
         // 백그라운드 새로고침 task 등록 - 메인 앱이 안 열려도 주기적으로 비콘 flush
         // (키보드만 쓰는 유저의 DAU 추적용)
         // ⚠️ 이것만은 미룰 수 없다. iOS 는 런치 사이클 안에서 등록한 핸들러만 인정한다.
