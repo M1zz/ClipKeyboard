@@ -57,9 +57,9 @@ enum ClipKeyboardSpec: LeeoAppSpec {
             String(localized: "새 단축어를 만들고, 고치고, 지워 보기 (카드 묶음, 연락처 같은 모양도)", comment: "Beta tester checklist: core flow, create/edit/delete snippets incl. shapes"),
             String(localized: "아이폰과 맥에서 단축어가 똑같이 보이는지 보기", comment: "Beta tester checklist: core flow, iCloud sync between iPhone and Mac"),
         ],
-        focus: LeeoBetaFocus(version: "2026.51.2", items: [
-            String(localized: "설정의 선물하기에서 Plus와 Pro 월 · 연 구독 선물 화면 보기 (값, 할인 표시, 자동 갱신 안내가 맞는지)", comment: "Beta tester checklist for this update: subscription gift screens"),
-            String(localized: "설정의 '새 버전이 나왔어요' 줄과 '좋아진 점' 화면 보기", comment: "Beta tester checklist for this update: new-version row and what's new screen in Settings"),
+        focus: LeeoBetaFocus(version: "2026.53.2", items: [
+            String(localized: "앱을 지웠다 다시 깔고, 첫 안내가 끝나면 키보드 켜기로 이어지는지 보기", comment: "Beta tester checklist for this update: first run now continues into turning the keyboard on"),
+            String(localized: "티켓 사진으로 단축어를 만들고 날짜와 좌석이 맞게 들어오는지 보기", comment: "Beta tester checklist for this update: make a snippet from a ticket photo"),
         ])
     )
 

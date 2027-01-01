@@ -500300,6 +500300,290 @@
           }
         }
       }
+    },
+    "티켓 사진으로 단축어를 만들고 날짜와 좌석이 맞게 들어오는지 보기" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أنشئ عبارة من صورة تذكرة وتحقق من التاريخ والمقعد"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vytvoř frázi z fotky lístku a zkontroluj datum a sedadlo"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lav en frase ud fra et billetfoto, og tjek dato og sæde"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textbaustein aus einem Ticketfoto erstellen und Datum und Sitzplatz prüfen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φτιάξτε φράση από φωτογραφία εισιτηρίου και ελέγξτε ημερομηνία και θέση"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Make a snippet from a ticket photo and check the date and seat"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea una frase con la foto de una entrada y revisa la fecha y el asiento"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tee fraasi lipun kuvasta ja tarkista päivä ja paikka"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez une phrase à partir d’une photo de billet et vérifiez la date et la place"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buat frasa dari foto tiket, lalu periksa tanggal dan kursinya"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea una frase dalla foto di un biglietto e controlla data e posto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チケットの写真から定型文を作り、日付と座席が正しいか見る"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lag en frase fra et billettbilde, og sjekk dato og sete"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maak een fragment van een ticketfoto en controleer datum en stoel"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utwórz frazę ze zdjęcia biletu i sprawdź datę oraz miejsce"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crie uma frase com a foto de um ingresso e confira a data e o assento"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создайте фразу из фото билета и проверьте дату и место"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skapa en fras från ett biljettfoto och kontrollera datum och plats"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สร้างข้อความด่วนจากรูปตั๋ว แล้วดูว่าวันที่และที่นั่งถูกต้อง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilet fotoğrafından ifade oluşturup tarih ve koltuğu kontrol edin"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tạo cụm từ từ ảnh vé và kiểm tra ngày cùng số ghế"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用票据照片创建短语，检查日期和座位是否正确"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用票券照片建立短語，檢查日期和座位是否正確"
+          }
+        }
+      }
+    },
+    "앱을 지웠다 다시 깔고, 첫 안내가 끝나면 키보드 켜기로 이어지는지 보기" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أعد تثبيت التطبيق وتأكد من أن المقدمة تنتقل إلى خطوة تشغيل لوحة المفاتيح"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přeinstaluj aplikaci a ověř, že po úvodu následuje zapnutí klávesnice"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geninstaller appen, og tjek, at introduktionen fører videre til at slå tastaturet til"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App neu installieren und prüfen, ob nach der Einführung das Einschalten der Tastatur folgt"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εγκαταστήστε ξανά την εφαρμογή και δείτε αν η εισαγωγή οδηγεί στην ενεργοποίηση του πληκτρολογίου"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reinstall the app and check that the intro leads into turning on the keyboard"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reinstala la app y comprueba que, tras la introducción, pasas a activar el teclado"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asenna appi uudelleen ja tarkista, että esittelyn jälkeen siirrytään näppäimistön käyttöönottoon"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinstallez l’app et vérifiez que l’introduction mène à l’activation du clavier"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instal ulang aplikasi dan periksa apakah panduan awal berlanjut ke langkah menyalakan keyboard"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reinstalla l’app e controlla che dopo l’introduzione si passi ad attivare la tastiera"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリを入れ直し、最初の案内のあとキーボードをオンにする画面へ進むか見る"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installer appen på nytt, og sjekk at introduksjonen leder videre til å slå på tastaturet"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installeer de app opnieuw en kijk of je na de introductie het toetsenbord gaat aanzetten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zainstaluj aplikację ponownie i sprawdź, czy po wprowadzeniu pojawia się włączanie klawiatury"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reinstale o app e veja se, após a introdução, aparece a etapa de ativar o teclado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переустановите приложение и проверьте, что после вводного урока предлагается включить клавиатуру"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installera om appen och kontrollera att introduktionen leder vidare till att slå på tangentbordet"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตั้งแอปใหม่ แล้วดูว่าหลังแนะนำครั้งแรกจบ ไปต่อที่การเปิดคีย์บอร์ดหรือไม่"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uygulamayı yeniden yükleyip tanıtımdan sonra klavyeyi açma adımına geçildiğini kontrol edin"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cài lại ứng dụng và xem phần giới thiệu có dẫn tiếp đến bước bật bàn phím không"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新安装 App，查看初次引导结束后是否进入开启键盘的步骤"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新安裝 App，查看初次引導結束後是否進入開啟鍵盤的步驟"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"
