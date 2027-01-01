@@ -324,7 +324,9 @@ struct ClipKeyboardApp: App {
         //    (없으면 새 기기일 가능성 → 백업 복원 안내 대상)
         var localWasEmpty = false
         LaunchGuard.essential(.dataMigrations) {
-            localWasEmpty = ((try? MemoStore.shared.load(type: .memo)) ?? []).isEmpty
+            // 첫 실행의 마지막(키보드 켜기)에서 앱이 꺼졌다 켜지면 예시 하나만 남아 있다. 그것은 내 메모가 아니다.
+            localWasEmpty = ((try? MemoStore.shared.load(type: .memo)) ?? [])
+                .allSatisfy { Self.isBlankStartInProgress && $0.title == BlankStartSample.title && $0.value == BlankStartSample.value }
 
             // 위 load 과정에서 파일 손상이 감지됐다면 복구 안내를 먼저 띄운다.
             // ⚠️ 다른 안내(샘플 제안·복원 힌트)보다 우선한다 - 이 상태에서 샘플을

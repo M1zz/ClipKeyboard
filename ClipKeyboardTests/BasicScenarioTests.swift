@@ -898,6 +898,33 @@ final class BasicScenarioTests: XCTestCase {
         XCTAssertEqual(memos.first?.value, BlankStartSample.value)
     }
 
+    // MARK: - 시나리오 11-1: 단축어를 안 만들어도 첫 실행 끝에서 키보드 켜기로 이어진다
+
+    func test_첫_실행을_마치면_예시가_남고_키보드가_꺼져_있으면_켜기로_이어진다() throws {
+        let std = UserDefaults.standard
+        let keys = [DefaultsKey.keyboardLessonDeferred, "AppleKeyboards"]
+        let saved = keys.map { std.object(forKey: $0) }
+        let savedLedger = groupDefaults?.object(forKey: DefaultsKey.lessonLedger)
+        defer {
+            for (k, v) in zip(keys, saved) { std.set(v, forKey: k) }
+            groupDefaults?.set(savedLedger, forKey: DefaultsKey.lessonLedger)
+        }
+        groupDefaults?.removeObject(forKey: DefaultsKey.lessonLedger)
+        std.set(false, forKey: DefaultsKey.keyboardLessonDeferred)
+        std.set(["ko_KR@sw=Korean;hw=Automatic"], forKey: "AppleKeyboards")
+
+        XCTAssertTrue(BlankStartView.keepSampleAndCheckKeyboard(), "키보드가 꺼져 있으면 켜기로 이어져야 한다")
+        XCTAssertTrue(KeyboardLessonBanner.isDue, "수업 중에 앱이 꺼져도 목록 위에 한 줄이 남아야 한다")
+        let memos = try MemoStore.shared.load(type: .memo)
+        XCTAssertTrue(memos.contains { $0.value == BlankStartSample.value }, "켠 키보드에 누를 카드가 있어야 한다")
+
+        // 이미 켠 사람에게는 수업을 내밀지 않는다
+        std.set(false, forKey: DefaultsKey.keyboardLessonDeferred)
+        std.set([KeyboardInstallState.extensionBundleID], forKey: "AppleKeyboards")
+        XCTAssertFalse(BlankStartView.keepSampleAndCheckKeyboard())
+        XCTAssertFalse(KeyboardLessonBanner.isDue)
+    }
+
     // MARK: - 시나리오 12: 키보드 켜기를 미루면 목록 위에 남고, 켜면 걷힌다
 
     func test_키보드_켜기를_미루면_켤_때까지만_목록_위에_남는다() {

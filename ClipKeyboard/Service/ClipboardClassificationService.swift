@@ -339,7 +339,7 @@ class ClipboardClassificationService {
         return nil
     }
 
-    /// 우편 주소. 단축어 제안과 같은 눈으로 본다 — 한쪽만 알아보면 같은 글을 두 가지로 부르게 된다.
+    /// 우편 주소. 단축어 제안과 같은 눈으로 본다 - 한쪽만 알아보면 같은 글을 두 가지로 부르게 된다.
     private func detectAddress(_ text: String) -> (ClipboardItemType, Double)? {
         ShortcutSuggester.looksLikeAddress(text) ? (.address, 0.8) : nil
     }

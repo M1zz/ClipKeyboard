@@ -6,7 +6,11 @@
 //
 //  하얀 화면에서 그림으로 한 번 보여 주고(복사해서 담아 두고 필요할 때 꺼내 쓴다),
 //  직접 눌러 복사 → 붙여넣기 → 보내기 → 버튼으로 바로 넣기를 해 본다. 끝에서
-//  "내 단축어 만들러 가기" 와 "이 앱으로 할 수 있는 일 더 알아보기" 중 고른다.
+//  "키보드 켜러 가기" 와 "이 앱으로 할 수 있는 일 더 알아보기" 중 고른다.
+//  (키보드를 이미 켠 사람에게는 앞의 것이 "내 단축어 만들러 가기" 다.)
+//
+//  ⚠️ 키보드 켜기를 첫 단축어 저장 뒤로 미루지 않는다. 첫 안내를 마친 131명 중 58명이 단축어를 안 만들어
+//     키보드를 켜라는 말을 한 번도 못 들었다(2026-12 통계). 방금 눌러 본 예시로 바로 써 보게 한다.
 //
 //  ⚠️ 옛 튜토리얼(단축어 · 템플릿 · 스택 · 크기)을 대신한다. 기존 사용자는 이 화면을 보지 않는다
 //     (`DefaultsKey.blankStartV1` 은 새 설치에서만 켜진다).
@@ -44,6 +48,8 @@ struct BlankStartView: View {
         case intro
         case practice(BlankStartPractice.Step)
         case choose
+        /// 키보드 켜기 수업. 닫으면 첫 실행이 끝난다.
+        case keyboard
     }
 
     var body: some View {
@@ -61,6 +67,9 @@ struct BlankStartView: View {
                     withAnimation(.easeInOut(duration: 0.4)) { stage = .choose }
                 }
                 .transition(.opacity)
+            case .keyboard:
+                KeyboardLessonView(onClose: finish)
+                    .transition(.opacity)
             case .choose:
                 chooseView
                     .transition(.opacity)
@@ -109,7 +118,9 @@ struct BlankStartView: View {
                 HapticManager.shared.selection()
                 makeOwn()
             } label: {
-                Text(NSLocalizedString("내 단축어 만들러 가기", comment: "Blank start: go to my snippet list"))
+                Text(KeyboardInstallState.isUsable
+                     ? NSLocalizedString("내 단축어 만들러 가기", comment: "Blank start: go to my snippet list")
+                     : NSLocalizedString("키보드 켜러 가기", comment: "Keyboard lesson: open Settings"))
                     .font(.body.weight(.bold))
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 17)
@@ -133,15 +144,33 @@ struct BlankStartView: View {
         .padding(.bottom, 24)
     }
 
-    /// 방금 써 본 그 버튼이 목록의 첫 단축어로 남는다.
+    /// 방금 써 본 그 버튼이 목록의 첫 단축어로 남는다. 키보드가 꺼져 있으면 그 단축어로 켜기 수업을 잇는다.
     private func makeOwn() {
+        if Self.keepSampleAndCheckKeyboard() {
+            withAnimation(.easeInOut(duration: 0.4)) { stage = .keyboard }
+        } else {
+            finish()
+        }
+    }
+
+    /// 예시를 목록에 남기고, 키보드 켜기 수업을 이어야 하면 true.
+    static func keepSampleAndCheckKeyboard() -> Bool {
         BlankStartSample.insertIfNeeded()
+        let std = UserDefaults.standard
         // 지금의 처음 안내는 이 백지 첫 실행이다. 처음 끝낼 때 한 번만 허브로 (품질 탭의 온보딩 칸).
-        if !UserDefaults.standard.bool(forKey: DefaultsKey.blankStartFinished) {
+        // 설정 앱에 간 사이 앱이 꺼져 여기를 두 번 지나도 한 번만 센다.
+        if !std.bool(forKey: DefaultsKey.blankStartFinished), !std.bool(forKey: DefaultsKey.keyboardLessonDeferred) {
             AnalyticsService.log(.onboardingCompleted)
         }
+        guard !KeyboardInstallState.isUsable else { return false }
+        // 수업을 끝까지 못 마쳐도 목록 위에 한 줄이 남게 먼저 적어 둔다. 한 번 보내 보면 걷힌다.
+        std.set(true, forKey: DefaultsKey.keyboardLessonDeferred)
+        return true
+    }
+
+    private func finish() {
         UserDefaults.standard.set(true, forKey: DefaultsKey.blankStartFinished)
-        print("✅ [BlankStartView.makeOwn] 첫 실행 끝, 목록으로")
+        print("✅ [BlankStartView.finish] 첫 실행 끝, 목록으로")
         onFinish()
     }
 
