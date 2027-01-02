@@ -1,40 +1,16 @@
 {
   "date": "2027-01-02",
-  "commit": "6f003410",
+  "commit": "cc49133e",
   "device": "iPhone 16 Plus 시뮬레이터 (iOS 27.0)",
   "locales": [
     "ko",
     "en-US"
   ],
   "verdict": "needs-human",
-  "passed": 41,
-  "failed": 3,
+  "passed": 46,
+  "failed": 0,
   "skipped": 8,
   "bugs": [
-    {
-      "id": "ticket-en-seat-empty",
-      "title": "영어 티켓에서 좌석이 채워지지 않는다. Section B Row 12 Seat 7 처럼 구역 · 열 · 번호로 적힌 것. 노트는 fills in date and seat 라고 한다",
-      "severity": "medium",
-      "locale": "en-US",
-      "test": "ClipKeyboardUITests/QATicketTests/testEnglishTicketFillsDateAndSeat",
-      "shot": "docs/qa/shots/bug-ticket-en-seat-empty.jpg"
-    },
-    {
-      "id": "ticket-booking-drops-letter",
-      "title": "한국어 티켓의 예매번호 T2701234567 이 앞 글자 없이 2701234567 로 채워진다",
-      "severity": "medium",
-      "locale": "ko",
-      "test": "ClipKeyboardUITests/QATicketTests/testBookingNumberKeepsLeadingLetter",
-      "shot": "docs/qa/shots/bug-ticket-booking-drops-letter.jpg"
-    },
-    {
-      "id": "ticket-inserts-image-only",
-      "title": "티켓을 기본값(그림도 함께 담기 켜짐)으로 담으면 키보드에서 눌러도 그림만 붙고 날짜 · 좌석 글은 들어가지 않는다. 담는 화면은 채운 칸이 모두 들어간다고 한다",
-      "severity": "medium",
-      "locale": "ko",
-      "test": "ClipKeyboardUITests/QATicketTests/testKoreanTicketFillsDateAndSeat",
-      "shot": "docs/qa/shots/bug-ticket-inserts-image-only.jpg"
-    },
     {
       "id": "image-card-title-unreadable",
       "title": "흰 바탕 그림을 담은 카드의 흰 제목이 그림 글자와 겹쳐 읽히지 않는다 (첫 화면 · 키보드)",
@@ -42,14 +18,6 @@
       "locale": "all",
       "test": "ClipKeyboardUITests/QATicketTests/testKoreanTicketFillsDateAndSeat",
       "shot": "docs/qa/shots/bug-image-card-title-unreadable.jpg"
-    },
-    {
-      "id": "text-marked-as-phone",
-      "title": "전화번호가 아닌 글에 전화기 표시가 붙는다. 첫줄281612 · 둘째줄281612 · 받는 분 기억값272874 처럼 글자에 여섯 자리 숫자가 붙은 것",
-      "severity": "low",
-      "locale": "all",
-      "test": "",
-      "shot": "docs/qa/shots/bug-text-marked-as-phone.jpg"
     },
     {
       "id": "reorder-handle-covers-title",
@@ -85,15 +53,8 @@
   ],
   "suspects": [
     {
-      "id": "en-first-next-not-tappable-once",
-      "title": "영어로 새로 깔고 처음 켠 첫 안내에서 Next 가 보이는데 55초쯤 눌리지 않는 것으로 나왔다. 그 뒤 세 번은 정상",
-      "severity": "medium",
-      "locale": "en-US",
-      "test": "ClipKeyboardUITests/QAFirstRunTests/testNewUserEnglish"
-    },
-    {
       "id": "beta-invite-on-day-one",
-      "title": "깐 지 몇 분 된 사람에게 자주 써 주셔서 고마워요 베타 초대가 뜬다",
+      "title": "깐 지 10분 남짓 된 사람에게 이 앱을 자주 써 주셔서 고맙다는 베타 초대가 뜬다. 짧은 사이 여러 번 켠 시험이라 그럴 수 있다",
       "severity": "low",
       "locale": "ko",
       "test": ""
@@ -107,6 +68,13 @@
       "shot": "docs/qa/shots/bug-newuser-editor-no-cancel.jpg"
     },
     {
+      "id": "beta-page-long-dash",
+      "title": "영어 베타 테스터 안내에 긴 줄표가 남아 있다(set to resting 뒤). 이 앱은 긴 줄표를 쓰지 않기로 했다",
+      "severity": "low",
+      "locale": "en-US",
+      "test": "ClipKeyboardUITests/QALocaleTests/testEnglish"
+    },
+    {
       "id": "tap-hint-close-26pt",
       "title": "탭하면 바로 복사돼요 띠의 닫기가 26pt 로 작다",
       "severity": "low",
@@ -114,26 +82,7 @@
       "test": ""
     }
   ],
-  "failures": [
-    {
-      "feature": "티켓 사진 담기",
-      "what": "한국어 티켓에서 이름 · 날짜 · 시각 · 장소 · 좌석은 채워졌고 다시 켠 뒤에도 남았다. 그러나 키보드에서 누르니 그림만 붙고 채운 칸의 글은 들어가지 않았다",
-      "test": "ClipKeyboardUITests/QATicketTests/testKoreanTicketFillsDateAndSeat",
-      "locale": "ko"
-    },
-    {
-      "feature": "티켓 예매번호",
-      "what": "사진에는 T2701234567 인데 2701234567 로 채워졌다",
-      "test": "ClipKeyboardUITests/QATicketTests/testBookingNumberKeepsLeadingLetter",
-      "locale": "ko"
-    },
-    {
-      "feature": "영어 티켓 사진",
-      "what": "이름 · 날짜 · 시각은 채워졌는데 Section B Row 12 Seat 7 로 적힌 좌석은 빈칸으로 남았다",
-      "test": "ClipKeyboardUITests/QATicketTests/testEnglishTicketFillsDateAndSeat",
-      "locale": "en-US"
-    }
-  ],
+  "failures": [],
   "notChecked": [
     "다른 앱에서 복사한 글 모으기: 시뮬레이터가 붙여넣기 허용 창을 띄우지 못하고 거절해 확인하지 못했다. 앱이 읽으려 한 것은 기록으로 봤다",
     "다른 앱 안에서 키보드 쓰기: 키보드를 켜는 것이 시스템 설정이라 건드리지 않았고, 화면 시험이 다른 앱 안의 키보드를 다루지 못한다. 앱 안 미리보기로만 봤다",
@@ -143,7 +92,7 @@
     "결제 · 선물 · 응원: 실제 결제라 누르지 않았다",
     "만료 알림 · 하루 전 알림: 날짜를 넘겨야 도착한다. 만료일이 저장되는 데까지만 봤다",
     "나머지 언어 23개: 이번 범위 밖이라 보지 않았다",
-    "무료 100번을 다 쓴 뒤 새로 만들기와 티켓 사진: 켜자마자 결제 안내가 먼저 떠서 그 뒤는 보지 못했다",
+    "무료 100번을 다 쓴 사람이 티켓 사진을 고르면 어떻게 되는지",
     "위젯 · 제어센터 · Siri 단축어 · 공유 확장 · 아이패드 · 맥 앱",
     "설정 안쪽 둘째 단계의 단추와 스위치 대부분"
   ],
@@ -231,7 +180,7 @@
     {
       "area": "핵심 기능",
       "feature": "복사한 글 자동 분류",
-      "what": "지난번 실패를 다시 봤다. 전화번호 · 주소 · 카드번호 · IBAN 네 가지 모두 임시함에서 제 종류 표시가 붙었다",
+      "what": "전화번호 · 주소 · 카드번호 · IBAN 네 가지 모두 임시함에서 제 종류 표시가 붙었다",
       "result": "pass",
       "locale": "ko",
       "test": "ClipKeyboardUITests/QAPromiseTests/testCopiesAreClassified"
@@ -239,7 +188,7 @@
     {
       "area": "핵심 기능",
       "feature": "복사한 주소 알아보기",
-      "what": "지난번 실패를 다시 봤다. 한국 주소 넷과 미국 주소 하나 모두 주소 표시가 붙었다",
+      "what": "한국 주소 넷과 미국 주소 하나 모두 주소 표시가 붙었다",
       "result": "pass",
       "locale": "ko",
       "test": "ClipKeyboardUITests/QAPromiseTests/testAddressesAreClassified"
@@ -311,16 +260,16 @@
     {
       "area": "핵심 기능",
       "feature": "티켓 사진 담기",
-      "what": "한국어 티켓에서 이름 · 날짜 · 시각 · 장소 · 좌석은 채워졌고 다시 켠 뒤에도 남았다. 그러나 키보드에서 누르니 그림만 붙고 채운 칸의 글은 들어가지 않았다",
-      "result": "fail",
+      "what": "지난번 실패를 다시 봤다. 이름 · 날짜 · 시각 · 좌석이 채워졌고, 그림도 함께 담은 채 다시 켜서 키보드 미리보기에서 누르니 좌석까지 글로 들어갔다",
+      "result": "pass",
       "locale": "ko",
       "test": "ClipKeyboardUITests/QATicketTests/testKoreanTicketFillsDateAndSeat"
     },
     {
       "area": "핵심 기능",
       "feature": "티켓 예매번호",
-      "what": "사진에는 T2701234567 인데 2701234567 로 채워졌다",
-      "result": "fail",
+      "what": "지난번 실패를 다시 봤다. 사진에 적힌 T2701234567 이 앞 글자까지 그대로 채워졌다",
+      "result": "pass",
       "locale": "ko",
       "test": "ClipKeyboardUITests/QATicketTests/testBookingNumberKeepsLeadingLetter"
     },
@@ -351,8 +300,8 @@
     {
       "area": "핵심 기능",
       "feature": "영어 티켓 사진",
-      "what": "이름 · 날짜 · 시각은 채워졌는데 Section B Row 12 Seat 7 로 적힌 좌석은 빈칸으로 남았다",
-      "result": "fail",
+      "what": "지난번 실패를 다시 봤다. 이름 · 날짜 · 시각 · 예매번호와 함께 Section B Row 12 Seat 7 좌석도 채워졌다",
+      "result": "pass",
       "locale": "en-US",
       "test": "ClipKeyboardUITests/QATicketTests/testEnglishTicketFillsDateAndSeat"
     },
@@ -367,7 +316,7 @@
     {
       "area": "핵심 기능",
       "feature": "무료 100번 뒤",
-      "what": "결제하지 않은 채 단축어를 105번 넣고 다시 켜니 결제 안내가 떴지만, 만들어 둔 단축어는 그대로 있었고 키보드에서 잘 들어갔다",
+      "what": "결제하지 않은 채 단축어를 105번 넣고 다시 켜니 결제 안내가 떴지만 닫고 나올 수 있었고, 만들어 둔 단축어는 그대로 있었으며 키보드에서 잘 들어갔다",
       "result": "pass",
       "locale": "ko",
       "test": "ClipKeyboardUITests/QAZFreeLimitTests/testAfterHundredInsertsOldSnippetsStillWork"
@@ -379,6 +328,22 @@
       "result": "pass",
       "locale": "en-US",
       "test": "ClipKeyboardUITests/QAFirstRunTests/testEnglishNextButtonRespondsToTouch"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "무료 100번 뒤 새로 만들기",
+      "what": "결제하지 않은 채 100번 넘게 넣은 뒤 새로 만들어 저장하니 최대 10개라는 안내와 결제 화면이 떴다. 닫으니 쓰던 글이 그대로 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAZFreeLimitTests/testSavingNewSnippetAfterLimit"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "보통 글을 전화번호로 잘못 보지 않기",
+      "what": "숫자가 붙은 보통 글 셋(첫줄281612 등)을 복사하니 전화기 표시가 붙지 않았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "ClipKeyboardUITests/QAPromiseTests/testTextWithDigitsIsNotPhone"
     },
     {
       "area": "저장",

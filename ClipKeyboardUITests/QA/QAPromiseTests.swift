@@ -131,6 +131,30 @@ final class QAPromiseTests: XCTestCase {
         XCTAssertFalse(log.contains { $0.hasPrefix("✗") }, log.joined(separator: "\n"))
     }
 
+    /// 글자 뒤에 여섯 자리 숫자가 붙은 보통 글을 전화번호로 알아보지 않는다. (2027-01-02 에 전화기 표시가 붙었던 글 그대로.)
+    func testTextWithDigitsIsNotPhone() throws {
+        start()
+        let t = QA.tag()
+        let list = ["첫줄281612", "둘째줄281612", "받는 분 기억값272874"]
+        for (i, text) in list.enumerated() {
+            QAFlow.createShortcut(app, title: "숫자글\(i) \(t)", body: text); sleep(1)
+            let card = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "숫자글\(i) \(t)")).firstMatch
+            XCTAssertTrue(QA.scrollTo(card, in: app), "카드가 없다"); card.tap(); sleep(2)
+        }
+        app.tabBars.buttons["임시함"].firstMatch.tap(); sleep(2)
+        QA.dump(app, "promise-notphone", in: self)
+        var log: [String] = []
+        for text in list {
+            let row = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", text)).firstMatch
+            guard row.exists else { log.append("✗ 임시함에 없다: \(text)"); continue }
+            let f = row.frame.insetBy(dx: -4, dy: -4)
+            let icon = app.images.allElementsBoundByIndex.first { f.contains($0.frame) && $0.identifier != "plus" }?.identifier ?? "없음"
+            log.append("\(icon.hasPrefix("phone") || icon == "없음" ? "✗" : "·") \(icon): \(text)")
+        }
+        QA.note("promise-notphone-log", log.joined(separator: "\n"), in: self)
+        XCTAssertFalse(log.contains { $0.hasPrefix("✗") }, log.joined(separator: "\n"))
+    }
+
     /// 다른 앱에서 복사한 글도 임시함에 들어온다(2026.51.1 노트).
     func testOutsideCopiesAreClassified() throws {
         #if targetEnvironment(simulator)
@@ -358,6 +382,9 @@ final class QAPromiseTests: XCTestCase {
     func testMartItemLandsOnHome() throws {
         start()
         openPlusItem("단축어 마트")
+        // 단축어를 여럿 만든 뒤에는 쓰임새에 맞는 칸(일반 등)이 먼저 열린다. 전체 칸에서 찾는다.
+        let all = app.buttons["전체"].firstMatch
+        if all.waitForExistence(timeout: 2) { all.tap(); sleep(1) }
         let item = app.buttons.matching(NSPredicate(format: "label BEGINSWITH '정산 요청,'")).firstMatch
         XCTAssertTrue(item.waitForExistence(timeout: 5), "마트에 '정산 요청' 이 없다")
         item.tap(); sleep(3)
